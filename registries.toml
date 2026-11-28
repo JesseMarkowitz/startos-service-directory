@@ -73,3 +73,9 @@ slug = "spectreworks"
 name = "SPECTRE WORKS XBT Registry"
 url = "https://startos-registry.spectreworks.io/"
 operator = "3rdParty"
+
+[[registry]]
+slug = "jessemarkowitz-test"
+name = "JesseMarkowitz Test Registry"
+url = "https://test-registry.markowitz.me/"
+operator = "3rdParty"

@@ -20,7 +20,7 @@ note = "Bitcoin tools I maintain" # optional, one line
 Requirements:
 
 - The URL answers the StartOS registry API (`<url>/rpc/v0`, method `package.index`) over HTTPS.
-- It's a public registry anyone can add, not a personal test registry.
+- It's a public registry anyone can add, not a private or personal registry.
 - You run it, or you link where its operator announced it.
 
 Listing a registry is not an endorsement. Registries that stop answering for a long time, or that
