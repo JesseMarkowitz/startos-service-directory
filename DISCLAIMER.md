@@ -1,13 +1,17 @@
 # Disclaimer
 
-**This is an unvetted list. Use it at your own risk.**
+**This list is not approved by Start9, and I have not vetted it. Use it at your own risk.**
 
-- **Not vetted.** No package, registry, or repository listed here has been reviewed, audited,
-  tested, or verified. Being on this list says nothing about whether something is safe, works, is
-  maintained, or does what it claims.
-- **Not endorsed.** This list is not affiliated with, approved by, or endorsed by Start9 Labs, by
-  the operator of any registry, or by the authors of any listed package or upstream project.
-  Listing something is not a recommendation.
+- **Not approved by Start9.** This list is my own project. It is not affiliated with, approved by,
+  or endorsed by Start9 Labs. Start9 reviews the services on the registries it runs, but that
+  review covers those registries, not this list or anything else on it.
+- **Not vetted by me.** I built this list by searching registries and code hosts. Apart from the
+  services on my own registry, which I test and approve before publishing, I have not reviewed,
+  audited, tested, or verified any package, registry, or repository listed here. Being on this list
+  says nothing about whether something is safe, works, is maintained, or does what it claims.
+- **Not endorsed by anyone else.** Being listed does not mean the operator of any registry or the
+  authors of any listed package or upstream project approve of this list. Listing something is not
+  a recommendation.
 - **Malware is possible.** A StartOS package runs on your server. A malicious or careless package
   can read or destroy your data, leak secrets, or misuse your network. Packages from third-party
   registries and from GitHub repositories you build yourself carry the most risk, but packages

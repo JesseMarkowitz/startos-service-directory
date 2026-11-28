@@ -506,7 +506,8 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
         "",
         "Every StartOS registry this project knows of. Registry operators can add theirs by pull request; "
         "see [CONTRIBUTING.md](CONTRIBUTING.md). Being listed means only that the registry exists. "
-        "**No registry is vetted or endorsed**, and adding one to StartOS trusts its signing keys.",
+        "Start9 reviews the services on the registries it runs (<kbd>S9</kbd>). Apart from my own, "
+        "**I have not vetted any registry here**, and adding one to StartOS trusts its signing keys.",
         "",
         f"_Table as of {as_of}. ⚠️ the registry did not answer at the last check (last known data kept). "
         "<kbd>S9</kbd> run by Start9 · <kbd>3rd</kbd> run by a third party. "

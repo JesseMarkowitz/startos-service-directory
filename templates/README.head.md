@@ -5,15 +5,18 @@ which code host it lives on, where its packaging code is, the upstream project, 
 product it's an alternative to. Registries are listed below; services are on the site linked above.
 
 > [!CAUTION]
-> **Nothing on this list has been vetted, audited, tested, or approved — by me, by Start9, or by
-> anyone else.** This is a list of what turned up when I searched registries and code hosts. It is
-> not a recommendation. Any package can contain malware or simply be broken, and a package from a
-> third-party registry or a code repository runs on your server with whatever access you grant
+> **This list is not approved by Start9.** It is my own project, not affiliated with or endorsed
+> by Start9 Labs. Start9 reviews the services on its own registries (marked <kbd>S9</kbd>), but it
+> has not reviewed this list.
+>
+> **I built this list by searching registries and code hosts, and I have not vetted what it
+> contains.** The only services I have tested and approved are the ones on my own registry. Being
+> listed is not a recommendation. A package from a third-party registry or a code repository can
+> contain malware or simply be broken, and it runs on your server with whatever access you grant
 > it. Read the code, check who signed the package, and decide for yourself before installing
 > anything. Read the full [disclaimer](DISCLAIMER.md).
 
-This project is not affiliated with or endorsed by Start9 Labs. "StartOS" is a name used by
-Start9 Labs; the names of other products appear only to identify them.
+"StartOS" is a name used by Start9 Labs; the names of other products appear only to identify them.
 
 ## How the list is built
 
