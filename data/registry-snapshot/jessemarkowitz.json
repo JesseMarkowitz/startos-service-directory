@@ -1,0 +1,14 @@
+{
+  "__categories__": [],
+  "ups-watch": {
+    "categories": [],
+    "license": "AGPL-3.0",
+    "marketingUrl": "https://networkupstools.org/",
+    "packageRepo": "https://github.com/JesseMarkowitz/ups-watch-startos",
+    "published": "2026-11-29",
+    "short": "History charts and power alerts for the UPS your server monitors",
+    "title": "UPS Watch",
+    "upstreamRepo": "https://github.com/grafana/grafana",
+    "version": "13.3.2:0"
+  }
+}

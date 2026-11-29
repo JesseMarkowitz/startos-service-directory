@@ -313,7 +313,7 @@
       "title": "Knuth",
       "upstreamRepo": "https://github.com/k-nuth/kth"
     },
-    "pushedAt": "2026-11-27T17:22:30Z",
+    "pushedAt": "2026-11-29T16:27:52Z",
     "url": "https://github.com/BitcoinCash1/knuth-bch-startos"
   },
   "github.com/BitcoinMechanic/btc-cln-startos": {
@@ -855,7 +855,7 @@
       "title": "Kilowallet",
       "upstreamRepo": "https://github.com/Kilombino/kilowallet-server"
     },
-    "pushedAt": "2026-11-24T15:47:20Z",
+    "pushedAt": "2026-11-29T12:28:35Z",
     "url": "https://github.com/Kilombino/kilowallet-startos"
   },
   "github.com/Kilombino/lightning-stream-startos": {
@@ -878,7 +878,7 @@
       "title": "Mempool Kilombino",
       "upstreamRepo": "https://github.com/Kilombino/mempool-bip110"
     },
-    "pushedAt": "2026-11-13T12:26:50Z",
+    "pushedAt": "2026-11-29T15:14:16Z",
     "url": "https://github.com/Kilombino/mempool-kilombino-startos"
   },
   "github.com/Kilombino/mrr-command-center-startos": {
@@ -893,7 +893,7 @@
       "title": "MRR Command Center",
       "upstreamRepo": "https://github.com/Kilombino/mrr-command-center"
     },
-    "pushedAt": "2026-11-28T23:18:27Z",
+    "pushedAt": "2026-11-29T10:52:38Z",
     "url": "https://github.com/Kilombino/mrr-command-center-startos"
   },
   "github.com/Kilombino/roblosats-coordinator-startos": {
@@ -908,7 +908,7 @@
       "title": "Roblosats Coordinator",
       "upstreamRepo": "https://github.com/Kilombino/roblosats"
     },
-    "pushedAt": "2026-11-26T21:57:05Z",
+    "pushedAt": "2026-11-29T15:23:16Z",
     "url": "https://github.com/Kilombino/roblosats-coordinator-startos"
   },
   "github.com/Kilombino/roblosats-startos": {
@@ -938,7 +938,7 @@
       "title": "ThunderHub XBT",
       "upstreamRepo": "https://github.com/Kilombino/thunderhub"
     },
-    "pushedAt": "2026-11-11T22:22:41Z",
+    "pushedAt": "2026-11-29T15:27:07Z",
     "url": "https://github.com/Kilombino/thunderhub-xbt-startos"
   },
   "github.com/Kilombino/tor-startos": {
@@ -1384,7 +1384,7 @@
       "title": "Lightning Identity",
       "upstreamRepo": "https://github.com/lundog/lightning-identity-startos"
     },
-    "pushedAt": "2026-11-29T03:56:32Z",
+    "pushedAt": "2026-11-29T15:00:14Z",
     "url": "https://github.com/Start9-Community/lightning-identity-startos"
   },
   "github.com/Start9-Community/metube-startos": {
@@ -1444,7 +1444,7 @@
       "title": "OpenClaw",
       "upstreamRepo": "https://github.com/openclaw/openclaw"
     },
-    "pushedAt": "2026-11-20T20:32:36Z",
+    "pushedAt": "2026-11-29T16:27:55Z",
     "url": "https://github.com/Start9-Community/openclaw-startos"
   },
   "github.com/Start9-Community/phoenixd-startos": {
@@ -1917,7 +1917,7 @@
       "title": "Firefly III",
       "upstreamRepo": "https://github.com/firefly-iii/firefly-iii"
     },
-    "pushedAt": "2026-11-27T15:19:33Z",
+    "pushedAt": "2026-11-29T15:46:20Z",
     "url": "https://github.com/Start9Labs/firefly-iii-startos"
   },
   "github.com/Start9Labs/fmd-server-startos": {
@@ -2202,7 +2202,7 @@
       "title": "Mempool",
       "upstreamRepo": "https://github.com/mempool/mempool"
     },
-    "pushedAt": "2026-11-27T15:51:53Z",
+    "pushedAt": "2026-11-29T15:47:08Z",
     "url": "https://github.com/Start9Labs/mempool-startos"
   },
   "github.com/Start9Labs/nextcloud-startos": {
@@ -2730,6 +2730,21 @@
     "pushedAt": "2026-11-04T20:32:15Z",
     "url": "https://github.com/Start9Labs/wordpress-startos"
   },
+  "github.com/Strange-Tape/vintage-story-startos": {
+    "description": "A vintage story server for startOS",
+    "forge": "GitHub",
+    "fullName": "Strange-Tape/vintage-story-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "vintage-story",
+      "license": "LicenseRef-Proprietary",
+      "packageRepo": "https://github.com/Strange-Tape/vintage-story-startos",
+      "title": "Vintage Story",
+      "upstreamRepo": "https://www.vintagestory.at"
+    },
+    "pushedAt": "2026-11-29T12:55:49Z",
+    "url": "https://github.com/Strange-Tape/vintage-story-startos"
+  },
   "github.com/SwapSha-com/swapsha-startos": {
     "description": "StartOS package for SwapSha. Test software, not live, not audited.",
     "forge": "GitHub",
@@ -2832,7 +2847,7 @@
       "title": "TunnelSats",
       "upstreamRepo": "https://github.com/Tunnelsats/tunnelsats"
     },
-    "pushedAt": "2026-11-28T21:34:24Z",
+    "pushedAt": "2026-11-29T09:27:13Z",
     "url": "https://github.com/Tunnelsats/tunnelsats-startos"
   },
   "github.com/TwentyOneLife/shulcrum-startos": {
@@ -3685,7 +3700,7 @@
       "title": "Paperclip Wallet Beta",
       "upstreamRepo": "https://github.com/connorslab/paperclip-wallet-app"
     },
-    "pushedAt": "2026-11-26T17:08:18Z",
+    "pushedAt": "2026-11-29T17:30:47Z",
     "url": "https://github.com/connorslab/paperclip-wallet-startos"
   },
   "github.com/crissuper20/mcserver-startos": {
@@ -3730,7 +3745,7 @@
       "title": "LIJOX Adapter",
       "upstreamRepo": "https://github.com/dav1dpgit/lijox-lnd-adapter"
     },
-    "pushedAt": "2026-11-26T03:57:10Z",
+    "pushedAt": "2026-11-29T07:44:50Z",
     "url": "https://github.com/dav1dpgit/lijox-adapter-startos"
   },
   "github.com/dav1dpgit/lnd-startos-terminus": {
@@ -4189,7 +4204,7 @@
       "title": "Mealie",
       "upstreamRepo": "https://github.com/mealie-recipes/mealie"
     },
-    "pushedAt": "2026-11-26T16:59:43Z",
+    "pushedAt": "2026-11-29T15:51:52Z",
     "url": "https://github.com/homebrew-gh/mealie-startos"
   },
   "github.com/horologger/bitnet-startos": {
@@ -4277,18 +4292,18 @@
     "url": "https://github.com/horologger/supabase-startos"
   },
   "github.com/hoseki-inc/hoseki-sentinel-startos": {
-    "description": "Bitcoin Control Center for StartOS",
+    "description": "Our working copy for PRs to Start9-Community/hoseki-sentinel-startos (the published StartOS package).",
     "forge": "GitHub",
     "fullName": "hoseki-inc/hoseki-sentinel-startos",
     "kind": "v04",
     "manifest": {
       "id": "hoseki-sentinel",
       "license": "Apache-2.0",
-      "packageRepo": "https://github.com/hoseki-inc/bitcoin-control-center-startos",
+      "packageRepo": "https://github.com/Start9-Community/hoseki-sentinel-startos",
       "title": "Bitcoin Control Center",
       "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center"
     },
-    "pushedAt": "2026-11-28T21:24:34Z",
+    "pushedAt": "2026-11-29T15:38:32Z",
     "url": "https://github.com/hoseki-inc/hoseki-sentinel-startos"
   },
   "github.com/hzrd149/nostrudel-startos": {
@@ -5404,7 +5419,7 @@
       "title": "Readstr",
       "upstreamRepo": "https://github.com/privkeyio/readstr"
     },
-    "pushedAt": "2026-11-28T22:03:50Z",
+    "pushedAt": "2026-11-29T15:48:45Z",
     "url": "https://github.com/privkeyio/readstr-startos"
   },
   "github.com/privkeyio/standardnotes-startos": {
@@ -5532,7 +5547,7 @@
       "title": "Cloudflare Tunnel",
       "upstreamRepo": "https://github.com/cloudflare/cloudflared"
     },
-    "pushedAt": "2026-11-28T17:04:06Z",
+    "pushedAt": "2026-11-29T07:44:55Z",
     "url": "https://github.com/remcoros/cloudflared-startos"
   },
   "github.com/remcoros/frigate-startos": {

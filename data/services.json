@@ -1,9 +1,9 @@
 {
   "forges": {
     "GitHub": {
-      "active": 476,
+      "active": 477,
       "ok": true,
-      "repos": 595
+      "repos": 596
     },
     "GitLab": {
       "active": 4,
@@ -18,11 +18,15 @@
     },
     "community": {
       "ok": true,
-      "packages": 98
+      "packages": 99
     },
     "community-beta": {
       "ok": true,
       "packages": 106
+    },
+    "jessemarkowitz": {
+      "ok": true,
+      "packages": 1
     },
     "jessemarkowitz-test": {
       "ok": true,
@@ -1748,12 +1752,12 @@
       "registries": {
         "community": "2026.11.2:1",
         "community-beta": "2026.11.2:1",
-        "testnet4": "2026.11.2:0"
+        "testnet4": "2026.11.2:1"
       },
       "replaces": "—",
       "short": "Cloudflare Tunnel client",
       "title": "Cloudflare Tunnel",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/cloudflare/cloudflared"
     },
     "collabora-online": {
@@ -2726,13 +2730,13 @@
         "https://github.com/Start9Labs/firefly-iii-startos"
       ],
       "registries": {
-        "start9": "6.7.12:0",
-        "start9-beta": "6.7.12:0"
+        "start9": "6.7.14:0",
+        "start9-beta": "6.7.14:0"
       },
       "replaces": "YNAB, Quicken",
       "short": "Double-entry personal finance manager",
       "title": "Firefly III",
-      "updated": "2026-11-27",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/firefly-iii/firefly-iii"
     },
     "fleet-manager": {
@@ -4113,7 +4117,7 @@
         "GitHub"
       ],
       "id": "kilowallet",
-      "lastPush": "2026-11-24",
+      "lastPush": "2026-11-29",
       "license": "Apache-2.0",
       "otherRepos": [],
       "packageRepos": [
@@ -4123,7 +4127,7 @@
       "replaces": "—",
       "short": "Kilowallet (Bitcoin BLAKE2b / BTC wallet) packaged for StartOS 0.4: on your own node, web app made for the phone",
       "title": "Kilowallet",
-      "updated": "2026-11-24",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/Kilombino/kilowallet-server"
     },
     "kimai": {
@@ -4256,7 +4260,7 @@
         "GitHub"
       ],
       "id": "knuth-bch",
-      "lastPush": "2026-11-27",
+      "lastPush": "2026-11-29",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -4266,7 +4270,7 @@
       "replaces": "—",
       "short": "Knuth — High-performance C++ BCH full node for StartOS",
       "title": "Knuth",
-      "updated": "2026-11-27",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/k-nuth/kth"
     },
     "kolibri": {
@@ -4512,7 +4516,7 @@
         "GitHub"
       ],
       "id": "lijox-adapter",
-      "lastPush": "2026-11-26",
+      "lastPush": "2026-11-29",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -4522,7 +4526,7 @@
       "replaces": "—",
       "short": "Turns an LND node into a LIJOX Lightning service provider (pre-release)",
       "title": "LIJOX Adapter",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/dav1dpgit/lijox-lnd-adapter"
     },
     "linkding": {
@@ -4841,7 +4845,7 @@
         "GitHub"
       ],
       "id": "mealie",
-      "lastPush": "2026-11-26",
+      "lastPush": "2026-11-29",
       "license": "AGPL-3.0",
       "otherRepos": [],
       "packageRepos": [
@@ -4851,7 +4855,7 @@
       "replaces": "Paprika",
       "short": "Mealie on StartOS 0.4 — self-hosted recipe manager, meal planner, and shopping list with an optional built-in OAuth MCP connector",
       "title": "Mealie",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/mealie-recipes/mealie"
     },
     "memos": {
@@ -4907,7 +4911,7 @@
         "GitHub"
       ],
       "id": "mempool-kilombino",
-      "lastPush": "2026-11-13",
+      "lastPush": "2026-11-29",
       "license": "AGPL",
       "otherRepos": [],
       "packageRepos": [
@@ -4917,7 +4921,7 @@
       "replaces": "—",
       "short": "StartOS package of Mempool Kilombino: the mempool.kilombino.com explorer for the Bitcoin BLAKE2b chain, with the nodes world map",
       "title": "Mempool Kilombino",
-      "updated": "2026-11-13",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/Kilombino/mempool-bip110"
     },
     "mempool-pruned": {
@@ -5147,7 +5151,7 @@
         "GitHub"
       ],
       "id": "mrr-command-center",
-      "lastPush": "2026-11-28",
+      "lastPush": "2026-11-29",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -5157,7 +5161,7 @@
       "replaces": "—",
       "short": "StartOS package of MRR Command Center: rent BLAKE2b hashrate on MiningRigRentals by hand and audit it against your DATUM gateway",
       "title": "MRR Command Center",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/Kilombino/mrr-command-center"
     },
     "multi-scrobbler": {
@@ -5608,7 +5612,9 @@
       "upstreamRepo": "https://github.com/binwiederhier/ntfy"
     },
     "nutcracker": {
-      "categories": [],
+      "categories": [
+        "Bitcoin"
+      ],
       "id": "nutcracker",
       "license": "MIT",
       "otherRepos": [],
@@ -5618,6 +5624,7 @@
       ],
       "registries": {
         "atoll": "0.22.1:8",
+        "community": "0.22.1:6",
         "community-beta": "0.22.1:6"
       },
       "replaces": "—",
@@ -5811,13 +5818,13 @@
         "https://github.com/Start9-Community/openclaw-startos"
       ],
       "registries": {
-        "community": "2026.9.4:6",
-        "community-beta": "2026.9.4:6"
+        "community": "2026.11.10:0",
+        "community-beta": "2026.11.10:0"
       },
       "replaces": "ChatGPT",
       "short": "Personal AI assistant that runs on your own server",
       "title": "OpenClaw",
-      "updated": "2026-11-20",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/openclaw/openclaw"
     },
     "openclaw-extrabutter": {
@@ -6108,7 +6115,7 @@
         "GitHub"
       ],
       "id": "paperclip-wallet",
-      "lastPush": "2026-11-26",
+      "lastPush": "2026-11-29",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -6118,7 +6125,7 @@
       "replaces": "—",
       "short": "Paperclip XBT wallet beta package for StartOS 0.4 with bundled pruned-node adapter",
       "title": "Paperclip Wallet Beta",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/connorslab/paperclip-wallet-app"
     },
     "paperless-ngx": {
@@ -6831,7 +6838,7 @@
         "GitHub"
       ],
       "id": "roblosats-coordinator",
-      "lastPush": "2026-11-26",
+      "lastPush": "2026-11-29",
       "license": "AGPL-3.0",
       "otherRepos": [],
       "packageRepos": [
@@ -6841,7 +6848,7 @@
       "replaces": "—",
       "short": "Roblosats Coordinator for StartOS 0.4: run a coordinator of Roblosats (RoboSats for Bitcoin BLAKE2b) on a Start9 server",
       "title": "Roblosats Coordinator",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/Kilombino/roblosats"
     },
     "robosats": {
@@ -7237,12 +7244,12 @@
         "https://github.com/Maveth/filter_sidecar"
       ],
       "registries": {
-        "mempool-guide": "#sift:0.1.1:0"
+        "mempool-guide": "#sift:0.1.1:1"
       },
       "replaces": "—",
       "short": "Mark mempool transactions so Knots leaves them out of the block",
       "title": "Sift",
-      "updated": "2026-11-23",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/Maveth/filter_sidecar"
     },
     "siftstr": {
@@ -8123,7 +8130,7 @@
         "GitHub"
       ],
       "id": "thunderhub-xbt",
-      "lastPush": "2026-11-11",
+      "lastPush": "2026-11-29",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -8133,7 +8140,7 @@
       "replaces": "—",
       "short": "ThunderHub XBT (ThunderHub for the Bitcoin BLAKE2b chain) packaged for StartOS 0.4, managing a Lightning Fork node",
       "title": "ThunderHub XBT",
-      "updated": "2026-11-11",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/Kilombino/thunderhub"
     },
     "todo": {
@@ -8209,13 +8216,13 @@
         "https://github.com/Start9Labs/tor-relay-startos"
       ],
       "registries": {
-        "start9": "0.4.9.17:2",
-        "start9-beta": "0.4.9.17:2"
+        "start9": "0.4.9.17:3",
+        "start9-beta": "0.4.9.17:3"
       },
       "replaces": "—",
       "short": "Run a non-exit Tor relay or an obfs4 bridge",
       "title": "Tor Relay",
-      "updated": "2026-11-18",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor"
     },
     "trek": {
@@ -8390,12 +8397,13 @@
         "https://github.com/JesseMarkowitz/ups-watch-startos"
       ],
       "registries": {
+        "jessemarkowitz": "13.3.2:0",
         "jessemarkowitz-test": "13.3.2:0"
       },
       "replaces": "—",
       "short": "History charts and power alerts for the UPS your server monitors",
       "title": "UPS Watch",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "upstreamRepo": "https://github.com/grafana/grafana"
     },
     "uptime-kuma": {
@@ -8555,6 +8563,24 @@
       "title": "Vikunja",
       "updated": "2026-11-17",
       "upstreamRepo": "https://github.com/go-vikunja/vikunja"
+    },
+    "vintage-story": {
+      "categories": [],
+      "forges": [
+        "GitHub"
+      ],
+      "id": "vintage-story",
+      "lastPush": "2026-11-29",
+      "license": "LicenseRef-Proprietary",
+      "otherRepos": [],
+      "packageRepos": [
+        "https://github.com/Strange-Tape/vintage-story-startos"
+      ],
+      "registries": {},
+      "short": "A vintage story server for startOS",
+      "title": "Vintage Story",
+      "updated": "2026-11-29",
+      "upstreamRepo": "https://www.vintagestory.at"
     },
     "vllm": {
       "categories": [

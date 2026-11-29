@@ -1,0 +1,8 @@
+{
+  "description": "Production services in the JesseMarkowitz Registry. Report issues / comments on https://github.com/JesseMarkowitz",
+  "icon": "jessemarkowitz.png",
+  "name": "JesseMarkowitz Registry",
+  "signers": [
+    "Jesse Markowitz (Production Signing)"
+  ]
+}

@@ -90,11 +90,11 @@
     "license": "mit",
     "marketingUrl": "https://github.com/Maveth/filter_sidecar",
     "packageRepo": "https://github.com/Maveth/filter_sidecar",
-    "published": "2026-11-23",
+    "published": "2026-11-29",
     "short": "Mark mempool transactions so Knots leaves them out of the block",
     "title": "Sift",
     "upstreamRepo": "https://github.com/Maveth/filter_sidecar",
-    "version": "#sift:0.1.1:0"
+    "version": "#sift:0.1.1:1"
   },
   "umbrel-bitcoin-ui": {
     "categories": [],
