@@ -75,6 +75,12 @@ url = "https://startos-registry.spectreworks.io/"
 operator = "3rdParty"
 
 [[registry]]
+slug = "jessemarkowitz"
+name = "JesseMarkowitz Registry"
+url = "https://registry.markowitz.me/"
+operator = "3rdParty"
+
+[[registry]]
 slug = "jessemarkowitz-test"
 name = "JesseMarkowitz Test Registry"
 url = "https://test-registry.markowitz.me/"
