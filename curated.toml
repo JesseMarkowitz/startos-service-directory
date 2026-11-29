@@ -1332,3 +1332,9 @@ replaces = "TripIt, Wanderlog"
 
 [unmanic]
 replaces = "—"
+
+[snipe-it]
+replaces = "Asset Panda"
+
+[syncthing]
+replaces = "Dropbox, Resilio Sync"
