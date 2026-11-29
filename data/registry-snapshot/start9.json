@@ -369,11 +369,11 @@
     "license": "AGPL-3.0",
     "marketingUrl": "https://firefly-iii.org/",
     "packageRepo": "https://github.com/Start9Labs/firefly-iii-startos",
-    "published": "2026-11-27",
+    "published": "2026-11-29",
     "short": "Double-entry personal finance manager",
     "title": "Firefly III",
     "upstreamRepo": "https://github.com/firefly-iii/firefly-iii",
-    "version": "6.7.12:0"
+    "version": "6.7.14:0"
   },
   "fmd-server": {
     "categories": [
@@ -1262,11 +1262,11 @@
     "license": "BSD-3-Clause",
     "marketingUrl": "https://community.torproject.org/relay/",
     "packageRepo": "https://github.com/Start9Labs/tor-relay-startos",
-    "published": "2026-11-18",
+    "published": "2026-11-29",
     "short": "Run a non-exit Tor relay or an obfs4 bridge",
     "title": "Tor Relay",
     "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor",
-    "version": "0.4.9.17:2"
+    "version": "0.4.9.17:3"
   },
   "unmanic": {
     "categories": [

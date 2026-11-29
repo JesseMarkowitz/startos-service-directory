@@ -808,11 +808,11 @@
     "license": "MIT",
     "marketingUrl": "https://github.com/openclaw/openclaw",
     "packageRepo": "https://github.com/Start9-Community/openclaw-startos",
-    "published": "2026-11-20",
+    "published": "2026-11-29",
     "short": "Personal AI assistant that runs on your own server",
     "title": "OpenClaw",
     "upstreamRepo": "https://github.com/openclaw/openclaw",
-    "version": "2026.9.4:6"
+    "version": "2026.11.10:0"
   },
   "opencode": {
     "categories": [],

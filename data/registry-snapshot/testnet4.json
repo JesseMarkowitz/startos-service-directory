@@ -65,11 +65,11 @@
     "license": "Apache-2.0",
     "marketingUrl": "https://cloudflare.com/",
     "packageRepo": "https://github.com/Start9-Community/cloudflared-startos",
-    "published": "2026-11-28",
+    "published": "2026-11-29",
     "short": "Cloudflare Tunnel client",
     "title": "Cloudflare Tunnel",
     "upstreamRepo": "https://github.com/cloudflare/cloudflared",
-    "version": "2026.11.2:0"
+    "version": "2026.11.2:1"
   },
   "frigate": {
     "categories": [
