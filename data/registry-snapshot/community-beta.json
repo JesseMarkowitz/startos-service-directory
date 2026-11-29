@@ -225,11 +225,11 @@
     "license": "MIT",
     "marketingUrl": "https://digimonk73.github.io/btctx-site/",
     "packageRepo": "https://github.com/Start9-Community/BTCTX-StartOS",
-    "published": "2026-11-14",
+    "published": "2026-11-29",
     "short": "Bitcoin tax tracker for multiple wallets and exchanges, with optional AI entry",
     "title": "BitcoinTX",
     "upstreamRepo": "https://github.com/DigiMonk73/BTCTX-MCP",
-    "version": "2.0.2:0"
+    "version": "2.0.3:0"
   },
   "bunker46": {
     "categories": [],
@@ -302,22 +302,22 @@
     "license": "AGPL-3.0-only",
     "marketingUrl": "https://github.com/purely-reclining/cloud-print-bridge-startos",
     "packageRepo": "https://github.com/Start9-Community/cloud-print-bridge-startos",
-    "published": "2026-10-23",
+    "published": "2026-11-28",
     "short": "Print files from Nextcloud to a local network printer.",
     "title": "Cloud Print Bridge",
     "upstreamRepo": "https://github.com/purely-reclining/cloud-print-bridge-startos",
-    "version": "0.6.0:3"
+    "version": "0.6.1:0"
   },
   "cloudflared": {
     "categories": [],
     "license": "Apache-2.0",
     "marketingUrl": "https://cloudflare.com/",
     "packageRepo": "https://github.com/Start9-Community/cloudflared-startos",
-    "published": "2026-11-12",
+    "published": "2026-11-28",
     "short": "Cloudflare Tunnel client",
     "title": "Cloudflare Tunnel",
     "upstreamRepo": "https://github.com/cloudflare/cloudflared",
-    "version": "2026.11.0:0"
+    "version": "2026.11.2:1"
   },
   "couchdb": {
     "categories": [],
@@ -511,11 +511,11 @@
     "license": "Apache-2.0",
     "marketingUrl": "https://www.bitcoincontrolcenter.com/",
     "packageRepo": "https://github.com/Start9-Community/hoseki-sentinel-startos",
-    "published": "2026-11-27",
+    "published": "2026-11-29",
     "short": "Privacy-first Bitcoin accounting for your stack",
     "title": "Bitcoin Control Center",
     "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
-    "version": "1.4.3:0"
+    "version": "1.4.4:0"
   },
   "inbucket": {
     "categories": [],
@@ -698,11 +698,11 @@
     "license": "bsd-3-clause",
     "marketingUrl": "https://getmonero.org/",
     "packageRepo": "https://github.com/Start9-Community/monerod-startos",
-    "published": "2026-11-26",
+    "published": "2026-11-28",
     "short": "A Monero Full Node",
     "title": "Monero",
     "upstreamRepo": "https://github.com/monero-project/monero",
-    "version": "0.18.5.4:6"
+    "version": "0.18.5.4:7"
   },
   "mostro": {
     "categories": [],
@@ -781,6 +781,17 @@
     "upstreamRepo": "https://github.com/mmalmi/nostr-vpn",
     "version": "4.1.18:1"
   },
+  "nutcracker": {
+    "categories": [],
+    "license": "MIT",
+    "marketingUrl": "https://cashu.space/",
+    "packageRepo": "https://github.com/Start9-Community/nutcracker-startos",
+    "published": "2026-11-29",
+    "short": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",
+    "title": "Nutcracker",
+    "upstreamRepo": "https://github.com/cashubtc/nutshell",
+    "version": "0.22.1:6"
+  },
   "onlyoffice-docs": {
     "categories": [],
     "license": "AGPL-3.0-only",
@@ -808,7 +819,7 @@
     "license": "MIT",
     "marketingUrl": "https://opencode.ai/",
     "packageRepo": "https://github.com/Start9-Community/opencode-startos",
-    "published": "2026-11-25",
+    "published": "2026-11-29",
     "short": "Self-hosted AI coding agent with a web interface",
     "title": "OpenCode",
     "upstreamRepo": "https://github.com/anomalyco/opencode",
@@ -841,11 +852,11 @@
     "license": "GPL-3.0",
     "marketingUrl": "https://p2pool.io/",
     "packageRepo": "https://github.com/Start9-Community/p2pool-startos",
-    "published": "2026-11-26",
+    "published": "2026-11-28",
     "short": "A decentralized, permissionless, 0%-fee Monero mining pool",
     "title": "P2Pool",
     "upstreamRepo": "https://github.com/SChernykh/p2pool",
-    "version": "4.18.1:5"
+    "version": "4.18.1:6"
   },
   "pactd": {
     "categories": [],
@@ -929,11 +940,11 @@
     "license": "MIT",
     "marketingUrl": "https://github.com/privkeyio/readstr",
     "packageRepo": "https://github.com/Start9-Community/readstr-startos",
-    "published": "2026-11-18",
+    "published": "2026-11-29",
     "short": "Google Reader-style feed aggregator for RSS and Nostr",
     "title": "Readstr",
     "upstreamRepo": "https://github.com/privkeyio/readstr",
-    "version": "0.1.0:13"
+    "version": "0.1.0:14"
   },
   "reticulum-meshchat": {
     "categories": [],

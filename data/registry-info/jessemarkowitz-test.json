@@ -1,0 +1,8 @@
+{
+  "description": "Test builds of services in the JesseMarkowitz Registry. Report issues / comments on https://github.com/JesseMarkowitz",
+  "icon": "jessemarkowitz-test.png",
+  "name": "JesseMarkowitz Test Registry",
+  "signers": [
+    "Jesse Markowitz (Production Signing)"
+  ]
+}
