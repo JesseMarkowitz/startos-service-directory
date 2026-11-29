@@ -71,11 +71,11 @@
     "license": "MIT",
     "marketingUrl": "https://bitcoincore.org/",
     "packageRepo": "https://github.com/Start9Labs/bitcoin-core-startos",
-    "published": "2026-11-27",
+    "published": "2026-11-29",
     "short": "A Bitcoin Full Node by Bitcoin Core",
     "title": "Bitcoin Core",
     "upstreamRepo": "https://github.com/bitcoin/bitcoin",
-    "version": "32.1:5"
+    "version": "32.1:6"
   },
   "blockstream-blind-oracle": {
     "categories": [],
@@ -115,11 +115,11 @@
     "license": "mit",
     "marketingUrl": "https://blockstream.com/lightning",
     "packageRepo": "https://github.com/Start9Labs/cln-startos",
-    "published": "2026-11-27",
+    "published": "2026-11-29",
     "short": "An implementation of the Lightning Network protocol by Blockstream.",
     "title": "Core Lightning",
     "upstreamRepo": "https://github.com/ElementsProject/lightning",
-    "version": "26.6.10:13"
+    "version": "26.6.10:15"
   },
   "cal-diy": {
     "categories": [],
@@ -247,11 +247,11 @@
     "license": "Apache-2.0",
     "marketingUrl": "https://acinq.co/",
     "packageRepo": "https://github.com/Start9Labs/eclair-startos",
-    "published": "2026-11-24",
+    "published": "2026-11-29",
     "short": "A Scala implementation of the Lightning Network",
     "title": "Eclair",
     "upstreamRepo": "https://github.com/ACINQ/eclair",
-    "version": "0.14.6:7"
+    "version": "0.14.6:8"
   },
   "electrs": {
     "categories": [],
@@ -401,11 +401,11 @@
     "license": "MIT",
     "marketingUrl": "https://gitea.com/",
     "packageRepo": "https://github.com/Start9Labs/gitea-runner-startos",
-    "published": "2026-11-20",
+    "published": "2026-11-28",
     "short": "A CI/CD runner for Gitea Actions",
     "title": "Gitea Runner",
     "upstreamRepo": "https://gitea.com/gitea/runner",
-    "version": "6.0.1:0"
+    "version": "6.1.0:0"
   },
   "home-assistant": {
     "categories": [],
@@ -478,7 +478,7 @@
     "license": "Apache-2.0",
     "marketingUrl": "https://jitsi.org/",
     "packageRepo": "https://github.com/Start9Labs/jitsi-startos",
-    "published": "2026-11-25",
+    "published": "2026-11-28",
     "short": "Self-hosted video conferencing with Jitsi Meet",
     "title": "Jitsi Meet",
     "upstreamRepo": "https://github.com/jitsi/docker-jitsi-meet",
@@ -489,11 +489,11 @@
     "license": "AGPL-3.0",
     "marketingUrl": "https://karakeep.com/",
     "packageRepo": "https://github.com/Start9Labs/karakeep-startos",
-    "published": "2026-11-24",
+    "published": "2026-11-28",
     "short": "A self-hostable bookmark-everything app",
     "title": "Karakeep",
     "upstreamRepo": "https://github.com/karakeep-app/karakeep",
-    "version": "0.35.0:3"
+    "version": "0.35.0:4"
   },
   "lidarr": {
     "categories": [],
@@ -533,11 +533,11 @@
     "license": "MIT",
     "marketingUrl": "https://github.com/ggml-org/llama.cpp",
     "packageRepo": "https://github.com/Start9Labs/llama-cpp-startos",
-    "published": "2026-11-22",
+    "published": "2026-11-28",
     "short": "OpenAI-compatible LLM inference server (llama.cpp)",
     "title": "llama.cpp",
     "upstreamRepo": "https://github.com/ggml-org/llama.cpp",
-    "version": "12110:1"
+    "version": "12110:2"
   },
   "lnbits": {
     "categories": [],
@@ -555,11 +555,11 @@
     "license": "MIT",
     "marketingUrl": "https://lightning.engineering/",
     "packageRepo": "https://github.com/Start9Labs/lnd-startos",
-    "published": "2026-11-24",
+    "published": "2026-11-29",
     "short": "A complete implementation of a Lightning Network node by Lightning Labs",
     "title": "LND",
     "upstreamRepo": "https://github.com/lightningnetwork/lnd",
-    "version": "0.21.8-beta:6"
+    "version": "0.21.8-beta:7"
   },
   "mattermost": {
     "categories": [],
@@ -577,11 +577,11 @@
     "license": "MIT",
     "marketingUrl": "https://usememos.com/",
     "packageRepo": "https://github.com/Start9Labs/memos-startos",
-    "published": "2026-11-22",
+    "published": "2026-11-28",
     "short": "Self-hosted, lightweight note-taking service. Markdown-native, SQLite-backed, and fully yours.",
     "title": "Memos",
     "upstreamRepo": "https://github.com/usememos/memos",
-    "version": "26.11.2:0"
+    "version": "26.11.3:0"
   },
   "mempool": {
     "categories": [],
@@ -698,11 +698,11 @@
     "license": "Apache-2.0",
     "marketingUrl": "https://ntfy.sh/",
     "packageRepo": "https://github.com/Start9Labs/ntfy-startos",
-    "published": "2026-11-25",
+    "published": "2026-11-28",
     "short": "Self-hosted push notification service",
     "title": "NTFY",
     "upstreamRepo": "https://github.com/binwiederhier/ntfy",
-    "version": "2.38.2:1"
+    "version": "2.38.3:0"
   },
   "nzbget": {
     "categories": [],
@@ -951,11 +951,11 @@
     "license": "GPL-3.0",
     "marketingUrl": "https://sonarr.tv/",
     "packageRepo": "https://github.com/Start9Labs/sonarr-startos",
-    "published": "2026-11-23",
+    "published": "2026-11-28",
     "short": "Automatically find, download, and organize TV shows",
     "title": "Sonarr",
     "upstreamRepo": "https://github.com/Sonarr/Sonarr",
-    "version": "4.0.20.3014:11"
+    "version": "4.0.20.3014:12"
   },
   "spliit": {
     "categories": [],

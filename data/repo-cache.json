@@ -411,7 +411,7 @@
       "title": "BitcoinTX",
       "upstreamRepo": "https://github.com/DigiMonk73/BTCTX-MCP"
     },
-    "pushedAt": "2026-11-14T17:46:01Z",
+    "pushedAt": "2026-11-28T17:59:59Z",
     "url": "https://github.com/DigiMonk73/BTCTX-StartOS"
   },
   "github.com/DigiMonk73/adarkroom-startos": {
@@ -825,7 +825,7 @@
       "title": "JoinBlaket",
       "upstreamRepo": "https://github.com/Kilombino/joinblaket"
     },
-    "pushedAt": "2026-11-24T12:51:56Z",
+    "pushedAt": "2026-11-28T18:59:17Z",
     "url": "https://github.com/Kilombino/jam-xbt-startos"
   },
   "github.com/Kilombino/kilojoin-startos": {
@@ -893,7 +893,7 @@
       "title": "MRR Command Center",
       "upstreamRepo": "https://github.com/Kilombino/mrr-command-center"
     },
-    "pushedAt": "2026-11-26T22:28:23Z",
+    "pushedAt": "2026-11-28T23:18:27Z",
     "url": "https://github.com/Kilombino/mrr-command-center-startos"
   },
   "github.com/Kilombino/roblosats-coordinator-startos": {
@@ -1264,7 +1264,7 @@
       "title": "Buzz Relay",
       "upstreamRepo": "https://github.com/block/buzz"
     },
-    "pushedAt": "2026-11-11T04:27:24Z",
+    "pushedAt": "2026-11-29T03:55:54Z",
     "url": "https://github.com/Start9-Community/buzz-relay-startos"
   },
   "github.com/Start9-Community/chama-startos": {
@@ -1371,6 +1371,21 @@
     },
     "pushedAt": "2026-11-25T18:08:17Z",
     "url": "https://github.com/Start9-Community/holesail-startos"
+  },
+  "github.com/Start9-Community/lightning-identity-startos": {
+    "description": "Lightning Addresses, NIP-05 and Nostr Wallet Connect for LND on StartOS",
+    "forge": "GitHub",
+    "fullName": "Start9-Community/lightning-identity-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "lightning-identity",
+      "license": "MIT",
+      "packageRepo": "https://github.com/lundog/lightning-identity-startos",
+      "title": "Lightning Identity",
+      "upstreamRepo": "https://github.com/lundog/lightning-identity-startos"
+    },
+    "pushedAt": "2026-11-29T03:56:32Z",
+    "url": "https://github.com/Start9-Community/lightning-identity-startos"
   },
   "github.com/Start9-Community/metube-startos": {
     "description": "MeTube for StartOS",
@@ -1602,7 +1617,7 @@
       "title": "Bitcoin Core",
       "upstreamRepo": "https://github.com/bitcoin/bitcoin"
     },
-    "pushedAt": "2026-11-26T16:49:32Z",
+    "pushedAt": "2026-11-29T06:42:08Z",
     "url": "https://github.com/Start9Labs/bitcoin-core-startos"
   },
   "github.com/Start9Labs/blockstream-blind-oracle-startos": {
@@ -1707,7 +1722,7 @@
       "title": "Core Lightning",
       "upstreamRepo": "https://github.com/ElementsProject/lightning"
     },
-    "pushedAt": "2026-11-27T15:47:01Z",
+    "pushedAt": "2026-11-29T03:51:33Z",
     "url": "https://github.com/Start9Labs/cln-startos"
   },
   "github.com/Start9Labs/collabora-online-startos": {
@@ -1827,7 +1842,7 @@
       "title": "Eclair",
       "upstreamRepo": "https://github.com/ACINQ/eclair"
     },
-    "pushedAt": "2026-11-27T15:56:32Z",
+    "pushedAt": "2026-11-29T03:51:44Z",
     "url": "https://github.com/Start9Labs/eclair-startos"
   },
   "github.com/Start9Labs/element-web-startos": {
@@ -1977,7 +1992,7 @@
       "title": "Gitea Runner",
       "upstreamRepo": "https://gitea.com/gitea/runner"
     },
-    "pushedAt": "2026-11-28T15:30:49Z",
+    "pushedAt": "2026-11-28T16:20:46Z",
     "url": "https://github.com/Start9Labs/gitea-runner-startos"
   },
   "github.com/Start9Labs/helix-home-startos": {
@@ -2127,7 +2142,7 @@
       "title": "llama.cpp",
       "upstreamRepo": "https://github.com/ggml-org/llama.cpp"
     },
-    "pushedAt": "2026-11-22T17:03:54Z",
+    "pushedAt": "2026-11-28T17:53:10Z",
     "url": "https://github.com/Start9Labs/llama-cpp-startos"
   },
   "github.com/Start9Labs/lnbits-startos": {
@@ -2157,7 +2172,7 @@
       "title": "LND",
       "upstreamRepo": "https://github.com/lightningnetwork/lnd"
     },
-    "pushedAt": "2026-11-27T15:49:40Z",
+    "pushedAt": "2026-11-29T03:51:41Z",
     "url": "https://github.com/Start9Labs/lnd-startos"
   },
   "github.com/Start9Labs/mattermost-startos": {
@@ -2532,7 +2547,7 @@
       "title": "Sonarr",
       "upstreamRepo": "https://github.com/Sonarr/Sonarr"
     },
-    "pushedAt": "2026-11-28T15:20:55Z",
+    "pushedAt": "2026-11-28T16:00:14Z",
     "url": "https://github.com/Start9Labs/sonarr-startos"
   },
   "github.com/Start9Labs/stalwart-startos": {
@@ -2817,7 +2832,7 @@
       "title": "TunnelSats",
       "upstreamRepo": "https://github.com/Tunnelsats/tunnelsats"
     },
-    "pushedAt": "2026-11-23T21:02:04Z",
+    "pushedAt": "2026-11-28T21:34:24Z",
     "url": "https://github.com/Tunnelsats/tunnelsats-startos"
   },
   "github.com/TwentyOneLife/shulcrum-startos": {
@@ -3367,13 +3382,43 @@
       "title": "Fedimint Card 4.0 Till",
       "upstreamRepo": "https://github.com/fedimintcard/fedimintcard"
     },
-    "pushedAt": "2026-11-26T01:53:02Z",
+    "pushedAt": "2026-11-29T03:59:51Z",
     "url": "https://github.com/bobodread876/fedimintcard-till-startos"
   },
+  "github.com/bobodread876/kathreftestr-atoll-startos": {
+    "description": "Kathreftestr — StartOS package for the Island Bitcoin registry",
+    "forge": "GitHub",
+    "fullName": "bobodread876/kathreftestr-atoll-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "kathreftestr",
+      "license": "MIT",
+      "packageRepo": "https://github.com/bobodread876/kathreftestr",
+      "title": "Kathreftestr",
+      "upstreamRepo": "https://github.com/bobodread876/kathreftestr"
+    },
+    "pushedAt": "2026-11-28T21:06:06Z",
+    "url": "https://github.com/bobodread876/kathreftestr-atoll-startos"
+  },
   "github.com/bobodread876/kathreftestr-startos": {
-    "description": "StartOS (.s9pk) package for Kathreftestr — mirror a livestream to Nostr",
+    "description": "Kathreftestr — StartOS package for the Island Bitcoin registry",
     "forge": "GitHub",
     "fullName": "bobodread876/kathreftestr-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "kathreftestr",
+      "license": "MIT",
+      "packageRepo": "https://github.com/islandbitcoin/kathreftestr-startos",
+      "title": "Kathreftestr",
+      "upstreamRepo": "https://github.com/bobodread876/kathreftestr"
+    },
+    "pushedAt": "2026-11-28T21:19:54Z",
+    "url": "https://github.com/bobodread876/kathreftestr-startos"
+  },
+  "github.com/bobodread876/kathreftestr-startos-legacy": {
+    "description": "StartOS (.s9pk) package for Kathreftestr — mirror a livestream to Nostr",
+    "forge": "GitHub",
+    "fullName": "bobodread876/kathreftestr-startos-legacy",
     "kind": "v04",
     "manifest": {
       "id": "kathreftestr",
@@ -3383,7 +3428,22 @@
       "upstreamRepo": "https://github.com/bobodread876/kathreftestr"
     },
     "pushedAt": "2026-10-24T19:54:48Z",
-    "url": "https://github.com/bobodread876/kathreftestr-startos"
+    "url": "https://github.com/bobodread876/kathreftestr-startos-legacy"
+  },
+  "github.com/bobodread876/kolibri-startos": {
+    "description": "Kolibri offline learning for StartOS",
+    "forge": "GitHub",
+    "fullName": "bobodread876/kolibri-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "kolibri",
+      "license": "MIT",
+      "packageRepo": "https://github.com/bobodread876/kolibri-startos",
+      "title": "Kolibri",
+      "upstreamRepo": "https://github.com/learningequality/kolibri"
+    },
+    "pushedAt": "2026-11-29T01:27:40Z",
+    "url": "https://github.com/bobodread876/kolibri-startos"
   },
   "github.com/bobodread876/lightning-jet-startos": {
     "description": null,
@@ -3450,7 +3510,7 @@
       "title": "Paseo",
       "upstreamRepo": "https://github.com/getpaseo/paseo"
     },
-    "pushedAt": "2026-11-26T23:34:57Z",
+    "pushedAt": "2026-11-28T19:25:00Z",
     "url": "https://github.com/bobodread876/paseo-startos"
   },
   "github.com/bobodread876/phoenixd-startos": {
@@ -3460,6 +3520,36 @@
     "kind": "v03",
     "pushedAt": "2026-10-24T19:55:23Z",
     "url": "https://github.com/bobodread876/phoenixd-startos"
+  },
+  "github.com/bobodread876/snipe-it-startos": {
+    "description": "Snipe-IT asset management for StartOS",
+    "forge": "GitHub",
+    "fullName": "bobodread876/snipe-it-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "snipe-it",
+      "license": "AGPL-3.0",
+      "packageRepo": "https://github.com/bobodread876/snipe-it-startos",
+      "title": "Snipe-IT",
+      "upstreamRepo": "https://github.com/grokability/snipe-it"
+    },
+    "pushedAt": "2026-11-28T22:42:53Z",
+    "url": "https://github.com/bobodread876/snipe-it-startos"
+  },
+  "github.com/bobodread876/syncthing-startos": {
+    "description": "Syncthing file synchronization for StartOS",
+    "forge": "GitHub",
+    "fullName": "bobodread876/syncthing-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "syncthing",
+      "license": "MPL-2.0",
+      "packageRepo": "https://github.com/bobodread876/syncthing-startos",
+      "title": "Syncthing",
+      "upstreamRepo": "https://github.com/syncthing/syncthing"
+    },
+    "pushedAt": "2026-11-28T23:56:58Z",
+    "url": "https://github.com/bobodread876/syncthing-startos"
   },
   "github.com/brendio/elements-startos": {
     "description": null,
@@ -3655,7 +3745,7 @@
       "title": "LND (Terminus)",
       "upstreamRepo": "https://github.com/lightningnetwork/lnd"
     },
-    "pushedAt": "2026-11-26T09:04:30Z",
+    "pushedAt": "2026-11-29T04:18:00Z",
     "url": "https://github.com/dav1dpgit/lnd-startos-terminus"
   },
   "github.com/davelund110/lightning-fork-regtest-startos": {
@@ -4198,7 +4288,7 @@
       "title": "Bitcoin Control Center",
       "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center"
     },
-    "pushedAt": "2026-11-27T19:10:14Z",
+    "pushedAt": "2026-11-28T21:24:34Z",
     "url": "https://github.com/hoseki-inc/hoseki-sentinel-startos"
   },
   "github.com/hzrd149/nostrudel-startos": {
@@ -4268,21 +4358,6 @@
     },
     "pushedAt": "2026-10-24T19:24:22Z",
     "url": "https://github.com/islandbitcoin/joplin-server-startos"
-  },
-  "github.com/islandbitcoin/kathreftestr-startos": {
-    "description": "Kathreftestr — StartOS package for the Island Bitcoin registry",
-    "forge": "GitHub",
-    "fullName": "islandbitcoin/kathreftestr-startos",
-    "kind": "v04",
-    "manifest": {
-      "id": "kathreftestr",
-      "license": "MIT",
-      "packageRepo": "https://github.com/islandbitcoin/kathreftestr-startos",
-      "title": "Kathreftestr",
-      "upstreamRepo": "https://github.com/bobodread876/kathreftestr"
-    },
-    "pushedAt": "2026-11-26T22:24:27Z",
-    "url": "https://github.com/islandbitcoin/kathreftestr-startos"
   },
   "github.com/islandbitcoin/lightning-server-startos": {
     "description": "StartOS package for Lightning Server",
@@ -4661,21 +4736,6 @@
     },
     "pushedAt": "2026-05-19T08:32:54Z",
     "url": "https://github.com/louieo/robosats-watcher-startos"
-  },
-  "github.com/lundog/lightning-identity-startos": {
-    "description": "Lightning Addresses, NIP-05 and Nostr Wallet Connect for LND on StartOS",
-    "forge": "GitHub",
-    "fullName": "lundog/lightning-identity-startos",
-    "kind": "v04",
-    "manifest": {
-      "id": "lightning-identity",
-      "license": "MIT",
-      "packageRepo": "https://github.com/lundog/lightning-identity-startos",
-      "title": "Lightning Identity",
-      "upstreamRepo": "https://github.com/lundog/lightning-identity-startos"
-    },
-    "pushedAt": "2026-11-19T08:12:59Z",
-    "url": "https://github.com/lundog/lightning-identity-startos"
   },
   "github.com/martinbarilik/public-pool-web-startos": {
     "description": "Public Pool Web app for Public Pool",
@@ -5344,7 +5404,7 @@
       "title": "Readstr",
       "upstreamRepo": "https://github.com/privkeyio/readstr"
     },
-    "pushedAt": "2026-11-19T00:52:43Z",
+    "pushedAt": "2026-11-28T22:03:50Z",
     "url": "https://github.com/privkeyio/readstr-startos"
   },
   "github.com/privkeyio/standardnotes-startos": {
@@ -5472,7 +5532,7 @@
       "title": "Cloudflare Tunnel",
       "upstreamRepo": "https://github.com/cloudflare/cloudflared"
     },
-    "pushedAt": "2026-11-28T13:12:36Z",
+    "pushedAt": "2026-11-28T17:04:06Z",
     "url": "https://github.com/remcoros/cloudflared-startos"
   },
   "github.com/remcoros/frigate-startos": {
@@ -6396,7 +6456,7 @@
       "title": "Crawl4AI",
       "upstreamRepo": "https://github.com/unclecode/crawl4ai"
     },
-    "pushedAt": "2026-11-27T21:10:01Z",
+    "pushedAt": "2026-11-28T23:12:14Z",
     "url": "https://github.com/sudo-bakar/crawl4ai-startos"
   },
   "github.com/sudo-bakar/linkwarden-startos": {
@@ -6757,7 +6817,7 @@
       "title": "ArkPool Gateway",
       "upstreamRepo": "https://gitlab.com/arkpool/arkpool-gateway"
     },
-    "pushedAt": "2026-11-26T01:01:47.627Z",
+    "pushedAt": "2026-11-28T21:56:18.159Z",
     "url": "https://gitlab.com/arkpool/arkpool-gateway-startos"
   },
   "gitlab.com/astrolexis-group1/laguz-startos": {

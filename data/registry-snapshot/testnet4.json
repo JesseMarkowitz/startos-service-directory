@@ -39,11 +39,11 @@
     "license": "MIT",
     "marketingUrl": "https://bitcoincore.org/",
     "packageRepo": "https://github.com/remcoros/bitcoind-testnet4-startos",
-    "published": "2026-11-24",
+    "published": "2026-11-28",
     "short": "A Bitcoin testnet4 Full Node by Bitcoin Core",
     "title": "Bitcoin Core (testnet4)",
     "upstreamRepo": "https://github.com/bitcoin/bitcoin",
-    "version": "32.1:0"
+    "version": "32.1:1"
   },
   "chaingraph": {
     "categories": [
@@ -65,11 +65,11 @@
     "license": "Apache-2.0",
     "marketingUrl": "https://cloudflare.com/",
     "packageRepo": "https://github.com/Start9-Community/cloudflared-startos",
-    "published": "2026-11-13",
+    "published": "2026-11-28",
     "short": "Cloudflare Tunnel client",
     "title": "Cloudflare Tunnel",
     "upstreamRepo": "https://github.com/cloudflare/cloudflared",
-    "version": "2026.11.0:0"
+    "version": "2026.11.2:0"
   },
   "frigate": {
     "categories": [

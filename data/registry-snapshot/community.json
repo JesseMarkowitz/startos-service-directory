@@ -187,11 +187,11 @@
     "license": "MIT",
     "marketingUrl": "https://plan-b.foundation/bitcoin-roots/",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-roots-startos",
-    "published": "2026-11-27",
+    "published": "2026-11-28",
     "short": "A Bitcoin full node with Knots' conservative policy and Core consensus",
     "title": "Bitcoin Roots",
     "upstreamRepo": "https://github.com/LuganoPlanB/bitcoin-roots",
-    "version": "#roots:29.4:6"
+    "version": "#roots:29.4:7"
   },
   "bitcoinmonetaryview": {
     "categories": [
@@ -331,11 +331,11 @@
     "license": "AGPL-3.0-only",
     "marketingUrl": "https://github.com/purely-reclining/cloud-print-bridge-startos",
     "packageRepo": "https://github.com/Start9-Community/cloud-print-bridge-startos",
-    "published": "2026-10-23",
+    "published": "2026-11-28",
     "short": "Print files from Nextcloud to a local network printer.",
     "title": "Cloud Print Bridge",
     "upstreamRepo": "https://github.com/purely-reclining/cloud-print-bridge-startos",
-    "version": "0.6.0:3"
+    "version": "0.6.1:0"
   },
   "cloudflared": {
     "categories": [
@@ -344,11 +344,11 @@
     "license": "Apache-2.0",
     "marketingUrl": "https://cloudflare.com/",
     "packageRepo": "https://github.com/Start9-Community/cloudflared-startos",
-    "published": "2026-11-13",
+    "published": "2026-11-28",
     "short": "Cloudflare Tunnel client",
     "title": "Cloudflare Tunnel",
     "upstreamRepo": "https://github.com/cloudflare/cloudflared",
-    "version": "2026.11.0:0"
+    "version": "2026.11.2:1"
   },
   "couchdb": {
     "categories": [
@@ -501,11 +501,11 @@
     "license": "MIT",
     "marketingUrl": "https://www.spatialintelligence.ai/p/i-open-sourced-gods-eye-view",
     "packageRepo": "https://github.com/Start9-Community/gods-eye-view-startos",
-    "published": "2026-10-28",
+    "published": "2026-11-28",
     "short": "Live 3D globe of public sensor data",
     "title": "God's Eye View",
     "upstreamRepo": "https://github.com/bilawalsidhu/gods-eye-view",
-    "version": "0.3.0:0"
+    "version": "0.3.0:1"
   },
   "hashrate-autopilot": {
     "categories": [
@@ -566,11 +566,11 @@
     "license": "Apache-2.0",
     "marketingUrl": "https://www.bitcoincontrolcenter.com/",
     "packageRepo": "https://github.com/Start9-Community/hoseki-sentinel-startos",
-    "published": "2026-11-27",
+    "published": "2026-11-29",
     "short": "Privacy-first Bitcoin accounting for your stack",
     "title": "Bitcoin Control Center",
     "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
-    "version": "1.4.3:0"
+    "version": "1.4.4:0"
   },
   "inbucket": {
     "categories": [
@@ -762,11 +762,11 @@
     "license": "bsd-3-clause",
     "marketingUrl": "https://getmonero.org/",
     "packageRepo": "https://github.com/Start9-Community/monerod-startos",
-    "published": "2026-11-27",
+    "published": "2026-11-28",
     "short": "A Monero Full Node",
     "title": "Monero",
     "upstreamRepo": "https://github.com/monero-project/monero",
-    "version": "0.18.5.4:6"
+    "version": "0.18.5.4:7"
   },
   "mostro": {
     "categories": [
@@ -917,11 +917,11 @@
     "license": "GPL-3.0",
     "marketingUrl": "https://p2pool.io/",
     "packageRepo": "https://github.com/Start9-Community/p2pool-startos",
-    "published": "2026-11-27",
+    "published": "2026-11-28",
     "short": "A decentralized, permissionless, 0%-fee Monero mining pool",
     "title": "P2Pool",
     "upstreamRepo": "https://github.com/SChernykh/p2pool",
-    "version": "4.18.1:5"
+    "version": "4.18.1:6"
   },
   "pactd": {
     "categories": [
@@ -1048,11 +1048,11 @@
     "license": "AGPL-3.0",
     "marketingUrl": "https://learn.robosats.com/",
     "packageRepo": "https://github.com/Start9-Community/robosats-startos",
-    "published": "2026-11-09",
+    "published": "2026-11-28",
     "short": "A simple and private p2p bitcoin exchange",
     "title": "RoboSats",
     "upstreamRepo": "https://github.com/RoboSats/robosats",
-    "version": "0.8.8:0"
+    "version": "0.8.8:1"
   },
   "romm": {
     "categories": [
@@ -1194,11 +1194,11 @@
     "license": "MIT",
     "marketingUrl": "https://github.com/Niko1221/Strata",
     "packageRepo": "https://github.com/Start9-Community/strata-startos",
-    "published": "2026-11-23",
+    "published": "2026-11-28",
     "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
     "title": "Strata",
     "upstreamRepo": "https://github.com/Niko1221/Strata",
-    "version": "0.2.17:0"
+    "version": "0.2.22:0"
   },
   "tailscale": {
     "categories": [
