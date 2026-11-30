@@ -749,7 +749,7 @@
       "title": "Multi-Scrobbler",
       "upstreamRepo": "https://github.com/FoxxMD/multi-scrobbler"
     },
-    "pushedAt": "2026-11-26T01:20:04Z",
+    "pushedAt": "2026-11-30T16:45:46Z",
     "url": "https://github.com/Jolls/multi-scrobbler-startos"
   },
   "github.com/Jolls/navidrome-startos": {
@@ -893,7 +893,7 @@
       "title": "MRR Command Center",
       "upstreamRepo": "https://github.com/Kilombino/mrr-command-center"
     },
-    "pushedAt": "2026-11-29T10:52:38Z",
+    "pushedAt": "2026-11-30T10:44:47Z",
     "url": "https://github.com/Kilombino/mrr-command-center-startos"
   },
   "github.com/Kilombino/roblosats-coordinator-startos": {
@@ -1380,11 +1380,11 @@
     "manifest": {
       "id": "lightning-identity",
       "license": "MIT",
-      "packageRepo": "https://github.com/lundog/lightning-identity-startos",
+      "packageRepo": "https://github.com/Start9-Community/lightning-identity-startos",
       "title": "Lightning Identity",
-      "upstreamRepo": "https://github.com/lundog/lightning-identity-startos"
+      "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos"
     },
-    "pushedAt": "2026-11-29T15:00:14Z",
+    "pushedAt": "2026-11-30T18:48:04Z",
     "url": "https://github.com/Start9-Community/lightning-identity-startos"
   },
   "github.com/Start9-Community/metube-startos": {
@@ -1812,7 +1812,7 @@
       "title": "DocuSeal",
       "upstreamRepo": "https://github.com/docusealco/docuseal"
     },
-    "pushedAt": "2026-11-23T16:14:50Z",
+    "pushedAt": "2026-11-30T15:39:08Z",
     "url": "https://github.com/Start9Labs/docuseal-startos"
   },
   "github.com/Start9Labs/easyappointments-startos": {
@@ -1887,7 +1887,7 @@
       "title": "FileBrowser Quantum",
       "upstreamRepo": "https://github.com/gtsteffaniak/filebrowser"
     },
-    "pushedAt": "2026-11-25T16:33:45Z",
+    "pushedAt": "2026-11-30T18:23:37Z",
     "url": "https://github.com/Start9Labs/filebrowser-quantum-startos"
   },
   "github.com/Start9Labs/filebrowser-startos": {
@@ -2157,7 +2157,7 @@
       "title": "LNbits",
       "upstreamRepo": "https://github.com/lnbits/lnbits"
     },
-    "pushedAt": "2026-11-27T15:56:41Z",
+    "pushedAt": "2026-11-30T16:01:13Z",
     "url": "https://github.com/Start9Labs/lnbits-startos"
   },
   "github.com/Start9Labs/lnd-startos": {
@@ -2202,7 +2202,7 @@
       "title": "Mempool",
       "upstreamRepo": "https://github.com/mempool/mempool"
     },
-    "pushedAt": "2026-11-29T15:47:08Z",
+    "pushedAt": "2026-11-29T22:39:10Z",
     "url": "https://github.com/Start9Labs/mempool-startos"
   },
   "github.com/Start9Labs/nextcloud-startos": {
@@ -2502,7 +2502,7 @@
       "title": "Ride The Lightning",
       "upstreamRepo": "https://github.com/Ride-The-Lightning/RTL"
     },
-    "pushedAt": "2026-11-09T04:28:35Z",
+    "pushedAt": "2026-11-30T16:06:21Z",
     "url": "https://github.com/Start9Labs/ride-the-lightning-startos"
   },
   "github.com/Start9Labs/searxng-startos": {
@@ -2562,7 +2562,7 @@
       "title": "Stalwart",
       "upstreamRepo": "https://github.com/stalwartlabs/stalwart"
     },
-    "pushedAt": "2026-11-26T18:08:51Z",
+    "pushedAt": "2026-11-30T16:06:44Z",
     "url": "https://github.com/Start9Labs/stalwart-startos"
   },
   "github.com/Start9Labs/start9-pages-startos": {
@@ -2817,7 +2817,7 @@
       "title": "OpenHamClock",
       "upstreamRepo": "https://github.com/accius/openhamclock"
     },
-    "pushedAt": "2026-11-22T23:01:34Z",
+    "pushedAt": "2026-11-29T22:19:35Z",
     "url": "https://github.com/The-Cryptosquid/openhamclock-startos"
   },
   "github.com/The-Cryptosquid/rrc-hub-startos": {
@@ -2847,7 +2847,7 @@
       "title": "TunnelSats",
       "upstreamRepo": "https://github.com/Tunnelsats/tunnelsats"
     },
-    "pushedAt": "2026-11-29T09:27:13Z",
+    "pushedAt": "2026-11-30T08:16:35Z",
     "url": "https://github.com/Tunnelsats/tunnelsats-startos"
   },
   "github.com/TwentyOneLife/shulcrum-startos": {
@@ -3231,7 +3231,7 @@
       "title": "Bisq 2 Node",
       "upstreamRepo": "https://github.com/bisq-network/bisq2"
     },
-    "pushedAt": "2026-11-07T10:50:02Z",
+    "pushedAt": "2026-11-30T09:34:12Z",
     "url": "https://github.com/bisq-network/bisq2-startos"
   },
   "github.com/bit-blik/bitblik-startos": {
@@ -3399,6 +3399,21 @@
     },
     "pushedAt": "2026-11-29T03:59:51Z",
     "url": "https://github.com/bobodread876/fedimintcard-till-startos"
+  },
+  "github.com/bobodread876/grampsweb-startos": {
+    "description": "Gramps Web for StartOS. Collaborate on a family tree and preserve its sources, photos and records.",
+    "forge": "GitHub",
+    "fullName": "bobodread876/grampsweb-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "grampsweb",
+      "license": "AGPL-3.0",
+      "packageRepo": "https://github.com/bobodread876/grampsweb-startos",
+      "title": "Gramps Web",
+      "upstreamRepo": "https://github.com/gramps-project/gramps-web"
+    },
+    "pushedAt": "2026-11-30T16:40:44Z",
+    "url": "https://github.com/bobodread876/grampsweb-startos"
   },
   "github.com/bobodread876/kathreftestr-atoll-startos": {
     "description": "Kathreftestr — StartOS package for the Island Bitcoin registry",
@@ -3745,7 +3760,7 @@
       "title": "LIJOX Adapter",
       "upstreamRepo": "https://github.com/dav1dpgit/lijox-lnd-adapter"
     },
-    "pushedAt": "2026-11-29T07:44:50Z",
+    "pushedAt": "2026-11-30T01:01:57Z",
     "url": "https://github.com/dav1dpgit/lijox-adapter-startos"
   },
   "github.com/dav1dpgit/lnd-startos-terminus": {
@@ -3760,7 +3775,7 @@
       "title": "LND (Terminus)",
       "upstreamRepo": "https://github.com/lightningnetwork/lnd"
     },
-    "pushedAt": "2026-11-29T04:18:00Z",
+    "pushedAt": "2026-11-30T00:08:50Z",
     "url": "https://github.com/dav1dpgit/lnd-startos-terminus"
   },
   "github.com/davelund110/lightning-fork-regtest-startos": {
@@ -3778,6 +3793,21 @@
     "kind": "empty",
     "pushedAt": "2026-10-09T17:49:05Z",
     "url": "https://github.com/davelund110/xbt-regtest-startos"
+  },
+  "github.com/deadhop/deadhop-payments-startos": {
+    "description": "deadhop payments for StartOS",
+    "forge": "GitHub",
+    "fullName": "deadhop/deadhop-payments-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "deadhop-payments",
+      "license": "MIT",
+      "packageRepo": "https://github.com/deadhop/deadhop-payments-startos",
+      "title": "deadhop payments",
+      "upstreamRepo": "https://github.com/deadhop/server"
+    },
+    "pushedAt": "2026-11-30T15:51:16Z",
+    "url": "https://github.com/deadhop/deadhop-payments-startos"
   },
   "github.com/dennisreimann/kindle-display-startos": {
     "description": "Kindle Display Start OS package",
@@ -3896,7 +3926,7 @@
       "title": "Fleet Manager",
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
-    "pushedAt": "2026-11-28T02:41:01Z",
+    "pushedAt": "2026-11-30T09:04:59Z",
     "url": "https://github.com/elsiribot/manifold-startos"
   },
   "github.com/epochbtc/satd-startos": {
@@ -3971,7 +4001,7 @@
       "title": "Manifold Fedimint Guardian",
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
-    "pushedAt": "2026-11-24T16:38:54Z",
+    "pushedAt": "2026-11-30T16:30:39Z",
     "url": "https://github.com/fedibtc/manifold-fedimint-guardian-startos"
   },
   "github.com/frnandu/allod-startos": {
@@ -4305,14 +4335,6 @@
     },
     "pushedAt": "2026-11-29T15:38:32Z",
     "url": "https://github.com/hoseki-inc/hoseki-sentinel-startos"
-  },
-  "github.com/hzrd149/nostrudel-startos": {
-    "description": null,
-    "forge": "GitHub",
-    "fullName": "hzrd149/nostrudel-startos",
-    "kind": "v03",
-    "pushedAt": "2025-11-30T14:25:03Z",
-    "url": "https://github.com/hzrd149/nostrudel-startos"
   },
   "github.com/islandbitcoin/atoll-recovery-startos": {
     "description": "Independent encrypted recovery copies and health notifications for StartOS",
@@ -5464,7 +5486,7 @@
       "title": "Cloud Print Bridge",
       "upstreamRepo": "https://github.com/purely-reclining/cloud-print-bridge-startos"
     },
-    "pushedAt": "2026-11-28T13:48:44Z",
+    "pushedAt": "2026-11-30T04:47:15Z",
     "url": "https://github.com/purely-reclining/cloud-print-bridge-startos"
   },
   "github.com/rabbitholiness/evolu-relay-startos": {
@@ -5622,7 +5644,7 @@
       "title": "rbitcoin",
       "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin"
     },
-    "pushedAt": "2026-11-22T14:14:16Z",
+    "pushedAt": "2026-11-30T16:39:30Z",
     "url": "https://github.com/remcoros/rbitcoin-startos"
   },
   "github.com/remcoros/sparrow-webtop-startos": {
