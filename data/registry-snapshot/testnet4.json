@@ -8,7 +8,10 @@
   ],
   "am-i-exposed-modded": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/475txy2vicjwv5tvmf7vgjmndwkkgqz5eg5uzuzdm75bhhthyn7q.svg",
     "license": "MIT",
+    "long": "Am I Exposed? is a client-side Bitcoin privacy analysis tool that grades your transactions and addresses using chain analysis heuristics - the same techniques used by surveillance firms. Paste any Bitcoin address or transaction ID and get a privacy score from 0 to 100 with a letter grade and actionable findings. On StartOS, its embedded API proxy derives blockchain data from your selected local Bitcoin and Fulcrum services.",
     "marketingUrl": "https://am-i.exposed/",
     "packageRepo": "https://github.com/remcoros/am-i-exposed-startos",
     "published": "2026-08-08",
@@ -22,34 +25,43 @@
       "Bitcoin",
       "Mining"
     ],
+    "donationUrl": null,
+    "icon": "blake3/ljq55wxz4m7vh2uhtsdiycr2hctrvzim5yomzryu6eju3gdkbaia.png",
     "license": "MIT",
+    "long": "Collects hashrate, temperature, power and share statistics from every AxeOS (Bitaxe) miner on your network and charts them in a preconfigured Grafana dashboard, with a Prometheus time-series database keeping the history. Grafana, Prometheus and JSON Exporter are bundled as one service: enter your miners’ IP addresses and recording starts immediately.",
     "marketingUrl": "https://bitaxe.org/",
     "packageRepo": "https://github.com/Start9-Community/axeos-monitor-aio-startos",
-    "published": "2026-11-21",
+    "published": "2026-12-01",
     "short": "Grafana dashboards for the Bitaxe miners on your network",
     "title": "AxeOS Monitor",
     "upstreamRepo": "https://github.com/bitaxeorg/ESP-Miner",
-    "version": "1.0.0:10"
+    "version": "1.0.0:11"
   },
   "bitcoind-testnet": {
     "categories": [
       "Bitcoin",
       "Testnet 4"
     ],
+    "donationUrl": null,
+    "icon": "blake3/hqfxfb6kchh2y5nes7iqsabnytbapnzdtrymvwifglmkyrxakimq.svg",
     "license": "MIT",
+    "long": "Bitcoin Core running on testnet4 — the latest Bitcoin test network. Testnet4 is a public blockchain for developers and enthusiasts to test software without risking real funds. This package runs a full Bitcoin Core node on testnet4, providing RPC access and peer connectivity for development and testing purposes.",
     "marketingUrl": "https://bitcoincore.org/",
     "packageRepo": "https://github.com/remcoros/bitcoind-testnet4-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-01",
     "short": "A Bitcoin testnet4 Full Node by Bitcoin Core",
     "title": "Bitcoin Core (testnet4)",
     "upstreamRepo": "https://github.com/bitcoin/bitcoin",
-    "version": "32.1:1"
+    "version": "32.1:2"
   },
   "chaingraph": {
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": null,
+    "icon": "blake3/zezdhys3un6a6qa66dnr4ppgyahjz2d2i4w3lb2qcx66pparlqdq.svg",
     "license": "MIT",
+    "long": "Explore transactions, review watch-only wallets, annotate activity, and analyze Bitcoin using your own Bitcoin and Fulcrum services. Mainnet is always configured; Testnet4 is optional. Workspace contents are encrypted in your browser and require separate encrypted exports for backup. The service has no login and is intended for trusted-network access.",
     "marketingUrl": "https://github.com/remcoros/chaingraph",
     "packageRepo": "https://github.com/remcoros/chaingraph-startos",
     "published": "2026-10-15",
@@ -62,7 +74,10 @@
     "categories": [
       "Networking"
     ],
+    "donationUrl": null,
+    "icon": "blake3/s2wm7mhmji2vwjigna3uzih6wxinr4q53o424cfui3kxddwvx6ga.png",
     "license": "Apache-2.0",
+    "long": "With the Cloudflare Tunnel client you can proxy traffic from the Cloudflare network to your StartOS server.",
     "marketingUrl": "https://cloudflare.com/",
     "packageRepo": "https://github.com/Start9-Community/cloudflared-startos",
     "published": "2026-11-29",
@@ -75,7 +90,10 @@
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": "https://sparrowwallet.com/donate/",
+    "icon": "blake3/wv45zxvyfhlx5eqrkeqcxvifgbnzm5ei3wxafd6gq4ao7bjx5zka.png",
     "license": "Apache-2.0",
+    "long": "Frigate is an experimental Electrum server from the Sparrow Wallet team. It scans the blockchain for Silent Payments (BIP352) on behalf of wallets, using ephemeral client keys so the server never learns which payments belong to whom, and can offload the scan to a GPU. Pair it with Fulcrum or Electrs to serve ordinary address lookups alongside Silent Payments.",
     "marketingUrl": "https://github.com/sparrowwallet/frigate",
     "packageRepo": "https://github.com/Start9-Community/frigate-startos",
     "published": "2026-11-21",
@@ -89,7 +107,10 @@
       "Bitcoin",
       "Testnet 4"
     ],
+    "donationUrl": "https://github.com/cculianu/Fulcrum",
+    "icon": "blake3/v42u4blnpymst665jhip2jyuqh327jdx6yott7y77vcufmjpzkha.png",
     "license": "GPL-3.0-or-later",
+    "long": "Fulcrum is a high-performance Electrum server that indexes the Bitcoin blockchain from your own Bitcoin node. This allows you to connect hardware and software wallets to your own node, ensuring privacy and security. By acting as a bridge between your wallet and your node, Fulcrum provides a fast, reliable, and private way to manage your Bitcoin.",
     "marketingUrl": "https://github.com/cculianu/Fulcrum",
     "packageRepo": "https://github.com/remcoros/fulcrum-startos",
     "published": "2026-11-17",
@@ -103,7 +124,10 @@
       "Bitcoin",
       "Mining"
     ],
+    "donationUrl": "https://web.public-pool.io/",
+    "icon": "blake3/k35mbbnbnigato3g7fuufptj3esqijdhcwbygax56ujgwahda2kq.svg",
     "license": "GPL",
+    "long": "Open source Bitcoin mining pool.",
     "marketingUrl": "https://web.public-pool.io/",
     "packageRepo": "https://github.com/remcoros/public-pool-startos",
     "published": "2026-11-24",
@@ -117,7 +141,10 @@
       "Bitcoin",
       "Wallets"
     ],
+    "donationUrl": "https://github.com/remcoros/",
+    "icon": "blake3/ncso65msslwcpgpiw7vx5uwaacqalyt5i6ajllnrpf3cd6rq577a.png",
     "license": "MIT",
+    "long": "Once enabled with a URL, the COLDCARD will show the NFC animation after signing the transaction. When the user taps their phone, the phone will see an NFC tag with URL inside. That URL contains the signed transaction ready to go, and once opening in the mobile browser of the phone, that URL will load. The page will connect to your Bitcoin node and send the transaction on the public Bitcoin network.",
     "marketingUrl": "https://pushtx.org/",
     "packageRepo": "https://github.com/remcoros/pushtx-startos",
     "published": "2026-07-26",
@@ -130,7 +157,10 @@
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": null,
+    "icon": "blake3/j5aapq6o75pbvdmpqny6p5pavxc3wrnldxewp7wx5xjx2ireez2q.png",
     "license": "MIT",
+    "long": "Experimental Bitcoin full node with optional JSON-RPC, Electrum, Esplora, compact block filters, a Silent Payment index, and Stratum v2 mining templates. No wallet or web frontend. RPC support covers a subset of Bitcoin Core methods. Mainnet only. Needs substantial disk space and an initial sync.",
     "marketingUrl": "https://github.com/rbitcoin-org/rbitcoin",
     "packageRepo": "https://github.com/remcoros/rbitcoin-startos",
     "published": "2026-11-30",
@@ -143,21 +173,55 @@
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": null,
+    "icon": "blake3/w3u3gegbnvljm7efxydfyhfdujo4cxhsmbvniflrzjtgeegl6u2q.svg",
     "license": "MIT",
+    "long": "A mainnet block explorer with live mempool, projected blocks, mining statistics, and an optional Lightning graph. Uses the local rbitcoin service and its RPC cookie automatically.",
     "marketingUrl": "https://rbitcoin.space/",
     "packageRepo": "https://github.com/remcoros/rbitcoin-space-startos",
-    "published": "2026-11-22",
+    "published": "2026-12-01",
     "short": "Explore mainnet through your rbitcoin node",
     "title": "rbitcoin.space",
     "upstreamRepo": "https://github.com/smolcars/rbitcoin-space",
-    "version": "0.5.0:0"
+    "version": "0.6.0:0"
+  },
+  "rbitcoin-space-testnet5": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/w3u3gegbnvljm7efxydfyhfdujo4cxhsmbvniflrzjtgeegl6u2q.svg",
+    "license": "MIT",
+    "long": "Browse Bitcoin Testnet5 blocks, transactions, addresses, and the live mempool using your rbitcoin Testnet5 node. Testnet5 coins have no monetary value.",
+    "marketingUrl": "https://rbitcoin.space/",
+    "packageRepo": "https://github.com/remcoros/rbitcoin-space-startos",
+    "published": "2026-12-01",
+    "short": "Explore Bitcoin Testnet5",
+    "title": "rbitcoin.space Testnet5",
+    "upstreamRepo": "https://github.com/smolcars/rbitcoin-space",
+    "version": "0.6.0:0"
+  },
+  "rbitcoin-testnet5": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/j5aapq6o75pbvdmpqny6p5pavxc3wrnldxewp7wx5xjx2ireez2q.png",
+    "license": "MIT",
+    "long": "Run a full node on Bitcoin Testnet5. Sync the chain, connect compatible wallets and explorers over Electrum, Esplora, or JSON-RPC, and serve Stratum v2 mining templates.",
+    "marketingUrl": "https://github.com/rbitcoin-org/rbitcoin",
+    "packageRepo": "https://github.com/remcoros/rbitcoin-startos",
+    "published": "2026-12-01",
+    "short": "Experimental Bitcoin Testnet5 full node",
+    "title": "rbitcoin Testnet5",
+    "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
+    "version": "0.10.0:0"
   },
   "sparrow-webtop": {
     "categories": [
       "Bitcoin",
       "Wallets"
     ],
+    "donationUrl": "https://sparrowwallet.com/donate/",
+    "icon": "blake3/jqwqf7b5vk3wh3v3qbcibesmi5f4rgdzcflwtw3b2zt2xysls55a.png",
     "license": "Apache-2.0",
+    "long": "Sparrow on Webtop is a stripped down version of 'Webtop' (a Linux Desktop Environment) running the Sparrow wallet.\nThis allows users to access a simple Linux desktop with Sparrow pre-installed directly from their web browser.",
     "marketingUrl": "https://sparrowwallet.com/",
     "packageRepo": "https://github.com/remcoros/sparrow-webtop-startos",
     "published": "2026-11-25",
@@ -168,7 +232,10 @@
   },
   "wasabi-coordinator": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/btye6mtqzlicfyapbu5snmzcmlwspfupqqotbzlchjpxp7fpwt3q.png",
     "license": "MIT",
+    "long": "Run your own coinjoin coordinator with local Bitcoin, configurable rounds, optional Nostr discovery, and optional Tor routing.",
     "marketingUrl": "https://wasabiwallet.io/",
     "packageRepo": "https://github.com/remcoros/wasabi-coordinator-startos",
     "published": "2026-11-11",
@@ -182,7 +249,10 @@
       "Bitcoin",
       "Wallets"
     ],
+    "donationUrl": "https://docs.wasabiwallet.io/FAQ/FAQ-Contribution.html",
+    "icon": "blake3/tagnpibzdyh2srm2kknqvi22dofom7nb7obntld3sxpbqj474igq.png",
     "license": "MIT",
+    "long": "Wasabi on Webtop is a stripped down version of 'Webtop' (a Linux Desktop Environment) running the Wasabi wallet. This allows users to access a simple Linux desktop with Wasabi pre-installed directly from their web browser.",
     "marketingUrl": "https://wasabiwallet.io/",
     "packageRepo": "https://github.com/Start9-Community/wasabi-webtop-startos",
     "published": "2026-11-21",
@@ -195,7 +265,10 @@
     "categories": [
       "Networking"
     ],
+    "donationUrl": null,
+    "icon": "blake3/pcq4633sjypy3brgyvp63hk3xtgi2a4pyl447yqf6rsuqoqs4jdq.svg",
     "license": "GPL-2.0-only",
+    "long": "Create secure WireGuard connections for your phones and computers. Setup and device profiles are managed entirely through familiar StartOS actions.",
     "marketingUrl": "https://www.wireguard.com/",
     "packageRepo": "https://github.com/Start9-Community/wireguard-startos",
     "published": "2026-10-23",

@@ -2,7 +2,10 @@
   "__categories__": [],
   "ups-watch": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/l24y7ouk5kl7jnfwj2a5yvb5djwjuvg7vmcbfyh5ektgl36ay7wa.svg",
     "license": "AGPL-3.0",
+    "long": "UPS Watch adds history and alerts to the UPS Monitor built into StartOS. It reads the uninterruptible power supply (UPS) your server already monitors and records battery charge, runtime, load and input voltage, so you can look back over days and weeks and see every power outage on a timeline. It sends a StartOS notification when the UPS switches to battery, when wall power returns, when the charge drops below a level you choose, and when the UPS stops answering. Alerts can also go to an ntfy topic or a webhook. Charts are shown in Grafana, with Prometheus storing the history. StartOS's own UPS Monitor still handles the safe shutdown; UPS Watch only reads.",
     "marketingUrl": "https://networkupstools.org/",
     "packageRepo": "https://github.com/JesseMarkowitz/ups-watch-startos",
     "published": "2026-11-28",

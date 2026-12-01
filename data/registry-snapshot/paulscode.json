@@ -14,7 +14,10 @@
       "Featured",
       "Lightning"
     ],
+    "donationUrl": null,
+    "icon": "sha256:3159b652849b753f82a72966af15159b22c84041e2395a944f8caa257298f246.svg",
     "license": "MIT",
+    "long": "Agent Wallet is a self-custodial Bitcoin and Lightning wallet that connects to your own LND node and exposes a dashboard plus a programmatic API designed for AI agents to initiate payments within configured limits. It integrates with an installed Electrum indexer (Electrs or Fulcrum) and a Mempool explorer for on-chain data, and offers an optional, experimental Anonymize feature. Anyone or anything holding the dashboard password or an issued API key can spend from the connected node up to its limits — treat those credentials like a hot wallet.",
     "marketingUrl": "https://github.com/paulscode/agent-wallet",
     "packageRepo": "https://github.com/paulscode/agent-wallet-startos",
     "published": "2026-10-17",
@@ -28,7 +31,10 @@
       "Bitcoin",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:e847cdfe473b35e492775b0a9ce1700c97ef9a2358d9e6ce680bcfa4989b934a.png",
     "license": "MIT",
+    "long": "Bitcoin Knots SHA256 is Bitcoin Knots' patch series maintained on top of Bitcoin Core for the SHA256 chain, the chain Bitcoin Core follows. Consensus is never modified: this node accepts exactly the blocks Bitcoin Core accepts. What it adds is what Knots always added, the larger set of relay and mining policy controls (OP_RETURN limits, parasite and token filters, replacement rules, bare multisig and dust settings) with Knots' defaults. It does not carry BIP-110 (RDTS) or the BLAKE2b proof-of-work change that Bitcoin Knots adopted after 29.3; if you want those, install Bitcoin Knots (RDTS), which follows a different chain. This is a flavor of the bitcoind package: switch to it from Bitcoin Core or Bitcoin Knots (pre-RDTS) and keep your synced chain, and services that accept Bitcoin Core accept it. Releases are built from the public source repository and signed by the maintainer; the package verifies that signature before it installs a binary. Like the other bitcoind flavors it runs an embedded I2P router beside the node and an RPC proxy in front of it that, when the node is pruned, fetches missing blocks from peers.",
     "marketingUrl": "https://github.com/paulscode/knots-sha256",
     "packageRepo": "https://github.com/paulscode/knots-sha256-startos",
     "published": "2026-11-23",
@@ -41,7 +47,10 @@
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": null,
+    "icon": "sha256:d5f215d9eb1aae4bdbbfc348a9f36dd021721c87207092e20159350533d34f17.png",
     "license": "MIT",
+    "long": "Cesspool Pruned is a self-hosted build of cesspool.lol. It runs every transaction of every block through the policy code of Bitcoin Knots and Plumb, grades each block for spam, names the pool that mined it and the filter that would have kept the spam out, and serves the result as a site on your server. It works with a pruned Bitcoin node, on either the SHA256 chain or the BLAKE2b chain, and makes no request to any machine but your own.",
     "marketingUrl": "https://cesspool.lol/",
     "packageRepo": "https://github.com/paulscode/cesspool-pruned-startos",
     "published": "2026-11-24",
@@ -52,7 +61,10 @@
   },
   "datum": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "sha256:4f839b29cfbfd012b31edc8ea9033e63ab7cc5af4fd7ee2b956c2d47d5c4435b.svg",
     "license": "mit",
+    "long": "Datum Gateway allows miners to use their Bitcoin node to generate their own templates and issue work to their miners while still sharing rewards on a pool or solo mining.",
     "marketingUrl": "https://ocean.xyz/",
     "packageRepo": "https://github.com/paulscode/datum-gateway-sha256-startos",
     "published": "2026-11-23",
@@ -66,7 +78,10 @@
       "Bitcoin",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:df9be03acc1b154cd2d3a6542bead3ccdfb8b827197b11b5c4874298d4052acb.png",
     "license": "MIT",
+    "long": "A build of DATUM Gateway that serves Sia-style BLAKE2b work, so an existing Sia-compatible ASIC can mine the BLAKE2b chain. Bitcoin’s mainnet split on 30 August 2026, and from block 961640 one of the two chains uses BLAKE2b for proof of work instead of SHA256d. BLAKE2b is the algorithm Sia mines, so the ASICs built for Sia can mine that chain. Point your miner at the Stratum address this service shows and it works with stock firmware; a Goldshell HS-Box and a Bitmain Antminer A3 on CGminer have both been verified. SET A PAYOUT ADDRESS BEFORE YOU MINE. Solo mining means a block you find pays its whole subsidy to the address configured here, so it should be one whose keys you hold. The service will not start until you set one. Solo mining only: pooled BLAKE2b is not possible today because the pool side is closed-source and SHA256d-only. Requires the Bitcoin Knots (BLAKE2b) Companion service, not the official Bitcoin package, and installs alongside the official Datum Gateway without disturbing it.",
     "marketingUrl": "https://ocean.xyz/",
     "packageRepo": "https://github.com/paulscode/datum-blake2b-startos",
     "published": "2026-11-23",
@@ -77,7 +92,10 @@
   },
   "datum-sha256": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "sha256:b71e042c60fd980603e4ec9bd51df532e506abfb3cb00af62444f6ae5db94a91.png",
     "license": "MIT",
+    "long": "DATUM Gateway builds block templates on your own node and hands them to your miner as Stratum work, so you choose what goes in the blocks you mine rather than taking a pool's template. This one runs against Bitcoin Knots (SHA256) Companion, and that pairing is the point: the companion never enforces BIP-110, so if the network splits over that rule, the blocks this gateway builds follow the side that does not require it. Solo or pooled, both work. Leave the DATUM Pool settings empty and a block you find pays its whole subsidy to the address you configure. Fill them in and you mine to a pool while still building your own templates, which is what DATUM is for. SET A PAYOUT ADDRESS BEFORE YOU MINE. There is no default, because a default would mean sending your block rewards to somebody else, and the service will not start until you set one. It installs alongside the official Datum Gateway without disturbing it, on its own ports, so you can run one gateway against your primary node and this one against the companion.",
     "marketingUrl": "https://ocean.xyz/",
     "packageRepo": "https://github.com/paulscode/datum-sha256-startos",
     "published": "2026-11-23",
@@ -91,7 +109,10 @@
       "Bitcoin",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:943b6cbf9c308904dd4bed8f3d459c2892a648b01adf4f1df9a79446f57c60fe.png",
     "license": "MIT",
+    "long": "Enables a user to self host an Electrum server without keeping a full copy of the blockchain, so Bitcoin may stay pruned. Blocks that Bitcoin has already discarded are fetched on demand through the RPC proxy that the Bitcoin service runs whenever pruning is enabled. The server indexes the entire Bitcoin blockchain, and the resulting index enables fast queries for any given user wallet, allowing the user to keep real-time track of balances and transaction history using the Electrum wallet. Since it runs on the users own machine, there is no need for the wallet to communicate with external Electrum servers, thus preserving the privacy of the users addresses and balances.",
     "marketingUrl": "https://github.com/romanz/electrs/",
     "packageRepo": "https://github.com/paulscode/electrs-pruned-startos",
     "published": "2026-11-24",
@@ -104,7 +125,10 @@
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": "https://sparrowwallet.com/donate/",
+    "icon": "sha256:bff7cf29ce3059cebcf1133dd083078455dfdd51c588e5503216f479f4fdb852.png",
     "license": "Apache-2.0",
+    "long": "Frigate, from the Sparrow Wallet team, is an Electrum server that scans the chain for Silent Payments (BIP352) on a wallet's behalf, using ephemeral client keys so the server never learns which payments belong to whom. This companion runs beside the official Frigate rather than in its place, works with a pruned node and needs no txindex, and serves the BLAKE2b chain as well as the SHA256 one: it follows whichever node you select. It is named for the BLAKE2b chain, the pairing it is meant for. Pair it with Electrs Pruned or Fulcrum Pruned for ordinary address lookups. Not the Frigate NVR camera recorder.",
     "marketingUrl": "https://github.com/sparrowwallet/frigate",
     "packageRepo": "https://github.com/paulscode/frigate-blake2b-companion-startos",
     "published": "2026-11-24",
@@ -117,7 +141,10 @@
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": "https://sparrowwallet.com/donate/",
+    "icon": "sha256:99d50665a849aaabf44c8efb685875349c949ccb7ec4c8652234b80e260a26fe.png",
     "license": "Apache-2.0",
+    "long": "Frigate, from the Sparrow Wallet team, is an Electrum server that scans the chain for Silent Payments (BIP352) on a wallet's behalf, using ephemeral client keys so the server never learns which payments belong to whom. This companion runs beside the official Frigate rather than in its place, works with a pruned node and needs no txindex, and serves the BLAKE2b chain as well as the SHA256 one: it follows whichever node you select. It is named for the SHA256 chain, the pairing it is meant for. Pair it with Electrs Pruned or Fulcrum Pruned for ordinary address lookups. Not the Frigate NVR camera recorder.",
     "marketingUrl": "https://github.com/sparrowwallet/frigate",
     "packageRepo": "https://github.com/paulscode/frigate-sha256-companion-startos",
     "published": "2026-11-24",
@@ -130,7 +157,10 @@
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": "https://github.com/cculianu/Fulcrum",
+    "icon": "sha256:9eb10695416a5963a0f1003f424cca89508806604cec0d6a0a2b66a3317aed49.png",
     "license": "GPL-3.0",
+    "long": "Fulcrum Pruned is Fulcrum, a fast Electrum server, made to work against a pruned Bitcoin node, on either chain: SHA256 or BLAKE2b. Connect your wallets to your own node without keeping the whole blockchain. Blocks the node has discarded are fetched from the network when Fulcrum needs them, so neither txindex nor an archival node is required. It installs alongside Electrs Pruned, so a server with two pruned nodes can run an Electrum server for each. Its index is about three times the size of Electrs Pruned's (around 190 GB), and a first index against an already-pruned node takes several days, longer over Tor. Built on privkeyio's BLAKE2b-aware fork of Fulcrum; unofficial and not audited.",
     "marketingUrl": "https://github.com/cculianu/Fulcrum",
     "packageRepo": "https://github.com/paulscode/fulcrum-pruned",
     "published": "2026-11-24",
@@ -144,7 +174,10 @@
       "Developer Tools",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:be5738dd3754f74acc5eaa9edf7ecf798687096f7c9519fd48829508aefdad5b.svg",
     "license": "MIT",
+    "long": "GitLab is a complete DevOps platform: Git hosting with a web interface, issue tracking, merge requests, wikis, and a built-in CI/CD engine. This package runs the official Community Edition, which bundles PostgreSQL, Redis and Gitaly, so it has no service dependencies. Clone over HTTPS or SSH. Pair it with the GitLab Runner package to execute CI/CD pipelines on your own hardware.",
     "marketingUrl": "https://about.gitlab.com/",
     "packageRepo": "https://github.com/paulscode/gitlab-startos",
     "published": "2026-08-16",
@@ -158,7 +191,10 @@
       "Developer Tools",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:07b1d7a2c65e651e54955acfc086db3bc38d3abb685894bebd0a372f19129c80.svg",
     "license": "MIT",
+    "long": "GitLab Runner executes the CI/CD pipelines defined in your projects. It connects itself to the GitLab on this server and runs each job inside its own throwaway container, so a pipeline cannot disturb the runner or anything else on the machine. Jobs run entirely on your own hardware — no external CI service is involved, and nothing about your code leaves the server.",
     "marketingUrl": "https://docs.gitlab.com/runner/",
     "packageRepo": "https://github.com/paulscode/gitlab-runner-startos",
     "published": "2026-08-16",
@@ -172,7 +208,10 @@
       "Bitcoin",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:51bf5cdf1e07d853a019760c819741e2657184bf7321380cc2e05cf9aceee452.png",
     "license": "mit",
+    "long": "HashGG connects your Datum Gateway stratum port to the public internet through playit.gg tunneling. No port forwarding or static IP required. Miners anywhere can connect to your gateway using the public endpoint displayed in the dashboard.",
     "marketingUrl": "https://github.com/paulscode/hashgg",
     "packageRepo": "https://github.com/paulscode/hashgg",
     "published": "2026-10-25",
@@ -183,7 +222,10 @@
   },
   "hashgg-companion": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "sha256:b13b3406d8632664c435efcc94d48b0084c6e39fdc7bdf523d5382758a2d1d0b.png",
     "license": "mit",
+    "long": "HashGG Companion connects the stratum port of Datum Gateway (BLAKE2b) Companion to the public internet through playit.gg tunneling. No port forwarding or static IP required. Miners anywhere can connect using the public endpoint shown in the dashboard.\n\nThe difference from the ordinary HashGG is which gateway it pairs with, not which chain it is for. HashGG pairs with whichever app holds the Datum Gateway slot, whatever chain that build follows. This one pairs with the separate Companion package, which exists so a second gateway can run beside the first.\n\nIt installs and runs beside the ordinary HashGG rather than replacing it, so one server can expose both gateways at once. The two keep separate settings, separate tunnels and separate access to any VPS they share.\n\nIt can also make a companion Bitcoin node reachable from the internet, either the BLAKE2b node or the pre-RDTS one, whichever you have running. The ordinary HashGG does that for the main Bitcoin package, and this one deliberately never touches it.",
     "marketingUrl": "https://github.com/paulscode/hashgg",
     "packageRepo": "https://github.com/paulscode/hashgg",
     "published": "2026-10-25",
@@ -197,7 +239,10 @@
       "Data",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:4790782dff507e7a1402481bf5d801c655b6fa16e6f2b87d8a52055edd3d152e.png",
     "license": "MIT",
+    "long": "Key Value Copy is a browser-based tool for storing and copying sensitive key-value pairs. Values are encrypted at rest using AES-256-GCM via the Web Crypto API and never displayed in plain text unless explicitly revealed. Features include clipboard auto-clear, password-protected export/import, drag-and-drop reordering, and a bioluminescent dark UI theme.",
     "marketingUrl": "https://github.com/paulscode/key-value-copy",
     "packageRepo": "https://github.com/paulscode/key-value-copy",
     "published": "2026-10-25",
@@ -211,28 +256,34 @@
       "Bitcoin",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:ad209397f4a809b0c340b59472c517091dd5e0852bfa62c4f5c58e14ed133ccc.png",
     "license": "MIT",
+    "long": "A Bitcoin Knots node built from the BLAKE2b proof-of-work change, following the BLAKE2b chain on mainnet. Bitcoin's mainnet split on 30 August 2026: the two chains part at block 961632, and from block 961640 one of them uses BLAKE2b for proof of work instead of SHA256d. BLAKE2b is the algorithm Sia mines, so ASICs built for Sia can mine this chain. This is a real chain with real block rewards, and both sides of the split claim to be Bitcoin. Which one you follow is your decision, and installing this makes it. It installs alongside the official Bitcoin Knots package without touching it, and it is pruned by default, keeping about 5 GB of blocks, so both chains fit on one server. A dependent that needs an older block still gets one: the package puts an RPC proxy in front of the node that fetches dropped blocks from peers and checks them against it. Pair it with Datum Gateway (BLAKE2b) Companion to mine.",
     "marketingUrl": "https://bitcoinknots.org/",
     "packageRepo": "https://github.com/paulscode/knots-blake2b-startos",
-    "published": "2026-11-23",
+    "published": "2026-12-01",
     "short": "A Bitcoin Knots node on the BLAKE2b chain, pruned so it fits alongside another",
     "title": "Bitcoin Knots (BLAKE2b) Companion",
     "upstreamRepo": "https://github.com/bitcoinknots/bitcoin",
-    "version": "29.5.1:0"
+    "version": "29.5.1:1"
   },
   "knots-prerdts": {
     "categories": [
       "Bitcoin",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:90f1dc9e2b755f8899e34e2bcd98f306dac7becdeeae13e1188999727fbf4b60.png",
     "license": "MIT",
+    "long": "Bitcoin Knots for the SHA256 chain, the chain Bitcoin Core follows, as a second node beside your existing Bitcoin or Bitcoin Knots service. It has its own id, its own ports and its own data, and it is pruned by default so both nodes fit on one machine. Run it when you want a node with Knots' policy defaults without replacing the node your other services depend on, or pair it with Datum Gateway (SHA256) Companion to mine this chain. Pruned nodes still serve dependents: an RPC proxy in front of the node fetches any pruned block from peers on demand. An I2P router runs beside it. It follows Bitcoin Knots SHA256 releases (Bitcoin Knots' patch series maintained on top of Bitcoin Core for the SHA256 chain) in lock-step with the drop-in Bitcoin Knots SHA256 package.",
     "marketingUrl": "https://github.com/paulscode/knots-sha256",
     "packageRepo": "https://github.com/paulscode/knots-prerdts-startos",
-    "published": "2026-11-23",
+    "published": "2026-12-01",
     "short": "A pruned Bitcoin Knots node for the SHA256 chain, to run beside your main node",
     "title": "Bitcoin Knots (SHA256) Companion",
     "upstreamRepo": "https://github.com/paulscode/knots-sha256",
-    "version": "#knotsprerdts:32.1:1"
+    "version": "#knotsprerdts:32.1:2"
   },
   "lightning-fork": {
     "categories": [
@@ -240,34 +291,43 @@
       "Featured",
       "Lightning"
     ],
+    "donationUrl": null,
+    "icon": "sha256:44c56cfa7ef4c35d6489d6f09ad59ba441108acedbb058aa4a1e5407f423896f.png",
     "license": "MIT",
+    "long": "Lightning Fork is a fork of LND (Lightning Network Daemon) that follows the Bitcoin BLAKE2b chain: the Bitcoin Knots hard fork that replaced SHA256d proof of work with BLAKE2b at block 961640 on 30 August 2026. It creates and closes channels, routes payments, sends and receives over the Lightning Network on that chain, and keeps a fully validated channel graph, exactly as LND does on the SHA256 chain.\n\nThe BLAKE2b chain shares its history, addresses and keys with the SHA256 chain, so a Lightning node cannot tell the two apart by any ordinary check. Lightning Fork therefore refuses to start against a node on the SHA256d chain, and marks its peer handshakes, invoices and offers with a required feature bit that a Lightning node or wallet on the SHA256 chain following the specification refuses, and refuses any invoice or offer without it. Nothing here can connect to, pay, or be paid from the SHA256 chain's Lightning network by accident.\n\nIt runs against a Bitcoin Knots node (29.4.1 or later) or the Bitcoin Knots (BLAKE2b) Companion, chosen under Select Node. The Chain Identity health check shows which chain the node is on.",
     "marketingUrl": "https://github.com/paulscode/lightning-fork",
     "packageRepo": "https://github.com/paulscode/lightning-fork-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-01",
     "short": "A Lightning Network node for the Bitcoin BLAKE2b chain, forked from LND",
     "title": "Lightning Fork",
     "upstreamRepo": "https://github.com/paulscode/lightning-fork",
-    "version": "0.21.8-beta.24.1:0"
+    "version": "0.21.8-beta.24.2.1:0"
   },
   "mempool-pruned": {
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": "https://mempool.space/sponsor",
+    "icon": "sha256:e5e11e27b90e0e05dbad309ca2f0a4b907e68c89377369bf4daaed954e7af9c2.png",
     "license": "AGPL",
+    "long": "Mempool is a fully featured visualizer, explorer, and API service that runs locally on your server, an open source project developed and operated for the benefit of the Bitcoin community, with a focus on the emerging transaction fee market to help our transition into a multi-layer ecosystem.",
     "marketingUrl": "https://mempool.space/",
     "packageRepo": "https://github.com/paulscode/mempool-pruned-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-01",
     "short": "Be your own explorer® with The Mempool Open Source Project®",
     "title": "Mempool Pruned",
     "upstreamRepo": "https://github.com/mempool/mempool",
-    "version": "3.3.2:3"
+    "version": "3.3.2:4"
   },
   "outcrop": {
     "categories": [
       "AI",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:6eef83abd9cdaeab63b1f75cd790cc6c6fb664a5d96ae1b54c4232258e4d1ba9.png",
     "license": "MIT",
+    "long": "Outcrop runs Qwen3.8-Flash-Next (125B parameters) through the Strata engine, on a Quadro M6000 24 GB or Tesla M40 24 GB (x86-64), or on an NVIDIA GB10 with 128 GB of unified memory (DGX Spark, ASUS Ascent GX10 and similar). It serves it to your apps on your home network with the OpenAI, Anthropic and Ollama APIs, each app with its own access token. A web console shows what it is doing, lets you chat with it, and manages it all. The first start downloads about 110 to 170 GB of model files (about 85 GB on a GB10). An M6000 or M40 needs the NVIDIA driver from startos-nvidia-legacy; a GB10 uses the driver StartOS includes.",
     "marketingUrl": "https://github.com/paulscode/outcrop",
     "packageRepo": "https://github.com/paulscode/outcrop",
     "published": "2026-11-30",
@@ -281,21 +341,27 @@
       "Bitcoin",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:4bbfdcc2dd49dcafc6bc2aaa097f9ec01702d1ab11fcc73461879b174b095583.png",
     "license": "mit",
+    "long": "Pickhash autonomously rents hashrate from the marketplace and points it at your own pool. It supports Bitcoin SHA-256 (AsicBoost) and BLAKE2b, one at a time, chosen in Settings, with prices, guardrails and history kept separate for each. Set a target hashrate and a budget; Pickhash finds good deals, provisions rigs, verifies delivery, and keeps you at target, all from a single dashboard. Optionally pair it with HashGG to auto-discover your public stratum endpoint.",
     "marketingUrl": "https://github.com/paulscode/pickhash",
     "packageRepo": "https://github.com/paulscode/pickhash",
-    "published": "2026-11-18",
+    "published": "2026-12-01",
     "short": "Rent Bitcoin hashrate on your own terms",
     "title": "Pickhash",
     "upstreamRepo": "https://github.com/paulscode/pickhash",
-    "version": "0.1.8:1"
+    "version": "0.1.8:2"
   },
   "serper": {
     "categories": [
       "AI",
       "Featured"
     ],
+    "donationUrl": null,
+    "icon": "sha256:142b50c2cbe798ca2e2d2aaba345dc0f81def9c273fd44eab939912224008e9f.png",
     "license": "MIT",
+    "long": "Serper Clone is a self-sovereign, privacy-respecting search API that provides full compatibility with the Serper.dev API format. Take back control of your AI workflows by hosting your own search infrastructure - no subscriptions, no external API keys, no data harvesting. Powered by SearXNG, aggregating results from multiple search engines without tracking you. Works with LangChain, AutoGPT, and other AI tools that expect a Serper-compatible API, with built-in API key authentication and ML-powered prompt injection defenses.",
     "marketingUrl": "https://paulscode.com/",
     "packageRepo": "https://github.com/paulscode/serper-startos",
     "published": "2026-10-25",

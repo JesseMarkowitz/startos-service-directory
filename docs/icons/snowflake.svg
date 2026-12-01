@@ -1,0 +1,14 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_40_14)">
+<path d="M256 0H0V256H256V0Z" fill="#3C194F"/>
+<path d="M128 51.5V79.5M128 79.5L104 56.5M128 79.5L152 56.5M128 79.5V176M128 205V176M128 176L104 200.5M128 176L152 200.5" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M73.7295 73.9787L93.5285 93.7776M93.5285 93.7776L60.2945 94.4848M93.5285 93.7776L94.2356 60.5436M93.5285 93.7776L161.764 162.013M182.27 182.52L161.764 162.013M161.764 162.013L162.118 196.308M161.764 162.013L196.059 162.367" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M51.25 128.25H79.25M79.25 128.25L56.25 152.25M79.25 128.25L56.25 104.25M79.25 128.25H175.75M204.75 128.25H175.75M175.75 128.25L200.25 152.25M175.75 128.25L200.25 104.25" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M73.7296 182.522L93.5285 162.723M93.5285 162.723L94.2357 195.957M93.5285 162.723L60.2945 162.016M93.5285 162.723L161.764 94.4867M182.27 73.9806L161.764 94.4867M161.764 94.4867L196.059 94.1332M161.764 94.4867L162.118 60.1921" stroke="white" stroke-width="5" stroke-linecap="round"/>
+</g>
+<defs>
+<clipPath id="clip0_40_14">
+<rect width="256" height="256" rx="128" fill="white"/>
+</clipPath>
+</defs>
+</svg>

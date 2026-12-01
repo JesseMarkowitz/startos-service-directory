@@ -2,7 +2,10 @@
   "__categories__": [],
   "haven": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/ofkwczhegub3vnxvscnnmso2kaopcz4pyvjkfnt5iwxpn2jq4pbq.svg",
     "license": "MIT",
+    "long": "HAVEN is a sovereign personal Nostr relay: four relays in one (private, chat, inbox, outbox) plus a built-in Blossom media server. Your private relay stores drafts and personal notes for your eyes only, the chat relay handles your DMs with web-of-trust filtering, the outbox publishes and archives your public notes, and the inbox collects notes from others that tag you.",
     "marketingUrl": "https://github.com/barrydeen/haven",
     "packageRepo": "https://github.com/Letdown2491/haven-kit-startos",
     "published": "2026-07-30",

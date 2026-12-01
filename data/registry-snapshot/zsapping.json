@@ -2,7 +2,10 @@
   "__categories__": [],
   "mirall-relay": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/e3jh6u6os5x6b6k7elm2zc3ahlyatkdoz7hv3wr7tjuqy3ksiz2q.png",
     "license": "AGPL-3.0-or-later",
+    "long": "Connects two Mirall peers that cannot reach each other directly — office Wi-Fi, mobile hotspots, symmetric NAT. It bridges two already-encrypted streams, so it holds no session key and cannot read identities, spaces, file names or contents. Requires a public IP or a forwarded UDP port.",
     "marketingUrl": "https://mirall.app/",
     "packageRepo": "https://github.com/ok/mirall-relay-startos",
     "published": "2026-10-17",
@@ -13,7 +16,10 @@
   },
   "obsidian-livesync": {
     "categories": [],
+    "donationUrl": "https://github.com/sponsors/vrtmrz",
+    "icon": "blake3/6x2phkh7kk6vqkhmmh6y5aaazryxq77xnznkd27n5dcxnmgmt2ha.webp",
     "license": "MIT",
+    "long": "Self-hosted LiveSync is a community plugin that keeps Obsidian vaults in sync across desktop and mobile devices through your own server, with end-to-end encryption. This package is that server: a CouchDB database configured for LiveSync, an action that creates a vault and hands you the Setup URI that configures the plugin in one step, and an optional copy of a vault kept on the server as ordinary files.",
     "marketingUrl": "https://github.com/vrtmrz/obsidian-livesync",
     "packageRepo": "https://github.com/ok/obsidian-livesync-startos",
     "published": "2026-11-22",
