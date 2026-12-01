@@ -1338,3 +1338,15 @@ replaces = "Asset Panda"
 
 [syncthing]
 replaces = "Dropbox, Resilio Sync"
+
+[deadhop-payments]
+replaces = "Stripe, BitPay"
+
+[grampsweb]
+replaces = "Ancestry, MyHeritage"
+
+[kolibri]
+replaces = "—"
+
+[vintage-story]
+replaces = "—"

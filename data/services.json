@@ -2101,6 +2101,7 @@
         "https://github.com/deadhop/deadhop-payments-startos"
       ],
       "registries": {},
+      "replaces": "Stripe, BitPay",
       "short": "deadhop payments for StartOS",
       "title": "deadhop payments",
       "updated": "2026-11-30",
@@ -3283,6 +3284,7 @@
       "registries": {
         "atoll": "26.11.3:0"
       },
+      "replaces": "Ancestry, MyHeritage",
       "short": "Build a family tree together.",
       "title": "Gramps Web",
       "updated": "2026-11-30",
@@ -4322,6 +4324,7 @@
       "registries": {
         "atoll": "0.19.5:0"
       },
+      "replaces": "—",
       "short": "Teach and learn offline.",
       "title": "Kolibri",
       "updated": "2026-11-29",
@@ -8611,6 +8614,7 @@
         "https://github.com/Strange-Tape/vintage-story-startos"
       ],
       "registries": {},
+      "replaces": "—",
       "short": "A vintage story server for startOS",
       "title": "Vintage Story",
       "updated": "2026-11-29",
