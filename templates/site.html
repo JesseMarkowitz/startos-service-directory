@@ -36,6 +36,10 @@ input, select, button { font: inherit; color: var(--fg); background: var(--bg); 
   border-radius: 6px; padding: 5px 8px; }
 button { cursor: pointer; background: var(--head); }
 details.cols { font-size: 0.9em; }
+details.section > summary { cursor: pointer; list-style: none; }
+details.section > summary::-webkit-details-marker { display: none; }
+details.section > summary h2::before { content: "\25B8\00A0"; }
+details.section[open] > summary h2::before { content: "\25BE\00A0"; }
 details.cols label { margin-right: 12px; white-space: nowrap; }
 .wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
 table { border-collapse: collapse; width: 100%; font-size: 0.92em; }
@@ -77,15 +81,16 @@ it. Adding a registry to StartOS trusts its signing keys. Read the code, check w
 package, and decide for yourself. <a id="disclaimer-link" href="#">Full disclaimer</a>.</div>
 
 <nav>
-  <a href="#registries">Registries</a>
-  <a href="#services">Services</a>
-  <a id="new-link" href="#services">Added this week</a>
+  <a id="reg-link" href="#registries">Registries</a>
+  <a id="all-link" href="#services">All services</a>
+  <a id="new-link" href="#services">Services added in past week</a>
   <a id="fix-link" href="#">Corrections, Additions, Removals</a>
   <a id="repo-link" href="#">Source</a>
   <span class="muted" id="asof"></span>
 </nav>
 
-<h2 id="registries">Registries</h2>
+<details class="section" id="registries">
+<summary><h2>Registries <span class="muted" id="reg-count"></span></h2></summary>
 <p class="muted"><kbd>S9</kbd> run by Start9 · <kbd>3rd</kbd> run by a third party ·
 <span class="warn">⚠️</span> did not answer at the last check (last known data kept).
 Add a registry in StartOS under <b>System → Registries → Add registry</b>.</p>
@@ -97,6 +102,7 @@ Add a registry in StartOS under <b>System → Registries → Add registry</b>.</
   <th class="sort" data-key="services" data-num="1">Services</th>
   <th>Categories</th>
 </tr></thead><tbody></tbody></table></div>
+</details>
 
 <h2 id="services">Services</h2>
 <div class="controls">
@@ -164,6 +170,12 @@ appeared in this list, not its release date.</footer>
   document.getElementById('disclaimer-link').href = REPO + '/blob/main/DISCLAIMER.md';
   document.getElementById('asof').textContent = 'Data as of ' + D.asOf;
 
+  // ---- registries section starts collapsed; following a link to it opens it
+  var regSection = document.getElementById('registries');
+  document.getElementById('reg-count').textContent = '(' + D.registries.length + ')';
+  document.getElementById('reg-link').addEventListener('click', function () { regSection.open = true; });
+  if (location.hash === '#registries') regSection.open = true;
+
   // ---- sorting shared by both tables
   function sortable(table, rows, render, initial) {
     var state = initial;
@@ -192,6 +204,7 @@ appeared in this list, not its release date.</footer>
       apply();
     });
     apply();
+    return function sortBy(key, dir) { state = { key: key, dir: dir }; apply(); };
   }
 
   // ---- registries
@@ -290,7 +303,7 @@ appeared in this list, not its release date.</footer>
   var newCount = D.services.filter(function (s) { return (s.added || '') >= D.newSince; }).length;
   newCb.parentNode.appendChild(document.createTextNode(' (' + newCount + ')'));
   newCb.parentNode.title = 'First appeared in this list on or after ' + D.newSince + '. Not the release date.';
-  document.getElementById('new-link').textContent = 'Added this week (' + newCount + ')';
+  document.getElementById('new-link').textContent = 'Services added in past week (' + newCount + ')';
   function opt(sel, value, label) { var o = el('option', null, label); o.value = value; sel.appendChild(o); }
   opt(src, '', 'All sources');
   opt(src, '@reg', 'On any registry');
@@ -330,12 +343,19 @@ appeared in this list, not its release date.</footer>
       });
     });
   }
-  [src, cat, newCb].forEach(function (e) { e.addEventListener('change', function () { renderSvc(); applyCols(); }); });
+  [src, cat].forEach(function (e) { e.addEventListener('change', function () { renderSvc(); applyCols(); }); });
+  // Turning on the past-week filter shows the newest first.
+  newCb.addEventListener('change', function () {
+    if (newCb.checked) sortSvc('added', -1); else { renderSvc(); applyCols(); }
+  });
   document.getElementById('new-link').addEventListener('click', function () {
-    newCb.checked = true; renderSvc(); applyCols();
+    newCb.checked = true; sortSvc('added', -1);
+  });
+  document.getElementById('all-link').addEventListener('click', function () {
+    newCb.checked = false; sortSvc('name', 1);
   });
   q.addEventListener('input', function () { renderSvc(); applyCols(); });
-  sortable(document.getElementById('svc-table'), svcRows, function () { renderSvc(); applyCols(); }, { key: 'name', dir: 1 });
+  var sortSvc = sortable(document.getElementById('svc-table'), svcRows, function () { renderSvc(); applyCols(); }, { key: 'name', dir: 1 });
 
   // CSV of what is shown (filtered and sorted), every column
   document.getElementById('csv').addEventListener('click', function () {
