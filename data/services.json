@@ -1839,7 +1839,8 @@
         "https://github.com/GPTechinno/castor-startos"
       ],
       "registries": {},
-      "short": null,
+      "replaces": "—",
+      "short": "Utreexo bridge node for Floresta and other Utreexo clients",
       "title": "Castor",
       "updated": "2026-12-01",
       "upstreamRepo": "https://github.com/getfloresta/castor"
@@ -3243,6 +3244,7 @@
       "registries": {
         "atoll": "4.0.13:0"
       },
+      "replaces": "Farmbrite, Granular",
       "short": "Farm maps and records",
       "title": "farmOS",
       "updated": "2026-12-01",
@@ -8036,6 +8038,7 @@
       "registries": {
         "atoll": "2026.10.0:0"
       },
+      "replaces": "Eventbrite, Ticket Tailor",
       "short": "Event tickets and door check-in",
       "title": "pretix",
       "updated": "2026-12-01",
@@ -8495,6 +8498,7 @@
       "registries": {
         "testnet4": "0.6.0:0"
       },
+      "replaces": "—",
       "short": "Explore Bitcoin Testnet5",
       "title": "rbitcoin.space Testnet5",
       "updated": "2026-12-01",
@@ -8518,6 +8522,7 @@
       "registries": {
         "testnet4": "0.10.0:0"
       },
+      "replaces": "—",
       "short": "Experimental Bitcoin Testnet5 full node",
       "title": "rbitcoin Testnet5",
       "updated": "2026-12-01",

@@ -1350,3 +1350,19 @@ replaces = "—"
 
 [vintage-story]
 replaces = "—"
+
+[castor]
+replaces = "—"
+short = "Utreexo bridge node for Floresta and other Utreexo clients"
+
+[farmos]
+replaces = "Farmbrite, Granular"
+
+[pretix]
+replaces = "Eventbrite, Ticket Tailor"
+
+[rbitcoin-testnet5]
+replaces = "—"
+
+[rbitcoin-space-testnet5]
+replaces = "—"
