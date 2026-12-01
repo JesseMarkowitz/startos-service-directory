@@ -185,13 +185,13 @@
       "Bitcoin"
     ],
     "license": "MIT",
-    "marketingUrl": "https://plan-b.foundation/bitcoin-roots/",
-    "packageRepo": "https://github.com/Start9-Community/bitcoin-roots-startos",
-    "published": "2026-11-28",
-    "short": "A Bitcoin full node with Knots' conservative policy and Core consensus",
-    "title": "Bitcoin Roots",
-    "upstreamRepo": "https://github.com/LuganoPlanB/bitcoin-roots",
-    "version": "#roots:29.4:7"
+    "marketingUrl": "https://github.com/paulscode/knots-sha256",
+    "packageRepo": "https://github.com/Start9-Community/bitcoin-knots-sha256-startos",
+    "published": "2026-11-30",
+    "short": "Bitcoin Knots for the SHA256 chain: a Bitcoin full node with Knots' policy controls, consensus-identical to Bitcoin Core",
+    "title": "Bitcoin Knots (SHA256)",
+    "upstreamRepo": "https://github.com/paulscode/knots-sha256",
+    "version": "#knotssha:32.1:3"
   },
   "bitcoinmonetaryview": {
     "categories": [
@@ -239,11 +239,11 @@
     "license": "MIT",
     "marketingUrl": "https://digimonk73.github.io/btctx-site/",
     "packageRepo": "https://github.com/Start9-Community/BTCTX-StartOS",
-    "published": "2026-11-15",
+    "published": "2026-11-30",
     "short": "Bitcoin tax tracker for multiple wallets and exchanges, with optional AI entry",
     "title": "BitcoinTX",
     "upstreamRepo": "https://github.com/DigiMonk73/BTCTX-MCP",
-    "version": "2.0.2:0"
+    "version": "2.0.3:0"
   },
   "bunker46": {
     "categories": [
@@ -917,11 +917,11 @@
     "license": "AGPL-3.0",
     "marketingUrl": "https://ovumcy.com/",
     "packageRepo": "https://github.com/Start9-Community/ovumcy-startos",
-    "published": "2026-11-15",
+    "published": "2026-11-30",
     "short": "Private period and menstrual cycle tracker",
     "title": "Ovumcy",
     "upstreamRepo": "https://github.com/ovumcy/ovumcy-web",
-    "version": "2.2.1:0"
+    "version": "2.3.0:0"
   },
   "p2pool": {
     "categories": [
@@ -1034,11 +1034,11 @@
     "license": "MIT",
     "marketingUrl": "https://github.com/privkeyio/readstr",
     "packageRepo": "https://github.com/Start9-Community/readstr-startos",
-    "published": "2026-11-20",
+    "published": "2026-11-30",
     "short": "Google Reader-style feed aggregator for RSS and Nostr",
     "title": "Readstr",
     "upstreamRepo": "https://github.com/privkeyio/readstr",
-    "version": "0.1.0:13"
+    "version": "0.1.0:14"
   },
   "reticulum-meshchat": {
     "categories": [

@@ -270,11 +270,11 @@
     "license": "MIT",
     "marketingUrl": "https://github.com/paulscode/outcrop",
     "packageRepo": "https://github.com/paulscode/outcrop",
-    "published": "2026-11-24",
+    "published": "2026-11-30",
     "short": "A capable LLM on budget, upgradable hardware",
     "title": "Outcrop",
     "upstreamRepo": "https://github.com/paulscode/outcrop",
-    "version": "0.1.0:2"
+    "version": "0.1.0:4"
   },
   "pickhash": {
     "categories": [

@@ -179,13 +179,13 @@
   "bitcoind": {
     "categories": [],
     "license": "MIT",
-    "marketingUrl": "https://plan-b.foundation/bitcoin-roots/",
-    "packageRepo": "https://github.com/Start9-Community/bitcoin-roots-startos",
-    "published": "2026-11-27",
-    "short": "A Bitcoin full node with Knots' conservative policy and Core consensus",
-    "title": "Bitcoin Roots",
-    "upstreamRepo": "https://github.com/LuganoPlanB/bitcoin-roots",
-    "version": "#roots:29.4:7"
+    "marketingUrl": "https://github.com/paulscode/knots-sha256",
+    "packageRepo": "https://github.com/Start9-Community/bitcoin-knots-sha256-startos",
+    "published": "2026-11-30",
+    "short": "Bitcoin Knots for the SHA256 chain: a Bitcoin full node with Knots' policy controls, consensus-identical to Bitcoin Core",
+    "title": "Bitcoin Knots (SHA256)",
+    "upstreamRepo": "https://github.com/paulscode/knots-sha256",
+    "version": "#knotssha:32.1:3"
   },
   "bitcoinmonetaryview": {
     "categories": [],
@@ -561,6 +561,17 @@
     "upstreamRepo": "https://github.com/privkeyio/keep",
     "version": "0.14.1:0"
   },
+  "keila": {
+    "categories": [],
+    "license": "AGPL-3.0",
+    "marketingUrl": "https://www.keila.io/",
+    "packageRepo": "https://github.com/Start9-Community/keila-startos",
+    "published": "2026-11-30",
+    "short": "Open-source newsletter tool: write and send email campaigns",
+    "title": "Keila",
+    "upstreamRepo": "https://github.com/pentacent/keila",
+    "version": "0.40.2:0"
+  },
   "kimai": {
     "categories": [],
     "license": "AGPL-3.0-or-later",
@@ -604,6 +615,17 @@
     "title": "Lightning Control Center",
     "upstreamRepo": "https://github.com/lioranecho-cpu/lightning-control-center",
     "version": "0.2.3:0"
+  },
+  "lightning-identity": {
+    "categories": [],
+    "license": "MIT",
+    "marketingUrl": "https://github.com/Start9-Community/lightning-identity-startos",
+    "packageRepo": "https://github.com/Start9-Community/lightning-identity-startos",
+    "published": "2026-11-30",
+    "short": "Lightning Addresses, NIP-05 names, and Nostr Wallet Connect for your LND node.",
+    "title": "Lightning Identity",
+    "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos",
+    "version": "0.1.0:0"
   },
   "lightning-jet": {
     "categories": [],
@@ -654,11 +676,11 @@
     "license": "MIT",
     "marketingUrl": "https://manifold.fedi.xyz/",
     "packageRepo": "https://github.com/Start9-Community/manifold-fedimint-guardian-startos",
-    "published": "2026-11-24",
+    "published": "2026-11-30",
     "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
     "title": "Manifold Fedimint Guardian",
     "upstreamRepo": "https://github.com/fedibtc/manifold",
-    "version": "0.1.20:0"
+    "version": "0.1.21:0"
   },
   "maple-proxy": {
     "categories": [],
@@ -720,11 +742,11 @@
     "license": "MIT",
     "marketingUrl": "https://docs.multi-scrobbler.app/",
     "packageRepo": "https://github.com/Start9-Community/multi-scrobbler-startos",
-    "published": "2026-11-26",
+    "published": "2026-11-30",
     "short": "Scrobble your music plays to Last.fm, ListenBrainz, Maloja, and more.",
     "title": "Multi-Scrobbler",
     "upstreamRepo": "https://github.com/FoxxMD/multi-scrobbler",
-    "version": "0.21.3:0"
+    "version": "0.21.4:0"
   },
   "namecoin-electrumx": {
     "categories": [],
@@ -841,11 +863,11 @@
     "license": "AGPL-3.0",
     "marketingUrl": "https://ovumcy.com/",
     "packageRepo": "https://github.com/Start9-Community/ovumcy-startos",
-    "published": "2026-11-14",
+    "published": "2026-11-30",
     "short": "Private period and menstrual cycle tracker",
     "title": "Ovumcy",
     "upstreamRepo": "https://github.com/ovumcy/ovumcy-web",
-    "version": "2.2.1:0"
+    "version": "2.3.0:0"
   },
   "p2pool": {
     "categories": [],

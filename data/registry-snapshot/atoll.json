@@ -17,6 +17,19 @@
     "upstreamRepo": "https://github.com/lnflash/cashu-card",
     "version": "0.1.0-beta.6:2"
   },
+  "grampsweb": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "license": "AGPL-3.0",
+    "marketingUrl": "https://www.grampsweb.org/",
+    "packageRepo": "https://github.com/bobodread876/grampsweb-startos",
+    "published": "2026-11-30",
+    "short": "Build a family tree together.",
+    "title": "Gramps Web",
+    "upstreamRepo": "https://github.com/gramps-project/gramps-web",
+    "version": "26.11.3:0"
+  },
   "kathreftestr": {
     "categories": [
       "Media"
