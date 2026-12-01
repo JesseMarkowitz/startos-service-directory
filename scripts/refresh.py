@@ -36,6 +36,12 @@ ICONS = DATA / "registry-icons"
 # Date each service first appeared in the list. Kept for services that drop out, so one that comes
 # back is not counted as new again.
 FIRST_SEEN = DATA / "first-seen.json"
+# Service icons, served by Pages next to the site. data/icons.json records where each came from, so
+# an icon is fetched again only when its source changes (a new registry icon, a new push).
+SITE_ICONS = ROOT / "docs" / "icons"
+ICON_STATE = DATA / "icons.json"
+ICON_MAX = 200_000  # bytes; StartOS asks for 40 KiB, so anything far over it is not an icon
+REG_ICON_DATA: dict[str, bytes] = {}  # "sha256:<hex>" -> bytes, for registries that embed icons
 NEW_DAYS = 7  # "added in the past week" window, ending on the data date
 UA = "startos-service-directory-refresh"
 # Images use absolute URLs: GitHub strips embedded (data:) images, and single-file viewers can't
@@ -115,6 +121,20 @@ def fetch_registry(reg: dict) -> tuple[str, dict | None, str | None]:
             continue
         latest = max(versions, key=ver_key)
         m = versions[latest]
+        icon = m.get("icon") or None
+        if isinstance(icon, str) and icon.startswith("data:"):
+            # Older registries embed the icon; keep the bytes for this run and a stable key.
+            import base64
+            import hashlib
+            mm = re.match(r"data:image/(png|jpeg|jpg|svg\+xml|webp|gif);base64,(.+)", icon, re.S)
+            if mm:
+                raw = base64.b64decode(mm.group(2))
+                ext = {"svg+xml": "svg", "jpeg": "jpg"}.get(mm.group(1), mm.group(1))
+                icon = f"sha256:{hashlib.sha256(raw).hexdigest()}.{ext}"
+                REG_ICON_DATA[icon] = raw
+            else:
+                icon = None
+        desc = m.get("description") or {}
         out[pid] = {
             "title": m.get("title") or pid,
             "short": en((m.get("description") or {}).get("short")),
@@ -122,6 +142,9 @@ def fetch_registry(reg: dict) -> tuple[str, dict | None, str | None]:
             "packageRepo": norm_repo(m.get("packageRepo")),
             "upstreamRepo": norm_repo(m.get("upstreamRepo")),
             "marketingUrl": m.get("marketingUrl"),
+            "donationUrl": m.get("donationUrl"),
+            "long": en(desc.get("long")),
+            "icon": icon if isinstance(icon, str) else None,
             "version": latest,
             "published": max((x[1].get("publishedAt") or "")[:10] for v in versions.values()
                              for x in (v.get("s9pks") or [[None, {}]])) or None,
@@ -418,6 +441,11 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
             if m["packageRepo"] and m["packageRepo"] not in s["packageRepos"]:
                 s["packageRepos"].append(m["packageRepo"])
             s["upstreamRepo"] = s["upstreamRepo"] or m["upstreamRepo"]
+            for k, src in (("website", "marketingUrl"), ("donation", "donationUrl"), ("long", "long")):
+                if m.get(src) and not s.get(k):
+                    s[k] = m[src].strip() if isinstance(m[src], str) else m[src]
+            if m.get("icon") and not s.get("iconSource"):
+                s["iconSource"] = {"registry": reg["slug"], "icon": m["icon"]}
             s["short"] = s["short"] or m["short"]
             s["license"] = s["license"] or m["license"]
 
@@ -611,6 +639,119 @@ def forge_state(st: dict | None) -> str:
     return f"⚠️ the search was refused or failed at the last check; {st.get('kept', 0)} repositories kept from earlier"
 
 
+def normalize_icon(raw: bytes, ext: str) -> tuple[bytes, str] | None:
+    """Return icon bytes to serve: SVG as is (an <img> never runs its scripts), rasters scaled to
+    128 px PNG when Pillow is present. None if it does not look like an icon."""
+    if len(raw) > ICON_MAX:
+        return None
+    if ext == "svg":
+        head = raw[:400].lstrip().lower()
+        return (raw, "svg") if head.startswith((b"<svg", b"<?xml", b"<!--")) and b"<svg" in raw[:4000].lower() else None
+    try:
+        import io
+        from PIL import Image
+    except ImportError:
+        return (raw, ext) if ext in ("png", "jpg", "webp", "gif") else None
+    try:
+        im = Image.open(io.BytesIO(raw)).convert("RGBA")
+        im.thumbnail((128, 128))
+        buf = io.BytesIO()
+        im.save(buf, "PNG", optimize=True)
+        return buf.getvalue(), "png"
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def fetch_bytes(url: str) -> bytes | None:
+    """The file's bytes; b"" when it is not there (404); None when the fetch failed."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read(ICON_MAX + 1)
+    except urllib.error.HTTPError as e:
+        return b"" if e.code == 404 else None
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def repo_icon_urls(info: dict) -> list[tuple[str, str]]:
+    """Candidate icon files at the root of a package repo (the SDK's template uses icon.svg)."""
+    full = info["fullName"]
+    if info.get("forge") == "GitLab":
+        base = f"https://gitlab.com/{full}/-/raw/HEAD/"
+    else:
+        base = f"https://raw.githubusercontent.com/{full}/HEAD/"
+    return [(base + f"icon.{e}", e) for e in ("svg", "png", "webp", "jpg")]
+
+
+def refresh_icons(result: dict, registries: list[dict], cache: dict) -> None:
+    """Fetch each listed service's icon into docs/icons/<id>.<ext> when its source has changed.
+    A failed fetch keeps the previous icon and is retried on the next run."""
+    state = json.loads(ICON_STATE.read_text()) if ICON_STATE.exists() else {}
+    reg_url = {r["slug"]: r["url"].rstrip("/") for r in registries}
+    by_url = {re.sub(r"^https?://", "", v["url"]).rstrip("/").lower(): v for v in cache.values()}
+    SITE_ICONS.mkdir(parents=True, exist_ok=True)
+    jobs = []
+    for sid, s in result["services"].items():
+        if s.get("exclude"):
+            continue
+        src = s.get("iconSource")
+        if src:
+            key = f"{src['registry']}:{src['icon']}"
+            if src["icon"].startswith("sha256:"):
+                cands = [(None, src["icon"].rsplit(".", 1)[1])]
+            else:
+                cands = [(f"{reg_url[src['registry']]}/icons/{src['icon']}", src["icon"].rsplit(".", 1)[-1].lower())]
+        else:
+            info = next((by_url.get(re.sub(r"^https?://", "", u).rstrip("/").lower()) for u in s["packageRepos"]), None)
+            if not info:
+                continue
+            key = f"{info['url']}@{info.get('pushedAt')}"
+            cands = repo_icon_urls(info)
+        old = state.get(sid) or {}
+        if old.get("source") == key and (not old.get("file") or (SITE_ICONS / old["file"]).exists()):
+            continue
+        jobs.append((sid, key, src, cands))
+
+    def fetch(job):
+        sid, key, src, cands = job
+        failed = False
+        for url, ext in cands:
+            raw = REG_ICON_DATA.get(src["icon"]) if url is None else fetch_bytes(url)
+            if raw is None:
+                failed = True
+                continue
+            got = normalize_icon(raw, {"jpeg": "jpg"}.get(ext, ext)) if raw else None
+            if got:
+                return sid, key, got
+        # False: a fetch failed, so try again next run. None: there is no usable icon at this source.
+        return sid, key, False if failed else None
+
+    with cf.ThreadPoolExecutor(8) as ex:
+        results = list(ex.map(fetch, jobs))
+    fetched = 0
+    for sid, key, got in results:
+        if got:
+            data, ext = got
+            for f in SITE_ICONS.glob(f"{sid}.*"):
+                f.unlink()
+            (SITE_ICONS / f"{sid}.{ext}").write_bytes(data)
+            if ext == "png":
+                back_light_icon(SITE_ICONS / f"{sid}.png")
+            state[sid] = {"source": key, "file": f"{sid}.{ext}"}
+            fetched += 1
+        elif got is None:  # no icon at this source: keep any earlier one, look again when the source changes
+            state[sid] = {"source": key, "file": (state.get(sid) or {}).get("file")}
+    listed = {sid for sid, s in result["services"].items() if not s.get("exclude")}
+    state = {k: v for k, v in state.items() if k in listed}
+    keep = {v["file"] for v in state.values() if v.get("file")}
+    for f in SITE_ICONS.iterdir():
+        if f.name not in keep:
+            f.unlink()
+    write_json(ICON_STATE, dict(sorted(state.items())))
+    print(f"icons: {len(keep)} listed services have one; {fetched} fetched this run", file=sys.stderr)
+
+
 def site_data(result: dict, registries: list[dict], as_of: str) -> dict:
     """Everything the Pages site shows, with icons embedded so the page stands alone."""
     import base64
@@ -636,25 +777,37 @@ def site_data(result: dict, registries: list[dict], as_of: str) -> dict:
                      "signers": info.get("signers") or [], "icon": icon,
                      "services": len([k for k in snap if k != "__categories__"]), "categories": counts})
     services = []
+    icons = json.loads(ICON_STATE.read_text()) if ICON_STATE.exists() else {}
     for s in result["services"].values():
         if s.get("exclude"):
             continue
         on_reg = bool(s["registries"])
+        icon = (icons.get(s["id"]) or {}).get("file")
+        if icon and not (SITE_ICONS / icon).exists():
+            icon = None
         services.append({
             "id": s["id"], "title": s["title"], "short": s.get("short"), "onRegistry": on_reg,
             "where": [names[k] for k in names if k in s["registries"]] if on_reg else (s.get("forges") or ["GitHub"]),
             "packageRepos": s["packageRepos"], "upstream": s.get("upstreamRepo"),
             "replaces": s.get("replaces"), "note": s.get("note"), "categories": s["categories"],
-            "license": s.get("license"), "updated": s.get("updated"), "added": s.get("added")})
+            "license": s.get("license"), "updated": s.get("updated"), "added": s.get("added"),
+            "icon": f"icons/{icon}" if icon else None, "long": s.get("long"),
+            "website": s.get("website"), "donation": s.get("donation"),
+            "versions": {names[k]: v for k, v in s["registries"].items() if k in names}})
     forges = [{"name": label, "url": FORGE_URLS[label], "state": forge_state(result.get("forges", {}).get(label))}
               for label, _ in FORGES]
-    return {"asOf": as_of, "newSince": new_since(as_of), "repoUrl": REPO_URL,
+    return {"asOf": as_of, "newSince": new_since(as_of), "repoUrl": REPO_URL, "siteUrl": SITE_URL,
             "registries": regs, "services": services, "forges": forges}
 
 
 def write_site(data: dict) -> None:
     page = (ROOT / "templates" / "site.html").read_text()
     blob = json.dumps(data, ensure_ascii=False, sort_keys=True).replace("</", "<\\/")
+    # Link previews (Open Graph) are read without running the page's script, so the counts go in here.
+    summary = (f"{len(data['services'])} StartOS services and {len(data['registries'])} registries in one "
+               "searchable list: where each is found, its packaging code, the project it wraps and "
+               "what it replaces. Not approved by Start9.")
+    page = page.replace("{{SUMMARY}}", summary).replace("{{SITE_URL}}", SITE_URL)
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "index.html").write_text(page.replace("/*DATA*/", blob))
     (ROOT / "docs" / ".nojekyll").write_text("")
@@ -691,6 +844,8 @@ def main():
         status = refresh_registries(registries)
         cache, forge_status = refresh_forges()
     result = build(registries, status, cache, curated, forge_status)
+    if not offline:
+        refresh_icons(result, registries, cache)
     first_seen = json.loads(FIRST_SEEN.read_text()) if FIRST_SEEN.exists() else {}
     today = dt.date.today().isoformat()
     for sid, s in result["services"].items():

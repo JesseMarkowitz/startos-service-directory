@@ -3,10 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light dark">
 <title>StartOS Service Directory</title>
+<meta name="description" content="{{SUMMARY}}">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="StartOS Service Directory">
+<meta property="og:title" content="StartOS Service Directory">
+<meta property="og:description" content="{{SUMMARY}}">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta property="og:image" content="{{SITE_URL}}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="StartOS Service Directory: every StartOS service and registry in one searchable list">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root {
   --bg: #f4f5f8; --card: #ffffff; --fg: #161a23; --muted: #5c6474; --faint: #8a91a0;
@@ -48,8 +62,7 @@ code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; }
 .topbar .container { display: flex; align-items: center; gap: 20px; height: 56px; }
 .brand { font-weight: 700; color: var(--fg); display: flex; align-items: center; gap: 10px; white-space: nowrap; }
 .brand:hover { text-decoration: none; }
-.logo { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; color: #fff;
-  background: linear-gradient(135deg, var(--hero-b), var(--hero-c)); font-size: 15px; font-weight: 800; }
+.logo { width: 28px; height: 28px; display: block; }
 nav { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin-left: auto; }
 nav::-webkit-scrollbar { display: none; }
 nav a { color: var(--muted); font-size: 0.9em; font-weight: 500; padding: 6px 10px; border-radius: 8px; white-space: nowrap; }
@@ -177,9 +190,61 @@ tbody tr { transition: background .1s; }
 tbody tr:hover { background: var(--hover); }
 td.date { white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
 .svc { display: flex; gap: 12px; min-width: 300px; max-width: 440px; }
-.avatar { flex: none; width: 36px; height: 36px; border-radius: 9px; display: grid; place-items: center;
-  font-weight: 700; font-size: 0.95rem; background: hsl(var(--h) 75% 93%); color: hsl(var(--h) 55% 32%); }
+.avatar { flex: none; width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center;
+  font-weight: 700; font-size: 1rem; background: hsl(var(--h) 75% 93%); color: hsl(var(--h) 55% 32%);
+  overflow: hidden; }
+.avatar.has-img { background: var(--head); border: 1px solid var(--line); padding: 3px; }
+.avatar img { width: 100%; height: 100%; object-fit: contain; display: block; border-radius: 6px; }
+.avatar.has-img.on-dark { background: #24292f; border-color: #24292f; }
+.avatar.has-img.on-light { background: #eef0f4; border-color: #eef0f4; }
+.avatar.lg { width: 64px; height: 64px; border-radius: 14px; font-size: 1.6rem; padding: 5px; }
 @media (prefers-color-scheme: dark) { .avatar { background: hsl(var(--h) 35% 20%); color: hsl(var(--h) 80% 80%); } }
+
+/* newest strip */
+.strip-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.strip-head a { margin-left: auto; font-size: 0.9em; font-weight: 500; white-space: nowrap; }
+.strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); grid-template-rows: auto;
+  grid-auto-rows: 0; column-gap: 14px; row-gap: 0; overflow: hidden; padding: 2px; margin: -2px; }
+.ncard { display: flex; flex-direction: column; gap: 8px; text-align: left; height: auto; padding: 14px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
+  cursor: pointer; font: inherit; color: inherit; transition: transform .15s, border-color .15s, box-shadow .15s; }
+.ncard:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 6px 18px rgba(16,24,40,.10); }
+.ncard .top { display: flex; gap: 10px; align-items: center; min-width: 0; }
+.ncard .title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ncard .desc { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  min-height: 2.9em; font-size: 0.86em; }
+.ncard .when { font-size: 0.78em; color: var(--faint); margin-top: auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* clickable rows */
+#svc-table tbody tr { cursor: pointer; }
+#svc-table tbody tr:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+/* detail panel */
+.scrim { position: fixed; inset: 0; background: rgba(10, 12, 20, .45); z-index: 40; opacity: 0;
+  pointer-events: none; transition: opacity .2s; }
+.scrim.on { opacity: 1; pointer-events: auto; }
+.panel { position: fixed; top: 0; right: 0; bottom: 0; width: min(520px, 100vw); z-index: 50; background: var(--card);
+  border-left: 1px solid var(--line); box-shadow: -12px 0 40px rgba(0,0,0,.18); transform: translateX(105%);
+  transition: transform .22s ease; display: flex; flex-direction: column; visibility: hidden; }
+.panel.on { transform: none; visibility: visible; }
+.panel-head { display: flex; gap: 14px; align-items: flex-start; padding: 20px 20px 16px; border-bottom: 1px solid var(--line); }
+.panel-head h2 { font-size: 1.3rem; margin: 0 0 2px; }
+.panel-head .x { margin-left: auto; flex: none; width: 34px; height: 34px; padding: 0; border-radius: 50%;
+  font-size: 1.2rem; line-height: 1; background: var(--head); }
+.panel-body { overflow-y: auto; padding: 18px 20px 28px; }
+.panel .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 8px;
+  border: 1px solid var(--line-strong); background: var(--card); color: var(--fg); font-size: 0.88em; font-weight: 500; }
+.btn:hover { text-decoration: none; border-color: var(--faint); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.primary:hover { filter: brightness(1.08); }
+.long { white-space: pre-line; color: var(--fg); font-size: 0.93em; margin: 0 0 18px; }
+.kv { display: grid; grid-template-columns: 130px 1fr; gap: 10px 14px; margin: 0; font-size: 0.9em; }
+.kv dt { color: var(--muted); font-weight: 500; }
+.kv dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.kv .ver { color: var(--faint); font: 0.85em ui-monospace, SFMono-Regular, Menlo, monospace; }
+.panel .fine { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 0.82em; color: var(--muted); }
+body.locked { overflow: hidden; }
 .title { font-weight: 650; color: var(--fg); }
 .desc { color: var(--muted); font-size: 0.93em; }
 td a.repo { font: 0.86em ui-monospace, SFMono-Regular, Menlo, monospace; }
@@ -207,6 +272,11 @@ footer ul { margin: 0; padding-left: 18px; }
   .hero .container { padding-top: 30px; padding-bottom: 26px; }
   select { max-width: none; flex: 1 1 140px; }
   .reg-grid { grid-template-columns: 1fr; }
+  .strip { grid-auto-flow: column; grid-auto-columns: 78%; grid-template-columns: none; grid-auto-rows: auto;
+    overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .ncard { scroll-snap-align: start; }
+  .kv { grid-template-columns: 1fr; gap: 2px; }
+  .kv dd { margin-bottom: 10px; }
   /* table rows become cards */
   .sort-hint { display: none; }
   .mobile-only { display: block; margin-left: auto; flex: 0 1 auto; }
@@ -226,7 +296,7 @@ footer ul { margin: 0; padding-left: 18px; }
 <body>
 <header class="topbar">
   <div class="container">
-    <a class="brand" href="#top"><span class="logo" aria-hidden="true">S</span><span><span class="full">StartOS </span>Service Directory</span></a>
+    <a class="brand" href="#top"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3730a3"/><stop offset="1" stop-color="#0e7490"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#lg)"/><rect x="14" y="14" width="15" height="15" rx="4" fill="#fff"/><rect x="35" y="14" width="15" height="15" rx="4" fill="#fff" opacity=".55"/><rect x="14" y="35" width="15" height="15" rx="4" fill="#fff" opacity=".55"/><rect x="35" y="35" width="15" height="15" rx="4" fill="#fff"/></svg><span><span class="full">StartOS </span>Service Directory</span></a>
     <nav aria-label="Sections">
       <a id="reg-link" href="#registries">Registries</a>
       <a id="all-link" href="#services">All services</a>
@@ -267,6 +337,12 @@ footer ul { margin: 0; padding-left: 18px; }
     package, and decide for yourself. <a id="disclaimer-link" href="#">Full disclaimer</a>.</p>
   </div>
 </div>
+
+<section id="newest" aria-labelledby="newest-h">
+  <div class="strip-head"><h2 id="newest-h">Newest services</h2>
+    <a href="#services" id="newest-all">See all, newest first →</a></div>
+  <div class="strip" id="strip"></div>
+</section>
 
 <details class="section" id="registries">
   <summary>
@@ -326,6 +402,16 @@ footer ul { margin: 0; padding-left: 18px; }
 </footer>
 </main>
 
+<div class="scrim" id="scrim"></div>
+<aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="p-title" aria-hidden="true">
+  <div class="panel-head">
+    <div id="p-icon"></div>
+    <div><h2 id="p-title"></h2><div class="desc" id="p-short"></div></div>
+    <button class="x" id="p-close" type="button" aria-label="Close">×</button>
+  </div>
+  <div class="panel-body" id="p-body"></div>
+</aside>
+
 <script id="data" type="application/json">/*DATA*/</script>
 <script>
 (function () {
@@ -375,6 +461,37 @@ footer ul { margin: 0; padding-left: 18px; }
       a.appendChild(el('span', null, p + (i < parts.length - 1 ? '/' : '')));
     });
     return a;
+  }
+  // The service's own icon when the refresh found one; otherwise (or if it fails to load) a letter tile.
+  function avatar(s, big) {
+    var a = el('div', 'avatar' + (big ? ' lg' : ''));
+    a.setAttribute('aria-hidden', 'true');
+    a.style.setProperty('--h', hue(s.id));
+    var letter = function () { a.className = 'avatar' + (big ? ' lg' : ''); a.textContent = (s.title.match(/[A-Za-z0-9]/) || ['?'])[0].toUpperCase(); };
+    if (s.icon) {
+      a.classList.add('has-img');
+      var img = el('img'); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.src = s.icon;
+      img.addEventListener('error', letter);
+      img.addEventListener('load', function () { contrast(a, img); });
+      a.appendChild(img);
+    } else letter();
+    return a;
+  }
+  // Many icons are drawn for StartOS's dark interface: light strokes on transparency vanish on a light
+  // tile (and dark ones on a dark tile). Measure the icon once it loads and give it a tile it shows on.
+  var probe = document.createElement('canvas'); probe.width = probe.height = 24;
+  var pctx = probe.getContext && probe.getContext('2d', { willReadFrequently: true });
+  function contrast(tile, img) {
+    if (!pctx) return;
+    try {
+      pctx.clearRect(0, 0, 24, 24); pctx.drawImage(img, 0, 0, 24, 24);
+      var d = pctx.getImageData(0, 0, 24, 24).data, n = 0, lum = 0;
+      for (var i = 0; i < d.length; i += 4) if (d[i + 3] > 40) { n++; lum += 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]; }
+      if (!n || n / 576 > 0.85) return;   // fills the square: it brings its own background
+      lum /= n;
+      if (lum > 190) tile.classList.add('on-dark');
+      else if (lum < 60) tile.classList.add('on-light');
+    } catch (e) { /* unreadable image: leave the default tile */ }
   }
   function hue(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360; return h; }
 
@@ -503,10 +620,7 @@ footer ul { margin: 0; padding-left: 18px; }
     var isNew = (s.added || '') >= D.newSince;
     var td = el('td', 'first');
     var box = el('div', 'svc');
-    var av = el('div', 'avatar', (s.title.match(/[A-Za-z0-9]/) || ['?'])[0].toUpperCase());
-    av.style.setProperty('--h', hue(s.id));
-    av.setAttribute('aria-hidden', 'true');
-    box.appendChild(av);
+    box.appendChild(avatar(s));
     var txt = el('div');
     txt.appendChild(el('span', 'title', s.title));
     if (isNew) { txt.appendChild(document.createTextNode(' ')); var nb = el('span', 'badge new', 'New'); nb.title = 'Added ' + s.added; txt.appendChild(nb); }
@@ -535,6 +649,8 @@ footer ul { margin: 0; padding-left: 18px; }
       if (c.key !== 'name') cells[c.key].dataset.label = c.label;
       tr.appendChild(cells[c.key]);
     });
+    tr.dataset.id = s.id; tr.tabIndex = 0;
+    tr.setAttribute('aria-label', s.title + ': show details');
     var hay = [s.title, s.short, s.where.join(' '), s.packageRepos.join(' '), s.upstream, s.replaces, s.note,
       s.categories.join(' '), s.license, s.id].join(' ').toLowerCase();
     return { tr: tr, s: s, hay: hay, sortKeys: {
@@ -613,6 +729,150 @@ footer ul { margin: 0; padding-left: 18px; }
   document.getElementById('stat-svc-link').addEventListener('click', showAll);
   q.addEventListener('input', function () { renderSvc(); applyCols(); });
   var sortSvc = sortable(document.getElementById('svc-table'), svcRows, function () { renderSvc(); applyCols(); }, { key: 'name', dir: 1 });
+
+  document.getElementById('newest-all').addEventListener('click', function () {
+    newCb.checked = false; sortTo('added', -1);
+  });
+
+  // ---- newest services: as many cards as fit in one row (a swipeable row on phones)
+  var byId = {};
+  D.services.forEach(function (s) { byId[s.id] = s; });
+  var regByName = {};
+  D.registries.forEach(function (r) { regByName[r.name] = r; });
+  function fmtDate(d) {
+    if (!d) return '—';
+    var p = d.split('-');
+    return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+p[1] - 1] + ' ' + (+p[2]) + ', ' + p[0];
+  }
+  var strip = document.getElementById('strip');
+  D.services.slice().sort(function (a, b) {
+    return (b.added || '').localeCompare(a.added || '') || (b.updated || '').localeCompare(a.updated || '') ||
+      a.title.localeCompare(b.title);
+  }).slice(0, 12).forEach(function (s) {
+    var c = el('button', 'ncard'); c.type = 'button';
+    var top = el('div', 'top'); top.appendChild(avatar(s));
+    var t = el('div'); t.style.minWidth = '0';
+    t.appendChild(el('div', 'title', s.title));
+    top.appendChild(t); c.appendChild(top);
+    c.appendChild(el('div', 'desc', s.short || 'No description.'));
+    c.appendChild(el('div', 'when', 'Added ' + fmtDate(s.added) + ' · ' + s.where.join(', ')));
+    c.addEventListener('click', function () { openPanel(s.id, c); });
+    strip.appendChild(c);
+  });
+
+  // ---- detail panel; its address is #s/<id>, so a service can be linked to directly
+  var panel = document.getElementById('panel'), scrim = document.getElementById('scrim');
+  var pBody = document.getElementById('p-body'), returnTo = null, pushed = false;
+  function kv(dl, label, node) {
+    dl.appendChild(el('dt', null, label));
+    var dd = el('dd'); if (typeof node === 'string') dd.textContent = node; else dd.appendChild(node);
+    dl.appendChild(dd);
+  }
+  function frag(nodes) { var f = el('div'); lines(f, nodes); return f; }
+  function btn(url, label, primary) {
+    var a = link(url, label, 'btn' + (primary ? ' primary' : ''));
+    return a.nodeType === 1 ? a : null;
+  }
+  function fill(s) {
+    var ic = document.getElementById('p-icon'); ic.textContent = ''; ic.appendChild(avatar(s, true));
+    var h = document.getElementById('p-title'); h.textContent = s.title;
+    if ((s.added || '') >= D.newSince) { h.appendChild(document.createTextNode(' ')); h.appendChild(el('span', 'badge new', 'New')); }
+    document.getElementById('p-short').textContent = s.short || '';
+    pBody.textContent = '';
+    var acts = el('div', 'actions');
+    [btn(s.packageRepos[0], 'StartOS package repo ↗', true), btn(s.upstream, 'Upstream project ↗'),
+     btn(s.website, 'Website ↗'), btn(s.donation, 'Donate ↗')].forEach(function (b) { if (b) acts.appendChild(b); });
+    if (acts.childNodes.length) pBody.appendChild(acts);
+    if (s.long && s.long.trim() !== (s.short || '').trim()) pBody.appendChild(el('p', 'long', s.long.trim()));
+    var dl = el('dl', 'kv');
+    var where = el('div');
+    if (s.onRegistry) {
+      s.where.forEach(function (w, i) {
+        if (i) where.appendChild(el('br'));
+        var r = regByName[w];
+        where.appendChild(r ? link(r.url, w) : document.createTextNode(w));
+        if (r) { where.appendChild(document.createTextNode(' ')); where.appendChild(el('span', r.start9 ? 'badge s9' : 'badge', r.start9 ? 'S9' : '3rd')); }
+        if (s.versions && s.versions[w]) { where.appendChild(document.createTextNode(' ')); where.appendChild(el('span', 'ver', s.versions[w])); }
+      });
+    } else where.textContent = s.where.join(', ') + ' (not on any registry)';
+    kv(dl, 'Found on', where);
+    kv(dl, s.packageRepos.length > 1 ? 'Package repos' : 'Package repo', frag(s.packageRepos.map(function (u) { return link(u); })));
+    kv(dl, 'Upstream project', frag(s.upstream ? [link(s.upstream)] : []));
+    var alt = el('div', null, s.replaces && s.replaces !== '—' ? s.replaces : '—');
+    if (s.note) alt.appendChild(el('span', 'note', s.note));
+    kv(dl, 'Alternative to', alt);
+    if (s.categories.length) {
+      var pc = el('div', 'pills'); s.categories.forEach(function (c) { pc.appendChild(el('span', 'pill cat', c)); });
+      kv(dl, 'Categories', pc);
+    }
+    kv(dl, 'License', s.license || '—');
+    kv(dl, 'Updated', fmtDate(s.updated));
+    kv(dl, 'Added to this list', fmtDate(s.added));
+    pBody.appendChild(dl);
+    var fine = el('div', 'fine');
+    fine.appendChild(document.createTextNode('Listed, not vetted: check the code and who signed the package before installing. '));
+    var copy = el('a', null, 'Copy link to this service'); copy.href = '#s/' + s.id;
+    copy.addEventListener('click', function (e) {
+      e.preventDefault();
+      var url = location.href.split('#')[0] + '#s/' + s.id;
+      var done = function () { copy.textContent = 'Link copied'; setTimeout(function () { copy.textContent = 'Copy link to this service'; }, 1600); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () { prompt('Copy this link:', url); });
+      else prompt('Copy this link:', url);
+    });
+    fine.appendChild(copy);
+    fine.appendChild(document.createTextNode(' · '));
+    fine.appendChild(link(REPO + '#corrections-additions-and-removals', 'Report a correction'));
+    pBody.appendChild(fine);
+    pBody.scrollTop = 0;
+  }
+  function show(s) {
+    fill(s);
+    panel.classList.add('on'); scrim.classList.add('on'); document.body.classList.add('locked');
+    panel.setAttribute('aria-hidden', 'false');
+    document.getElementById('p-close').focus({ preventScroll: true });
+  }
+  function hide() {
+    panel.classList.remove('on'); scrim.classList.remove('on'); document.body.classList.remove('locked');
+    panel.setAttribute('aria-hidden', 'true');
+    if (returnTo && document.contains(returnTo)) returnTo.focus({ preventScroll: true });
+  }
+  function openPanel(id, from) {
+    var s = byId[id]; if (!s) return;
+    returnTo = from || null;
+    if (location.hash !== '#s/' + id) { history.pushState(null, '', '#s/' + id); pushed = true; }
+    show(s);
+  }
+  function closePanel() {
+    if (!panel.classList.contains('on')) return;
+    if (pushed) { pushed = false; history.back(); }   // popstate hides it
+    else { history.replaceState(null, '', location.pathname + location.search); hide(); }
+  }
+  function fromHash() {
+    var m = /^#s\/(.+)$/.exec(location.hash);
+    var s = m && byId[decodeURIComponent(m[1])];
+    if (s) show(s); else if (panel.classList.contains('on')) hide();
+  }
+  window.addEventListener('popstate', function () { pushed = false; fromHash(); });
+  document.getElementById('p-close').addEventListener('click', closePanel);
+  scrim.addEventListener('click', closePanel);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && panel.classList.contains('on')) closePanel();
+    if (e.key === 'Tab' && panel.classList.contains('on')) {   // keep focus inside the panel
+      var f = panel.querySelectorAll('a[href], button');
+      if (!f.length) return;
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+    }
+  });
+  svcBody.addEventListener('click', function (e) {
+    if (e.target.closest('a')) return;   // links in a row still go where they say
+    var tr = e.target.closest('tr[data-id]');
+    if (tr) openPanel(tr.dataset.id, tr);
+  });
+  svcBody.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('tr[data-id]')) { e.preventDefault(); openPanel(e.target.dataset.id, e.target); }
+  });
+  fromHash();
 
   // CSV of what is shown (filtered and sorted), every column
   document.getElementById('csv').addEventListener('click', function () {

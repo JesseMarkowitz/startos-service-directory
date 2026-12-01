@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- Source of docs/og.png, the 1200x630 link-preview image. It is not built by refresh.py: after
+     editing, open this file at 1200x630 in a browser (it reads icons from docs/icons/) and save a
+     screenshot over docs/og.png. favicon-32.png and apple-touch-icon.png are docs/favicon.svg at
+     32 and 180 px. -->
+<html><head><meta charset="utf-8"><base href="../docs/">
+<style>
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { font-family: Inter, "Segoe UI", system-ui, sans-serif; color: #fff;
+  background: radial-gradient(900px 420px at 92% -5%, rgba(14,116,144,.85), transparent 60%),
+              linear-gradient(135deg, #1e1b4b, #3730a3); position: relative; }
+.wrap { position: absolute; left: 80px; top: 76px; right: 80px; }
+.brand { display: flex; align-items: center; gap: 18px; font-size: 26px; font-weight: 600; opacity: .9; }
+.brand img { width: 56px; height: 56px; }
+h1 { font-size: 76px; line-height: 1.02; letter-spacing: -2px; margin: 34px 0 18px; }
+p { font-size: 30px; line-height: 1.35; margin: 0; color: rgba(255,255,255,.82); max-width: 900px; }
+.icons { position: absolute; left: 80px; right: 80px; bottom: 74px; display: flex; gap: 16px; }
+.icons span { width: 60px; height: 60px; border-radius: 14px; background: rgba(255,255,255,.94); padding: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.25); box-sizing: border-box; }
+.icons img { width: 100%; height: 100%; object-fit: contain; }
+.icons span.dark { background: #24292f; }
+.note { position: absolute; right: 80px; top: 92px; font-size: 18px; color: rgba(255,255,255,.7);
+  border: 1px solid rgba(255,255,255,.3); border-radius: 999px; padding: 6px 16px; }
+</style></head><body>
+<div class="wrap">
+  <div class="brand"><img src="favicon.svg" alt="">StartOS Service Directory</div>
+  <h1>Every StartOS service,<br>in one searchable list</h1>
+  <p>Which registry carries it, where its packaging code lives, the open-source project it wraps, and what it replaces.</p>
+</div>
+<div class="note">Independent · not approved by Start9</div>
+<div class="icons">
+  <span class="dark"><img src="icons/bitcoind.svg"></span><span><img src="icons/nextcloud.svg"></span>
+  <span><img src="icons/jellyfin.svg"></span><span><img src="icons/vaultwarden.svg"></span>
+  <span><img src="icons/immich.svg"></span><span><img src="icons/btcpayserver.svg"></span>
+  <span><img src="icons/mempool.svg"></span><span><img src="icons/home-assistant.svg"></span>
+  <span><img src="icons/synapse.svg"></span><span><img src="icons/ollama.svg"></span>
+  <span><img src="icons/lnd.svg"></span><span><img src="icons/syncthing.svg"></span>
+  <span><img src="icons/searxng.svg"></span><span><img src="icons/gitea.svg"></span>
+</div>
+</body></html>

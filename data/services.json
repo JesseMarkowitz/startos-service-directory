@@ -151,7 +151,8 @@
       "short": "A local-first personal finance app",
       "title": "Actual Budget",
       "updated": "2026-11-02",
-      "upstreamRepo": "https://github.com/actualbudget/actual"
+      "upstreamRepo": "https://github.com/actualbudget/actual",
+      "website": "https://actualbudget.org/"
     },
     "adarkroom-graphics": {
       "added": "2026-11-20",
@@ -191,7 +192,8 @@
       "short": "Network-wide ad and tracker blocking DNS server",
       "title": "AdGuard Home",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/AdguardTeam/AdGuardHome"
+      "upstreamRepo": "https://github.com/AdguardTeam/AdGuardHome",
+      "website": "https://adguard.com/adguard-home/overview.html"
     },
     "agent-wallet": {
       "added": "2026-11-20",
@@ -214,7 +216,8 @@
       "short": "A self-custodial Bitcoin & Lightning wallet with an automation API",
       "title": "Agent Wallet",
       "updated": "2026-10-17",
-      "upstreamRepo": "https://github.com/paulscode/agent-wallet"
+      "upstreamRepo": "https://github.com/paulscode/agent-wallet",
+      "website": "https://github.com/paulscode/agent-wallet"
     },
     "airtrail": {
       "added": "2026-11-20",
@@ -255,7 +258,8 @@
       "short": "Self-custodial Lightning wallet with integrated node",
       "title": "Alby Hub",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/getAlby/hub"
+      "upstreamRepo": "https://github.com/getAlby/hub",
+      "website": "https://albyhub.com/"
     },
     "allod": {
       "added": "2026-11-27",
@@ -296,7 +300,8 @@
       "short": "Bitcoin privacy scanner - find out what the blockchain reveals about you",
       "title": "Am I Exposed?",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/Copexit/am-i-exposed"
+      "upstreamRepo": "https://github.com/Copexit/am-i-exposed",
+      "website": "https://am-i.exposed/"
     },
     "am-i-exposed-modded": {
       "added": "2026-11-20",
@@ -314,7 +319,8 @@
       "short": "Bitcoin privacy scanner - find out what the blockchain reveals about you",
       "title": "Am I Exposed? (modded)",
       "updated": "2026-08-08",
-      "upstreamRepo": "https://github.com/Copexit/am-i-exposed"
+      "upstreamRepo": "https://github.com/Copexit/am-i-exposed",
+      "website": "https://am-i.exposed/"
     },
     "anytype-sync": {
       "added": "2026-11-20",
@@ -355,7 +361,8 @@
       "short": "Self-hosted internet archive for personal use",
       "title": "ArchiveBox",
       "updated": "2026-11-26",
-      "upstreamRepo": "https://github.com/ArchiveBox/ArchiveBox"
+      "upstreamRepo": "https://github.com/ArchiveBox/ArchiveBox",
+      "website": "https://archivebox.io/"
     },
     "arkpool-gateway": {
       "added": "2026-11-20",
@@ -395,7 +402,8 @@
       "short": "Bitcoin wallet with Whirlpool coinjoin, in your browser",
       "title": "Ashigaru Desktop",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/linkinparkrulz/ashigaru-desktop"
+      "upstreamRepo": "https://github.com/linkinparkrulz/ashigaru-desktop",
+      "website": "https://github.com/linkinparkrulz/ashigaru-desktop"
     },
     "atoll-recovery": {
       "added": "2026-11-20",
@@ -413,7 +421,8 @@
       "short": "Verified independent copies of encrypted Cashu ops backups",
       "title": "Atoll Recovery",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/lnflash/cashu-card"
+      "upstreamRepo": "https://github.com/lnflash/cashu-card",
+      "website": "https://getflash.io/"
     },
     "audiobookshelf": {
       "added": "2026-11-20",
@@ -434,7 +443,8 @@
       "short": "Self-hosted audiobook and podcast server",
       "title": "Audiobookshelf",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://github.com/advplyr/audiobookshelf"
+      "upstreamRepo": "https://github.com/advplyr/audiobookshelf",
+      "website": "https://www.audiobookshelf.org/"
     },
     "authentik": {
       "added": "2026-11-20",
@@ -479,7 +489,8 @@
       "short": "Grafana dashboards for the Bitaxe miners on your network",
       "title": "AxeOS Monitor",
       "updated": "2026-11-21",
-      "upstreamRepo": "https://github.com/bitaxeorg/ESP-Miner"
+      "upstreamRepo": "https://github.com/bitaxeorg/ESP-Miner",
+      "website": "https://bitaxe.org/"
     },
     "azerothcore": {
       "added": "2026-11-20",
@@ -502,7 +513,8 @@
       "short": "WoW 3.3.5a (WotLK) server emulator with AI players (Playerbots)",
       "title": "AzerothCore Playerbots",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/mod-playerbots/azerothcore-wotlk"
+      "upstreamRepo": "https://github.com/mod-playerbots/azerothcore-wotlk",
+      "website": "https://www.azerothcore.org/"
     },
     "balanceofsatoshis": {
       "added": "2026-11-20",
@@ -523,7 +535,8 @@
       "short": "A command-line tool for working with the balance of your satoshis on LND",
       "title": "Balance of Satoshis",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/alexbosworth/balanceofsatoshis"
+      "upstreamRepo": "https://github.com/alexbosworth/balanceofsatoshis",
+      "website": "https://github.com/alexbosworth/balanceofsatoshis"
     },
     "bark-web": {
       "added": "2026-11-20",
@@ -544,7 +557,8 @@
       "short": "Self-custodial Ark wallet for fast Bitcoin payments",
       "title": "Bark Wallet",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://gitlab.com/ark-bitcoin/bark-web"
+      "upstreamRepo": "https://gitlab.com/ark-bitcoin/bark-web",
+      "website": "https://second.tech/"
     },
     "bazarr": {
       "added": "2026-11-20",
@@ -587,7 +601,8 @@
       "short": "A Bitcoin Cash mining pool you run yourself.",
       "title": "ASICSeer",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/cculianu/asicseer-pool"
+      "upstreamRepo": "https://github.com/cculianu/asicseer-pool",
+      "website": "https://github.com/cculianu/asicseer-pool"
     },
     "bch-elopool": {
       "added": "2026-11-20",
@@ -610,7 +625,8 @@
       "short": "A Bitcoin Cash mining pool you run yourself.",
       "title": "EloPool",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/skaisser/ckpool"
+      "upstreamRepo": "https://github.com/skaisser/ckpool",
+      "website": "https://elopool.bch.sx/"
     },
     "bch-explorer": {
       "added": "2026-11-20",
@@ -633,7 +649,8 @@
       "short": "Bitcoin Cash block explorer",
       "title": "BCH Explorer",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://gitlab.melroy.org/bitcoincash/bitcoin-cash-explorer"
+      "upstreamRepo": "https://gitlab.melroy.org/bitcoincash/bitcoin-cash-explorer",
+      "website": "https://bchexplorer.cash/"
     },
     "bchd": {
       "added": "2026-11-20",
@@ -656,7 +673,8 @@
       "short": "BCHD — Go-based Bitcoin Cash full node with gRPC and Neutrino",
       "title": "Bitcoin Cash Daemon",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/gcash/bchd"
+      "upstreamRepo": "https://github.com/gcash/bchd",
+      "website": "https://bchd.cash/"
     },
     "beets-flask": {
       "added": "2026-11-20",
@@ -720,7 +738,8 @@
       "short": "Lightweight monitoring hub for your servers, with metric history and alerts.",
       "title": "Beszel",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/henrygd/beszel"
+      "upstreamRepo": "https://github.com/henrygd/beszel",
+      "website": "https://beszel.dev/"
     },
     "bewcloud": {
       "added": "2026-11-20",
@@ -763,7 +782,8 @@
       "short": "Decentralized Bitcoin exchange",
       "title": "Bisq",
       "updated": "2026-11-21",
-      "upstreamRepo": "https://github.com/bisq-network/bisq"
+      "upstreamRepo": "https://github.com/bisq-network/bisq",
+      "website": "https://bisq.network/"
     },
     "bisq2-node": {
       "added": "2026-11-20",
@@ -786,7 +806,8 @@
       "short": "Self-hosted Bisq 2 node for the Bisq Connect mobile app",
       "title": "Bisq 2 Node",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/bisq-network/bisq2"
+      "upstreamRepo": "https://github.com/bisq-network/bisq2",
+      "website": "https://bisq.network/"
     },
     "bitblik": {
       "added": "2026-11-20",
@@ -806,7 +827,8 @@
       "short": "Trade BLIK codes for Bitcoin over Lightning",
       "title": "BitBlik",
       "updated": "2026-11-26",
-      "upstreamRepo": "https://github.com/bit-blik/bitblik"
+      "upstreamRepo": "https://github.com/bit-blik/bitblik",
+      "website": "https://bitblik.app/"
     },
     "bitcart": {
       "added": "2026-11-20",
@@ -890,7 +912,8 @@
       "short": "Self-hosted Bitcoin explorer for everyone",
       "title": "Bitcoin Explorer",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/janoside/btc-rpc-explorer"
+      "upstreamRepo": "https://github.com/janoside/btc-rpc-explorer",
+      "website": "https://bitcoinexplorer.org/"
     },
     "bitcoin-family-dashboard": {
       "added": "2026-11-20",
@@ -913,7 +936,8 @@
       "short": "Track your family's bitcoin holdings and the live price",
       "title": "Bitcoin Family Dashboard",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/wahidsaleemi/bitcoin-family-dashboard"
+      "upstreamRepo": "https://github.com/wahidsaleemi/bitcoin-family-dashboard",
+      "website": "https://github.com/wahidsaleemi/bitcoin-family-dashboard"
     },
     "bitcoincashd": {
       "added": "2026-11-20",
@@ -934,7 +958,8 @@
       "short": "Bitcoin Cash full node — BCHN reference implementation",
       "title": "Bitcoin Cash Node (BCHN)",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node"
+      "upstreamRepo": "https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node",
+      "website": "https://bitcoincashnode.org/"
     },
     "bitcoind": {
       "added": "2026-11-20",
@@ -967,7 +992,8 @@
       "short": "A Bitcoin Full Node by Bitcoin Core",
       "title": "Bitcoin Core",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/bitcoin/bitcoin"
+      "upstreamRepo": "https://github.com/bitcoin/bitcoin",
+      "website": "https://bitcoincore.org/"
     },
     "bitcoind-testnet": {
       "added": "2026-11-20",
@@ -988,7 +1014,8 @@
       "short": "A Bitcoin testnet4 Full Node by Bitcoin Core",
       "title": "Bitcoin Core (testnet4)",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/bitcoin/bitcoin"
+      "upstreamRepo": "https://github.com/bitcoin/bitcoin",
+      "website": "https://bitcoincore.org/"
     },
     "bitcoinmonetaryview": {
       "added": "2026-11-20",
@@ -1011,7 +1038,8 @@
       "short": "See how much spam your Bitcoin node stores — read-only",
       "title": "Monetary View",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/MarkSierra/BitcoinMonetaryView"
+      "upstreamRepo": "https://github.com/MarkSierra/BitcoinMonetaryView",
+      "website": "https://github.com/MarkSierra/BitcoinMonetaryView"
     },
     "bitnet": {
       "added": "2026-11-20",
@@ -1074,7 +1102,8 @@
       "short": "Run your bitcoin miner as a space heater, with one simple slider.",
       "title": "Blisspoint",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/heatpunk/blisspoint"
+      "upstreamRepo": "https://github.com/heatpunk/blisspoint",
+      "website": "https://github.com/heatpunk/blisspoint"
     },
     "blockclock-adapter": {
       "added": "2026-11-20",
@@ -1115,7 +1144,8 @@
       "short": "Your own blind PIN oracle for a Blockstream Jade hardware wallet",
       "title": "Blockstream Blind Oracle",
       "updated": "2026-11-26",
-      "upstreamRepo": "https://github.com/Blockstream/blind_pin_server"
+      "upstreamRepo": "https://github.com/Blockstream/blind_pin_server",
+      "website": "https://blockstream.com/jade/"
     },
     "blossom-server": {
       "added": "2026-11-20",
@@ -1158,7 +1188,8 @@
       "short": "Self-hosted Lightning payment server with BOLT12 support",
       "title": "BOLT12 Pay",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/Alex71btc/lndk-pay"
+      "upstreamRepo": "https://github.com/Alex71btc/lndk-pay",
+      "website": "https://github.com/Alex71btc/lndk-pay"
     },
     "bookshelfng": {
       "added": "2026-11-20",
@@ -1260,7 +1291,8 @@
       "short": "Bitcoin and cryptocurrency payment processor and POS system.",
       "title": "BTCPay Server",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/btcpayserver/btcpayserver"
+      "upstreamRepo": "https://github.com/btcpayserver/btcpayserver",
+      "website": "https://btcpayserver.org/"
     },
     "btctx": {
       "added": "2026-11-20",
@@ -1283,7 +1315,8 @@
       "short": "Bitcoin tax tracker for multiple wallets and exchanges, with optional AI entry",
       "title": "BitcoinTX",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/DigiMonk73/BTCTX-MCP"
+      "upstreamRepo": "https://github.com/DigiMonk73/BTCTX-MCP",
+      "website": "https://digimonk73.github.io/btctx-site/"
     },
     "btcwhitepaper": {
       "added": "2026-11-20",
@@ -1324,7 +1357,8 @@
       "short": "Secure self-hosted NIP-46 Nostr key management",
       "title": "Bunker46",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/dsbaars/bunker46"
+      "upstreamRepo": "https://github.com/dsbaars/bunker46",
+      "website": "https://bunker46.github.io/"
     },
     "buzz": {
       "added": "2026-11-20",
@@ -1370,7 +1404,8 @@
       "short": "A self-hostable Nostr relay where people and AI agents work together in one workspace.",
       "title": "Buzz Relay",
       "updated": "2026-11-11",
-      "upstreamRepo": "https://github.com/block/buzz"
+      "upstreamRepo": "https://github.com/block/buzz",
+      "website": "https://buzz.xyz/"
     },
     "byparr": {
       "added": "2026-11-20",
@@ -1391,7 +1426,8 @@
       "short": "Gets Prowlarr past Cloudflare challenges on protected indexers",
       "title": "Byparr",
       "updated": "2026-11-06",
-      "upstreamRepo": "https://github.com/ThePhaseless/Byparr"
+      "upstreamRepo": "https://github.com/ThePhaseless/Byparr",
+      "website": "https://github.com/ThePhaseless/Byparr"
     },
     "c-lightning": {
       "added": "2026-11-20",
@@ -1416,7 +1452,8 @@
       "short": "An implementation of the Lightning Network protocol by Blockstream.",
       "title": "Core Lightning",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/ElementsProject/lightning"
+      "upstreamRepo": "https://github.com/ElementsProject/lightning",
+      "website": "https://blockstream.com/lightning"
     },
     "cal-diy": {
       "added": "2026-11-20",
@@ -1437,7 +1474,8 @@
       "short": "Open source scheduling infrastructure",
       "title": "Cal.diy",
       "updated": "2026-11-09",
-      "upstreamRepo": "https://github.com/calcom/cal.diy"
+      "upstreamRepo": "https://github.com/calcom/cal.diy",
+      "website": "https://cal.diy/"
     },
     "calibre-web": {
       "added": "2026-11-20",
@@ -1504,7 +1542,8 @@
       "short": "Bitcoin wallet monitoring service with transaction notifications",
       "title": "Canary Wallet",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/schjonhaug/canary"
+      "upstreamRepo": "https://github.com/schjonhaug/canary",
+      "website": "https://canarybitcoin.com/"
     },
     "canary-mining": {
       "added": "2026-11-20",
@@ -1567,7 +1606,8 @@
       "short": "Self-hosted podcast hosting, built for the fediverse",
       "title": "Castopod",
       "updated": "2026-11-16",
-      "upstreamRepo": "https://code.castopod.org/adaures/castopod"
+      "upstreamRepo": "https://code.castopod.org/adaures/castopod",
+      "website": "https://castopod.org/"
     },
     "catapult": {
       "added": "2026-11-20",
@@ -1647,7 +1687,8 @@
       "short": "Bitcoin water quality, block by block: every block graded for spam, from your own node",
       "title": "Cesspool Pruned",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/jasonsopko/cesspool"
+      "upstreamRepo": "https://github.com/jasonsopko/cesspool",
+      "website": "https://cesspool.lol/"
     },
     "cftunnel": {
       "added": "2026-11-20",
@@ -1688,7 +1729,8 @@
       "short": "Watch-only Bitcoin wallet and chain analysis",
       "title": "Chaingraph",
       "updated": "2026-10-15",
-      "upstreamRepo": "https://github.com/remcoros/chaingraph"
+      "upstreamRepo": "https://github.com/remcoros/chaingraph",
+      "website": "https://github.com/remcoros/chaingraph"
     },
     "chama": {
       "added": "2026-11-20",
@@ -1709,7 +1751,8 @@
       "short": "Non-custodial Bitcoin commerce for communities, coordinated over Nostr",
       "title": "Chama",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/jesuspirate/chama"
+      "upstreamRepo": "https://github.com/jesuspirate/chama",
+      "website": "https://getchama.app/"
     },
     "changedetection": {
       "added": "2026-11-20",
@@ -1730,7 +1773,8 @@
       "short": "Website change monitoring and notifications",
       "title": "ChangeDetection.io",
       "updated": "2026-11-17",
-      "upstreamRepo": "https://github.com/dgtlmoon/changedetection.io"
+      "upstreamRepo": "https://github.com/dgtlmoon/changedetection.io",
+      "website": "https://changedetection.io/"
     },
     "charge-lnd": {
       "added": "2026-11-20",
@@ -1753,7 +1797,8 @@
       "short": "Policy-based fee manager for LND",
       "title": "Charge LND",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/accumulator/charge-lnd"
+      "upstreamRepo": "https://github.com/accumulator/charge-lnd",
+      "website": "https://github.com/accumulator/charge-lnd"
     },
     "ckpool-bch": {
       "added": "2026-11-20",
@@ -1816,7 +1861,8 @@
       "short": "Print files from Nextcloud to a local network printer.",
       "title": "Cloud Print Bridge",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/purely-reclining/cloud-print-bridge-startos"
+      "upstreamRepo": "https://github.com/purely-reclining/cloud-print-bridge-startos",
+      "website": "https://github.com/purely-reclining/cloud-print-bridge-startos"
     },
     "cloudflared": {
       "added": "2026-11-20",
@@ -1841,7 +1887,8 @@
       "short": "Cloudflare Tunnel client",
       "title": "Cloudflare Tunnel",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/cloudflare/cloudflared"
+      "upstreamRepo": "https://github.com/cloudflare/cloudflared",
+      "website": "https://cloudflare.com/"
     },
     "collabora-online": {
       "added": "2026-11-20",
@@ -1862,7 +1909,8 @@
       "short": "The office suite behind Nextcloud Office",
       "title": "Collabora Online",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/CollaboraOnline/online"
+      "upstreamRepo": "https://github.com/CollaboraOnline/online",
+      "website": "https://www.collaboraonline.com/"
     },
     "cooktrace": {
       "added": "2026-11-20",
@@ -1903,7 +1951,8 @@
       "short": "File server with resumable uploads and WebDAV",
       "title": "copyparty",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/9001/copyparty"
+      "upstreamRepo": "https://github.com/9001/copyparty",
+      "website": "https://github.com/9001/copyparty"
     },
     "corvin": {
       "added": "2026-11-20",
@@ -1944,7 +1993,8 @@
       "short": "TURN/STUN relay server for real-time communication",
       "title": "Coturn",
       "updated": "2026-11-19",
-      "upstreamRepo": "https://github.com/coturn/coturn"
+      "upstreamRepo": "https://github.com/coturn/coturn",
+      "website": "https://github.com/coturn/coturn"
     },
     "couchdb": {
       "added": "2026-11-20",
@@ -1965,7 +2015,8 @@
       "short": "Self-hosted sync backend for Obsidian LiveSync",
       "title": "CouchDB",
       "updated": "2026-11-13",
-      "upstreamRepo": "https://github.com/apache/couchdb"
+      "upstreamRepo": "https://github.com/apache/couchdb",
+      "website": "https://couchdb.apache.org/"
     },
     "crawl4ai": {
       "added": "2026-11-20",
@@ -1990,7 +2041,8 @@
       "short": "LLM-friendly web crawler with a built-in HTTP API, playground, and MCP endpoints.",
       "title": "Crawl4AI",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://github.com/unclecode/crawl4ai"
+      "upstreamRepo": "https://github.com/unclecode/crawl4ai",
+      "website": "https://docs.crawl4ai.com/"
     },
     "cronicle": {
       "added": "2026-11-20",
@@ -2011,7 +2063,8 @@
       "short": "A self-hosted task scheduler and runner with a web UI",
       "title": "Cronicle",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/jhuckaby/Cronicle"
+      "upstreamRepo": "https://github.com/jhuckaby/Cronicle",
+      "website": "https://cronicle.net/"
     },
     "crossbill": {
       "added": "2026-11-20",
@@ -2055,7 +2108,8 @@
       "short": "End-to-end encrypted collaborative office suite",
       "title": "CryptPad",
       "updated": "2026-11-17",
-      "upstreamRepo": "https://github.com/cryptpad/cryptpad"
+      "upstreamRepo": "https://github.com/cryptpad/cryptpad",
+      "website": "https://cryptpad.org/"
     },
     "cuprate": {
       "added": "2026-11-20",
@@ -2126,7 +2180,8 @@
       "short": "Make block templates and issue work to your miners",
       "title": "Datum Gateway",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/ocean-xyz/datum-gateway"
+      "upstreamRepo": "https://github.com/ocean-xyz/datum-gateway",
+      "website": "https://ocean.xyz/"
     },
     "datum-blake2b": {
       "added": "2026-11-20",
@@ -2147,7 +2202,8 @@
       "short": "Solo mine the BLAKE2b chain with a Sia-style ASIC you already own",
       "title": "Datum Gateway (BLAKE2b) Companion",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/OCEAN-xyz/datum_gateway"
+      "upstreamRepo": "https://github.com/OCEAN-xyz/datum_gateway",
+      "website": "https://ocean.xyz/"
     },
     "datum-sha256": {
       "added": "2026-11-20",
@@ -2165,7 +2221,8 @@
       "short": "Mine the SHA256 chain with your own block templates, on a node that never enforces BIP-110",
       "title": "Datum Gateway (SHA256) Companion",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/OCEAN-xyz/datum_gateway"
+      "upstreamRepo": "https://github.com/OCEAN-xyz/datum_gateway",
+      "website": "https://ocean.xyz/"
     },
     "dawarich": {
       "added": "2026-11-20",
@@ -2246,7 +2303,8 @@
       "short": "Self-hosted DeepSeek Harness coding agent with a browser interface",
       "title": "DeepSeek Harness",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/deepseek-ai/deepseek-harness"
+      "upstreamRepo": "https://github.com/deepseek-ai/deepseek-harness",
+      "website": "https://paufont.cat/"
     },
     "dev-workspace": {
       "added": "2026-11-20",
@@ -2307,7 +2365,8 @@
       "short": "Forum and community discussion platform",
       "title": "Discourse",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/discourse/discourse"
+      "upstreamRepo": "https://github.com/discourse/discourse",
+      "website": "https://www.discourse.org/"
     },
     "django-wedding-website": {
       "added": "2026-11-20",
@@ -2351,7 +2410,8 @@
       "short": "Open-source document signing",
       "title": "Documenso",
       "updated": "2026-11-19",
-      "upstreamRepo": "https://github.com/documenso/documenso"
+      "upstreamRepo": "https://github.com/documenso/documenso",
+      "website": "https://documenso.com/"
     },
     "docuseal": {
       "added": "2026-11-20",
@@ -2372,7 +2432,8 @@
       "short": "Open-source document signing platform",
       "title": "DocuSeal",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/docusealco/docuseal"
+      "upstreamRepo": "https://github.com/docusealco/docuseal",
+      "website": "https://www.docuseal.com/"
     },
     "dogecoin": {
       "added": "2026-11-20",
@@ -2435,7 +2496,8 @@
       "short": "Private backend for Ashigaru, Samourai and other light wallets",
       "title": "Dojo",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/Dojo-Open-Source-Project/samourai-dojo"
+      "upstreamRepo": "https://github.com/Dojo-Open-Source-Project/samourai-dojo",
+      "website": "https://dojo-osp.org/"
     },
     "drawio": {
       "added": "2026-11-20",
@@ -2476,7 +2538,8 @@
       "short": "Online appointment booking for a team",
       "title": "Easy!Appointments",
       "updated": "2026-11-16",
-      "upstreamRepo": "https://github.com/alextselegidis/easyappointments"
+      "upstreamRepo": "https://github.com/alextselegidis/easyappointments",
+      "website": "https://easyappointments.org/"
     },
     "echoip": {
       "added": "2026-11-24",
@@ -2517,7 +2580,8 @@
       "short": "A Scala implementation of the Lightning Network",
       "title": "Eclair",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/ACINQ/eclair"
+      "upstreamRepo": "https://github.com/ACINQ/eclair",
+      "website": "https://acinq.co/"
     },
     "ekko-studio": {
       "added": "2026-11-20",
@@ -2538,7 +2602,8 @@
       "short": "Self-hosted workspace for AI agents, chat, and coding",
       "title": "Ekko Studio",
       "updated": "2026-10-23",
-      "upstreamRepo": "https://github.com/EKKOLearnAI/ekko-studio"
+      "upstreamRepo": "https://github.com/EKKOLearnAI/ekko-studio",
+      "website": "https://ekkostudio.xyz/"
     },
     "electrs": {
       "added": "2026-11-20",
@@ -2561,7 +2626,8 @@
       "short": "An efficient re-implementation of Electrum Server in Rust",
       "title": "Electrs",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/romanz/electrs"
+      "upstreamRepo": "https://github.com/romanz/electrs",
+      "website": "https://github.com/romanz/electrs/"
     },
     "electrs-pruned": {
       "added": "2026-11-20",
@@ -2582,7 +2648,8 @@
       "short": "An efficient re-implementation of Electrum Server in Rust, for pruned Bitcoin nodes",
       "title": "Electrs Pruned",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/romanz/electrs"
+      "upstreamRepo": "https://github.com/romanz/electrs",
+      "website": "https://github.com/romanz/electrs/"
     },
     "elektron-net-faucet": {
       "added": "2026-11-20",
@@ -2684,7 +2751,8 @@
       "short": "Start9's fork of Element Web: the Matrix client, built to be installed on a phone.",
       "title": "Element Web (Start9 fork)",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/Start9Labs/element-web"
+      "upstreamRepo": "https://github.com/Start9Labs/element-web",
+      "website": "https://github.com/Start9Labs/element-web/blob/master/docs/fork.md"
     },
     "elements": {
       "added": "2026-11-20",
@@ -2765,7 +2833,8 @@
       "short": "Accounting and business management for small companies",
       "title": "ERPNext",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/frappe/erpnext"
+      "upstreamRepo": "https://github.com/frappe/erpnext",
+      "website": "https://frappe.io/erpnext"
     },
     "fedimint-gatewayd": {
       "added": "2026-11-20",
@@ -2786,7 +2855,8 @@
       "short": "Fedimint Lightning Gateway",
       "title": "Fedimint Gateway",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/fedimint/fedimint"
+      "upstreamRepo": "https://github.com/fedimint/fedimint",
+      "website": "https://fedimint.org/"
     },
     "fedimint-guardian": {
       "added": "2026-11-20",
@@ -2807,7 +2877,8 @@
       "short": "Federated Chaumian E-Cash Mint",
       "title": "Fedimint Guardian",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/fedimint/fedimint"
+      "upstreamRepo": "https://github.com/fedimint/fedimint",
+      "website": "https://fedimint.org/"
     },
     "fedimintcard-till": {
       "added": "2026-11-20",
@@ -2850,7 +2921,8 @@
       "short": "No longer maintained. Cloud data storage and sharing",
       "title": "File Browser (unsupported)",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/filebrowser/filebrowser"
+      "upstreamRepo": "https://github.com/filebrowser/filebrowser",
+      "website": "https://filebrowser.org/"
     },
     "findme": {
       "added": "2026-11-20",
@@ -2868,7 +2940,8 @@
       "short": "Look up Spaces protocol handles from your own server",
       "title": "FindMe",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/spacesops/atfindme"
+      "upstreamRepo": "https://github.com/spacesops/atfindme",
+      "website": "https://github.com/spacesops/atfindme"
     },
     "firefly-iii": {
       "added": "2026-11-20",
@@ -2889,7 +2962,8 @@
       "short": "Double-entry personal finance manager",
       "title": "Firefly III",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/firefly-iii/firefly-iii"
+      "upstreamRepo": "https://github.com/firefly-iii/firefly-iii",
+      "website": "https://firefly-iii.org/"
     },
     "fleet-manager": {
       "added": "2026-11-20",
@@ -2932,7 +3006,8 @@
       "short": "Fast, fully validating Bitcoin Cash node with a built-in indexer",
       "title": "Flowee the Hub",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://codeberg.org/Flowee/thehub"
+      "upstreamRepo": "https://codeberg.org/Flowee/thehub",
+      "website": "https://flowee.org/"
     },
     "fmd-server": {
       "added": "2026-11-20",
@@ -2953,7 +3028,8 @@
       "short": "Self-hosted server for the FMD (Find My Device) Android app",
       "title": "FMD Server",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://gitlab.com/fmd-foss/fmd-server"
+      "upstreamRepo": "https://gitlab.com/fmd-foss/fmd-server",
+      "website": "https://fmd-foss.org/"
     },
     "forgejo": {
       "added": "2026-11-20",
@@ -2978,7 +3054,8 @@
       "short": "A painless self-hosted Git service",
       "title": "Forgejo",
       "updated": "2026-11-19",
-      "upstreamRepo": "https://codeberg.org/forgejo/forgejo"
+      "upstreamRepo": "https://codeberg.org/forgejo/forgejo",
+      "website": "https://forgejo.org/"
     },
     "forgejo-runner": {
       "added": "2026-11-20",
@@ -2999,7 +3076,8 @@
       "short": "A CI/CD runner for Forgejo Actions",
       "title": "Forgejo Runner",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://code.forgejo.org/forgejo/runner"
+      "upstreamRepo": "https://code.forgejo.org/forgejo/runner",
+      "website": "https://forgejo.org/"
     },
     "formbricks": {
       "added": "2026-11-20",
@@ -3040,7 +3118,8 @@
       "short": "Customer support ticketing with an email inbox and knowledge base",
       "title": "Frappe Helpdesk",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/frappe/helpdesk"
+      "upstreamRepo": "https://github.com/frappe/helpdesk",
+      "website": "https://frappe.io/helpdesk"
     },
     "freellmapi": {
       "added": "2026-11-20",
@@ -3084,7 +3163,8 @@
       "short": "Electrum server with Silent Payments scanning",
       "title": "Frigate Electrum Server",
       "updated": "2026-11-21",
-      "upstreamRepo": "https://github.com/sparrowwallet/frigate"
+      "upstreamRepo": "https://github.com/sparrowwallet/frigate",
+      "website": "https://github.com/sparrowwallet/frigate"
     },
     "frigate-blake2b": {
       "added": "2026-11-20",
@@ -3102,7 +3182,8 @@
       "short": "Knots BLAKE2b Electrum server with Silent Payments scanning",
       "title": "Frigate (BLAKE2b)",
       "updated": "2026-11-10",
-      "upstreamRepo": "https://github.com/sparrowwallet/frigate"
+      "upstreamRepo": "https://github.com/sparrowwallet/frigate",
+      "website": "https://github.com/sparrowwallet/frigate"
     },
     "frigate-blake2b-companion": {
       "added": "2026-11-20",
@@ -3122,7 +3203,8 @@
       "short": "Silent Payments Electrum server that runs on a pruned node",
       "title": "Frigate Electrum Server (BLAKE2b) Companion",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/sparrowwallet/frigate"
+      "upstreamRepo": "https://github.com/sparrowwallet/frigate",
+      "website": "https://github.com/sparrowwallet/frigate"
     },
     "frigate-sha256-companion": {
       "added": "2026-11-20",
@@ -3142,7 +3224,8 @@
       "short": "Silent Payments Electrum server that runs on a pruned node",
       "title": "Frigate Electrum Server (SHA256) Companion",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/sparrowwallet/frigate"
+      "upstreamRepo": "https://github.com/sparrowwallet/frigate",
+      "website": "https://github.com/sparrowwallet/frigate"
     },
     "fulcrum": {
       "added": "2026-11-20",
@@ -3169,7 +3252,8 @@
       "short": "A fast and efficient Electrum server that connects to your Bitcoin node.",
       "title": "Fulcrum",
       "updated": "2026-11-19",
-      "upstreamRepo": "https://github.com/cculianu/Fulcrum"
+      "upstreamRepo": "https://github.com/cculianu/Fulcrum",
+      "website": "https://github.com/cculianu/Fulcrum"
     },
     "fulcrum-bch": {
       "added": "2026-11-20",
@@ -3192,7 +3276,8 @@
       "short": "A fast and efficient Electrum server that connects to your Bitcoin Cash node.",
       "title": "Fulcrum BCH",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/cculianu/Fulcrum"
+      "upstreamRepo": "https://github.com/cculianu/Fulcrum",
+      "website": "https://github.com/cculianu/Fulcrum"
     },
     "fulcrum-pruned": {
       "added": "2026-11-20",
@@ -3212,7 +3297,8 @@
       "short": "A fast Electrum server for a pruned node, on the SHA256 or the BLAKE2b chain.",
       "title": "Fulcrum Pruned",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/cculianu/Fulcrum"
+      "upstreamRepo": "https://github.com/cculianu/Fulcrum",
+      "website": "https://github.com/cculianu/Fulcrum"
     },
     "fulcrum-testnet": {
       "added": "2026-11-20",
@@ -3233,7 +3319,8 @@
       "short": "A fast and efficient Electrum server that connects to your Bitcoin node.",
       "title": "Fulcrum (testnet4)",
       "updated": "2026-11-17",
-      "upstreamRepo": "https://github.com/cculianu/Fulcrum"
+      "upstreamRepo": "https://github.com/cculianu/Fulcrum",
+      "website": "https://github.com/cculianu/Fulcrum"
     },
     "garage": {
       "added": "2026-11-20",
@@ -3254,7 +3341,8 @@
       "short": "S3-compatible object storage for self-hosted deployments",
       "title": "Garage",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://git.deuxfleurs.fr/Deuxfleurs/garage"
+      "upstreamRepo": "https://git.deuxfleurs.fr/Deuxfleurs/garage",
+      "website": "https://garagehq.deuxfleurs.fr/"
     },
     "ghost": {
       "added": "2026-11-20",
@@ -3276,7 +3364,8 @@
       "short": "A self-hosted blogging platform",
       "title": "Ghost",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/TryGhost/ghost"
+      "upstreamRepo": "https://github.com/TryGhost/ghost",
+      "website": "https://ghost.org/"
     },
     "gitea": {
       "added": "2026-11-20",
@@ -3298,7 +3387,8 @@
       "short": "A painless self-hosted Git service",
       "title": "Gitea",
       "updated": "2026-11-16",
-      "upstreamRepo": "https://github.com/go-gitea/gitea"
+      "upstreamRepo": "https://github.com/go-gitea/gitea",
+      "website": "https://gitea.com/"
     },
     "gitea-runner": {
       "added": "2026-11-20",
@@ -3319,7 +3409,8 @@
       "short": "A CI/CD runner for Gitea Actions",
       "title": "Gitea Runner",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://gitea.com/gitea/runner"
+      "upstreamRepo": "https://gitea.com/gitea/runner",
+      "website": "https://gitea.com/"
     },
     "gitlab": {
       "added": "2026-11-20",
@@ -3340,7 +3431,8 @@
       "short": "Self-hosted Git forge with merge requests, issue tracking and CI/CD",
       "title": "GitLab",
       "updated": "2026-08-16",
-      "upstreamRepo": "https://gitlab.com/gitlab-org/omnibus-gitlab"
+      "upstreamRepo": "https://gitlab.com/gitlab-org/omnibus-gitlab",
+      "website": "https://about.gitlab.com/"
     },
     "gitlab-runner": {
       "added": "2026-11-20",
@@ -3361,7 +3453,8 @@
       "short": "Runs CI/CD jobs for the GitLab on this server",
       "title": "GitLab Runner",
       "updated": "2026-08-16",
-      "upstreamRepo": "https://gitlab.com/gitlab-org/gitlab-runner"
+      "upstreamRepo": "https://gitlab.com/gitlab-org/gitlab-runner",
+      "website": "https://docs.gitlab.com/runner/"
     },
     "go-quai": {
       "added": "2026-11-20",
@@ -3384,7 +3477,8 @@
       "short": "Quai Network node with built-in solo mining stratum (SHA-256, Scrypt, KawPoW)",
       "title": "Quai Network",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/dominant-strategies/go-quai"
+      "upstreamRepo": "https://github.com/dominant-strategies/go-quai",
+      "website": "https://qu.ai/"
     },
     "gobrrr-pool": {
       "added": "2026-11-20",
@@ -3427,7 +3521,8 @@
       "short": "Live 3D globe of public sensor data",
       "title": "God's Eye View",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/bilawalsidhu/gods-eye-view"
+      "upstreamRepo": "https://github.com/bilawalsidhu/gods-eye-view",
+      "website": "https://www.spatialintelligence.ai/p/i-open-sourced-gods-eye-view"
     },
     "grampsweb": {
       "added": "2026-11-30",
@@ -3447,7 +3542,8 @@
       "short": "Build a family tree together.",
       "title": "Gramps Web",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/gramps-project/gramps-web"
+      "upstreamRepo": "https://github.com/gramps-project/gramps-web",
+      "website": "https://www.grampsweb.org/"
     },
     "gridpool": {
       "added": "2026-11-20",
@@ -3508,7 +3604,8 @@
       "short": "Expose Datum Gateway to the internet via playit.gg",
       "title": "HashGG",
       "updated": "2026-10-25",
-      "upstreamRepo": "https://github.com/playit-cloud/playit-agent"
+      "upstreamRepo": "https://github.com/playit-cloud/playit-agent",
+      "website": "https://github.com/paulscode/hashgg"
     },
     "hashgg-companion": {
       "added": "2026-11-20",
@@ -3526,7 +3623,8 @@
       "short": "Expose the Companion Datum Gateway to the internet, alongside HashGG",
       "title": "HashGG Companion",
       "updated": "2026-10-25",
-      "upstreamRepo": "https://github.com/playit-cloud/playit-agent"
+      "upstreamRepo": "https://github.com/playit-cloud/playit-agent",
+      "website": "https://github.com/paulscode/hashgg"
     },
     "hashrate-autopilot": {
       "added": "2026-11-20",
@@ -3549,7 +3647,8 @@
       "short": "Automated Braiins hashpower bidding and mining dashboard",
       "title": "Hashrate Autopilot",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/rdouma/hashrate-autopilot"
+      "upstreamRepo": "https://github.com/rdouma/hashrate-autopilot",
+      "website": "https://github.com/rdouma/hashrate-autopilot"
     },
     "haven": {
       "added": "2026-11-20",
@@ -3569,7 +3668,8 @@
       "short": "High Availability Vault for Events on Nostr",
       "title": "HAVEN",
       "updated": "2026-07-30",
-      "upstreamRepo": "https://github.com/barrydeen/haven"
+      "upstreamRepo": "https://github.com/barrydeen/haven",
+      "website": "https://github.com/barrydeen/haven"
     },
     "headscale": {
       "added": "2026-11-27",
@@ -3610,7 +3710,8 @@
       "short": "View boosts & boostagrams from Podcasting 2.0 apps",
       "title": "Helipad",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/Podcastindex-org/helipad"
+      "upstreamRepo": "https://github.com/Podcastindex-org/helipad",
+      "website": "https://podcastindex.org/"
     },
     "helix-home": {
       "added": "2026-11-20",
@@ -3697,7 +3798,8 @@
       "short": "Self-improving autonomous AI agent that runs on your own server",
       "title": "Hermes Agent",
       "updated": "2026-11-03",
-      "upstreamRepo": "https://github.com/NousResearch/hermes-agent"
+      "upstreamRepo": "https://github.com/NousResearch/hermes-agent",
+      "website": "https://hermes-agent.nousresearch.com/"
     },
     "hermes-bridge": {
       "added": "2026-11-20",
@@ -3778,7 +3880,8 @@
       "short": "P2P Tunnels for instant access",
       "title": "Holesail",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/holesail/holesail-docker"
+      "upstreamRepo": "https://github.com/holesail/holesail-docker",
+      "website": "https://holesail.io/"
     },
     "home-assistant": {
       "added": "2026-11-20",
@@ -3799,7 +3902,8 @@
       "short": "Open source home automation that puts local control and privacy first",
       "title": "Home Assistant",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/home-assistant/core"
+      "upstreamRepo": "https://github.com/home-assistant/core",
+      "website": "https://homeassistant.io/"
     },
     "hoseki-sentinel": {
       "added": "2026-11-20",
@@ -3822,7 +3926,8 @@
       "short": "Privacy-first Bitcoin accounting for your stack",
       "title": "Bitcoin Control Center",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center"
+      "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
+      "website": "https://www.bitcoincontrolcenter.com/"
     },
     "hyperframes": {
       "added": "2026-11-20",
@@ -3883,7 +3988,8 @@
       "short": "Peer-to-peer network for I2P services and decentralized applications",
       "title": "I2Pd",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/PurpleI2P/i2pd"
+      "upstreamRepo": "https://github.com/PurpleI2P/i2pd",
+      "website": "https://i2pd.website/"
     },
     "imgcompress": {
       "added": "2026-11-20",
@@ -3926,7 +4032,8 @@
       "short": "High-performance self-hosted photo and video management",
       "title": "Immich",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/immich-app/immich"
+      "upstreamRepo": "https://github.com/immich-app/immich",
+      "website": "https://immich.app/"
     },
     "immichframe": {
       "added": "2026-11-20",
@@ -3969,7 +4076,8 @@
       "short": "A disposable email server with SMTP, webmail, and a REST API",
       "title": "Inbucket",
       "updated": "2026-10-24",
-      "upstreamRepo": "https://github.com/inbucket/inbucket"
+      "upstreamRepo": "https://github.com/inbucket/inbucket",
+      "website": "https://www.inbucket.org/"
     },
     "invidious": {
       "added": "2026-11-20",
@@ -4010,7 +4118,8 @@
       "short": "InterPlanetary File System",
       "title": "IPFS",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/ipfs/kubo"
+      "upstreamRepo": "https://github.com/ipfs/kubo",
+      "website": "https://ipfs.tech/"
     },
     "isso": {
       "added": "2026-11-20",
@@ -4033,7 +4142,8 @@
       "short": "A lightweight, privacy-friendly commenting server",
       "title": "Isso",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/isso-comments/isso"
+      "upstreamRepo": "https://github.com/isso-comments/isso",
+      "website": "https://isso-comments.de/"
     },
     "jam-v2": {
       "added": "2026-11-20",
@@ -4051,7 +4161,8 @@
       "short": "CoinJoin wallet powered by JoinMarket",
       "title": "Jam V2",
       "updated": "2026-11-19",
-      "upstreamRepo": "https://github.com/joinmarket-webui/jam"
+      "upstreamRepo": "https://github.com/joinmarket-webui/jam",
+      "website": "https://jamapp.org/"
     },
     "jam-xbt": {
       "added": "2026-11-20",
@@ -4092,7 +4203,8 @@
       "short": "The Free Software Media System",
       "title": "Jellyfin",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/jellyfin/jellyfin"
+      "upstreamRepo": "https://github.com/jellyfin/jellyfin",
+      "website": "https://jellyfin.org/"
     },
     "jitsi": {
       "added": "2026-11-20",
@@ -4113,7 +4225,8 @@
       "short": "Self-hosted video conferencing with Jitsi Meet",
       "title": "Jitsi Meet",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/jitsi/docker-jitsi-meet"
+      "upstreamRepo": "https://github.com/jitsi/docker-jitsi-meet",
+      "website": "https://jitsi.org/"
     },
     "joinmarket-ng": {
       "added": "2026-11-28",
@@ -4197,7 +4310,8 @@
       "short": "Modern solo Bitcoin mining pool with real-time dashboard",
       "title": "Kamado Pool",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/carbonatedberry/KamadoPool"
+      "upstreamRepo": "https://github.com/carbonatedberry/KamadoPool",
+      "website": "https://github.com/carbonatedberry/KamadoPool"
     },
     "karakeep": {
       "added": "2026-11-20",
@@ -4220,7 +4334,8 @@
       "short": "A self-hostable bookmark-everything app",
       "title": "Karakeep",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/karakeep-app/karakeep"
+      "upstreamRepo": "https://github.com/karakeep-app/karakeep",
+      "website": "https://karakeep.com/"
     },
     "kathreftestr": {
       "added": "2026-11-20",
@@ -4244,7 +4359,8 @@
       "short": "Mirror a livestream to Nostr (NIP-53), with Lightning zaps",
       "title": "Kathreftestr",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/bobodread876/kathreftestr"
+      "upstreamRepo": "https://github.com/bobodread876/kathreftestr",
+      "website": "https://bobodread876.github.io/kathreftestr/"
     },
     "keep": {
       "added": "2026-11-20",
@@ -4268,7 +4384,8 @@
       "short": "Always-on FROST threshold co-signer for Nostr and Bitcoin",
       "title": "Keep",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/privkeyio/keep"
+      "upstreamRepo": "https://github.com/privkeyio/keep",
+      "website": "https://privkey.io/"
     },
     "keila": {
       "added": "2026-11-20",
@@ -4288,7 +4405,8 @@
       "short": "Open-source newsletter tool: write and send email campaigns",
       "title": "Keila",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/pentacent/keila"
+      "upstreamRepo": "https://github.com/pentacent/keila",
+      "website": "https://www.keila.io/"
     },
     "key-value-copy": {
       "added": "2026-11-20",
@@ -4309,7 +4427,8 @@
       "short": "Secure key-value storage with encrypted export/import",
       "title": "Key Value Copy",
       "updated": "2026-10-25",
-      "upstreamRepo": "https://github.com/paulscode/key-value-copy"
+      "upstreamRepo": "https://github.com/paulscode/key-value-copy",
+      "website": "https://github.com/paulscode/key-value-copy"
     },
     "keycloak": {
       "added": "2026-11-20",
@@ -4392,7 +4511,8 @@
       "short": "Self-hosted time tracking",
       "title": "Kimai",
       "updated": "2026-10-23",
-      "upstreamRepo": "https://github.com/kimai/kimai"
+      "upstreamRepo": "https://github.com/kimai/kimai",
+      "website": "https://www.kimai.org/"
     },
     "kindle-bitcoin-display": {
       "added": "2026-11-20",
@@ -4415,7 +4535,8 @@
       "short": "Bitcoin status display for jailbroken Kindle e-readers",
       "title": "Kindle Bitcoin Display",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/dennisreimann/kindle-display"
+      "upstreamRepo": "https://github.com/dennisreimann/kindle-display",
+      "website": "https://d11n.net/kindle-status-display.html"
     },
     "kindle-md-reader": {
       "added": "2026-11-20",
@@ -4478,7 +4599,8 @@
       "short": "A Bitcoin Knots node on the BLAKE2b chain, pruned so it fits alongside another",
       "title": "Bitcoin Knots (BLAKE2b) Companion",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/bitcoinknots/bitcoin"
+      "upstreamRepo": "https://github.com/bitcoinknots/bitcoin",
+      "website": "https://bitcoinknots.org/"
     },
     "knots-prerdts": {
       "added": "2026-11-20",
@@ -4499,7 +4621,8 @@
       "short": "A pruned Bitcoin Knots node for the SHA256 chain, to run beside your main node",
       "title": "Bitcoin Knots (SHA256) Companion",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/paulscode/knots-sha256"
+      "upstreamRepo": "https://github.com/paulscode/knots-sha256",
+      "website": "https://github.com/paulscode/knots-sha256"
     },
     "knuth-bch": {
       "added": "2026-11-20",
@@ -4539,7 +4662,8 @@
       "short": "Teach and learn offline.",
       "title": "Kolibri",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/learningequality/kolibri"
+      "upstreamRepo": "https://github.com/learningequality/kolibri",
+      "website": "https://learningequality.org/kolibri/"
     },
     "labelbase": {
       "added": "2026-11-20",
@@ -4602,7 +4726,8 @@
       "short": "Lightning Address platform with Nostr Wallet Connect",
       "title": "LaWallet NWC",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/lawalletio/lawallet-nwc"
+      "upstreamRepo": "https://github.com/lawalletio/lawallet-nwc",
+      "website": "https://lawallet.io/"
     },
     "lidarr": {
       "added": "2026-11-20",
@@ -4625,7 +4750,8 @@
       "short": "Automatically find, download, and organize music",
       "title": "Lidarr",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/Lidarr/Lidarr"
+      "upstreamRepo": "https://github.com/Lidarr/Lidarr",
+      "website": "https://lidarr.audio/"
     },
     "lifttrace": {
       "added": "2026-11-20",
@@ -4665,7 +4791,8 @@
       "short": "Dashboard for your LND node — channels, fees, routing and rebalancing in one place",
       "title": "Lightning Control Center",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/lioranecho-cpu/lightning-control-center"
+      "upstreamRepo": "https://github.com/lioranecho-cpu/lightning-control-center",
+      "website": "https://satslist.shop/"
     },
     "lightning-fork": {
       "added": "2026-11-20",
@@ -4687,7 +4814,8 @@
       "short": "A Lightning Network node for the Bitcoin BLAKE2b chain, forked from LND",
       "title": "Lightning Fork",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/paulscode/lightning-fork"
+      "upstreamRepo": "https://github.com/paulscode/lightning-fork",
+      "website": "https://github.com/paulscode/lightning-fork"
     },
     "lightning-identity": {
       "added": "2026-11-20",
@@ -4705,7 +4833,8 @@
       "short": "Lightning Addresses, NIP-05 names, and Nostr Wallet Connect for your LND node.",
       "title": "Lightning Identity",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos"
+      "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos",
+      "website": "https://github.com/Start9-Community/lightning-identity-startos"
     },
     "lightning-jet": {
       "added": "2026-11-20",
@@ -4726,7 +4855,8 @@
       "short": "Fully automated rebalancer for LND Lightning nodes",
       "title": "Lightning Jet",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/drneski/lightning-jet"
+      "upstreamRepo": "https://github.com/drneski/lightning-jet",
+      "website": "https://github.com/drneski"
     },
     "lightning-server": {
       "added": "2026-11-20",
@@ -4746,7 +4876,8 @@
       "short": "Self-hosted Lightning Address server with Nostr zap receipts and payment notifications.",
       "title": "Lightning Server",
       "updated": "2026-11-26",
-      "upstreamRepo": "https://github.com/dplusplus1024/lightning-server"
+      "upstreamRepo": "https://github.com/dplusplus1024/lightning-server",
+      "website": "https://github.com/dplusplus1024/lightning-server"
     },
     "lightning-terminal": {
       "added": "2026-11-20",
@@ -4767,7 +4898,8 @@
       "short": "Your home for Lightning liquidity",
       "title": "Lightning Terminal",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/lightninglabs/lightning-terminal"
+      "upstreamRepo": "https://github.com/lightninglabs/lightning-terminal",
+      "website": "https://lightning.engineering/"
     },
     "lijox-adapter": {
       "added": "2026-11-20",
@@ -4808,7 +4940,8 @@
       "short": "Self-hosted bookmark manager",
       "title": "Linkding",
       "updated": "2026-11-16",
-      "upstreamRepo": "https://github.com/sissbruecker/linkding"
+      "upstreamRepo": "https://github.com/sissbruecker/linkding",
+      "website": "https://linkding.link/"
     },
     "linkwarden": {
       "added": "2026-11-20",
@@ -4831,7 +4964,8 @@
       "short": "Self-hosted, collaborative bookmark manager with link archiving (screenshots, PDFs, readability) and full-text search.",
       "title": "Linkwarden",
       "updated": "2026-11-17",
-      "upstreamRepo": "https://github.com/linkwarden/linkwarden"
+      "upstreamRepo": "https://github.com/linkwarden/linkwarden",
+      "website": "https://linkwarden.app/"
     },
     "litecoin": {
       "added": "2026-11-20",
@@ -4872,7 +5006,8 @@
       "short": "OpenAI-compatible LLM inference server (llama.cpp)",
       "title": "llama.cpp",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/ggml-org/llama.cpp"
+      "upstreamRepo": "https://github.com/ggml-org/llama.cpp",
+      "website": "https://github.com/ggml-org/llama.cpp"
     },
     "lnbits": {
       "added": "2026-11-20",
@@ -4893,7 +5028,8 @@
       "short": "A Bitcoin Lightning wallet and accounts system.",
       "title": "LNbits",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/lnbits/lnbits"
+      "upstreamRepo": "https://github.com/lnbits/lnbits",
+      "website": "https://lnbits.com/"
     },
     "lnd": {
       "added": "2026-11-20",
@@ -4916,7 +5052,8 @@
       "short": "A complete implementation of a Lightning Network node by Lightning Labs",
       "title": "LND",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/lightningnetwork/lnd"
+      "upstreamRepo": "https://github.com/lightningnetwork/lnd",
+      "website": "https://lightning.engineering/"
     },
     "lndg": {
       "added": "2026-11-20",
@@ -4939,7 +5076,8 @@
       "short": "Web UI and auto-rebalancer for LND routing node operators",
       "title": "LNDg",
       "updated": "2026-11-09",
-      "upstreamRepo": "https://github.com/cryptosharks131/lndg"
+      "upstreamRepo": "https://github.com/cryptosharks131/lndg",
+      "website": "https://x.com/cryptosharks131"
     },
     "magicwormholerelay": {
       "added": "2026-11-20",
@@ -5002,7 +5140,8 @@
       "short": "Self-hosted music scrobble database and listening statistics.",
       "title": "Maloja",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://github.com/krateng/maloja"
+      "upstreamRepo": "https://github.com/krateng/maloja",
+      "website": "https://maloja.krateng.ch/"
     },
     "manifold-fedimint-guardian": {
       "added": "2026-11-20",
@@ -5025,7 +5164,8 @@
       "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
       "title": "Manifold Fedimint Guardian",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/fedibtc/manifold"
+      "upstreamRepo": "https://github.com/fedibtc/manifold",
+      "website": "https://manifold.fedi.xyz/"
     },
     "maple-proxy": {
       "added": "2026-11-20",
@@ -5050,7 +5190,8 @@
       "short": "OpenAI-compatible proxy for Maple TEE infrastructure",
       "title": "Maple Proxy",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/MaplePrivacyLabs/Maple"
+      "upstreamRepo": "https://github.com/MaplePrivacyLabs/Maple",
+      "website": "https://trymaple.ai/"
     },
     "mattermost": {
       "added": "2026-11-20",
@@ -5072,7 +5213,8 @@
       "short": "Open source team collaboration and messaging platform",
       "title": "Mattermost",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/mattermost/mattermost"
+      "upstreamRepo": "https://github.com/mattermost/mattermost",
+      "website": "https://mattermost.com/"
     },
     "mautrix-signal": {
       "added": "2026-11-20",
@@ -5156,7 +5298,8 @@
       "short": "Self-hosted, lightweight note-taking service. Markdown-native, SQLite-backed, and fully yours.",
       "title": "Memos",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/usememos/memos"
+      "upstreamRepo": "https://github.com/usememos/memos",
+      "website": "https://usememos.com/"
     },
     "mempool": {
       "added": "2026-11-20",
@@ -5181,7 +5324,8 @@
       "short": "Be your own explorer® with The Mempool Open Source Project®",
       "title": "Mempool",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/mempool/mempool"
+      "upstreamRepo": "https://github.com/mempool/mempool",
+      "website": "https://mempool.space/"
     },
     "mempool-kilombino": {
       "added": "2026-11-20",
@@ -5221,7 +5365,8 @@
       "short": "Be your own explorer® with The Mempool Open Source Project®",
       "title": "Mempool Pruned",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/mempool/mempool"
+      "upstreamRepo": "https://github.com/mempool/mempool",
+      "website": "https://mempool.space/"
     },
     "metube": {
       "added": "2026-11-20",
@@ -5242,7 +5387,8 @@
       "short": "Web-based YouTube and more video downloader",
       "title": "MeTube",
       "updated": "2026-11-26",
-      "upstreamRepo": "https://github.com/alexta69/metube"
+      "upstreamRepo": "https://github.com/alexta69/metube",
+      "website": "https://github.com/alexta69/metube"
     },
     "minecraft": {
       "added": "2026-11-20",
@@ -5266,7 +5412,8 @@
       "short": "Java Edition Minecraft server with web-based management",
       "title": "Minecraft Server",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/itzg/docker-minecraft-server"
+      "upstreamRepo": "https://github.com/itzg/docker-minecraft-server",
+      "website": "https://www.minecraft.net/"
     },
     "miniflux": {
       "added": "2026-11-20",
@@ -5289,7 +5436,8 @@
       "short": "Minimalist and opinionated self-hosted RSS/Atom feed reader",
       "title": "Miniflux",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/miniflux/v2"
+      "upstreamRepo": "https://github.com/miniflux/v2",
+      "website": "https://miniflux.app/"
     },
     "mirall-relay": {
       "added": "2026-11-20",
@@ -5307,7 +5455,8 @@
       "short": "A blind relay for Mirall peer-to-peer connections",
       "title": "Mirall Relay",
       "updated": "2026-10-17",
-      "upstreamRepo": "https://github.com/ok/mirall-relay"
+      "upstreamRepo": "https://github.com/ok/mirall-relay",
+      "website": "https://mirall.app/"
     },
     "mkp224o-web": {
       "added": "2026-11-25",
@@ -5347,7 +5496,8 @@
       "short": "Local Monero blockchain explorer",
       "title": "MoneroBlock",
       "updated": "2026-11-08",
-      "upstreamRepo": "https://github.com/duggavo/MoneroBlock"
+      "upstreamRepo": "https://github.com/duggavo/MoneroBlock",
+      "website": "https://github.com/duggavo/MoneroBlock"
     },
     "monerod": {
       "added": "2026-11-20",
@@ -5370,7 +5520,8 @@
       "short": "A Monero Full Node",
       "title": "Monero",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/monero-project/monero"
+      "upstreamRepo": "https://github.com/monero-project/monero",
+      "website": "https://getmonero.org/"
     },
     "monetary-node": {
       "added": "2026-11-20",
@@ -5433,7 +5584,8 @@
       "short": "NO-KYC peer-to-peer Lightning Network Bitcoin exchange platform",
       "title": "Mostro",
       "updated": "2026-11-26",
-      "upstreamRepo": "https://github.com/MostroP2P/mostro"
+      "upstreamRepo": "https://github.com/MostroP2P/mostro",
+      "website": "https://mostro.network/"
     },
     "mrr-command-center": {
       "added": "2026-11-20",
@@ -5476,7 +5628,8 @@
       "short": "Scrobble your music plays to Last.fm, ListenBrainz, Maloja, and more.",
       "title": "Multi-Scrobbler",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/FoxxMD/multi-scrobbler"
+      "upstreamRepo": "https://github.com/FoxxMD/multi-scrobbler",
+      "website": "https://docs.multi-scrobbler.app/"
     },
     "my-speed": {
       "added": "2026-11-20",
@@ -5521,7 +5674,8 @@
       "short": "Self-hosted workflow automation with AI",
       "title": "n8n",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/n8n-io/n8n"
+      "upstreamRepo": "https://github.com/n8n-io/n8n",
+      "website": "https://n8n.io/"
     },
     "namecoin-electrumx": {
       "added": "2026-11-20",
@@ -5544,7 +5698,8 @@
       "short": "Electrum protocol server for Namecoin — lets light wallets resolve names and verify transactions",
       "title": "Namecoin ElectrumX",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/spesmilo/electrumx"
+      "upstreamRepo": "https://github.com/spesmilo/electrumx",
+      "website": "https://www.namecoin.org/"
     },
     "namecoind": {
       "added": "2026-11-20",
@@ -5565,7 +5720,8 @@
       "short": "A Namecoin Full Node by Namecoin Core",
       "title": "Namecoin Core",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/namecoin/namecoin-core"
+      "upstreamRepo": "https://github.com/namecoin/namecoin-core",
+      "website": "https://www.namecoin.org/"
     },
     "navidrome": {
       "added": "2026-11-20",
@@ -5588,7 +5744,8 @@
       "short": "Self-hosted music streaming server with a Subsonic-compatible API.",
       "title": "Navidrome",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/navidrome/navidrome"
+      "upstreamRepo": "https://github.com/navidrome/navidrome",
+      "website": "https://www.navidrome.org/"
     },
     "nethermind": {
       "added": "2026-11-24",
@@ -5669,7 +5826,8 @@
       "short": "A safe home for all your data",
       "title": "Nextcloud",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/nextcloud/docker"
+      "upstreamRepo": "https://github.com/nextcloud/docker",
+      "website": "https://nextcloud.com/"
     },
     "nextcloud-talk-hpb": {
       "added": "2026-11-20",
@@ -5688,7 +5846,8 @@
       "short": "Group video calls for Nextcloud Talk",
       "title": "Nextcloud Talk HPB",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/strukturag/nextcloud-spreed-signaling"
+      "upstreamRepo": "https://github.com/strukturag/nextcloud-spreed-signaling",
+      "website": "https://nextcloud-talk.readthedocs.io/en/latest/quick-install/"
     },
     "nextexplorer": {
       "added": "2026-11-20",
@@ -5709,7 +5868,8 @@
       "short": "Browse, preview, and share your files from a browser",
       "title": "NextExplorer",
       "updated": "2026-11-06",
-      "upstreamRepo": "https://github.com/nxzai/NextExplorer"
+      "upstreamRepo": "https://github.com/nxzai/NextExplorer",
+      "website": "https://explorer.nxz.ai/"
     },
     "nimbus": {
       "added": "2026-11-24",
@@ -5770,7 +5930,8 @@
       "short": "Privacy-respecting front-end for X (Twitter)",
       "title": "Nitter",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/zedeus/nitter"
+      "upstreamRepo": "https://github.com/zedeus/nitter",
+      "website": "https://github.com/zedeus/nitter"
     },
     "nocturne": {
       "added": "2026-11-20",
@@ -5813,7 +5974,8 @@
       "short": "Wire together devices, APIs, and online services in a visual browser editor.",
       "title": "Node-RED",
       "updated": "2026-11-17",
-      "upstreamRepo": "https://github.com/node-red/node-red"
+      "upstreamRepo": "https://github.com/node-red/node-red",
+      "website": "https://nodered.org/"
     },
     "nomadnet": {
       "added": "2026-11-20",
@@ -5836,7 +5998,8 @@
       "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
       "title": "Nomad Network",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/markqvist/NomadNet"
+      "upstreamRepo": "https://github.com/markqvist/NomadNet",
+      "website": "https://reticulum.network/"
     },
     "nostr-rs-relay": {
       "added": "2026-11-20",
@@ -5858,7 +6021,8 @@
       "short": "A Nostr relay, written in Rust",
       "title": "Nostr RS Relay",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://sr.ht/~gheartsfield/nostr-rs-relay"
+      "upstreamRepo": "https://sr.ht/~gheartsfield/nostr-rs-relay",
+      "website": "https://nostr.com/"
     },
     "nostr-vault": {
       "added": "2026-11-27",
@@ -5900,7 +6064,8 @@
       "short": "Private mesh VPN over Nostr",
       "title": "Nostr VPN",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/mmalmi/nostr-vpn"
+      "upstreamRepo": "https://github.com/mmalmi/nostr-vpn",
+      "website": "https://github.com/mmalmi/nostr-vpn"
     },
     "ntfy": {
       "added": "2026-11-20",
@@ -5922,7 +6087,8 @@
       "short": "Self-hosted push notification service",
       "title": "NTFY",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/binwiederhier/ntfy"
+      "upstreamRepo": "https://github.com/binwiederhier/ntfy",
+      "website": "https://ntfy.sh/"
     },
     "nutcracker": {
       "added": "2026-11-20",
@@ -5945,7 +6111,8 @@
       "short": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",
       "title": "Nutcracker",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/cashubtc/nutshell"
+      "upstreamRepo": "https://github.com/cashubtc/nutshell",
+      "website": "https://cashu.space/"
     },
     "nutritrace": {
       "added": "2026-11-20",
@@ -6006,7 +6173,8 @@
       "short": "Efficient Usenet downloader",
       "title": "NZBGet",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://github.com/nzbgetcom/nzbget"
+      "upstreamRepo": "https://github.com/nzbgetcom/nzbget",
+      "website": "https://nzbget.com/"
     },
     "obsidian-livesync": {
       "added": "2026-11-20",
@@ -6024,7 +6192,8 @@
       "short": "Sync server for the Obsidian Self-hosted LiveSync plugin",
       "title": "Obsidian LiveSync",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/vrtmrz/obsidian-livesync"
+      "upstreamRepo": "https://github.com/vrtmrz/obsidian-livesync",
+      "website": "https://github.com/vrtmrz/obsidian-livesync"
     },
     "ocean-terminal": {
       "added": "2026-11-20",
@@ -6086,7 +6255,8 @@
       "short": "Chat & build with open models",
       "title": "Ollama",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/ollama/ollama"
+      "upstreamRepo": "https://github.com/ollama/ollama",
+      "website": "https://ollama.com/"
     },
     "onlyoffice-docs": {
       "added": "2026-11-20",
@@ -6107,7 +6277,8 @@
       "short": "The office suite behind the ONLYOFFICE app for Nextcloud",
       "title": "ONLYOFFICE Docs",
       "updated": "2026-11-10",
-      "upstreamRepo": "https://github.com/ONLYOFFICE/DocumentServer"
+      "upstreamRepo": "https://github.com/ONLYOFFICE/DocumentServer",
+      "website": "https://www.onlyoffice.com/"
     },
     "open-webui": {
       "added": "2026-11-20",
@@ -6128,7 +6299,8 @@
       "short": "Self-hosted AI platform designed to operate entirely offline",
       "title": "Open WebUI",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/open-webui/open-webui"
+      "upstreamRepo": "https://github.com/open-webui/open-webui",
+      "website": "https://docs.openwebui.com/"
     },
     "openclaw": {
       "added": "2026-11-20",
@@ -6149,7 +6321,8 @@
       "short": "Personal AI assistant that runs on your own server",
       "title": "OpenClaw",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/openclaw/openclaw"
+      "upstreamRepo": "https://github.com/openclaw/openclaw",
+      "website": "https://github.com/openclaw/openclaw"
     },
     "openclaw-extrabutter": {
       "added": "2026-11-20",
@@ -6189,7 +6362,8 @@
       "short": "Self-hosted AI coding agent with a web interface",
       "title": "OpenCode",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/anomalyco/opencode"
+      "upstreamRepo": "https://github.com/anomalyco/opencode",
+      "website": "https://opencode.ai/"
     },
     "openhamclock": {
       "added": "2026-11-23",
@@ -6232,7 +6406,8 @@
       "short": "Self-hosted search and extraction API with MCP support",
       "title": "OpenSERP",
       "updated": "2026-10-24",
-      "upstreamRepo": "https://github.com/karust/openserp"
+      "upstreamRepo": "https://github.com/karust/openserp",
+      "website": "https://openserp.org/"
     },
     "openwhispr": {
       "added": "2026-11-20",
@@ -6273,7 +6448,8 @@
       "short": "A capable LLM on budget, upgradable hardware",
       "title": "Outcrop",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/paulscode/outcrop"
+      "upstreamRepo": "https://github.com/paulscode/outcrop",
+      "website": "https://github.com/paulscode/outcrop"
     },
     "outline": {
       "added": "2026-11-20",
@@ -6314,7 +6490,8 @@
       "short": "Private period and menstrual cycle tracker",
       "title": "Ovumcy",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/ovumcy/ovumcy-web"
+      "upstreamRepo": "https://github.com/ovumcy/ovumcy-web",
+      "website": "https://ovumcy.com/"
     },
     "owncast": {
       "added": "2026-11-20",
@@ -6336,7 +6513,8 @@
       "short": "Self-hosted live streaming with chat",
       "title": "Owncast",
       "updated": "2026-11-16",
-      "upstreamRepo": "https://github.com/owncast/owncast"
+      "upstreamRepo": "https://github.com/owncast/owncast",
+      "website": "https://owncast.online/"
     },
     "owntracks-recorder": {
       "added": "2026-11-20",
@@ -6357,7 +6535,8 @@
       "short": "Self-hosted location tracking for the OwnTracks apps",
       "title": "OwnTracks Recorder",
       "updated": "2026-11-21",
-      "upstreamRepo": "https://github.com/owntracks/recorder"
+      "upstreamRepo": "https://github.com/owntracks/recorder",
+      "website": "https://owntracks.org/"
     },
     "p2pool": {
       "added": "2026-11-20",
@@ -6380,7 +6559,8 @@
       "short": "A decentralized, permissionless, 0%-fee Monero mining pool",
       "title": "P2Pool",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/SChernykh/p2pool"
+      "upstreamRepo": "https://github.com/SChernykh/p2pool",
+      "website": "https://p2pool.io/"
     },
     "pactd": {
       "added": "2026-11-20",
@@ -6404,7 +6584,8 @@
       "short": "Sovereign agent relationship bonds over Nostr & Lightning",
       "title": "Pact",
       "updated": "2026-11-10",
-      "upstreamRepo": "https://github.com/bobodread876/pact"
+      "upstreamRepo": "https://github.com/bobodread876/pact",
+      "website": "https://pactprotocol.dev/"
     },
     "pagecase": {
       "added": "2026-11-20",
@@ -6488,7 +6669,8 @@
       "short": "Self-hosted document management system",
       "title": "Paperless-ngx",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/paperless-ngx/paperless-ngx"
+      "upstreamRepo": "https://github.com/paperless-ngx/paperless-ngx",
+      "website": "https://docs.paperless-ngx.com/"
     },
     "papra": {
       "added": "2026-11-20",
@@ -6509,7 +6691,8 @@
       "short": "Minimalist document management and archiving",
       "title": "Papra",
       "updated": "2026-10-23",
-      "upstreamRepo": "https://github.com/papra-hq/papra"
+      "upstreamRepo": "https://github.com/papra-hq/papra",
+      "website": "https://papra.app/"
     },
     "paseo": {
       "added": "2026-11-20",
@@ -6527,7 +6710,8 @@
       "short": "Run coding agents on your server, from anywhere",
       "title": "Paseo",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/getpaseo/paseo"
+      "upstreamRepo": "https://github.com/getpaseo/paseo",
+      "website": "https://paseo.sh/"
     },
     "payment-name": {
       "added": "2026-11-20",
@@ -6550,7 +6734,8 @@
       "short": "Get paid by name instead of by a long random address.",
       "title": "Payment Name",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/bitsagarob/payment-name-startos"
+      "upstreamRepo": "https://github.com/bitsagarob/payment-name-startos",
+      "website": "https://github.com/bitcoin/bips/blob/master/bip-0353.mediawiki"
     },
     "peerswap": {
       "added": "2026-11-20",
@@ -6592,7 +6777,8 @@
       "short": "Federated video hosting and live streaming with peer-to-peer playback",
       "title": "PeerTube",
       "updated": "2026-11-16",
-      "upstreamRepo": "https://github.com/Chocobozzz/PeerTube"
+      "upstreamRepo": "https://github.com/Chocobozzz/PeerTube",
+      "website": "https://joinpeertube.org/"
     },
     "penpot": {
       "added": "2026-11-20",
@@ -6634,7 +6820,8 @@
       "short": "Lightning backend for Phoenix Wallet",
       "title": "phoenixd",
       "updated": "2026-11-09",
-      "upstreamRepo": "https://github.com/ACINQ/phoenixd"
+      "upstreamRepo": "https://github.com/ACINQ/phoenixd",
+      "website": "https://phoenix.acinq.co/server/"
     },
     "photon": {
       "added": "2026-11-20",
@@ -6695,7 +6882,8 @@
       "short": "Rent Bitcoin hashrate on your own terms",
       "title": "Pickhash",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://github.com/paulscode/pickhash"
+      "upstreamRepo": "https://github.com/paulscode/pickhash",
+      "website": "https://github.com/paulscode/pickhash"
     },
     "pocket-id": {
       "added": "2026-11-20",
@@ -6716,7 +6904,8 @@
       "short": "A simple OIDC provider that lets users sign in with passkeys",
       "title": "Pocket ID",
       "updated": "2026-11-16",
-      "upstreamRepo": "https://github.com/pocket-id/pocket-id"
+      "upstreamRepo": "https://github.com/pocket-id/pocket-id",
+      "website": "https://pocket-id.org/"
     },
     "pogolo": {
       "added": "2026-11-20",
@@ -6739,7 +6928,8 @@
       "short": "Solo, db-less Bitcoin mining pool for your LAN",
       "title": "pogolo",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/0xf0xx0/pogolo"
+      "upstreamRepo": "https://github.com/0xf0xx0/pogolo",
+      "website": "https://github.com/0xf0xx0/pogolo"
     },
     "ppq-private-mode": {
       "added": "2026-11-20",
@@ -6762,7 +6952,8 @@
       "short": "End-to-end encrypted proxy for PPQ.AI private (TEE) AI models",
       "title": "PPQ Private Mode",
       "updated": "2026-11-16",
-      "upstreamRepo": "https://github.com/PayPerQ/ppq-private-mode-proxy"
+      "upstreamRepo": "https://github.com/PayPerQ/ppq-private-mode-proxy",
+      "website": "https://ppq.ai/"
     },
     "primal-web": {
       "added": "2026-11-20",
@@ -6784,7 +6975,8 @@
       "short": "Fast, polished web client for the Nostr protocol",
       "title": "Primal",
       "updated": "2026-10-09",
-      "upstreamRepo": "https://github.com/PrimalHQ/primal-web-app"
+      "upstreamRepo": "https://github.com/PrimalHQ/primal-web-app",
+      "website": "https://primal.net/"
     },
     "privatebin": {
       "added": "2026-11-20",
@@ -6842,7 +7034,8 @@
       "short": "Open-source fleet management for bitcoin miners",
       "title": "Proto Fleet",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/block/proto-fleet"
+      "upstreamRepo": "https://github.com/block/proto-fleet",
+      "website": "https://proto.xyz/"
     },
     "prowlarr": {
       "added": "2026-11-20",
@@ -6863,7 +7056,8 @@
       "short": "Indexer manager for Sonarr, Radarr and other media apps",
       "title": "Prowlarr",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/Prowlarr/Prowlarr"
+      "upstreamRepo": "https://github.com/Prowlarr/Prowlarr",
+      "website": "https://prowlarr.com/"
     },
     "public-pool": {
       "added": "2026-11-20",
@@ -6887,7 +7081,8 @@
       "short": "Open source Bitcoin mining pool.",
       "title": "Public Pool",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/benjamin-wilson/public-pool"
+      "upstreamRepo": "https://github.com/benjamin-wilson/public-pool",
+      "website": "https://web.public-pool.io/"
     },
     "public-pool-web": {
       "added": "2026-11-20",
@@ -6910,7 +7105,8 @@
       "short": "Modern web interface for managing your Public Pool's data",
       "title": "Public Pool's Web",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/martinbarilik/public-pool-web"
+      "upstreamRepo": "https://github.com/martinbarilik/public-pool-web",
+      "website": "https://github.com/martinbarilik/public-pool-web"
     },
     "pushtx": {
       "added": "2026-11-20",
@@ -6931,7 +7127,8 @@
       "short": "NFC Push TX allows single-tap broadcast of freshly-signed transactions from a COLDCARD and hopefully others soon(tm)",
       "title": "NFC Push TX",
       "updated": "2026-07-26",
-      "upstreamRepo": "https://github.com/remcoros/pushtx-startos"
+      "upstreamRepo": "https://github.com/remcoros/pushtx-startos",
+      "website": "https://pushtx.org/"
     },
     "pyblock-miner": {
       "added": "2026-11-20",
@@ -6972,7 +7169,8 @@
       "short": "BitTorrent client with a web interface",
       "title": "qBittorrent",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/qbittorrent/qBittorrent"
+      "upstreamRepo": "https://github.com/qbittorrent/qBittorrent",
+      "website": "https://www.qbittorrent.org/"
     },
     "quai-dashboard": {
       "added": "2026-11-20",
@@ -6995,7 +7193,8 @@
       "short": "Mining dashboard for your Quai solo mining node",
       "title": "Quai Mining Dashboard",
       "updated": "2026-10-09",
-      "upstreamRepo": "https://github.com/Start9-Community/quai-dashboard-startos"
+      "upstreamRepo": "https://github.com/Start9-Community/quai-dashboard-startos",
+      "website": "https://www.awfulwafflemining.com/"
     },
     "radarr": {
       "added": "2026-11-20",
@@ -7016,7 +7215,8 @@
       "short": "Movie collection manager",
       "title": "Radarr",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/Radarr/Radarr"
+      "upstreamRepo": "https://github.com/Radarr/Radarr",
+      "website": "https://radarr.video/"
     },
     "radicale": {
       "added": "2026-11-20",
@@ -7037,7 +7237,8 @@
       "short": "CalDAV and CardDAV server with browser-based sharing",
       "title": "Radicale",
       "updated": "2026-11-17",
-      "upstreamRepo": "https://github.com/Kozea/Radicale"
+      "upstreamRepo": "https://github.com/Kozea/Radicale",
+      "website": "https://radicale.org/"
     },
     "rakazo": {
       "added": "2026-11-20",
@@ -7097,7 +7298,8 @@
       "short": "Experimental Bitcoin full node",
       "title": "rbitcoin",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin"
+      "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
+      "website": "https://github.com/rbitcoin-org/rbitcoin"
     },
     "rbitcoin-space": {
       "added": "2026-11-20",
@@ -7117,7 +7319,8 @@
       "short": "Explore mainnet through your rbitcoin node",
       "title": "rbitcoin.space",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/smolcars/rbitcoin-space"
+      "upstreamRepo": "https://github.com/smolcars/rbitcoin-space",
+      "website": "https://rbitcoin.space/"
     },
     "readstr": {
       "added": "2026-11-20",
@@ -7140,7 +7343,8 @@
       "short": "Google Reader-style feed aggregator for RSS and Nostr",
       "title": "Readstr",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/privkeyio/readstr"
+      "upstreamRepo": "https://github.com/privkeyio/readstr",
+      "website": "https://github.com/privkeyio/readstr"
     },
     "reticulum-meshchat": {
       "added": "2026-11-20",
@@ -7163,7 +7367,8 @@
       "short": "Encrypted mesh messaging over Reticulum — no servers, no accounts",
       "title": "Reticulum MeshChat",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/liamcottle/reticulum-meshchat"
+      "upstreamRepo": "https://github.com/liamcottle/reticulum-meshchat",
+      "website": "https://reticulum.network/"
     },
     "ride-the-lightning": {
       "added": "2026-11-20",
@@ -7184,7 +7389,8 @@
       "short": "A web user interface for managing lightning nodes",
       "title": "Ride The Lightning",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/Ride-The-Lightning/RTL"
+      "upstreamRepo": "https://github.com/Ride-The-Lightning/RTL",
+      "website": "https://ridethelightning.info/"
     },
     "roblosats": {
       "added": "2026-11-20",
@@ -7246,7 +7452,8 @@
       "short": "A simple and private p2p bitcoin exchange",
       "title": "RoboSats",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/RoboSats/robosats"
+      "upstreamRepo": "https://github.com/RoboSats/robosats",
+      "website": "https://learn.robosats.com/"
     },
     "robosats-watcher": {
       "added": "2026-11-20",
@@ -7291,7 +7498,8 @@
       "short": "A self-hosted ROM manager for browsing and organizing game libraries",
       "title": "RomM",
       "updated": "2026-11-09",
-      "upstreamRepo": "https://github.com/rommapp/romm"
+      "upstreamRepo": "https://github.com/rommapp/romm",
+      "website": "https://romm.app/"
     },
     "route96": {
       "added": "2026-11-20",
@@ -7316,7 +7524,8 @@
       "short": "Blossom media server for Nostr",
       "title": "route96 (Blossom)",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/v0l/route96"
+      "upstreamRepo": "https://github.com/v0l/route96",
+      "website": "https://github.com/v0l/route96"
     },
     "routstr": {
       "added": "2026-11-20",
@@ -7379,7 +7588,8 @@
       "short": "Your own ID and relay server for RustDesk remote desktop",
       "title": "RustDesk Server",
       "updated": "2026-11-17",
-      "upstreamRepo": "https://github.com/rustdesk/rustdesk-server"
+      "upstreamRepo": "https://github.com/rustdesk/rustdesk-server",
+      "website": "https://rustdesk.com/"
     },
     "s-watcher": {
       "added": "2026-11-20",
@@ -7400,7 +7610,8 @@
       "short": "Watch Bitcoin addresses using your own Electrs",
       "title": "s/watcher",
       "updated": "2026-10-30",
-      "upstreamRepo": "https://github.com/StellarStoic/swatcher"
+      "upstreamRepo": "https://github.com/StellarStoic/swatcher",
+      "website": "https://github.com/StellarStoic/swatcher"
     },
     "sabi9": {
       "added": "2026-11-20",
@@ -7521,7 +7732,8 @@
       "short": "Design Bitcoin miniscript policies, then build and send",
       "title": "Scriptwerk",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/kwadde-cmyk/scriptwerk-startos"
+      "upstreamRepo": "https://github.com/kwadde-cmyk/scriptwerk-startos",
+      "website": "https://github.com/kwadde-cmyk/scriptwerk-startos"
     },
     "searxng": {
       "added": "2026-11-20",
@@ -7542,7 +7754,8 @@
       "short": "Privacy-preserving internet metasearch engine.",
       "title": "SearXNG",
       "updated": "2026-11-14",
-      "upstreamRepo": "https://github.com/searxng/searxng"
+      "upstreamRepo": "https://github.com/searxng/searxng",
+      "website": "https://docs.searxng.org/"
     },
     "seerr": {
       "added": "2026-11-20",
@@ -7565,7 +7778,8 @@
       "short": "Media discovery and requests for Jellyfin",
       "title": "Seerr",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/seerr-team/seerr"
+      "upstreamRepo": "https://github.com/seerr-team/seerr",
+      "website": "https://seerr.dev/"
     },
     "seerrng": {
       "added": "2026-11-20",
@@ -7606,7 +7820,8 @@
       "short": "Self-sovereign Serper-compatible search API - own your AI's search capability.",
       "title": "Serper Clone",
       "updated": "2026-10-25",
-      "upstreamRepo": "https://github.com/paulscode/searxng-serper-bridge"
+      "upstreamRepo": "https://github.com/paulscode/searxng-serper-bridge",
+      "website": "https://paulscode.com/"
     },
     "shelfarr": {
       "added": "2026-11-20",
@@ -7627,7 +7842,8 @@
       "short": "Request, download, and organize ebooks and audiobooks",
       "title": "Shelfarr",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://github.com/Pedro-Revez-Silva/shelfarr"
+      "upstreamRepo": "https://github.com/Pedro-Revez-Silva/shelfarr",
+      "website": "https://shelfarr.org/"
     },
     "sift": {
       "added": "2026-11-23",
@@ -7645,7 +7861,8 @@
       "short": "Mark mempool transactions so Knots leaves them out of the block",
       "title": "Sift",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/Maveth/filter_sidecar"
+      "upstreamRepo": "https://github.com/Maveth/filter_sidecar",
+      "website": "https://github.com/Maveth/filter_sidecar"
     },
     "siftstr": {
       "added": "2026-11-20",
@@ -7686,7 +7903,8 @@
       "short": "Drive Signal Messenger from your own software over a token-authenticated API.",
       "title": "Signal Messenger Bridge",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://github.com/bbernhard/signal-cli-rest-api"
+      "upstreamRepo": "https://github.com/bbernhard/signal-cli-rest-api",
+      "website": "https://github.com/bbernhard/signal-cli-rest-api"
     },
     "signet": {
       "added": "2026-11-20",
@@ -7747,7 +7965,8 @@
       "short": "Freedom & security of your communications",
       "title": "SimpleX Server",
       "updated": "2026-11-14",
-      "upstreamRepo": "https://github.com/simplex-chat/simplexmq"
+      "upstreamRepo": "https://github.com/simplex-chat/simplexmq",
+      "website": "https://simplex.chat/"
     },
     "simplex-websocket-bridge": {
       "added": "2026-11-20",
@@ -7768,7 +7987,8 @@
       "short": "A Websocket bridge to the SimpleX messaging network",
       "title": "SimpleX Websocket Bridge",
       "updated": "2026-11-03",
-      "upstreamRepo": "https://github.com/simplex-chat/simplex-chat"
+      "upstreamRepo": "https://github.com/simplex-chat/simplex-chat",
+      "website": "https://simplex.chat/"
     },
     "slipgate": {
       "added": "2026-11-24",
@@ -7868,7 +8088,8 @@
       "short": "Track equipment and who has it.",
       "title": "Snipe-IT",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/grokability/snipe-it"
+      "upstreamRepo": "https://github.com/grokability/snipe-it",
+      "website": "https://snipeitapp.com/"
     },
     "snowflake": {
       "added": "2026-11-20",
@@ -7891,7 +8112,8 @@
       "short": "Help censored users reach Tor by running a Snowflake proxy",
       "title": "Snowflake",
       "updated": "2026-11-19",
-      "upstreamRepo": "https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake"
+      "upstreamRepo": "https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake",
+      "website": "https://snowflake.torproject.org/"
     },
     "solidtime": {
       "added": "2026-11-20",
@@ -7932,7 +8154,8 @@
       "short": "Automatically find, download, and organize TV shows",
       "title": "Sonarr",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/Sonarr/Sonarr"
+      "upstreamRepo": "https://github.com/Sonarr/Sonarr",
+      "website": "https://sonarr.tv/"
     },
     "sovereign-swap-client": {
       "added": "2026-11-20",
@@ -7993,7 +8216,8 @@
       "short": "Sovereign Bitcoin identities.",
       "title": "Spaces",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/spacesops/spaced"
+      "upstreamRepo": "https://github.com/spacesops/spaced",
+      "website": "https://spacesprotocol.org/"
     },
     "spaces-hex-tool": {
       "added": "2026-11-20",
@@ -8034,7 +8258,8 @@
       "short": "Sparrow - Desktop Wallet In Your Browser",
       "title": "Sparrow",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/sparrowwallet/sparrow"
+      "upstreamRepo": "https://github.com/sparrowwallet/sparrow",
+      "website": "https://sparrowwallet.com/"
     },
     "spcommit-checkpoint": {
       "added": "2026-11-20",
@@ -8075,7 +8300,8 @@
       "short": "A Bitcoin wallet UI focused on multisig and hardware wallet workflows.",
       "title": "Specter",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/cryptoadvance/specter-desktop"
+      "upstreamRepo": "https://github.com/cryptoadvance/specter-desktop",
+      "website": "https://specter.solutions/"
     },
     "splayed": {
       "added": "2026-11-20",
@@ -8118,7 +8344,8 @@
       "short": "Free and open source expense sharing app",
       "title": "Spliit",
       "updated": "2026-10-24",
-      "upstreamRepo": "https://github.com/spliit-app/spliit"
+      "upstreamRepo": "https://github.com/spliit-app/spliit",
+      "website": "https://spliit.app/"
     },
     "stalwart": {
       "added": "2026-11-20",
@@ -8139,7 +8366,8 @@
       "short": "All-in-one mail and collaboration server",
       "title": "Stalwart",
       "updated": "2026-11-30",
-      "upstreamRepo": "https://github.com/stalwartlabs/stalwart"
+      "upstreamRepo": "https://github.com/stalwartlabs/stalwart",
+      "website": "https://stalw.art/"
     },
     "standardnotes-server": {
       "added": "2026-11-20",
@@ -8162,7 +8390,8 @@
       "short": "Self-hosted sync server and web app for Standard Notes",
       "title": "Standard Notes Server",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://github.com/standardnotes/server"
+      "upstreamRepo": "https://github.com/standardnotes/server",
+      "website": "https://standardnotes.com/"
     },
     "start9-pages": {
       "added": "2026-11-20",
@@ -8183,7 +8412,8 @@
       "short": "Self-host static websites",
       "title": "Start9 Pages",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/Start9Labs/start9-pages-startos"
+      "upstreamRepo": "https://github.com/Start9Labs/start9-pages-startos",
+      "website": "https://github.com/Start9Labs/start9-pages-startos"
     },
     "startos-registry": {
       "added": "2026-11-20",
@@ -8204,7 +8434,8 @@
       "short": "Host independent StartOS package registries",
       "title": "StartOS Registry",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/Start9Labs/start-technologies"
+      "upstreamRepo": "https://github.com/Start9Labs/start-technologies",
+      "website": "https://github.com/Start9Labs/start-technologies/"
     },
     "stash": {
       "added": "2026-11-20",
@@ -8228,7 +8459,8 @@
       "short": "Your private on-device AI inbox — hoard everything, find anything",
       "title": "Stash",
       "updated": "2026-10-24",
-      "upstreamRepo": "https://github.com/savewithstash/stash"
+      "upstreamRepo": "https://github.com/savewithstash/stash",
+      "website": "https://github.com/savewithstash/stash"
     },
     "stirling-pdf": {
       "added": "2026-11-20",
@@ -8251,7 +8483,8 @@
       "short": "Self-hosted tools to edit, convert, and OCR your PDFs",
       "title": "Stirling PDF",
       "updated": "2026-11-22",
-      "upstreamRepo": "https://github.com/Stirling-Tools/Stirling-PDF"
+      "upstreamRepo": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "website": "https://stirlingpdf.com/"
     },
     "strata": {
       "added": "2026-11-20",
@@ -8272,7 +8505,8 @@
       "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
       "title": "Strata",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/Niko1221/Strata"
+      "upstreamRepo": "https://github.com/Niko1221/Strata",
+      "website": "https://github.com/Niko1221/Strata"
     },
     "stratum-v2": {
       "added": "2026-11-20",
@@ -8293,7 +8527,8 @@
       "short": "Connect SV1 miners to Stratum V2 pools",
       "title": "Stratum V2",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/stratum-mining/sv2-apps"
+      "upstreamRepo": "https://github.com/stratum-mining/sv2-apps",
+      "website": "https://stratumprotocol.org/"
     },
     "stratum-v2-pool": {
       "added": "2026-11-20",
@@ -8314,7 +8549,8 @@
       "short": "Run your own Stratum V2 mining pool",
       "title": "Stratum V2 Pool",
       "updated": "2026-11-10",
-      "upstreamRepo": "https://github.com/stratum-mining/sv2-apps"
+      "upstreamRepo": "https://github.com/stratum-mining/sv2-apps",
+      "website": "https://stratumprotocol.org/"
     },
     "strfry": {
       "added": "2026-11-20",
@@ -8418,7 +8654,8 @@
       "short": "A battle-tested implementation of Matrix, the killer of all messaging apps.",
       "title": "Synapse",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/element-hq/synapse"
+      "upstreamRepo": "https://github.com/element-hq/synapse",
+      "website": "https://matrix.org/"
     },
     "syncthing": {
       "added": "2026-11-28",
@@ -8438,7 +8675,8 @@
       "short": "Sync folders between devices",
       "title": "Syncthing",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/syncthing/syncthing"
+      "upstreamRepo": "https://github.com/syncthing/syncthing",
+      "website": "https://syncthing.net/"
     },
     "syslog-collector": {
       "added": "2026-11-20",
@@ -8499,7 +8737,8 @@
       "short": "Tailscale Serve and Funnel for your StartOS service interfaces",
       "title": "Tailscale",
       "updated": "2026-11-20",
-      "upstreamRepo": "https://github.com/tailscale/tailscale"
+      "upstreamRepo": "https://github.com/tailscale/tailscale",
+      "website": "https://tailscale.com/"
     },
     "teapot": {
       "added": "2026-11-20",
@@ -8561,7 +8800,8 @@
       "short": "LND Lightning Node Manager in your browser",
       "title": "ThunderHub",
       "updated": "2026-11-25",
-      "upstreamRepo": "https://github.com/apotdevin/thunderhub"
+      "upstreamRepo": "https://github.com/apotdevin/thunderhub",
+      "website": "https://www.thunderhub.io/"
     },
     "thunderhub-xbt": {
       "added": "2026-11-20",
@@ -8644,7 +8884,8 @@
       "short": "Anonymity network for onion services and private browsing",
       "title": "Tor",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor"
+      "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor",
+      "website": "https://www.torproject.org/"
     },
     "tor-relay": {
       "added": "2026-11-20",
@@ -8667,7 +8908,8 @@
       "short": "Run a non-exit Tor relay or an obfs4 bridge",
       "title": "Tor Relay",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor"
+      "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor",
+      "website": "https://community.torproject.org/relay/"
     },
     "trek": {
       "added": "2026-11-25",
@@ -8731,7 +8973,8 @@
       "short": "A privacy-focused VPN storefront and manager for Lightning Nodes (LND/CLN/Eclair).",
       "title": "TunnelSats",
       "updated": "2026-10-23",
-      "upstreamRepo": "https://github.com/Tunnelsats/tunnelsats"
+      "upstreamRepo": "https://github.com/Tunnelsats/tunnelsats",
+      "website": "https://tunnelsats.com/"
     },
     "twenty": {
       "added": "2026-11-20",
@@ -8797,7 +9040,8 @@
       "short": "User interface for Bitcoin.",
       "title": "Umbrel Bitcoin UI",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/Retropex/umbrel-bitcoin"
+      "upstreamRepo": "https://github.com/Retropex/umbrel-bitcoin",
+      "website": "https://github.com/Retropex/umbrel-bitcoin.git"
     },
     "unifi-network-application": {
       "added": "2026-11-20",
@@ -8838,7 +9082,8 @@
       "short": "Optimise your media library by transcoding it automatically",
       "title": "Unmanic",
       "updated": "2026-11-28",
-      "upstreamRepo": "https://github.com/Unmanic/unmanic"
+      "upstreamRepo": "https://github.com/Unmanic/unmanic",
+      "website": "https://docs.unmanic.app/"
     },
     "ups-watch": {
       "added": "2026-11-23",
@@ -8857,7 +9102,8 @@
       "short": "History charts and power alerts for the UPS your server monitors",
       "title": "UPS Watch",
       "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/grafana/grafana"
+      "upstreamRepo": "https://github.com/grafana/grafana",
+      "website": "https://networkupstools.org/"
     },
     "uptime-kuma": {
       "added": "2026-11-20",
@@ -8878,7 +9124,8 @@
       "short": "Uptime Kuma - A fancy self-hosted monitoring tool",
       "title": "Uptime Kuma",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://github.com/louislam/uptime-kuma"
+      "upstreamRepo": "https://github.com/louislam/uptime-kuma",
+      "website": "https://github.com/louislam/uptime-kuma"
     },
     "urbit": {
       "added": "2026-11-20",
@@ -8919,7 +9166,8 @@
       "short": "Decentralized bitcoin price estimates from local chain data",
       "title": "UTXOracle",
       "updated": "2026-11-26",
-      "upstreamRepo": "https://utxo.live/oracle"
+      "upstreamRepo": "https://utxo.live/oracle",
+      "website": "https://utxo.live/"
     },
     "valheim-server": {
       "added": "2026-11-20",
@@ -8960,7 +9208,8 @@
       "short": "Secure password management",
       "title": "Vaultwarden",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/dani-garcia/vaultwarden"
+      "upstreamRepo": "https://github.com/dani-garcia/vaultwarden",
+      "website": "https://github.com/dani-garcia/vaultwarden/"
     },
     "veilid": {
       "added": "2026-11-20",
@@ -9023,7 +9272,8 @@
       "short": "Self-hosted to-do list, project, and team task manager",
       "title": "Vikunja",
       "updated": "2026-11-17",
-      "upstreamRepo": "https://github.com/go-vikunja/vikunja"
+      "upstreamRepo": "https://github.com/go-vikunja/vikunja",
+      "website": "https://vikunja.io/"
     },
     "vintage-story": {
       "added": "2026-11-29",
@@ -9064,7 +9314,8 @@
       "short": "High-throughput LLM inference engine with OpenAI-compatible API",
       "title": "vLLM",
       "updated": "2026-11-18",
-      "upstreamRepo": "https://github.com/vllm-project/vllm"
+      "upstreamRepo": "https://github.com/vllm-project/vllm",
+      "website": "https://docs.vllm.ai/"
     },
     "wasabi-coordinator": {
       "added": "2026-11-20",
@@ -9082,7 +9333,8 @@
       "short": "Coordinate privacy rounds for compatible Wasabi wallets.",
       "title": "Wasabi Coordinator",
       "updated": "2026-11-11",
-      "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi"
+      "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi",
+      "website": "https://wasabiwallet.io/"
     },
     "wasabi-webtop": {
       "added": "2026-11-20",
@@ -9107,7 +9359,8 @@
       "short": "Wasabi Wallet - The Privacy focused Bitcoin wallet",
       "title": "Wasabi Wallet",
       "updated": "2026-11-21",
-      "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi"
+      "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi",
+      "website": "https://wasabiwallet.io/"
     },
     "wireguard": {
       "added": "2026-11-20",
@@ -9131,7 +9384,8 @@
       "short": "Simple, private remote access to your home network",
       "title": "WireGuard VPN",
       "updated": "2026-10-23",
-      "upstreamRepo": "https://git.zx2c4.com/wireguard-tools"
+      "upstreamRepo": "https://git.zx2c4.com/wireguard-tools",
+      "website": "https://www.wireguard.com/"
     },
     "wisp": {
       "added": "2026-11-20",
@@ -9154,7 +9408,8 @@
       "short": "A fast, lightweight Nostr relay written in Zig",
       "title": "Wisp",
       "updated": "2026-11-10",
-      "upstreamRepo": "https://github.com/privkeyio/wisp"
+      "upstreamRepo": "https://github.com/privkeyio/wisp",
+      "website": "https://github.com/privkeyio/wisp"
     },
     "wordpress": {
       "added": "2026-11-20",
