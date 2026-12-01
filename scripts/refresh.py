@@ -33,6 +33,10 @@ DATA = ROOT / "data"
 SNAP = DATA / "registry-snapshot"
 INFO = DATA / "registry-info"
 ICONS = DATA / "registry-icons"
+# Date each service first appeared in the list. Kept for services that drop out, so one that comes
+# back is not counted as new again.
+FIRST_SEEN = DATA / "first-seen.json"
+NEW_DAYS = 7  # "added in the past week" window, ending on the data date
 UA = "startos-service-directory-refresh"
 # Images use absolute URLs: GitHub strips embedded (data:) images, and single-file viewers can't
 # resolve relative paths. README.preview.md (gitignored) embeds them for offline viewing.
@@ -480,6 +484,11 @@ def cell(text: str | None) -> str:
     return (text or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
+def new_since(as_of: str) -> str:
+    """First day of the NEW_DAYS-long window that ends on the data date."""
+    return (dt.date.fromisoformat(as_of) - dt.timedelta(days=NEW_DAYS - 1)).isoformat()
+
+
 def render(result: dict, registries: list[dict], as_of: str, embed: bool = False) -> str:
     head = (ROOT / "templates" / "README.head.md").read_text().rstrip()
     title, _, rest = head.partition("\n")
@@ -487,6 +496,8 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
     services = [s for s in result["services"].values() if not s.get("exclude")]
     on_reg = [s for s in services if s["registries"]]
     gh_only = [s for s in services if not s["registries"]]
+    since = new_since(as_of)
+    new = [s for s in services if (s.get("added") or "") >= since]
 
     site = f"[{SITE_URL.removeprefix('https://').rstrip('/')}]({SITE_URL})"
     parts = [
@@ -523,6 +534,10 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
         "registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left "
         "out). The same data is in [`data/services.csv`](data/services.csv) and "
         "[`data/services.json`](data/services.json).",
+        "",
+        f"**{len(new)} added to the list in the past {NEW_DAYS} days** (since {since}). On the site, "
+        "tick *Added in the past week* or sort by the **Added** column. Added is the date a service "
+        "first appeared here, not its release date.",
         "",
         "Code hosts searched:",
         "",
@@ -630,10 +645,11 @@ def site_data(result: dict, registries: list[dict], as_of: str) -> dict:
             "where": [names[k] for k in names if k in s["registries"]] if on_reg else (s.get("forges") or ["GitHub"]),
             "packageRepos": s["packageRepos"], "upstream": s.get("upstreamRepo"),
             "replaces": s.get("replaces"), "note": s.get("note"), "categories": s["categories"],
-            "license": s.get("license"), "updated": s.get("updated")})
+            "license": s.get("license"), "updated": s.get("updated"), "added": s.get("added")})
     forges = [{"name": label, "url": FORGE_URLS[label], "state": forge_state(result.get("forges", {}).get(label))}
               for label, _ in FORGES]
-    return {"asOf": as_of, "repoUrl": REPO_URL, "registries": regs, "services": services, "forges": forges}
+    return {"asOf": as_of, "newSince": new_since(as_of), "repoUrl": REPO_URL,
+            "registries": regs, "services": services, "forges": forges}
 
 
 def write_site(data: dict) -> None:
@@ -653,11 +669,12 @@ def write_csv(data: dict) -> None:
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
     w.writerow(["id", "name", "description", "found_on", "on_registry", "package_repos", "upstream",
-                "alternative_to", "note", "categories", "license", "updated"])
+                "alternative_to", "note", "categories", "license", "updated", "added"])
     for s in sorted(data["services"], key=lambda s: s["title"].lower()):
         w.writerow([safe(x) for x in [s["id"], s["title"], s["short"], "; ".join(s["where"]),
                     "yes" if s["onRegistry"] else "no", " ".join(s["packageRepos"]), s["upstream"],
-                    s["replaces"], s["note"], "; ".join(s["categories"]), s["license"], s["updated"]]])
+                    s["replaces"], s["note"], "; ".join(s["categories"]), s["license"], s["updated"],
+                    s["added"]]])
     (DATA / "services.csv").write_text(buf.getvalue())
 
 
@@ -674,6 +691,11 @@ def main():
         status = refresh_registries(registries)
         cache, forge_status = refresh_forges()
     result = build(registries, status, cache, curated, forge_status)
+    first_seen = json.loads(FIRST_SEEN.read_text()) if FIRST_SEEN.exists() else {}
+    today = dt.date.today().isoformat()
+    for sid, s in result["services"].items():
+        s["added"] = first_seen.setdefault(sid, today)
+    write_json(FIRST_SEEN, dict(sorted(first_seen.items())))
     as_of_path = DATA / "as-of.txt"
     data_changed = write_json(DATA / "services.json", result)
     if data_changed or not as_of_path.exists():

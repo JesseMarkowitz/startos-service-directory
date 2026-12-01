@@ -83,6 +83,8 @@ _Table as of 2026-11-30. ⚠️ the registry did not answer at the last check (l
 
 The full list of 413 services is on the site: [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/). 255 are on at least one registry above; 158 are public `*-startos` repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left out). The same data is in [`data/services.csv`](data/services.csv) and [`data/services.json`](data/services.json).
 
+**22 added to the list in the past 7 days** (since 2026-11-24). On the site, tick *Added in the past week* or sort by the **Added** column. Added is the date a service first appeared here, not its release date.
+
 Code hosts searched:
 
 - [GitHub](https://github.com): 478 active of 598 `*-startos` repositories found

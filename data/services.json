@@ -71,6 +71,7 @@
   },
   "services": {
     "2fiat-commander": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -90,6 +91,7 @@
       "upstreamRepo": "https://github.com/nzjess/2fiat-commander"
     },
     "3x-ui": {
+      "added": "2026-11-24",
       "categories": [],
       "forges": [
         "GitHub"
@@ -109,6 +111,7 @@
       "upstreamRepo": "https://github.com/MHSanaei/3x-ui"
     },
     "act-runner": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -128,6 +131,7 @@
       "upstreamRepo": "https://gitea.com/gitea/act_runner"
     },
     "actual-budget": {
+      "added": "2026-11-20",
       "categories": [
         "Finance"
       ],
@@ -150,6 +154,7 @@
       "upstreamRepo": "https://github.com/actualbudget/actual"
     },
     "adarkroom-graphics": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -169,6 +174,7 @@
       "upstreamRepo": "https://github.com/doublespeakgames/adarkroom"
     },
     "adguard-home": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "adguard-home",
       "license": "GPL-3.0",
@@ -188,6 +194,7 @@
       "upstreamRepo": "https://github.com/AdguardTeam/AdGuardHome"
     },
     "agent-wallet": {
+      "added": "2026-11-20",
       "categories": [
         "AI",
         "Bitcoin",
@@ -210,6 +217,7 @@
       "upstreamRepo": "https://github.com/paulscode/agent-wallet"
     },
     "airtrail": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -229,6 +237,7 @@
       "upstreamRepo": "https://github.com/johanohly/AirTrail"
     },
     "albyhub": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -249,6 +258,7 @@
       "upstreamRepo": "https://github.com/getAlby/hub"
     },
     "allod": {
+      "added": "2026-11-27",
       "categories": [],
       "forges": [
         "GitHub"
@@ -268,6 +278,7 @@
       "upstreamRepo": "https://github.com/frnandu/allod"
     },
     "am-i-exposed": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -288,6 +299,7 @@
       "upstreamRepo": "https://github.com/Copexit/am-i-exposed"
     },
     "am-i-exposed-modded": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "am-i-exposed-modded",
       "license": "MIT",
@@ -305,6 +317,7 @@
       "upstreamRepo": "https://github.com/Copexit/am-i-exposed"
     },
     "anytype-sync": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -324,6 +337,7 @@
       "upstreamRepo": "https://github.com/anyproto/any-sync"
     },
     "archivebox": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -344,6 +358,7 @@
       "upstreamRepo": "https://github.com/ArchiveBox/ArchiveBox"
     },
     "arkpool-gateway": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitLab"
@@ -363,6 +378,7 @@
       "upstreamRepo": "https://gitlab.com/arkpool/arkpool-gateway"
     },
     "ashigaru-desktop": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "ashigaru-desktop",
       "license": "GPL-3.0",
@@ -382,6 +398,7 @@
       "upstreamRepo": "https://github.com/linkinparkrulz/ashigaru-desktop"
     },
     "atoll-recovery": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "atoll-recovery",
       "license": "MIT",
@@ -399,6 +416,7 @@
       "upstreamRepo": "https://github.com/lnflash/cashu-card"
     },
     "audiobookshelf": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -419,6 +437,7 @@
       "upstreamRepo": "https://github.com/advplyr/audiobookshelf"
     },
     "authentik": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -438,6 +457,7 @@
       "upstreamRepo": "https://github.com/goauthentik/authentik"
     },
     "axeos-monitor-aio": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Mining"
@@ -462,6 +482,7 @@
       "upstreamRepo": "https://github.com/bitaxeorg/ESP-Miner"
     },
     "azerothcore": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -484,6 +505,7 @@
       "upstreamRepo": "https://github.com/mod-playerbots/azerothcore-wotlk"
     },
     "balanceofsatoshis": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -504,6 +526,7 @@
       "upstreamRepo": "https://github.com/alexbosworth/balanceofsatoshis"
     },
     "bark-web": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -524,6 +547,7 @@
       "upstreamRepo": "https://gitlab.com/ark-bitcoin/bark-web"
     },
     "bazarr": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -543,6 +567,7 @@
       "upstreamRepo": "https://github.com/morpheus65535/bazarr"
     },
     "bch-asicseer": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -565,6 +590,7 @@
       "upstreamRepo": "https://github.com/cculianu/asicseer-pool"
     },
     "bch-elopool": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -587,6 +613,7 @@
       "upstreamRepo": "https://github.com/skaisser/ckpool"
     },
     "bch-explorer": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -609,6 +636,7 @@
       "upstreamRepo": "https://gitlab.melroy.org/bitcoincash/bitcoin-cash-explorer"
     },
     "bchd": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -631,6 +659,7 @@
       "upstreamRepo": "https://github.com/gcash/bchd"
     },
     "beets-flask": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -650,6 +679,7 @@
       "upstreamRepo": "https://github.com/metasauce/beets-flask"
     },
     "bentopdf": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -669,6 +699,7 @@
       "upstreamRepo": "https://github.com/alam00000/bentopdf"
     },
     "beszel": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -692,6 +723,7 @@
       "upstreamRepo": "https://github.com/henrygd/beszel"
     },
     "bewcloud": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "package README is the unedited template",
       "forges": [
@@ -712,6 +744,7 @@
       "upstreamRepo": "https://github.com/bewcloud/bewcloud"
     },
     "bisq": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Finance"
@@ -733,6 +766,7 @@
       "upstreamRepo": "https://github.com/bisq-network/bisq"
     },
     "bisq2-node": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -755,6 +789,7 @@
       "upstreamRepo": "https://github.com/bisq-network/bisq2"
     },
     "bitblik": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "bitblik",
       "license": "MIT",
@@ -774,6 +809,7 @@
       "upstreamRepo": "https://github.com/bit-blik/bitblik"
     },
     "bitcart": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -793,6 +829,7 @@
       "upstreamRepo": "https://github.com/bitcart/bitcart"
     },
     "bitcoin-cash": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "package repo has no README",
       "forges": [
@@ -813,6 +850,7 @@
       "upstreamRepo": "https://github.com/bitcoin-cash-node/bitcoin-cash-node"
     },
     "bitcoin-cash-node": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub",
@@ -834,6 +872,7 @@
       "upstreamRepo": "https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node"
     },
     "bitcoin-explorer": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -854,6 +893,7 @@
       "upstreamRepo": "https://github.com/janoside/btc-rpc-explorer"
     },
     "bitcoin-family-dashboard": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -876,6 +916,7 @@
       "upstreamRepo": "https://github.com/wahidsaleemi/bitcoin-family-dashboard"
     },
     "bitcoincashd": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -896,6 +937,7 @@
       "upstreamRepo": "https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node"
     },
     "bitcoind": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Featured",
@@ -928,6 +970,7 @@
       "upstreamRepo": "https://github.com/bitcoin/bitcoin"
     },
     "bitcoind-testnet": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Testnet 4"
@@ -948,6 +991,7 @@
       "upstreamRepo": "https://github.com/bitcoin/bitcoin"
     },
     "bitcoinmonetaryview": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -970,6 +1014,7 @@
       "upstreamRepo": "https://github.com/MarkSierra/BitcoinMonetaryView"
     },
     "bitnet": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -989,6 +1034,7 @@
       "upstreamRepo": "https://github.com/microsoft/BitNet"
     },
     "blake-swap": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1008,6 +1054,7 @@
       "upstreamRepo": "https://github.com/gjbrr/blake-swap"
     },
     "blisspoint": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -1030,6 +1077,7 @@
       "upstreamRepo": "https://github.com/heatpunk/blisspoint"
     },
     "blockclock-adapter": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1049,6 +1097,7 @@
       "upstreamRepo": "https://github.com/billerickson/Umbrel-Blockclock-Adapter"
     },
     "blockstream-blind-oracle": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -1069,6 +1118,7 @@
       "upstreamRepo": "https://github.com/Blockstream/blind_pin_server"
     },
     "blossom-server": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1088,6 +1138,7 @@
       "upstreamRepo": "https://github.com/hzrd149/blossom-server"
     },
     "bolt12-pay": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -1110,6 +1161,7 @@
       "upstreamRepo": "https://github.com/Alex71btc/lndk-pay"
     },
     "bookshelfng": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1129,6 +1181,7 @@
       "upstreamRepo": "https://github.com/snapetech/bookshelfng"
     },
     "braiins-manager-agent": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1148,6 +1201,7 @@
       "upstreamRepo": "https://braiins.com/manager"
     },
     "browser-arcade": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1167,6 +1221,7 @@
       "upstreamRepo": "https://github.com/alextab93/browser-arcade-startos"
     },
     "browserless": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1186,6 +1241,7 @@
       "upstreamRepo": "https://github.com/browserless/browserless"
     },
     "btcpayserver": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Finance"
@@ -1207,6 +1263,7 @@
       "upstreamRepo": "https://github.com/btcpayserver/btcpayserver"
     },
     "btctx": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -1229,6 +1286,7 @@
       "upstreamRepo": "https://github.com/DigiMonk73/BTCTX-MCP"
     },
     "btcwhitepaper": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1248,6 +1306,7 @@
       "upstreamRepo": "https://github.com/DigiMonk73/btcwhitepaper-startos"
     },
     "bunker46": {
+      "added": "2026-11-20",
       "categories": [
         "Nostr"
       ],
@@ -1268,6 +1327,7 @@
       "upstreamRepo": "https://github.com/dsbaars/bunker46"
     },
     "buzz": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1289,6 +1349,7 @@
       "upstreamRepo": "https://github.com/block/buzz"
     },
     "buzz-relay": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity",
         "Nostr"
@@ -1312,6 +1373,7 @@
       "upstreamRepo": "https://github.com/block/buzz"
     },
     "byparr": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -1332,6 +1394,7 @@
       "upstreamRepo": "https://github.com/ThePhaseless/Byparr"
     },
     "c-lightning": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -1356,6 +1419,7 @@
       "upstreamRepo": "https://github.com/ElementsProject/lightning"
     },
     "cal-diy": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -1376,6 +1440,7 @@
       "upstreamRepo": "https://github.com/calcom/cal.diy"
     },
     "calibre-web": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1395,6 +1460,7 @@
       "upstreamRepo": "https://github.com/janeczku/calibre-web"
     },
     "camofox-browser": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1414,6 +1480,7 @@
       "upstreamRepo": "https://github.com/jo-inc/camofox-browser"
     },
     "canary": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Wallets"
@@ -1440,6 +1507,7 @@
       "upstreamRepo": "https://github.com/schjonhaug/canary"
     },
     "canary-mining": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1459,6 +1527,7 @@
       "upstreamRepo": "https://github.com/schjonhaug/canary-mining"
     },
     "cashu": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1478,6 +1547,7 @@
       "upstreamRepo": "https://github.com/cashubtc/cdk"
     },
     "castopod": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -1500,6 +1570,7 @@
       "upstreamRepo": "https://code.castopod.org/adaures/castopod"
     },
     "catapult": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1519,6 +1590,7 @@
       "upstreamRepo": "https://github.com/semillabitcoin/catapult"
     },
     "celerity": {
+      "added": "2026-11-25",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1538,6 +1610,7 @@
       "upstreamRepo": "https://github.com/ClickDevTech/CELERITY-panel"
     },
     "cert-warden": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1557,6 +1630,7 @@
       "upstreamRepo": "https://github.com/gregtwallace/certwarden"
     },
     "cesspool-pruned": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -1576,6 +1650,7 @@
       "upstreamRepo": "https://github.com/jasonsopko/cesspool"
     },
     "cftunnel": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "manifest is still titled Hello World",
       "forges": [
@@ -1596,6 +1671,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "chaingraph": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -1615,6 +1691,7 @@
       "upstreamRepo": "https://github.com/remcoros/chaingraph"
     },
     "chama": {
+      "added": "2026-11-20",
       "categories": [
         "Nostr"
       ],
@@ -1635,6 +1712,7 @@
       "upstreamRepo": "https://github.com/jesuspirate/chama"
     },
     "changedetection": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -1655,6 +1733,7 @@
       "upstreamRepo": "https://github.com/dgtlmoon/changedetection.io"
     },
     "charge-lnd": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -1677,6 +1756,7 @@
       "upstreamRepo": "https://github.com/accumulator/charge-lnd"
     },
     "ckpool-bch": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1696,6 +1776,7 @@
       "upstreamRepo": "https://bitbucket.org/ckolivas/ckpool"
     },
     "click-miner": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1715,6 +1796,7 @@
       "upstreamRepo": "https://github.com/owencoles/click-miner"
     },
     "cloud-print-bridge": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -1737,6 +1819,7 @@
       "upstreamRepo": "https://github.com/purely-reclining/cloud-print-bridge-startos"
     },
     "cloudflared": {
+      "added": "2026-11-20",
       "categories": [
         "Networking"
       ],
@@ -1761,6 +1844,7 @@
       "upstreamRepo": "https://github.com/cloudflare/cloudflared"
     },
     "collabora-online": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -1781,6 +1865,7 @@
       "upstreamRepo": "https://github.com/CollaboraOnline/online"
     },
     "cooktrace": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1800,6 +1885,7 @@
       "upstreamRepo": "https://github.com/TraceApps/cooktrace"
     },
     "copyparty": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -1820,6 +1906,7 @@
       "upstreamRepo": "https://github.com/9001/copyparty"
     },
     "corvin": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1839,6 +1926,7 @@
       "upstreamRepo": "https://github.com/Letdown2491/corvin"
     },
     "coturn": {
+      "added": "2026-11-20",
       "categories": [
         "Networking"
       ],
@@ -1859,6 +1947,7 @@
       "upstreamRepo": "https://github.com/coturn/coturn"
     },
     "couchdb": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -1879,6 +1968,7 @@
       "upstreamRepo": "https://github.com/apache/couchdb"
     },
     "crawl4ai": {
+      "added": "2026-11-20",
       "categories": [
         "AI",
         "Files and Productivity"
@@ -1903,6 +1993,7 @@
       "upstreamRepo": "https://github.com/unclecode/crawl4ai"
     },
     "cronicle": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -1923,6 +2014,7 @@
       "upstreamRepo": "https://github.com/jhuckaby/Cronicle"
     },
     "crossbill": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -1942,6 +2034,7 @@
       "upstreamRepo": "https://github.com/crossbill-wallet/crossbill"
     },
     "cryptpad": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -1965,6 +2058,7 @@
       "upstreamRepo": "https://github.com/cryptpad/cryptpad"
     },
     "cuprate": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "manifest is still titled Hello World",
       "forges": [
@@ -1985,6 +2079,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "dash": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2004,6 +2099,7 @@
       "upstreamRepo": "https://github.com/dashpay/dash"
     },
     "datum": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Mining"
@@ -2033,6 +2129,7 @@
       "upstreamRepo": "https://github.com/ocean-xyz/datum-gateway"
     },
     "datum-blake2b": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Featured"
@@ -2053,6 +2150,7 @@
       "upstreamRepo": "https://github.com/OCEAN-xyz/datum_gateway"
     },
     "datum-sha256": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "datum-sha256",
       "license": "MIT",
@@ -2070,6 +2168,7 @@
       "upstreamRepo": "https://github.com/OCEAN-xyz/datum_gateway"
     },
     "dawarich": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2089,6 +2188,7 @@
       "upstreamRepo": "https://github.com/Freika/dawarich"
     },
     "deadhop-payments": {
+      "added": "2026-11-30",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2108,6 +2208,7 @@
       "upstreamRepo": "https://github.com/deadhop/server"
     },
     "deckshare": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2127,6 +2228,7 @@
       "upstreamRepo": "https://github.com/Jolls/deckshare"
     },
     "deepseek-harness": {
+      "added": "2026-11-20",
       "categories": [
         "AI"
       ],
@@ -2147,6 +2249,7 @@
       "upstreamRepo": "https://github.com/deepseek-ai/deepseek-harness"
     },
     "dev-workspace": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2166,6 +2269,7 @@
       "upstreamRepo": "https://github.com/openssh/openssh-portable"
     },
     "dev-workspace-desktop": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2185,6 +2289,7 @@
       "upstreamRepo": "https://github.com/linuxserver/docker-baseimage-selkies"
     },
     "discourse": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -2205,6 +2310,7 @@
       "upstreamRepo": "https://github.com/discourse/discourse"
     },
     "django-wedding-website": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "personal one-off wedding site",
       "forges": [
@@ -2225,6 +2331,7 @@
       "upstreamRepo": "https://github.com/czue/django-wedding-website"
     },
     "documenso": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -2247,6 +2354,7 @@
       "upstreamRepo": "https://github.com/documenso/documenso"
     },
     "docuseal": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -2267,6 +2375,7 @@
       "upstreamRepo": "https://github.com/docusealco/docuseal"
     },
     "dogecoin": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2286,6 +2395,7 @@
       "upstreamRepo": "https://github.com/dogecoin/dogecoin"
     },
     "dogeltc-dashboard": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2305,6 +2415,7 @@
       "upstreamRepo": "https://github.com/AwfulWaffleMining/dogeltc-dashboard-startos"
     },
     "dojo": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -2327,6 +2438,7 @@
       "upstreamRepo": "https://github.com/Dojo-Open-Source-Project/samourai-dojo"
     },
     "drawio": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2346,6 +2458,7 @@
       "upstreamRepo": "https://github.com/jgraph/drawio"
     },
     "easyappointments": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -2366,6 +2479,7 @@
       "upstreamRepo": "https://github.com/alextselegidis/easyappointments"
     },
     "echoip": {
+      "added": "2026-11-24",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2385,6 +2499,7 @@
       "upstreamRepo": "https://github.com/gStart9/echoip"
     },
     "eclair": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -2405,6 +2520,7 @@
       "upstreamRepo": "https://github.com/ACINQ/eclair"
     },
     "ekko-studio": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "ekko-studio",
       "license": "BUSL-1.1",
@@ -2425,6 +2541,7 @@
       "upstreamRepo": "https://github.com/EKKOLearnAI/ekko-studio"
     },
     "electrs": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -2447,6 +2564,7 @@
       "upstreamRepo": "https://github.com/romanz/electrs"
     },
     "electrs-pruned": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Featured"
@@ -2467,6 +2585,7 @@
       "upstreamRepo": "https://github.com/romanz/electrs"
     },
     "elektron-net-faucet": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2486,6 +2605,7 @@
       "upstreamRepo": "https://github.com/kutlusoy/elektron-net-faucet"
     },
     "elektron-net-pool": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2506,6 +2626,7 @@
       "upstreamRepo": "https://github.com/kutlusoy/elektron-net-pool"
     },
     "elektron-seeder": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2525,6 +2646,7 @@
       "upstreamRepo": "https://github.com/kutlusoy/elektron-net-seeder"
     },
     "elektrond": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2544,6 +2666,7 @@
       "upstreamRepo": "https://github.com/kutlusoy/elektron-net"
     },
     "element-web": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -2564,6 +2687,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/element-web"
     },
     "elements": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2583,6 +2707,7 @@
       "upstreamRepo": "https://github.com/ElementsProject/elements"
     },
     "elements-electrs": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2602,6 +2727,7 @@
       "upstreamRepo": "https://github.com/Blockstream/electrs"
     },
     "empires": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2621,6 +2747,7 @@
       "upstreamRepo": "https://github.com/DigiMonk73/Empires"
     },
     "erpnext": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -2641,6 +2768,7 @@
       "upstreamRepo": "https://github.com/frappe/erpnext"
     },
     "fedimint-gatewayd": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -2661,6 +2789,7 @@
       "upstreamRepo": "https://github.com/fedimint/fedimint"
     },
     "fedimint-guardian": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -2681,6 +2810,7 @@
       "upstreamRepo": "https://github.com/fedimint/fedimint"
     },
     "fedimintcard-till": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2700,6 +2830,7 @@
       "upstreamRepo": "https://github.com/fedimintcard/fedimintcard"
     },
     "filebrowser": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -2722,6 +2853,7 @@
       "upstreamRepo": "https://github.com/filebrowser/filebrowser"
     },
     "findme": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "findme",
       "license": "MIT",
@@ -2739,6 +2871,7 @@
       "upstreamRepo": "https://github.com/spacesops/atfindme"
     },
     "firefly-iii": {
+      "added": "2026-11-20",
       "categories": [
         "Finance"
       ],
@@ -2759,6 +2892,7 @@
       "upstreamRepo": "https://github.com/firefly-iii/firefly-iii"
     },
     "fleet-manager": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2778,6 +2912,7 @@
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
     "flowee": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -2800,6 +2935,7 @@
       "upstreamRepo": "https://codeberg.org/Flowee/thehub"
     },
     "fmd-server": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -2820,6 +2956,7 @@
       "upstreamRepo": "https://gitlab.com/fmd-foss/fmd-server"
     },
     "forgejo": {
+      "added": "2026-11-20",
       "categories": [
         "Developer Tools",
         "Files and Productivity"
@@ -2844,6 +2981,7 @@
       "upstreamRepo": "https://codeberg.org/forgejo/forgejo"
     },
     "forgejo-runner": {
+      "added": "2026-11-20",
       "categories": [
         "Developer Tools"
       ],
@@ -2864,6 +3002,7 @@
       "upstreamRepo": "https://code.forgejo.org/forgejo/runner"
     },
     "formbricks": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2883,6 +3022,7 @@
       "upstreamRepo": "https://github.com/formbricks/formbricks"
     },
     "frappe-helpdesk": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -2903,6 +3043,7 @@
       "upstreamRepo": "https://github.com/frappe/helpdesk"
     },
     "freellmapi": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -2922,6 +3063,7 @@
       "upstreamRepo": "https://github.com/tashfeenahmed/freellmapi"
     },
     "frigate": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -2945,6 +3087,7 @@
       "upstreamRepo": "https://github.com/sparrowwallet/frigate"
     },
     "frigate-blake2b": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "frigate-blake2b",
       "license": "Apache-2.0",
@@ -2962,6 +3105,7 @@
       "upstreamRepo": "https://github.com/sparrowwallet/frigate"
     },
     "frigate-blake2b-companion": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -2981,6 +3125,7 @@
       "upstreamRepo": "https://github.com/sparrowwallet/frigate"
     },
     "frigate-sha256-companion": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -3000,6 +3145,7 @@
       "upstreamRepo": "https://github.com/sparrowwallet/frigate"
     },
     "fulcrum": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Indexers"
@@ -3026,6 +3172,7 @@
       "upstreamRepo": "https://github.com/cculianu/Fulcrum"
     },
     "fulcrum-bch": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -3048,6 +3195,7 @@
       "upstreamRepo": "https://github.com/cculianu/Fulcrum"
     },
     "fulcrum-pruned": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -3067,6 +3215,7 @@
       "upstreamRepo": "https://github.com/cculianu/Fulcrum"
     },
     "fulcrum-testnet": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Testnet 4"
@@ -3087,6 +3236,7 @@
       "upstreamRepo": "https://github.com/cculianu/Fulcrum"
     },
     "garage": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -3107,6 +3257,7 @@
       "upstreamRepo": "https://git.deuxfleurs.fr/Deuxfleurs/garage"
     },
     "ghost": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity",
         "Social"
@@ -3128,6 +3279,7 @@
       "upstreamRepo": "https://github.com/TryGhost/ghost"
     },
     "gitea": {
+      "added": "2026-11-20",
       "categories": [
         "Developer Tools",
         "Files and Productivity"
@@ -3149,6 +3301,7 @@
       "upstreamRepo": "https://github.com/go-gitea/gitea"
     },
     "gitea-runner": {
+      "added": "2026-11-20",
       "categories": [
         "Developer Tools"
       ],
@@ -3169,6 +3322,7 @@
       "upstreamRepo": "https://gitea.com/gitea/runner"
     },
     "gitlab": {
+      "added": "2026-11-20",
       "categories": [
         "Developer Tools",
         "Featured"
@@ -3189,6 +3343,7 @@
       "upstreamRepo": "https://gitlab.com/gitlab-org/omnibus-gitlab"
     },
     "gitlab-runner": {
+      "added": "2026-11-20",
       "categories": [
         "Developer Tools",
         "Featured"
@@ -3209,6 +3364,7 @@
       "upstreamRepo": "https://gitlab.com/gitlab-org/gitlab-runner"
     },
     "go-quai": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -3231,6 +3387,7 @@
       "upstreamRepo": "https://github.com/dominant-strategies/go-quai"
     },
     "gobrrr-pool": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3250,6 +3407,7 @@
       "upstreamRepo": "https://github.com/gobrrrme/GoBrrr-Pool"
     },
     "gods-eye-view": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -3272,6 +3430,7 @@
       "upstreamRepo": "https://github.com/bilawalsidhu/gods-eye-view"
     },
     "grampsweb": {
+      "added": "2026-11-30",
       "categories": [
         "Files and Productivity"
       ],
@@ -3291,6 +3450,7 @@
       "upstreamRepo": "https://github.com/gramps-project/gramps-web"
     },
     "gridpool": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3310,6 +3470,7 @@
       "upstreamRepo": "https://github.com/gridlabs-science/boot-protocol"
     },
     "gridpool-blake2b": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3329,6 +3490,7 @@
       "upstreamRepo": "https://github.com/gridlabs-science/gridpool-blake2b"
     },
     "hashgg": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Featured"
@@ -3349,6 +3511,7 @@
       "upstreamRepo": "https://github.com/playit-cloud/playit-agent"
     },
     "hashgg-companion": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "hashgg-companion",
       "license": "mit",
@@ -3366,6 +3529,7 @@
       "upstreamRepo": "https://github.com/playit-cloud/playit-agent"
     },
     "hashrate-autopilot": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -3388,6 +3552,7 @@
       "upstreamRepo": "https://github.com/rdouma/hashrate-autopilot"
     },
     "haven": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "haven",
       "license": "MIT",
@@ -3407,6 +3572,7 @@
       "upstreamRepo": "https://github.com/barrydeen/haven"
     },
     "headscale": {
+      "added": "2026-11-27",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3426,6 +3592,7 @@
       "upstreamRepo": "https://github.com/juanfont/headscale"
     },
     "helipad": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -3446,6 +3613,7 @@
       "upstreamRepo": "https://github.com/Podcastindex-org/helipad"
     },
     "helix-home": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "unmodified template copy",
       "forges": [
@@ -3466,6 +3634,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "hello-world": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "Start9's packaging template",
       "forges": [
@@ -3487,6 +3656,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "hermes": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "experimental duplicate of hermes-agent",
       "forges": [
@@ -3507,6 +3677,7 @@
       "upstreamRepo": "https://github.com/NousResearch/hermes-agent"
     },
     "hermes-agent": {
+      "added": "2026-11-20",
       "categories": [
         "AI"
       ],
@@ -3529,6 +3700,7 @@
       "upstreamRepo": "https://github.com/NousResearch/hermes-agent"
     },
     "hermes-bridge": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3548,6 +3720,7 @@
       "upstreamRepo": "https://github.com/coding-crying/serverstick"
     },
     "heyform": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3567,6 +3740,7 @@
       "upstreamRepo": "https://github.com/heyform/heyform"
     },
     "hiddify-manager": {
+      "added": "2026-11-25",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3586,6 +3760,7 @@
       "upstreamRepo": "https://github.com/hiddify/Hiddify-Manager"
     },
     "holesail": {
+      "added": "2026-11-20",
       "categories": [
         "Networking"
       ],
@@ -3606,6 +3781,7 @@
       "upstreamRepo": "https://github.com/holesail/holesail-docker"
     },
     "home-assistant": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -3626,6 +3802,7 @@
       "upstreamRepo": "https://github.com/home-assistant/core"
     },
     "hoseki-sentinel": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -3648,6 +3825,7 @@
       "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center"
     },
     "hyperframes": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3667,6 +3845,7 @@
       "upstreamRepo": "https://github.com/heygen-com/hyperframes"
     },
     "hypermind": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3686,6 +3865,7 @@
       "upstreamRepo": "https://github.com/lklynet/hypermind"
     },
     "i2pd": {
+      "added": "2026-11-20",
       "categories": [
         "Networking"
       ],
@@ -3706,6 +3886,7 @@
       "upstreamRepo": "https://github.com/PurpleI2P/i2pd"
     },
     "imgcompress": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3725,6 +3906,7 @@
       "upstreamRepo": "https://github.com/karimz1/imgcompress"
     },
     "immich": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -3747,6 +3929,7 @@
       "upstreamRepo": "https://github.com/immich-app/immich"
     },
     "immichframe": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3766,6 +3949,7 @@
       "upstreamRepo": "https://github.com/immichFrame/ImmichFrame"
     },
     "inbucket": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -3788,6 +3972,7 @@
       "upstreamRepo": "https://github.com/inbucket/inbucket"
     },
     "invidious": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3807,6 +3992,7 @@
       "upstreamRepo": "https://github.com/iv-org/invidious"
     },
     "ipfs": {
+      "added": "2026-11-20",
       "categories": [
         "Networking"
       ],
@@ -3827,6 +4013,7 @@
       "upstreamRepo": "https://github.com/ipfs/kubo"
     },
     "isso": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -3849,6 +4036,7 @@
       "upstreamRepo": "https://github.com/isso-comments/isso"
     },
     "jam-v2": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "jam-v2",
       "license": "MIT",
@@ -3866,6 +4054,7 @@
       "upstreamRepo": "https://github.com/joinmarket-webui/jam"
     },
     "jam-xbt": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3885,6 +4074,7 @@
       "upstreamRepo": "https://github.com/Kilombino/joinblaket"
     },
     "jellyfin": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -3905,6 +4095,7 @@
       "upstreamRepo": "https://github.com/jellyfin/jellyfin"
     },
     "jitsi": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -3925,6 +4116,7 @@
       "upstreamRepo": "https://github.com/jitsi/docker-jitsi-meet"
     },
     "joinmarket-ng": {
+      "added": "2026-11-28",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3944,6 +4136,7 @@
       "upstreamRepo": "https://github.com/joinmarket-ng/joinmarket-ng"
     },
     "joplin-server": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3964,6 +4157,7 @@
       "upstreamRepo": "https://github.com/laurent22/joplin"
     },
     "jumble": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -3983,6 +4177,7 @@
       "upstreamRepo": "https://github.com/CodyTseng/jumble"
     },
     "kamado-pool": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -4005,6 +4200,7 @@
       "upstreamRepo": "https://github.com/carbonatedberry/KamadoPool"
     },
     "karakeep": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -4027,6 +4223,7 @@
       "upstreamRepo": "https://github.com/karakeep-app/karakeep"
     },
     "kathreftestr": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -4050,6 +4247,7 @@
       "upstreamRepo": "https://github.com/bobodread876/kathreftestr"
     },
     "keep": {
+      "added": "2026-11-20",
       "categories": [
         "Nostr",
         "Social"
@@ -4073,6 +4271,7 @@
       "upstreamRepo": "https://github.com/privkeyio/keep"
     },
     "keila": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "keila",
       "license": "AGPL-3.0",
@@ -4092,6 +4291,7 @@
       "upstreamRepo": "https://github.com/pentacent/keila"
     },
     "key-value-copy": {
+      "added": "2026-11-20",
       "categories": [
         "Data",
         "Featured"
@@ -4112,6 +4312,7 @@
       "upstreamRepo": "https://github.com/paulscode/key-value-copy"
     },
     "keycloak": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4131,6 +4332,7 @@
       "upstreamRepo": "https://github.com/keycloak/keycloak"
     },
     "kilojoin": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4150,6 +4352,7 @@
       "upstreamRepo": "https://github.com/Kilombino/kilojoin"
     },
     "kilowallet": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4169,6 +4372,7 @@
       "upstreamRepo": "https://github.com/Kilombino/kilowallet-server"
     },
     "kimai": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -4191,6 +4395,7 @@
       "upstreamRepo": "https://github.com/kimai/kimai"
     },
     "kindle-bitcoin-display": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -4213,6 +4418,7 @@
       "upstreamRepo": "https://github.com/dennisreimann/kindle-display"
     },
     "kindle-md-reader": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "StartOS 0.3.5 wrapper",
       "forges": [
@@ -4233,6 +4439,7 @@
       "upstreamRepo": null
     },
     "knots": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "manifest is still titled Hello World",
       "forges": [
@@ -4253,6 +4460,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "knots-blake2b": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Featured"
@@ -4273,6 +4481,7 @@
       "upstreamRepo": "https://github.com/bitcoinknots/bitcoin"
     },
     "knots-prerdts": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Featured"
@@ -4293,6 +4502,7 @@
       "upstreamRepo": "https://github.com/paulscode/knots-sha256"
     },
     "knuth-bch": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4312,6 +4522,7 @@
       "upstreamRepo": "https://github.com/k-nuth/kth"
     },
     "kolibri": {
+      "added": "2026-11-29",
       "categories": [
         "Files and Productivity"
       ],
@@ -4331,6 +4542,7 @@
       "upstreamRepo": "https://github.com/learningequality/kolibri"
     },
     "labelbase": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4350,6 +4562,7 @@
       "upstreamRepo": "https://github.com/Labelbase/Labelbase"
     },
     "laguz": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitLab"
@@ -4369,6 +4582,7 @@
       "upstreamRepo": "https://gitlab.com/astrolexis-group1/laguz"
     },
     "lawallet-nwc": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -4391,6 +4605,7 @@
       "upstreamRepo": "https://github.com/lawalletio/lawallet-nwc"
     },
     "lidarr": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -4413,6 +4628,7 @@
       "upstreamRepo": "https://github.com/Lidarr/Lidarr"
     },
     "lifttrace": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4432,6 +4648,7 @@
       "upstreamRepo": "https://github.com/TraceApps/lifttrace"
     },
     "lightning-control-center": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "lightning-control-center",
       "license": "MIT",
@@ -4451,6 +4668,7 @@
       "upstreamRepo": "https://github.com/lioranecho-cpu/lightning-control-center"
     },
     "lightning-fork": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Featured",
@@ -4472,6 +4690,7 @@
       "upstreamRepo": "https://github.com/paulscode/lightning-fork"
     },
     "lightning-identity": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "lightning-identity",
       "license": "MIT",
@@ -4489,6 +4708,7 @@
       "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos"
     },
     "lightning-jet": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -4509,6 +4729,7 @@
       "upstreamRepo": "https://github.com/drneski/lightning-jet"
     },
     "lightning-server": {
+      "added": "2026-11-20",
       "categories": [
         "Lighting"
       ],
@@ -4528,6 +4749,7 @@
       "upstreamRepo": "https://github.com/dplusplus1024/lightning-server"
     },
     "lightning-terminal": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -4548,6 +4770,7 @@
       "upstreamRepo": "https://github.com/lightninglabs/lightning-terminal"
     },
     "lijox-adapter": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4567,6 +4790,7 @@
       "upstreamRepo": "https://github.com/dav1dpgit/lijox-lnd-adapter"
     },
     "linkding": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -4587,6 +4811,7 @@
       "upstreamRepo": "https://github.com/sissbruecker/linkding"
     },
     "linkwarden": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -4609,6 +4834,7 @@
       "upstreamRepo": "https://github.com/linkwarden/linkwarden"
     },
     "litecoin": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4628,6 +4854,7 @@
       "upstreamRepo": "https://github.com/litecoin-project/litecoin"
     },
     "llama-cpp": {
+      "added": "2026-11-20",
       "categories": [
         "AI"
       ],
@@ -4648,6 +4875,7 @@
       "upstreamRepo": "https://github.com/ggml-org/llama.cpp"
     },
     "lnbits": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -4668,6 +4896,7 @@
       "upstreamRepo": "https://github.com/lnbits/lnbits"
     },
     "lnd": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -4690,6 +4919,7 @@
       "upstreamRepo": "https://github.com/lightningnetwork/lnd"
     },
     "lndg": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -4712,6 +4942,7 @@
       "upstreamRepo": "https://github.com/cryptosharks131/lndg"
     },
     "magicwormholerelay": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4731,6 +4962,7 @@
       "upstreamRepo": "https://github.com/magic-wormhole/magic-wormhole"
     },
     "makemkv": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4750,6 +4982,7 @@
       "upstreamRepo": "https://github.com/jlesage/docker-makemkv"
     },
     "maloja": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -4772,6 +5005,7 @@
       "upstreamRepo": "https://github.com/krateng/maloja"
     },
     "manifold-fedimint-guardian": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -4794,6 +5028,7 @@
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
     "maple-proxy": {
+      "added": "2026-11-20",
       "categories": [
         "AI"
       ],
@@ -4818,6 +5053,7 @@
       "upstreamRepo": "https://github.com/MaplePrivacyLabs/Maple"
     },
     "mattermost": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity",
         "Social"
@@ -4839,6 +5075,7 @@
       "upstreamRepo": "https://github.com/mattermost/mattermost"
     },
     "mautrix-signal": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4858,6 +5095,7 @@
       "upstreamRepo": "https://github.com/mautrix/signal"
     },
     "mcserver": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4877,6 +5115,7 @@
       "upstreamRepo": "https://github.com/itzg/docker-minecraft-server"
     },
     "mealie": {
+      "added": "2026-11-22",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4896,6 +5135,7 @@
       "upstreamRepo": "https://github.com/mealie-recipes/mealie"
     },
     "memos": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -4919,6 +5159,7 @@
       "upstreamRepo": "https://github.com/usememos/memos"
     },
     "mempool": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Explorers"
@@ -4943,6 +5184,7 @@
       "upstreamRepo": "https://github.com/mempool/mempool"
     },
     "mempool-kilombino": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -4962,6 +5204,7 @@
       "upstreamRepo": "https://github.com/Kilombino/mempool-bip110"
     },
     "mempool-pruned": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -4981,6 +5224,7 @@
       "upstreamRepo": "https://github.com/mempool/mempool"
     },
     "metube": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -5001,6 +5245,7 @@
       "upstreamRepo": "https://github.com/alexta69/metube"
     },
     "minecraft": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -5024,6 +5269,7 @@
       "upstreamRepo": "https://github.com/itzg/docker-minecraft-server"
     },
     "miniflux": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -5046,6 +5292,7 @@
       "upstreamRepo": "https://github.com/miniflux/v2"
     },
     "mirall-relay": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "mirall-relay",
       "license": "AGPL-3.0-or-later",
@@ -5063,6 +5310,7 @@
       "upstreamRepo": "https://github.com/ok/mirall-relay"
     },
     "mkp224o-web": {
+      "added": "2026-11-25",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5082,6 +5330,7 @@
       "upstreamRepo": "https://github.com/gStart9/mkp224o-web"
     },
     "moneroblock": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "moneroblock",
       "license": "BSD-3-Clause",
@@ -5101,6 +5350,7 @@
       "upstreamRepo": "https://github.com/duggavo/MoneroBlock"
     },
     "monerod": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -5123,6 +5373,7 @@
       "upstreamRepo": "https://github.com/monero-project/monero"
     },
     "monetary-node": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5142,6 +5393,7 @@
       "upstreamRepo": "https://github.com/sambitcoin/BitcoinMonetaryNode"
     },
     "monica": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5161,6 +5413,7 @@
       "upstreamRepo": "https://github.com/monicahq/monica"
     },
     "mostro": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -5183,6 +5436,7 @@
       "upstreamRepo": "https://github.com/MostroP2P/mostro"
     },
     "mrr-command-center": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5202,6 +5456,7 @@
       "upstreamRepo": "https://github.com/Kilombino/mrr-command-center"
     },
     "multi-scrobbler": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -5224,6 +5479,7 @@
       "upstreamRepo": "https://github.com/FoxxMD/multi-scrobbler"
     },
     "my-speed": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5244,6 +5500,7 @@
       "upstreamRepo": "https://github.com/gnmyt/myspeed"
     },
     "n8n": {
+      "added": "2026-11-20",
       "categories": [
         "AI",
         "Files and Productivity"
@@ -5267,6 +5524,7 @@
       "upstreamRepo": "https://github.com/n8n-io/n8n"
     },
     "namecoin-electrumx": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -5289,6 +5547,7 @@
       "upstreamRepo": "https://github.com/spesmilo/electrumx"
     },
     "namecoind": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -5309,6 +5568,7 @@
       "upstreamRepo": "https://github.com/namecoin/namecoin-core"
     },
     "navidrome": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -5331,6 +5591,7 @@
       "upstreamRepo": "https://github.com/navidrome/navidrome"
     },
     "nethermind": {
+      "added": "2026-11-24",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5350,6 +5611,7 @@
       "upstreamRepo": "https://github.com/NethermindEth/nethermind"
     },
     "newt": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5369,6 +5631,7 @@
       "upstreamRepo": "https://github.com/fosrl/newt"
     },
     "next-block": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5388,6 +5651,7 @@
       "upstreamRepo": "https://github.com/Dojo-Open-Source-Project/next-block"
     },
     "nextcloud": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -5408,6 +5672,7 @@
       "upstreamRepo": "https://github.com/nextcloud/docker"
     },
     "nextcloud-talk-hpb": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "nextcloud-talk-hpb",
       "license": "AGPL-3.0",
@@ -5426,6 +5691,7 @@
       "upstreamRepo": "https://github.com/strukturag/nextcloud-spreed-signaling"
     },
     "nextexplorer": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -5446,6 +5712,7 @@
       "upstreamRepo": "https://github.com/nxzai/NextExplorer"
     },
     "nimbus": {
+      "added": "2026-11-24",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5465,6 +5732,7 @@
       "upstreamRepo": "https://github.com/status-im/nimbus-eth2"
     },
     "nip46-relay": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5484,6 +5752,7 @@
       "upstreamRepo": "https://github.com/Letdown2491/nip46-relay"
     },
     "nitter": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "nitter",
       "license": "AGPL-3.0",
@@ -5504,6 +5773,7 @@
       "upstreamRepo": "https://github.com/zedeus/nitter"
     },
     "nocturne": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "template with no description",
       "forges": [
@@ -5524,6 +5794,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "node-red": {
+      "added": "2026-11-20",
       "categories": [
         "Developer Tools",
         "Files and Productivity"
@@ -5545,6 +5816,7 @@
       "upstreamRepo": "https://github.com/node-red/node-red"
     },
     "nomadnet": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -5567,6 +5839,7 @@
       "upstreamRepo": "https://github.com/markqvist/NomadNet"
     },
     "nostr-rs-relay": {
+      "added": "2026-11-20",
       "categories": [
         "Nostr",
         "Social"
@@ -5588,6 +5861,7 @@
       "upstreamRepo": "https://sr.ht/~gheartsfield/nostr-rs-relay"
     },
     "nostr-vault": {
+      "added": "2026-11-27",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5607,6 +5881,7 @@
       "upstreamRepo": "https://github.com/btcforplebs/nostr-vault"
     },
     "nostr-vpn": {
+      "added": "2026-11-20",
       "categories": [
         "Networking",
         "Nostr"
@@ -5628,6 +5903,7 @@
       "upstreamRepo": "https://github.com/mmalmi/nostr-vpn"
     },
     "ntfy": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity",
         "Networking"
@@ -5649,6 +5925,7 @@
       "upstreamRepo": "https://github.com/binwiederhier/ntfy"
     },
     "nutcracker": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -5671,6 +5948,7 @@
       "upstreamRepo": "https://github.com/cashubtc/nutshell"
     },
     "nutritrace": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5690,6 +5968,7 @@
       "upstreamRepo": "https://github.com/TraceApps/nutritrace"
     },
     "nutshell": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5709,6 +5988,7 @@
       "upstreamRepo": "https://github.com/cashubtc/nutshell"
     },
     "nzbget": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -5729,6 +6009,7 @@
       "upstreamRepo": "https://github.com/nzbgetcom/nzbget"
     },
     "obsidian-livesync": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "obsidian-livesync",
       "license": "MIT",
@@ -5746,6 +6027,7 @@
       "upstreamRepo": "https://github.com/vrtmrz/obsidian-livesync"
     },
     "ocean-terminal": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "template, description 'test'",
       "forges": [
@@ -5766,6 +6048,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "odoo": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5785,6 +6068,7 @@
       "upstreamRepo": "https://github.com/odoo/odoo"
     },
     "ollama": {
+      "added": "2026-11-20",
       "categories": [
         "AI"
       ],
@@ -5805,6 +6089,7 @@
       "upstreamRepo": "https://github.com/ollama/ollama"
     },
     "onlyoffice-docs": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -5825,6 +6110,7 @@
       "upstreamRepo": "https://github.com/ONLYOFFICE/DocumentServer"
     },
     "open-webui": {
+      "added": "2026-11-20",
       "categories": [
         "AI"
       ],
@@ -5845,6 +6131,7 @@
       "upstreamRepo": "https://github.com/open-webui/open-webui"
     },
     "openclaw": {
+      "added": "2026-11-20",
       "categories": [
         "AI"
       ],
@@ -5865,6 +6152,7 @@
       "upstreamRepo": "https://github.com/openclaw/openclaw"
     },
     "openclaw-extrabutter": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5884,6 +6172,7 @@
       "upstreamRepo": "https://github.com/openclaw/openclaw"
     },
     "opencode": {
+      "added": "2026-11-25",
       "categories": [],
       "id": "opencode",
       "license": "MIT",
@@ -5903,6 +6192,7 @@
       "upstreamRepo": "https://github.com/anomalyco/opencode"
     },
     "openhamclock": {
+      "added": "2026-11-23",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5922,6 +6212,7 @@
       "upstreamRepo": "https://github.com/accius/openhamclock"
     },
     "openserp": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -5944,6 +6235,7 @@
       "upstreamRepo": "https://github.com/karust/openserp"
     },
     "openwhispr": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -5963,6 +6255,7 @@
       "upstreamRepo": "https://github.com/OpenWhispr/openwhispr"
     },
     "outcrop": {
+      "added": "2026-11-23",
       "categories": [
         "AI",
         "Featured"
@@ -5983,6 +6276,7 @@
       "upstreamRepo": "https://github.com/paulscode/outcrop"
     },
     "outline": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6002,6 +6296,7 @@
       "upstreamRepo": "https://github.com/outline/outline"
     },
     "ovumcy": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -6022,6 +6317,7 @@
       "upstreamRepo": "https://github.com/ovumcy/ovumcy-web"
     },
     "owncast": {
+      "added": "2026-11-20",
       "categories": [
         "Media",
         "Social"
@@ -6043,6 +6339,7 @@
       "upstreamRepo": "https://github.com/owncast/owncast"
     },
     "owntracks-recorder": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -6063,6 +6360,7 @@
       "upstreamRepo": "https://github.com/owntracks/recorder"
     },
     "p2pool": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -6085,6 +6383,7 @@
       "upstreamRepo": "https://github.com/SChernykh/p2pool"
     },
     "pactd": {
+      "added": "2026-11-20",
       "categories": [
         "Nostr"
       ],
@@ -6108,6 +6407,7 @@
       "upstreamRepo": "https://github.com/bobodread876/pact"
     },
     "pagecase": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6127,6 +6427,7 @@
       "upstreamRepo": "https://github.com/ok/pagecase-startos"
     },
     "paperclip": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "manifest is still titled Hello World",
       "forges": [
@@ -6147,6 +6448,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "paperclip-wallet": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6166,6 +6468,7 @@
       "upstreamRepo": "https://github.com/connorslab/paperclip-wallet-app"
     },
     "paperless-ngx": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -6188,6 +6491,7 @@
       "upstreamRepo": "https://github.com/paperless-ngx/paperless-ngx"
     },
     "papra": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -6208,6 +6512,7 @@
       "upstreamRepo": "https://github.com/papra-hq/papra"
     },
     "paseo": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "paseo",
       "license": "Apache-2.0",
@@ -6225,6 +6530,7 @@
       "upstreamRepo": "https://github.com/getpaseo/paseo"
     },
     "payment-name": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -6247,6 +6553,7 @@
       "upstreamRepo": "https://github.com/bitsagarob/payment-name-startos"
     },
     "peerswap": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6266,6 +6573,7 @@
       "upstreamRepo": "https://github.com/ElementsProject/peerswap"
     },
     "peertube": {
+      "added": "2026-11-20",
       "categories": [
         "Media",
         "Social"
@@ -6287,6 +6595,7 @@
       "upstreamRepo": "https://github.com/Chocobozzz/PeerTube"
     },
     "penpot": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6307,6 +6616,7 @@
       "upstreamRepo": "https://github.com/penpot/penpot"
     },
     "phoenixd": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -6327,6 +6637,7 @@
       "upstreamRepo": "https://github.com/ACINQ/phoenixd"
     },
     "photon": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6346,6 +6657,7 @@
       "upstreamRepo": "https://github.com/komoot/photon"
     },
     "pia": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6365,6 +6677,7 @@
       "upstreamRepo": "https://github.com/pia-foss/manual-connections"
     },
     "pickhash": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Featured"
@@ -6385,6 +6698,7 @@
       "upstreamRepo": "https://github.com/paulscode/pickhash"
     },
     "pocket-id": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -6405,6 +6719,7 @@
       "upstreamRepo": "https://github.com/pocket-id/pocket-id"
     },
     "pogolo": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -6427,6 +6742,7 @@
       "upstreamRepo": "https://github.com/0xf0xx0/pogolo"
     },
     "ppq-private-mode": {
+      "added": "2026-11-20",
       "categories": [
         "AI"
       ],
@@ -6449,6 +6765,7 @@
       "upstreamRepo": "https://github.com/PayPerQ/ppq-private-mode-proxy"
     },
     "primal-web": {
+      "added": "2026-11-20",
       "categories": [
         "Nostr",
         "Social"
@@ -6470,6 +6787,7 @@
       "upstreamRepo": "https://github.com/PrimalHQ/primal-web-app"
     },
     "privatebin": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6489,6 +6807,7 @@
       "upstreamRepo": "https://github.com/PrivateBin/PrivateBin"
     },
     "proof-of-basis": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6508,6 +6827,7 @@
       "upstreamRepo": "https://github.com/DeGrandis/proof-of-basis"
     },
     "proto-fleet": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "proto-fleet",
       "license": "Apache-2.0",
@@ -6525,6 +6845,7 @@
       "upstreamRepo": "https://github.com/block/proto-fleet"
     },
     "prowlarr": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -6545,6 +6866,7 @@
       "upstreamRepo": "https://github.com/Prowlarr/Prowlarr"
     },
     "public-pool": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Mining"
@@ -6568,6 +6890,7 @@
       "upstreamRepo": "https://github.com/benjamin-wilson/public-pool"
     },
     "public-pool-web": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -6590,6 +6913,7 @@
       "upstreamRepo": "https://github.com/martinbarilik/public-pool-web"
     },
     "pushtx": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Wallets"
@@ -6610,6 +6934,7 @@
       "upstreamRepo": "https://github.com/remcoros/pushtx-startos"
     },
     "pyblock-miner": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6629,6 +6954,7 @@
       "upstreamRepo": "https://github.com/GaltRanch/pyblock-miner"
     },
     "qbittorrent": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -6649,6 +6975,7 @@
       "upstreamRepo": "https://github.com/qbittorrent/qBittorrent"
     },
     "quai-dashboard": {
+      "added": "2026-11-20",
       "categories": [
         "Crypto"
       ],
@@ -6671,6 +6998,7 @@
       "upstreamRepo": "https://github.com/Start9-Community/quai-dashboard-startos"
     },
     "radarr": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -6691,6 +7019,7 @@
       "upstreamRepo": "https://github.com/Radarr/Radarr"
     },
     "radicale": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -6711,6 +7040,7 @@
       "upstreamRepo": "https://github.com/Kozea/Radicale"
     },
     "rakazo": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6730,6 +7060,7 @@
       "upstreamRepo": "https://github.com/elie222/rakazo"
     },
     "ratum-gateway": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6749,6 +7080,7 @@
       "upstreamRepo": "https://github.com/iohzrd/ratum"
     },
     "rbitcoin": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -6768,6 +7100,7 @@
       "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin"
     },
     "rbitcoin-space": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -6787,6 +7120,7 @@
       "upstreamRepo": "https://github.com/smolcars/rbitcoin-space"
     },
     "readstr": {
+      "added": "2026-11-20",
       "categories": [
         "Nostr"
       ],
@@ -6809,6 +7143,7 @@
       "upstreamRepo": "https://github.com/privkeyio/readstr"
     },
     "reticulum-meshchat": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -6831,6 +7166,7 @@
       "upstreamRepo": "https://github.com/liamcottle/reticulum-meshchat"
     },
     "ride-the-lightning": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -6851,6 +7187,7 @@
       "upstreamRepo": "https://github.com/Ride-The-Lightning/RTL"
     },
     "roblosats": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6870,6 +7207,7 @@
       "upstreamRepo": "https://github.com/Kilombino/roblosats"
     },
     "roblosats-coordinator": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6889,6 +7227,7 @@
       "upstreamRepo": "https://github.com/Kilombino/roblosats"
     },
     "robosats": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Finance"
@@ -6910,6 +7249,7 @@
       "upstreamRepo": "https://github.com/RoboSats/robosats"
     },
     "robosats-watcher": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "package README still describes the hello-world template",
       "forges": [
@@ -6930,6 +7270,7 @@
       "upstreamRepo": "https://github.com/RoboSats/robosats"
     },
     "romm": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity",
         "Media"
@@ -6953,6 +7294,7 @@
       "upstreamRepo": "https://github.com/rommapp/romm"
     },
     "route96": {
+      "added": "2026-11-20",
       "categories": [
         "Media",
         "Nostr"
@@ -6977,6 +7319,7 @@
       "upstreamRepo": "https://github.com/v0l/route96"
     },
     "routstr": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -6996,6 +7339,7 @@
       "upstreamRepo": "https://github.com/routstr/routstrd"
     },
     "rrc-hub": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7015,6 +7359,7 @@
       "upstreamRepo": "https://github.com/kc1awv/rrcd"
     },
     "rustdesk-server": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -7037,6 +7382,7 @@
       "upstreamRepo": "https://github.com/rustdesk/rustdesk-server"
     },
     "s-watcher": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -7057,6 +7403,7 @@
       "upstreamRepo": "https://github.com/StellarStoic/swatcher"
     },
     "sabi9": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7076,6 +7423,7 @@
       "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi"
     },
     "satd": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7095,6 +7443,7 @@
       "upstreamRepo": "https://github.com/epochbtc/satd"
     },
     "satori": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7114,6 +7463,7 @@
       "upstreamRepo": "https://github.com/Letdown2491/satori"
     },
     "satsage": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7133,6 +7483,7 @@
       "upstreamRepo": "https://github.com/Juniormind1/SatSage"
     },
     "scoredrop": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7152,6 +7503,7 @@
       "upstreamRepo": "https://github.com/martinbarilik/scoredrop"
     },
     "scriptwerk": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -7172,6 +7524,7 @@
       "upstreamRepo": "https://github.com/kwadde-cmyk/scriptwerk-startos"
     },
     "searxng": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -7192,6 +7545,7 @@
       "upstreamRepo": "https://github.com/searxng/searxng"
     },
     "seerr": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -7214,6 +7568,7 @@
       "upstreamRepo": "https://github.com/seerr-team/seerr"
     },
     "seerrng": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7233,6 +7588,7 @@
       "upstreamRepo": "https://github.com/snapetech/seerrng"
     },
     "serper": {
+      "added": "2026-11-20",
       "categories": [
         "AI",
         "Featured"
@@ -7253,6 +7609,7 @@
       "upstreamRepo": "https://github.com/paulscode/searxng-serper-bridge"
     },
     "shelfarr": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -7273,6 +7630,7 @@
       "upstreamRepo": "https://github.com/Pedro-Revez-Silva/shelfarr"
     },
     "sift": {
+      "added": "2026-11-23",
       "categories": [],
       "id": "sift",
       "license": "mit",
@@ -7290,6 +7648,7 @@
       "upstreamRepo": "https://github.com/Maveth/filter_sidecar"
     },
     "siftstr": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7309,6 +7668,7 @@
       "upstreamRepo": "https://github.com/Jolls/Siftstr"
     },
     "signal-messenger-bridge": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -7329,6 +7689,7 @@
       "upstreamRepo": "https://github.com/bbernhard/signal-cli-rest-api"
     },
     "signet": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7348,6 +7709,7 @@
       "upstreamRepo": "https://github.com/Letdown2491/signet"
     },
     "silentsuite": {
+      "added": "2026-11-28",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7367,6 +7729,7 @@
       "upstreamRepo": "https://github.com/silent-suite/silentsuite"
     },
     "simplex": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -7387,6 +7750,7 @@
       "upstreamRepo": "https://github.com/simplex-chat/simplexmq"
     },
     "simplex-websocket-bridge": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -7407,6 +7771,7 @@
       "upstreamRepo": "https://github.com/simplex-chat/simplex-chat"
     },
     "slipgate": {
+      "added": "2026-11-24",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7426,6 +7791,7 @@
       "upstreamRepo": "https://github.com/anonvector/slipgate"
     },
     "slskd": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7445,6 +7811,7 @@
       "upstreamRepo": "https://github.com/slskd/slskd"
     },
     "slskdn": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7464,6 +7831,7 @@
       "upstreamRepo": "https://github.com/snapetech/slskdn"
     },
     "snikket": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7483,6 +7851,7 @@
       "upstreamRepo": "https://github.com/snikket-im/snikket-server"
     },
     "snipe-it": {
+      "added": "2026-11-28",
       "categories": [
         "Files and Productivity"
       ],
@@ -7502,6 +7871,7 @@
       "upstreamRepo": "https://github.com/grokability/snipe-it"
     },
     "snowflake": {
+      "added": "2026-11-20",
       "categories": [
         "Networking"
       ],
@@ -7524,6 +7894,7 @@
       "upstreamRepo": "https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake"
     },
     "solidtime": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7543,6 +7914,7 @@
       "upstreamRepo": "https://github.com/solidtime-io/solidtime"
     },
     "sonarr": {
+      "added": "2026-11-20",
       "categories": [
         "Media"
       ],
@@ -7563,6 +7935,7 @@
       "upstreamRepo": "https://github.com/Sonarr/Sonarr"
     },
     "sovereign-swap-client": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7582,6 +7955,7 @@
       "upstreamRepo": "https://github.com/TwentyOneLife/sovereign-swap"
     },
     "sovereign-swap-relay": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7601,6 +7975,7 @@
       "upstreamRepo": "https://github.com/TwentyOneLife/sovereign-swap"
     },
     "spaces": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "spaces",
       "license": "MIT",
@@ -7621,6 +7996,7 @@
       "upstreamRepo": "https://github.com/spacesops/spaced"
     },
     "spaces-hex-tool": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7640,6 +8016,7 @@
       "upstreamRepo": "https://github.com/horologger/spaces-hex-tool"
     },
     "sparrow-webtop": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Wallets"
@@ -7660,6 +8037,7 @@
       "upstreamRepo": "https://github.com/sparrowwallet/sparrow"
     },
     "spcommit-checkpoint": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7679,6 +8057,7 @@
       "upstreamRepo": "https://github.com/bitsagarob/spcommit-checkpoint-startos"
     },
     "specter": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -7699,6 +8078,7 @@
       "upstreamRepo": "https://github.com/cryptoadvance/specter-desktop"
     },
     "splayed": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7718,6 +8098,7 @@
       "upstreamRepo": "https://github.com/BrashRatel/splayed"
     },
     "spliit": {
+      "added": "2026-11-20",
       "categories": [
         "Finance"
       ],
@@ -7740,6 +8121,7 @@
       "upstreamRepo": "https://github.com/spliit-app/spliit"
     },
     "stalwart": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -7760,6 +8142,7 @@
       "upstreamRepo": "https://github.com/stalwartlabs/stalwart"
     },
     "standardnotes-server": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -7782,6 +8165,7 @@
       "upstreamRepo": "https://github.com/standardnotes/server"
     },
     "start9-pages": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -7802,6 +8186,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/start9-pages-startos"
     },
     "startos-registry": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -7822,6 +8207,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/start-technologies"
     },
     "stash": {
+      "added": "2026-11-20",
       "categories": [
         "AI",
         "Files and Productivity"
@@ -7845,6 +8231,7 @@
       "upstreamRepo": "https://github.com/savewithstash/stash"
     },
     "stirling-pdf": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -7867,6 +8254,7 @@
       "upstreamRepo": "https://github.com/Stirling-Tools/Stirling-PDF"
     },
     "strata": {
+      "added": "2026-11-20",
       "categories": [
         "AI"
       ],
@@ -7887,6 +8275,7 @@
       "upstreamRepo": "https://github.com/Niko1221/Strata"
     },
     "stratum-v2": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -7907,6 +8296,7 @@
       "upstreamRepo": "https://github.com/stratum-mining/sv2-apps"
     },
     "stratum-v2-pool": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -7927,6 +8317,7 @@
       "upstreamRepo": "https://github.com/stratum-mining/sv2-apps"
     },
     "strfry": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -7946,6 +8337,7 @@
       "upstreamRepo": "https://github.com/hoytech/strfry"
     },
     "supabase": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "manifest is still titled Hello World",
       "forges": [
@@ -7966,6 +8358,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "swap-controller": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "internal test build, no user-facing description",
       "forges": [
@@ -7986,6 +8379,7 @@
       "upstreamRepo": "https://github.com/BitcoinMechanic/lightning"
     },
     "swapsha": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "self-described test software, not live, not audited",
       "forges": [
@@ -8006,6 +8400,7 @@
       "upstreamRepo": "https://github.com/SwapSha-com/swapsha-backend"
     },
     "synapse": {
+      "added": "2026-11-20",
       "categories": [
         "Social"
       ],
@@ -8026,6 +8421,7 @@
       "upstreamRepo": "https://github.com/element-hq/synapse"
     },
     "syncthing": {
+      "added": "2026-11-28",
       "categories": [
         "Files and Productivity"
       ],
@@ -8045,6 +8441,7 @@
       "upstreamRepo": "https://github.com/syncthing/syncthing"
     },
     "syslog-collector": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8064,6 +8461,7 @@
       "upstreamRepo": "https://github.com/rsyslog/rsyslog"
     },
     "taiga": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8083,6 +8481,7 @@
       "upstreamRepo": "https://github.com/taigaio/taiga-docker"
     },
     "tailscale": {
+      "added": "2026-11-20",
       "categories": [
         "Networking"
       ],
@@ -8103,6 +8502,7 @@
       "upstreamRepo": "https://github.com/tailscale/tailscale"
     },
     "teapot": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8122,6 +8522,7 @@
       "upstreamRepo": "https://github.com/amaanq/teapot"
     },
     "test": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "hello-world test package",
       "forges": [
@@ -8142,6 +8543,7 @@
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "thunderhub": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -8162,6 +8564,7 @@
       "upstreamRepo": "https://github.com/apotdevin/thunderhub"
     },
     "thunderhub-xbt": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8181,6 +8584,7 @@
       "upstreamRepo": "https://github.com/Kilombino/thunderhub"
     },
     "todo": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "example app (upstream github.com/example/todo)",
       "forges": [
@@ -8201,6 +8605,7 @@
       "upstreamRepo": "https://github.com/example/todo"
     },
     "todo-back": {
+      "added": "2026-11-20",
       "categories": [],
       "exclude": "tutorial todo backend",
       "forges": [
@@ -8221,6 +8626,7 @@
       "upstreamRepo": "https://github.com/alextab93/todo-back"
     },
     "tor": {
+      "added": "2026-11-20",
       "categories": [
         "Networking"
       ],
@@ -8241,6 +8647,7 @@
       "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor"
     },
     "tor-relay": {
+      "added": "2026-11-20",
       "categories": [
         "Networking"
       ],
@@ -8263,6 +8670,7 @@
       "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor"
     },
     "trek": {
+      "added": "2026-11-25",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8282,6 +8690,7 @@
       "upstreamRepo": "https://github.com/liketrek/TREK"
     },
     "trilium": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8301,6 +8710,7 @@
       "upstreamRepo": "https://github.com/TriliumNext/Trilium"
     },
     "tunnelsats": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Networking"
@@ -8324,6 +8734,7 @@
       "upstreamRepo": "https://github.com/Tunnelsats/tunnelsats"
     },
     "twenty": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8344,6 +8755,7 @@
       "upstreamRepo": "https://github.com/twentyhq/twenty"
     },
     "umami": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8363,6 +8775,7 @@
       "upstreamRepo": "https://github.com/umami-software/umami"
     },
     "umbrel-bitcoin-ui": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -8387,6 +8800,7 @@
       "upstreamRepo": "https://github.com/Retropex/umbrel-bitcoin"
     },
     "unifi-network-application": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8406,6 +8820,7 @@
       "upstreamRepo": "https://github.com/jacobalberty/unifi-docker"
     },
     "unmanic": {
+      "added": "2026-11-25",
       "categories": [
         "Media"
       ],
@@ -8426,6 +8841,7 @@
       "upstreamRepo": "https://github.com/Unmanic/unmanic"
     },
     "ups-watch": {
+      "added": "2026-11-23",
       "categories": [],
       "id": "ups-watch",
       "license": "AGPL-3.0",
@@ -8444,6 +8860,7 @@
       "upstreamRepo": "https://github.com/grafana/grafana"
     },
     "uptime-kuma": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -8464,6 +8881,7 @@
       "upstreamRepo": "https://github.com/louislam/uptime-kuma"
     },
     "urbit": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8483,6 +8901,7 @@
       "upstreamRepo": "https://github.com/urbit/vere"
     },
     "utxoracle": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin"
       ],
@@ -8503,6 +8922,7 @@
       "upstreamRepo": "https://utxo.live/oracle"
     },
     "valheim-server": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8522,6 +8942,7 @@
       "upstreamRepo": "https://github.com/community-valheim-tools/valheim-server-docker"
     },
     "vaultwarden": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -8542,6 +8963,7 @@
       "upstreamRepo": "https://github.com/dani-garcia/vaultwarden"
     },
     "veilid": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8561,6 +8983,7 @@
       "upstreamRepo": "https://gitlab.com/veilid/veilid"
     },
     "verge": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8580,6 +9003,7 @@
       "upstreamRepo": "https://github.com/tbtproductions/Verge"
     },
     "vikunja": {
+      "added": "2026-11-20",
       "categories": [
         "Files and Productivity"
       ],
@@ -8602,6 +9026,7 @@
       "upstreamRepo": "https://github.com/go-vikunja/vikunja"
     },
     "vintage-story": {
+      "added": "2026-11-29",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8621,6 +9046,7 @@
       "upstreamRepo": "https://www.vintagestory.at"
     },
     "vllm": {
+      "added": "2026-11-20",
       "categories": [
         "AI"
       ],
@@ -8641,6 +9067,7 @@
       "upstreamRepo": "https://github.com/vllm-project/vllm"
     },
     "wasabi-coordinator": {
+      "added": "2026-11-20",
       "categories": [],
       "id": "wasabi-coordinator",
       "license": "MIT",
@@ -8658,6 +9085,7 @@
       "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi"
     },
     "wasabi-webtop": {
+      "added": "2026-11-20",
       "categories": [
         "Bitcoin",
         "Wallets"
@@ -8682,6 +9110,7 @@
       "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi"
     },
     "wireguard": {
+      "added": "2026-11-20",
       "categories": [
         "Networking"
       ],
@@ -8705,6 +9134,7 @@
       "upstreamRepo": "https://git.zx2c4.com/wireguard-tools"
     },
     "wisp": {
+      "added": "2026-11-20",
       "categories": [
         "Nostr"
       ],
@@ -8727,6 +9157,7 @@
       "upstreamRepo": "https://github.com/privkeyio/wisp"
     },
     "wordpress": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8746,6 +9177,7 @@
       "upstreamRepo": "https://github.com/WordPress/WordPress"
     },
     "ytptube": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
@@ -8765,6 +9197,7 @@
       "upstreamRepo": "https://github.com/arabcoders/ytptube"
     },
     "zebrad": {
+      "added": "2026-11-20",
       "categories": [],
       "forges": [
         "GitHub"
