@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Strata logo</title>
+  <!-- Upstream's app icon (Niko1221/Strata, apps/desktop/scripts/make-icons.mjs, svg(512)), MIT. -->
+  <rect width="512" height="512" rx="110.08" fill="#161a1d"/>
+  <rect x="170" y="156" width="173" height="46" rx="23" fill="#eef1f3"/>
+  <rect x="128" y="232" width="256" height="48" rx="24" fill="#34d399"/>
+  <rect x="170" y="309" width="173" height="46" rx="23" fill="#eef1f3"/>
+</svg>

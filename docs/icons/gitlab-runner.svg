@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="GitLab Runner">
+  <title>GitLab Runner</title>
+  <path fill="#e24329" d="M256 470 340 212H172z"/>
+  <path fill="#fc6d26" d="M256 470 172 212H54z"/>
+  <path fill="#fca326" d="M54 212 29 290a17 17 0 0 0 6 19l221 161z"/>
+  <path fill="#e24329" d="M54 212h118L121 56c-5-16-28-16-33 0z"/>
+  <path fill="#fc6d26" d="M256 470 340 212h118z"/>
+  <path fill="#fca326" d="M458 212l25 78a17 17 0 0 1-6 19L256 470z"/>
+  <path fill="#e24329" d="M458 212H340l51-156c5-16 28-16 33 0z"/>
+  <circle cx="256" cy="212" r="46" fill="#fff"/>
+  <path fill="#554488" d="M256 178a34 34 0 1 0 0 68 34 34 0 0 0 0-68zm-6 14 22 20-22 20z"/>
+</svg>

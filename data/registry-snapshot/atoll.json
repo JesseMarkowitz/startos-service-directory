@@ -8,7 +8,10 @@
   ],
   "atoll-recovery": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/dzk2ks4p5abvqqmz7heligyiiym576lsuqm4wk4mztjke4mncy2q.png",
     "license": "MIT",
+    "long": "Pairs with a backup-only issuer reader and copies existing encrypted exports to dedicated Nextcloud storage. Browser authorization supplies the non-admin app password privately. Verifies destination read-back, retains prior evidence, reports source-time freshness and optionally sends HTTPS alerts. Advanced direct R2 setup remains available. Never holds the recovery private identity. Dedicated Nextcloud account creation, authenticated restoration and issuance enforcement remain separate requirements.",
     "marketingUrl": "https://getflash.io/",
     "packageRepo": "https://github.com/islandbitcoin/atoll-recovery-startos",
     "published": "2026-11-27",
@@ -17,11 +20,30 @@
     "upstreamRepo": "https://github.com/lnflash/cashu-card",
     "version": "0.1.0-beta.6:2"
   },
+  "farmos": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": "https://opencollective.com/farmos",
+    "icon": "blake3/rd5c6h3qruq4hjfuvhsv2xjctvh2q73iivdjhb7hav5od2coi6pa.png",
+    "license": "GPL-2.0-or-later",
+    "long": "Map fields, track assets and record activities with your farm team.",
+    "marketingUrl": "https://farmos.org/",
+    "packageRepo": "https://github.com/bobodread876/farmos-startos",
+    "published": "2026-12-01",
+    "short": "Farm maps and records",
+    "title": "farmOS",
+    "upstreamRepo": "https://github.com/farmOS/farmOS",
+    "version": "4.0.13:0"
+  },
   "grampsweb": {
     "categories": [
       "Files and Productivity"
     ],
+    "donationUrl": "https://www.grampsweb.org/contribute/contribute/",
+    "icon": "blake3/co7yjkatbougrrnjwk4zmsmnx4twhjdgjf4l7dzzxvtw4unkc7wa.png",
     "license": "AGPL-3.0",
+    "long": "Record family relationships, cite historical sources and attach photographs. Invite relatives to explore your tree or collaborate on its records.",
     "marketingUrl": "https://www.grampsweb.org/",
     "packageRepo": "https://github.com/bobodread876/grampsweb-startos",
     "published": "2026-11-30",
@@ -34,7 +56,10 @@
     "categories": [
       "Media"
     ],
+    "donationUrl": null,
+    "icon": "blake3/u3jt6zrq56xi7dde54ig3iqj3uawc7u7bpebxehzojsdmel6u53a.svg",
     "license": "MIT",
+    "long": "Kathreftestr re-broadcasts a YouTube or Twitch livestream onto Nostr. It pulls the feed with yt-dlp, transcodes through ffmpeg into a bundled MediaMTX server (RTMP → HLS), and publishes a NIP-53 live event any Nostr client can tune into. Each stream gets its own Lightning address for zaps. Self-hosted: your node, your keys. Kathreftis (καθρέφτης) is Greek for mirror.",
     "marketingUrl": "https://bobodread876.github.io/kathreftestr/",
     "packageRepo": "https://github.com/islandbitcoin/kathreftestr-startos",
     "published": "2026-11-28",
@@ -47,7 +72,10 @@
     "categories": [
       "Files and Productivity"
     ],
+    "donationUrl": null,
+    "icon": "blake3/szhdromgcsb3fcs4hxsjpsjmd3643wlrgp763xur2ieotr3x6fwa.svg",
     "license": "MIT",
+    "long": "Bring lessons to a classroom over the local network. Import learning materials, assign work, and follow each learner’s progress.",
     "marketingUrl": "https://learningequality.org/kolibri/",
     "packageRepo": "https://github.com/bobodread876/kolibri-startos",
     "published": "2026-11-29",
@@ -60,7 +88,10 @@
     "categories": [
       "Lighting"
     ],
+    "donationUrl": null,
+    "icon": "blake3/6twcv64ivojbvip6zrbkirj3qhhtwtntomk67puodt5ozun3vk4q.svg",
     "license": "Apache-2.0",
+    "long": "Lightning Server enables you to receive Lightning Address payments at you@yourdomain.com. It generates BOLT11 invoices via your LND node, publishes Nostr zap receipts (NIP-57), and sends email and push notifications for every payment received. Supports multi-user Lightning Addresses, alias forwarding, MongoDB-backed dynamic aliases, phoenixd webhooks, and Nostr profile resolution.",
     "marketingUrl": "https://github.com/dplusplus1024/lightning-server",
     "packageRepo": "https://github.com/islandbitcoin/lightning-server-startos",
     "published": "2026-11-26",
@@ -71,7 +102,10 @@
   },
   "nutcracker": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/s6eak62242f6siarb726bdex2u3uujnfnx37jute3ezeycrqta6a.svg",
     "license": "MIT",
+    "long": "Nutcracker is the Nutshell Cashu mint with changes upstream has not shipped yet. It issues and redeems Chaumian eCash backed by bitcoin, settles Lightning through your own phoenixd node, and can take deposits and pay withdrawals onchain (NUT-30), with your Fulcrum server as the chain source.",
     "marketingUrl": "https://cashu.space/",
     "packageRepo": "https://github.com/bobodread876/nutcracker-startos",
     "published": "2026-11-28",
@@ -82,7 +116,10 @@
   },
   "paseo": {
     "categories": [],
+    "donationUrl": "https://github.com/sponsors/boudra",
+    "icon": "blake3/35tzwspmkrf7z4drptqup2vvp4aybdr54eaetepnoflwxy5gqp3a.svg",
     "license": "Apache-2.0",
+    "long": "Paseo is the agentic development environment: run many coding agents at once on your StartOS server and drive them from the web, desktop, or your phone. This package runs the official Paseo daemon with its bundled web UI, plus the Claude Code, Codex, and OpenCode CLIs preinstalled.",
     "marketingUrl": "https://paseo.sh/",
     "packageRepo": "https://github.com/bobodread876/paseo-startos",
     "published": "2026-11-28",
@@ -91,11 +128,30 @@
     "upstreamRepo": "https://github.com/getpaseo/paseo",
     "version": "0.18.1:0"
   },
+  "pretix": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/xpasae2hb2taliilcalaexivrcn7ckqm5cibhb6rdln62dcdjntq.svg",
+    "license": "AGPL-3.0-only with upstream additional terms",
+    "long": "Create an event shop, issue tickets, and manage admission with pretix Community Edition.",
+    "marketingUrl": "https://pretix.eu/",
+    "packageRepo": "https://github.com/bobodread876/pretix-startos",
+    "published": "2026-12-01",
+    "short": "Event tickets and door check-in",
+    "title": "pretix",
+    "upstreamRepo": "https://github.com/pretix/pretix",
+    "version": "2026.10.0:0"
+  },
   "snipe-it": {
     "categories": [
       "Files and Productivity"
     ],
+    "donationUrl": null,
+    "icon": "blake3/kdm7z3xa7bvz37jqvligmluysylckjrh5xquw5kyadypjfa2tsra.svg",
     "license": "AGPL-3.0",
+    "long": "Manage asset tags, photos, checkouts, returns, and maintenance history for your organization.",
     "marketingUrl": "https://snipeitapp.com/",
     "packageRepo": "https://github.com/bobodread876/snipe-it-startos",
     "published": "2026-11-28",
@@ -108,7 +164,10 @@
     "categories": [
       "Files and Productivity"
     ],
+    "donationUrl": "https://syncthing.net/donations/",
+    "icon": "blake3/cdmjbl2ygk4e66zhohpniksmrmzxhhit2yt63cs763m7y7pq33xa.svg",
     "license": "MPL-2.0",
+    "long": "Keep selected folders in sync with paired devices, including over a local network. Include this service in a StartOS backup for a separate recovery copy.",
     "marketingUrl": "https://syncthing.net/",
     "packageRepo": "https://github.com/bobodread876/syncthing-startos",
     "published": "2026-11-28",

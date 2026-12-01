@@ -6,7 +6,10 @@
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": null,
+    "icon": "blake3/3ybxnhd3qwcdscs6pfvs2v4kfnutkbarox3nrnmlufkuhmktn4xq.png",
     "license": "MIT",
+    "long": "Bitcoin is an innovative payment network and a new kind of money. Bitcoin uses peer-to-peer technology to operate with no central authority or banks; managing transactions and the issuing of bitcoins is carried out collectively by the network. Bitcoin is open-source; its design is public, nobody owns or controls Bitcoin and everyone can take part. Through many of its unique properties, Bitcoin allows exciting uses that could not be covered by any previous payment system.",
     "marketingUrl": "https://bitcoinknots.org/",
     "packageRepo": "https://github.com/horizon-btc/knots-startos",
     "published": "2026-11-21",
@@ -17,7 +20,10 @@
   },
   "c-lightning": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/hefwpxm2dbrj67tj2e27s2b7r7x3ntnnnkiebjyno7c5iyilxrsq.svg",
     "license": "mit",
+    "long": "Core Lightning (CLN) (formerly c-lightning) is a lightweight, highly customizable, and standards compliant implementation of the Lightning Network protocol. It is optimized for performance and extensibility.",
     "marketingUrl": "https://github.com/privkeyio/lightning",
     "packageRepo": "https://github.com/privkeyio/cln-startos",
     "published": "2026-11-27",
@@ -28,7 +34,10 @@
   },
   "canary": {
     "categories": [],
+    "donationUrl": "https://canarybitcoin.com/donations",
+    "icon": "blake3/nrl64wsykntquw7bepyedh7kyzx7inrx4cjvhkmkwgkfmo7ba6jq.svg",
     "license": "Elastic-2.0",
+    "long": "Canary Wallet is a self-hosted Bitcoin wallet monitoring service that provides:\n- Watch-only wallet management using BDK (Bitcoin Development Kit)\n- Real-time transaction notifications via ntfy.sh push notifications\n- Support for multipath descriptors (P2WPKH, P2SH, P2TR, P2PKH)\n- Deep scanning to detect funds at high address indexes\n- Transaction analysis including RBF/CPFP detection\n- Multi-language support (English and Norwegian)\n- Balance alerts with configurable thresholds\n\nPerfect for monitoring your cold storage wallets or watching family members' wallets.",
     "marketingUrl": "https://canarybitcoin.com/",
     "packageRepo": "https://github.com/privkeyio/canary-startos",
     "published": "2026-11-05",
@@ -41,7 +50,10 @@
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": null,
+    "icon": "blake3/wdpiemncj5mtobnotbkfa4mhb4g4gfzedzt2hh32igmsntq74vlq.svg",
     "license": "mit",
+    "long": "Datum Gateway allows miners to use their Bitcoin node to generate their own templates and issue work to their miners while still sharing rewards on a pool or solo mining.",
     "marketingUrl": "https://convoy.xyz/",
     "packageRepo": "https://github.com/horizon-btc/datum-gateway-startos",
     "published": "2026-11-17",
@@ -52,7 +64,10 @@
   },
   "frigate-blake2b": {
     "categories": [],
+    "donationUrl": "https://sparrowwallet.com/donate/",
+    "icon": "blake3/wv45zxvyfhlx5eqrkeqcxvifgbnzm5ei3wxafd6gq4ao7bjx5zka.png",
     "license": "Apache-2.0",
+    "long": "A Knots-aware build of Frigate for the BLAKE2b chain. It understands 164-byte v2 block headers and scans for Silent Payments (BIP352) using ephemeral client keys. Pair it with BLAKE2b-compatible Fulcrum for ordinary address lookups.",
     "marketingUrl": "https://github.com/sparrowwallet/frigate",
     "packageRepo": "https://github.com/BitcoinMechanic/frigate-startos",
     "published": "2026-11-10",
@@ -63,7 +78,10 @@
   },
   "fulcrum": {
     "categories": [],
+    "donationUrl": "https://github.com/cculianu/Fulcrum",
+    "icon": "blake3/v42u4blnpymst665jhip2jyuqh327jdx6yott7y77vcufmjpzkha.png",
     "license": "MIT",
+    "long": "Fulcrum is a high-performance Electrum server that indexes the Bitcoin blockchain from your own Bitcoin node. This allows you to connect hardware and software wallets to your own node, ensuring privacy and security. By acting as a bridge between your wallet and your node, Fulcrum provides a fast, reliable, and private way to manage your Bitcoin.",
     "marketingUrl": "https://github.com/cculianu/Fulcrum",
     "packageRepo": "https://github.com/privkeyio/fulcrum-startos",
     "published": "2026-11-05",
@@ -76,7 +94,10 @@
     "categories": [
       "Bitcoin"
     ],
+    "donationUrl": null,
+    "icon": "blake3/jyaeukvvpbry5ivwc24sqyxrbpo5jcnu2dsb5nscrrcyfjttfpcq.png",
     "license": "AGPL",
+    "long": "Mempool is a fully featured visualizer, explorer, and API service that runs locally on your server, an open source project developed and operated for the benefit of the Bitcoin community, with a focus on the emerging transaction fee market to help our transition into a multi-layer ecosystem.",
     "marketingUrl": "https://mempool.guide/",
     "packageRepo": "https://github.com/retropex/mempool-startos",
     "published": "2026-10-30",
@@ -87,7 +108,10 @@
   },
   "sift": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/ciymgf7bjpczfptjrxyr3wgdx5wp2zknthsidkswfi2sg2vbhfua.svg",
     "license": "mit",
+    "long": "Reads the mempool of Bitcoin Knots on this server and marks the transactions the rules name. Knots then builds the block without them. The Sift page holds the rules. This package does not write bitcoin.conf and does not restart Knots. StartOS 0.4 only.",
     "marketingUrl": "https://github.com/Maveth/filter_sidecar",
     "packageRepo": "https://github.com/Maveth/filter_sidecar",
     "published": "2026-11-29",
@@ -98,7 +122,10 @@
   },
   "umbrel-bitcoin-ui": {
     "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/65xtgaxokrr6g5kxatoalkd53tvfcfdl4ff4gnch2z7ah6ovocwa.png",
     "license": "PolyForm Noncommercial License 1.0.0",
+    "long": "User interface for Bitcoin Knots node.",
     "marketingUrl": "https://github.com/Retropex/umbrel-bitcoin.git",
     "packageRepo": "https://github.com/Retropex/umbrel-bitcoin-ui-startos",
     "published": "2026-11-28",
