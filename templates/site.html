@@ -5,125 +5,325 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
 <title>StartOS Service Directory</title>
 <style>
 :root {
-  --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --line: #d1d9e0; --head: #f6f8fa;
-  --link: #0969da; --row: #f6f8fa; --badge: #eff2f5; --caution-bg: #ffebe9; --caution: #cf222e;
-  --warn: #9a6700;
+  --bg: #f4f5f8; --card: #ffffff; --fg: #161a23; --muted: #5c6474; --faint: #8a91a0;
+  --line: #e3e6ec; --line-strong: #d3d8e0; --head: #f8f9fb; --hover: #f5f6ff;
+  --accent: #4f46e5; --accent-soft: #eef0ff; --accent-fg: #3730a3;
+  --link: #3b4fd8; --ok: #0f7b4b; --ok-soft: #e6f6ee;
+  --caution: #b42318; --caution-soft: #fff4f2; --caution-line: #f5c2bb;
+  --warn: #9a6700; --shadow: 0 1px 2px rgba(16,24,40,.05), 0 1px 3px rgba(16,24,40,.06);
+  --hero-a: #1e1b4b; --hero-b: #3730a3; --hero-c: #0e7490;
+  --radius: 12px;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #3d444d; --head: #151b23;
-    --link: #4493f8; --row: #151b23; --badge: #262c36; --caution-bg: #2d1214; --caution: #f85149;
-    --warn: #d29922; }
+  :root { --bg: #0b0d12; --card: #12151c; --fg: #e8eaf0; --muted: #a0a7b5; --faint: #707889;
+    --line: #232834; --line-strong: #2e3442; --head: #161a23; --hover: #181c2a;
+    --accent: #8b8cf8; --accent-soft: #1d1f3a; --accent-fg: #c4c5ff;
+    --link: #9aa6ff; --ok: #4ade80; --ok-soft: #0f2a1c;
+    --caution: #ff8a7a; --caution-soft: #201214; --caution-line: #4a2226;
+    --warn: #e3b341; --shadow: 0 1px 2px rgba(0,0,0,.4);
+    --hero-a: #0f0d2e; --hero-b: #26217a; --hero-c: #0b4f63; }
 }
 * { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--bg); color: var(--fg);
-  font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
-main { max-width: 1500px; margin: 0 auto; padding: 16px; }
-h1 { font-size: 1.7rem; margin: 0.2em 0 0.3em; }
-h2 { font-size: 1.3rem; margin: 1.6em 0 0.4em; padding-bottom: 0.2em; border-bottom: 1px solid var(--line); }
-a { color: var(--link); }
+  font: 15px/1.55 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
 p { margin: 0.4em 0; }
+code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; }
 .muted { color: var(--muted); font-size: 0.9em; }
-.caution { border-left: 4px solid var(--caution); background: var(--caution-bg); padding: 10px 14px;
-  border-radius: 6px; margin: 12px 0; }
-.caution strong:first-child { color: var(--caution); }
-nav { margin: 8px 0; display: flex; gap: 14px; flex-wrap: wrap; }
-.controls { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 10px 0; }
-.controls input[type=search] { min-width: 240px; flex: 1 1 260px; }
-input, select, button { font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line);
-  border-radius: 6px; padding: 5px 8px; }
-button { cursor: pointer; background: var(--head); }
-details.cols { font-size: 0.9em; }
-details.section > summary { cursor: pointer; list-style: none; }
+.hidden { display: none !important; }
+.container { max-width: 1440px; margin: 0 auto; padding: 0 24px; }
+[id] { scroll-margin-top: 72px; }
+
+/* top bar */
+.topbar { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--card) 85%, transparent);
+  backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px);
+  border-bottom: 1px solid var(--line); }
+.topbar .container { display: flex; align-items: center; gap: 20px; height: 56px; }
+.brand { font-weight: 700; color: var(--fg); display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.brand:hover { text-decoration: none; }
+.logo { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; color: #fff;
+  background: linear-gradient(135deg, var(--hero-b), var(--hero-c)); font-size: 15px; font-weight: 800; }
+nav { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin-left: auto; }
+nav::-webkit-scrollbar { display: none; }
+nav a { color: var(--muted); font-size: 0.9em; font-weight: 500; padding: 6px 10px; border-radius: 8px; white-space: nowrap; }
+nav a:hover { color: var(--fg); background: var(--head); text-decoration: none; }
+
+/* hero */
+.hero { color: #fff; background:
+  radial-gradient(1200px 400px at 85% -10%, color-mix(in srgb, var(--hero-c) 70%, transparent), transparent 60%),
+  linear-gradient(135deg, var(--hero-a), var(--hero-b)); }
+.hero .container { padding-top: 44px; padding-bottom: 36px; }
+.hero h1 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.15; margin: 0 0 10px; letter-spacing: -0.02em; }
+.hero p.lede { max-width: 760px; font-size: 1.05rem; color: rgba(255,255,255,.82); margin: 0; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 26px; max-width: 760px; }
+.stat { display: flex; align-items: center; gap: 12px; padding: 12px 14px 12px 16px; color: #fff;
+  background: rgba(255,255,255,.13); border: 1px solid rgba(255,255,255,.28); border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0,0,0,.18); transition: background .15s, transform .15s, border-color .15s; }
+.stat:hover { background: rgba(255,255,255,.22); border-color: rgba(255,255,255,.5); transform: translateY(-2px);
+  text-decoration: none; }
+.stat:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.stat .txt { flex: 1; min-width: 0; }
+.stat b { display: block; font-size: 1.55rem; line-height: 1.2; letter-spacing: -0.01em; }
+.stat .lbl { font-size: 0.85rem; color: rgba(255,255,255,.85); font-weight: 500; }
+.stat .go { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
+  background: rgba(255,255,255,.18); font-size: 1rem; transition: background .15s, transform .15s; }
+.stat:hover .go { background: #fff; color: var(--hero-b); transform: translateX(2px); }
+.asof-line { margin: 14px 0 0; font-size: 0.85rem; color: rgba(255,255,255,.7); }
+
+/* caution */
+.caution { display: flex; gap: 14px; background: var(--caution-soft); border: 1px solid var(--caution-line);
+  border-radius: var(--radius); padding: 16px 18px; margin: 24px 0 8px; font-size: 0.93em; }
+.caution .ico { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--caution); color: var(--card); font-weight: 800; }
+.caution h3 { margin: 0 0 4px; font-size: 1rem; color: var(--caution); }
+.caution p { margin: 0 0 6px; }
+.caution .more { color: var(--muted); margin: 0; }
+
+/* sections */
+section, details.section { margin: 28px 0; }
+.sec-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+h2 { font-size: 1.35rem; letter-spacing: -0.01em; margin: 0; }
+.count-pill { font-size: 0.8rem; font-weight: 600; color: var(--muted); background: var(--card);
+  border: 1px solid var(--line); padding: 1px 9px; border-radius: 999px; }
+details.section > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 10px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px;
+  box-shadow: var(--shadow); }
 details.section > summary::-webkit-details-marker { display: none; }
-details.section > summary h2::before { content: "\25B8\00A0"; }
-details.section[open] > summary h2::before { content: "\25BE\00A0"; }
-details.cols label { margin-right: 12px; white-space: nowrap; }
-.wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
-table { border-collapse: collapse; width: 100%; font-size: 0.92em; }
-th, td { text-align: left; vertical-align: top; padding: 6px 10px; border-bottom: 1px solid var(--line); }
-th { background: var(--head); position: sticky; top: 0; white-space: nowrap; }
-th.sort { cursor: pointer; user-select: none; }
-th.sort::after { content: " ↕"; color: var(--muted); font-size: 0.85em; }
-th.sort[aria-sort=ascending]::after { content: " ▲"; color: var(--fg); }
-th.sort[aria-sort=descending]::after { content: " ▼"; color: var(--fg); }
-tbody tr:nth-child(even) { background: var(--row); }
-td.num, td.date { white-space: nowrap; }
-.title { font-weight: 600; }
-.desc { color: var(--muted); }
-kbd { display: inline-block; font: 0.75em ui-monospace, SFMono-Regular, Menlo, monospace; padding: 1px 5px;
-  border: 1px solid var(--line); border-radius: 5px; background: var(--badge); vertical-align: 1px; }
-.icon { width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--line); padding: 2px;
-  background: var(--badge); display: block; }
+details.section > summary:hover { border-color: var(--line-strong); }
+details.section > summary .chev { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center;
+  background: var(--head); color: var(--muted); transition: transform .15s; font-size: 12px; }
+details.section[open] > summary .chev { transform: rotate(90deg); }
+details.section > summary .hint { margin-left: auto; }
+details.section[open] > summary { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.reg-body { background: var(--card); border: 1px solid var(--line); border-top: 0; padding: 16px 18px 18px;
+  border-radius: 0 0 var(--radius) var(--radius); box-shadow: var(--shadow); }
+
+/* registry cards */
+.reg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; margin-top: 14px; }
+.reg { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; background: var(--card);
+  display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.reg-top { display: flex; gap: 12px; align-items: center; min-width: 0; }
+.reg-top > div { min-width: 0; }
+.reg .icon { width: 44px; height: 44px; border-radius: 10px; flex: none; background: var(--head);
+  border: 1px solid var(--line); object-fit: contain; padding: 3px; }
+.reg .name { font-weight: 650; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.reg .url { font-size: 0.82em; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.reg .desc { color: var(--muted); font-size: 0.88em; }
+.reg .meta { display: flex; gap: 6px 14px; flex-wrap: wrap; font-size: 0.82em; color: var(--muted);
+  border-top: 1px solid var(--line); padding-top: 8px; margin-top: auto; }
+.reg .meta b { color: var(--fg); }
+
+/* badges and pills */
+kbd, .badge { display: inline-block; font: 600 0.7rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  padding: 0 6px; border-radius: 6px; border: 1px solid var(--line-strong); background: var(--head);
+  color: var(--muted); vertical-align: 1px; letter-spacing: 0.02em; }
+.badge.s9 { background: var(--ok-soft); border-color: transparent; color: var(--ok); }
+.badge.new { font-family: inherit; background: var(--accent); border-color: transparent; color: #fff;
+  font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.pills { display: flex; flex-wrap: wrap; gap: 4px; }
+.pill { display: inline-block; font-size: 0.78em; line-height: 1.6; padding: 0 8px; border-radius: 999px;
+  background: var(--head); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.pill.reg-on { background: var(--accent-soft); border-color: transparent; color: var(--accent-fg); }
+.pill.cat { background: transparent; }
 .warn { color: var(--warn); }
-.hidden { display: none; }
-footer { margin: 30px 0 10px; }
-@media (max-width: 700px) { main { padding: 12px 16px; } th, td { padding: 5px 7px; } }
+
+/* toolbar */
+.toolbar { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius) var(--radius) 0 0;
+  border-bottom: 0; padding: 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; box-shadow: var(--shadow); }
+.search { position: relative; flex: 1 1 300px; min-width: 220px; }
+.search svg { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); color: var(--faint); }
+.search input { width: 100%; padding-left: 34px; }
+input, select, button { font: inherit; font-size: 0.92em; color: var(--fg); background: var(--card);
+  border: 1px solid var(--line-strong); border-radius: 8px; padding: 7px 10px; height: 36px; }
+input:focus, select:focus, button:focus-visible { outline: 2px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  outline-offset: 0; border-color: var(--accent); }
+select { padding-right: 26px; max-width: 240px; }
+button { cursor: pointer; background: var(--head); font-weight: 500; }
+button:hover { border-color: var(--faint); }
+.toggle { display: inline-flex; align-items: center; gap: 7px; height: 36px; padding: 0 12px; border-radius: 8px;
+  border: 1px solid var(--line-strong); cursor: pointer; font-size: 0.92em; white-space: nowrap; user-select: none; }
+.toggle input { height: auto; margin: 0; accent-color: var(--accent); }
+.toggle:has(input:checked) { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-fg); }
+.subbar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; width: 100%; font-size: 0.85em; }
+details.cols { position: relative; }
+details.cols summary { cursor: pointer; color: var(--muted); }
+details.cols[open] #colpick { display: flex; }
+#colpick { display: none; flex-wrap: wrap; gap: 4px 14px; padding: 8px 0 0; }
+#colpick label { white-space: nowrap; }
+.spacer { margin-left: auto; }
+.mobile-only { display: none; }
+
+/* services table */
+.wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--line);
+  border-radius: 0 0 var(--radius) var(--radius); box-shadow: var(--shadow); }
+table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+th, td { text-align: left; vertical-align: top; padding: 12px 14px; border-top: 1px solid var(--line); }
+th { background: var(--head); white-space: nowrap; font-size: 0.78rem; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.04em; color: var(--muted); padding-top: 9px; padding-bottom: 9px; }
+th.sort { cursor: pointer; user-select: none; }
+th.sort:hover { color: var(--fg); }
+th.sort::after { content: " ↕"; color: var(--faint); }
+th.sort[aria-sort=ascending]::after { content: " ↑"; color: var(--accent); }
+th.sort[aria-sort=descending]::after { content: " ↓"; color: var(--accent); }
+th[aria-sort=ascending], th[aria-sort=descending] { color: var(--fg); }
+tbody tr { transition: background .1s; }
+tbody tr:hover { background: var(--hover); }
+td.date { white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
+.svc { display: flex; gap: 12px; min-width: 300px; max-width: 440px; }
+.avatar { flex: none; width: 36px; height: 36px; border-radius: 9px; display: grid; place-items: center;
+  font-weight: 700; font-size: 0.95rem; background: hsl(var(--h) 75% 93%); color: hsl(var(--h) 55% 32%); }
+@media (prefers-color-scheme: dark) { .avatar { background: hsl(var(--h) 35% 20%); color: hsl(var(--h) 80% 80%); } }
+.title { font-weight: 650; color: var(--fg); }
+.desc { color: var(--muted); font-size: 0.93em; }
+td a.repo { font: 0.86em ui-monospace, SFMono-Regular, Menlo, monospace; }
+td a.repo span { white-space: nowrap; }
+td.alt { min-width: 120px; }
+.note { display: block; color: var(--faint); font-style: italic; font-size: 0.9em; }
+.empty { color: var(--faint); }
+.noresults { padding: 40px 16px; text-align: center; color: var(--muted); }
+
+/* footer */
+footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 24px 0 40px; color: var(--muted); font-size: 0.86em; }
+footer .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+footer h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--fg); margin: 0 0 6px; }
+footer ul { margin: 0; padding-left: 18px; }
+
+@media (max-width: 860px) {
+  .stats { grid-template-columns: 1fr; max-width: 420px; }
+  footer .cols2 { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .container { padding: 0 16px; }
+  .topbar .container { flex-wrap: wrap; height: auto; padding-top: 10px; gap: 6px; }
+  nav { margin: 0 -16px; padding: 0 12px 6px; width: calc(100% + 32px); }
+  [id] { scroll-margin-top: 100px; }
+  .hero .container { padding-top: 30px; padding-bottom: 26px; }
+  select { max-width: none; flex: 1 1 140px; }
+  .reg-grid { grid-template-columns: 1fr; }
+  /* table rows become cards */
+  .sort-hint { display: none; }
+  .mobile-only { display: block; margin-left: auto; flex: 0 1 auto; }
+  #svc-table thead { display: none; }
+  #svc-table, #svc-table tbody { display: block; width: 100%; }
+  #svc-table tr { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; padding: 14px; border-top: 1px solid var(--line); }
+  #svc-table td { display: block; border: 0; padding: 0; min-width: 0; }
+  #svc-table td.first, #svc-table td.wide { grid-column: 1 / -1; }
+  #svc-table td[data-label]::before { content: attr(data-label); display: block; font-size: 0.7rem; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 0.04em; color: var(--faint); }
+  #svc-table td.first::before { display: none; }
+  #svc-table td.first { padding-bottom: 6px; }
+  .svc { max-width: none; }
+}
 </style>
 </head>
 <body>
-<main>
-<h1>StartOS Service Directory</h1>
-<p>Every StartOS service I could find: which registry carries it or which code host it lives on,
-where its packaging code is, the open-source project it wraps, and the paid product it's an
-alternative to. Click a column header to sort; click again to reverse.</p>
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true">S</span><span><span class="full">StartOS </span>Service Directory</span></a>
+    <nav aria-label="Sections">
+      <a id="reg-link" href="#registries">Registries</a>
+      <a id="all-link" href="#services">All services</a>
+      <a id="new-link" href="#services">Services added in past week</a>
+      <a id="fix-link" href="#">Corrections, Additions, Removals</a>
+      <a id="repo-link" href="#">Source</a>
+    </nav>
+  </div>
+</header>
 
-<div class="caution"><strong>This list is not approved by Start9.</strong> It is my own project, not
-affiliated with or endorsed by Start9 Labs. Start9 reviews the services on its own registries
-(marked <kbd>S9</kbd>), but it has not reviewed this list.
-<strong>I built this list by searching registries and code hosts, and I have not vetted what it
-contains.</strong> The only services I have tested and approved are the ones on my own registry.
-Being listed is not a recommendation. A package from a third-party registry or a code repository
-can contain malware or simply be broken, and it runs on your server with whatever access you grant
-it. Adding a registry to StartOS trusts its signing keys. Read the code, check who signed the
-package, and decide for yourself. <a id="disclaimer-link" href="#">Full disclaimer</a>.</div>
+<div class="hero" id="top">
+  <div class="container">
+    <h1>StartOS Service Directory</h1>
+    <p class="lede">Every StartOS service I could find: which registry carries it or which code host it lives on,
+    where its packaging code is, the open-source project it wraps, and the paid product it's an alternative to.</p>
+    <div class="stats">
+      <a class="stat" href="#services" id="stat-svc-link"><span class="txt"><b id="stat-svc">—</b><span class="lbl">Browse all services</span></span><span class="go" aria-hidden="true">→</span></a>
+      <a class="stat" href="#registries" id="stat-reg-link"><span class="txt"><b id="stat-reg">—</b><span class="lbl">View registries</span></span><span class="go" aria-hidden="true">→</span></a>
+      <a class="stat" href="#services" id="stat-new-link"><span class="txt"><b id="stat-new">—</b><span class="lbl">Added in the past week</span></span><span class="go" aria-hidden="true">→</span></a>
+    </div>
+    <p class="asof-line">Data as of <span id="asof">—</span></p>
+  </div>
+</div>
 
-<nav>
-  <a id="reg-link" href="#registries">Registries</a>
-  <a id="all-link" href="#services">All services</a>
-  <a id="new-link" href="#services">Services added in past week</a>
-  <a id="fix-link" href="#">Corrections, Additions, Removals</a>
-  <a id="repo-link" href="#">Source</a>
-  <span class="muted" id="asof"></span>
-</nav>
+<main class="container">
+
+<div class="caution" role="note">
+  <div class="ico" aria-hidden="true">!</div>
+  <div>
+    <h3>This list is not approved by Start9.</h3>
+    <p>It is my own project, not affiliated with or endorsed by Start9 Labs. Start9 reviews the services on
+    its own registries (marked <span class="badge s9">S9</span>), but it has not reviewed this list.
+    <strong>I built this list by searching registries and code hosts, and I have not vetted what it
+    contains.</strong> The only services I have tested and approved are the ones on my own registry.</p>
+    <p class="more">Being listed is not a recommendation. A package from a third-party registry or a code repository
+    can contain malware or simply be broken, and it runs on your server with whatever access you grant
+    it. Adding a registry to StartOS trusts its signing keys. Read the code, check who signed the
+    package, and decide for yourself. <a id="disclaimer-link" href="#">Full disclaimer</a>.</p>
+  </div>
+</div>
 
 <details class="section" id="registries">
-<summary><h2>Registries <span class="muted" id="reg-count"></span></h2></summary>
-<p class="muted"><kbd>S9</kbd> run by Start9 · <kbd>3rd</kbd> run by a third party ·
-<span class="warn">⚠️</span> did not answer at the last check (last known data kept).
-Add a registry in StartOS under <b>System → Registries → Add registry</b>.</p>
-<div class="wrap"><table id="reg-table">
-<thead><tr>
-  <th>Icon</th>
-  <th class="sort" data-key="name">Registry Name</th>
-  <th>Trusted signers</th>
-  <th class="sort" data-key="services" data-num="1">Services</th>
-  <th>Categories</th>
-</tr></thead><tbody></tbody></table></div>
+  <summary>
+    <span class="chev" aria-hidden="true">▶</span>
+    <h2>Registries</h2><span class="count-pill" id="reg-count"></span>
+    <span class="muted hint">Show the registries</span>
+  </summary>
+  <div class="reg-body">
+    <p class="muted"><span class="badge s9">S9</span> run by Start9 · <span class="badge">3rd</span> run by a third party ·
+    <span class="warn">⚠️</span> did not answer at the last check (last known data kept).
+    Add a registry in StartOS under <b>System → Registries → Add registry</b>.</p>
+    <div class="reg-grid" id="reg-grid"></div>
+  </div>
 </details>
 
-<h2 id="services">Services</h2>
-<div class="controls">
-  <input type="search" id="q" placeholder="Filter: name, description, repo, category, alternative…" aria-label="Filter services">
-  <label>Source <select id="src"></select></label>
-  <label>Category <select id="cat"></select></label>
-  <label><input type="checkbox" id="new"> Added in the past week</label>
-  <button id="csv" type="button">Download CSV</button>
-  <span class="muted" id="count"></span>
-</div>
-<details class="cols"><summary>Columns</summary><div id="colpick"></div></details>
-<div class="wrap"><table id="svc-table"><thead><tr></tr></thead><tbody></tbody></table></div>
+<section id="services">
+  <div class="sec-head"><h2>Services</h2><span class="count-pill" id="svc-total"></span></div>
+  <div class="toolbar">
+    <div class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="q" placeholder="Search name, description, repo, category, alternative…" aria-label="Filter services">
+    </div>
+    <select id="src" aria-label="Source"></select>
+    <select id="cat" aria-label="Category"></select>
+    <label class="toggle" id="new-toggle"><input type="checkbox" id="new"> Added in the past week</label>
+    <div class="subbar">
+      <span id="count"></span>
+      <details class="cols"><summary>Columns</summary><div id="colpick"></div></details>
+      <span class="spacer muted sort-hint">Click a column header to sort; click again to reverse.</span>
+      <select id="msort" class="mobile-only" aria-label="Sort by">
+        <option value="name:1">Sort: Name</option>
+        <option value="added:-1">Sort: Recently added</option>
+        <option value="updated:-1">Sort: Recently updated</option>
+      </select>
+      <button id="csv" type="button">Download CSV</button>
+    </div>
+  </div>
+  <div class="wrap"><table id="svc-table"><thead><tr></tr></thead><tbody></tbody></table>
+    <div class="noresults hidden" id="noresults">No services match these filters.</div></div>
+</section>
 
-<h2 id="hosts">Code hosts searched</h2>
-<ul id="forges"></ul>
-<p class="muted">Codeberg does not allow automated or AI tools to search its repositories, so if you are developing StartOS services on Codeberg, you need to provide that information to us manually: open an issue or a pull request.</p>
-
-<footer class="muted">Generated by <code>scripts/refresh.py</code>. Names, descriptions and links are what each
-registry and package say about themselves and are not checked. "Alternative to" is opinion, not a
-feature-for-feature claim; product names belong to their owners. "Added" is the date a service first
-appeared in this list, not its release date.</footer>
+<footer>
+  <div class="cols2">
+    <div id="hosts">
+      <h3>Code hosts searched</h3>
+      <ul id="forges"></ul>
+      <p>Codeberg does not allow automated or AI tools to search its repositories, so if you are developing StartOS services on Codeberg, you need to provide that information to us manually: open an issue or a pull request.</p>
+    </div>
+    <div>
+      <h3>About the data</h3>
+      <p>Generated by <code>scripts/refresh.py</code>. Names, descriptions and links are what each
+      registry and package say about themselves and are not checked. "Alternative to" is opinion, not a
+      feature-for-feature claim; product names belong to their owners. "Added" is the date a service first
+      appeared in this list, not its release date.</p>
+    </div>
+  </div>
+</footer>
 </main>
 
 <script id="data" type="application/json">/*DATA*/</script>
@@ -140,10 +340,10 @@ appeared in this list, not its release date.</footer>
     return e;
   }
   function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : null; }
-  function link(url, label) {
+  function link(url, label, cls) {
     var u = safeUrl(url);
     if (!u) return document.createTextNode(label || url || '—');
-    var a = el('a', null, label || u.replace(/^https?:\/\/(www\.)?/, '').replace(/^github\.com\//, ''));
+    var a = el('a', cls || null, label || u.replace(/^https?:\/\/(www\.)?/, '').replace(/^github\.com\//, '').replace(/\/$/, ''));
     a.href = u; a.rel = 'noopener noreferrer nofollow'; a.target = '_blank';
     return a;
   }
@@ -162,21 +362,40 @@ appeared in this list, not its release date.</footer>
   }
   function lines(parent, nodes) {
     nodes.forEach(function (n, i) { if (i) parent.appendChild(el('br')); parent.appendChild(n); });
-    if (!nodes.length) parent.textContent = '—';
+    if (!nodes.length) parent.appendChild(el('span', 'empty', '—'));
   }
+  // Repo links: owner/<wbr>name, so a long name wraps at the slash, not at a hyphen.
+  function repoLink(url) {
+    var a = link(url, null, 'repo');
+    if (a.nodeType !== 1) return a;
+    var parts = a.textContent.split('/');
+    a.textContent = '';
+    parts.forEach(function (p, i) {
+      if (i) a.appendChild(el('wbr'));
+      a.appendChild(el('span', null, p + (i < parts.length - 1 ? '/' : '')));
+    });
+    return a;
+  }
+  function hue(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360; return h; }
 
   document.getElementById('repo-link').href = REPO + '#readme';
   document.getElementById('fix-link').href = REPO + '#corrections-additions-and-removals';
   document.getElementById('disclaimer-link').href = REPO + '/blob/main/DISCLAIMER.md';
-  document.getElementById('asof').textContent = 'Data as of ' + D.asOf;
+  document.getElementById('asof').textContent = D.asOf;
 
   // ---- registries section starts collapsed; following a link to it opens it
   var regSection = document.getElementById('registries');
-  document.getElementById('reg-count').textContent = '(' + D.registries.length + ')';
-  document.getElementById('reg-link').addEventListener('click', function () { regSection.open = true; });
+  var hint = regSection.querySelector('.hint');
+  function syncHint() { hint.textContent = regSection.open ? 'Hide' : 'Show the registries'; }
+  regSection.addEventListener('toggle', syncHint);
+  document.getElementById('reg-count').textContent = D.registries.length;
+  ['reg-link', 'stat-reg-link'].forEach(function (id) {
+    document.getElementById(id).addEventListener('click', function () { regSection.open = true; });
+  });
   if (location.hash === '#registries') regSection.open = true;
+  syncHint();
 
-  // ---- sorting shared by both tables
+  // ---- sorting
   function sortable(table, rows, render, initial) {
     var state = initial;
     var ths = table.querySelectorAll('th.sort');
@@ -207,35 +426,41 @@ appeared in this list, not its release date.</footer>
     return function sortBy(key, dir) { state = { key: key, dir: dir }; apply(); };
   }
 
-  // ---- registries
-  var regRows = D.registries.map(function (r) {
-    var tr = el('tr');
-    var td = el('td');
-    if (r.icon) { var img = el('img', 'icon'); img.src = r.icon; img.alt = r.name + ' icon'; td.appendChild(img); }
-    tr.appendChild(td);
-    td = el('td');
-    if (!r.ok) td.appendChild(el('span', 'warn', '⚠️ '));
-    td.appendChild(el('kbd', null, r.start9 ? 'S9' : '3rd'));
-    td.appendChild(document.createTextNode(' '));
-    td.appendChild(el('span', 'title', r.name));
-    td.appendChild(el('br'));
-    td.appendChild(link(r.url, r.url));
-    td.appendChild(el('br'));
-    var d = el('span', 'desc');
+  // ---- registries: Start9's first, then by name
+  var grid = document.getElementById('reg-grid');
+  D.registries.slice().sort(function (a, b) {
+    if (a.start9 !== b.start9) return a.start9 ? -1 : 1;
+    return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1;
+  }).forEach(function (r) {
+    var card = el('div', 'reg');
+    var top = el('div', 'reg-top');
+    if (r.icon) { var img = el('img', 'icon'); img.src = r.icon; img.alt = ''; top.appendChild(img); }
+    var head = el('div');
+    var name = el('div', 'name');
+    if (!r.ok) name.appendChild(el('span', 'warn', '⚠️'));
+    name.appendChild(el('span', null, r.name));
+    name.appendChild(el('span', r.start9 ? 'badge s9' : 'badge', r.start9 ? 'S9' : '3rd'));
+    head.appendChild(name);
+    head.appendChild(link(r.url, r.url.replace(/^https?:\/\//, '').replace(/\/$/, ''), 'url'));
+    top.appendChild(head);
+    card.appendChild(top);
+    var d = el('div', 'desc');
     if (r.description) rich(d, r.description);
     else d.textContent = r.answered ? 'No description provided by the registry owner.' : 'Did not answer; description unknown.';
-    td.appendChild(d);
-    tr.appendChild(td);
-    tr.appendChild(el('td', null, r.signers.join(', ') || '—'));
-    tr.appendChild(el('td', 'num', r.services ? String(r.services) : '—'));
-    tr.appendChild(el('td', null, Object.keys(r.categories).sort().map(function (c) { return c + ' (' + r.categories[c] + ')'; }).join(', ') || '—'));
-    return { tr: tr, sortKeys: { name: r.name.toLowerCase(), services: r.services || 0 } };
+    card.appendChild(d);
+    var cats = Object.keys(r.categories).sort();
+    if (cats.length) {
+      var pl = el('div', 'pills');
+      cats.forEach(function (c) { pl.appendChild(el('span', 'pill cat', c + ' ' + r.categories[c])); });
+      card.appendChild(pl);
+    }
+    var meta = el('div', 'meta');
+    var m1 = el('span'); m1.appendChild(el('b', null, r.services ? String(r.services) : '—')); m1.appendChild(document.createTextNode(' services'));
+    meta.appendChild(m1);
+    meta.appendChild(el('span', null, 'Signers: ' + (r.signers.join(', ') || '—')));
+    card.appendChild(meta);
+    grid.appendChild(card);
   });
-  var regBody = document.querySelector('#reg-table tbody');
-  sortable(document.getElementById('reg-table'), regRows, function () {
-    regBody.textContent = '';
-    regRows.forEach(function (r) { regBody.appendChild(r.tr); });
-  }, { key: 'name', dir: 1 });
 
   // ---- services
   var COLS = [
@@ -270,23 +495,46 @@ appeared in this list, not its release date.</footer>
     lab.appendChild(cb); lab.appendChild(document.createTextNode(' ' + c.label)); picker.appendChild(lab);
   });
 
+  var regNames = {};
+  D.registries.forEach(function (r) { regNames[r.name] = 1; });
   var svcRows = D.services.map(function (s) {
     var tr = el('tr');
     var cells = {};
-    var td = el('td'); td.appendChild(el('span', 'title', s.title));
-    if (s.short) { td.appendChild(el('br')); td.appendChild(el('span', 'desc', s.short)); }
+    var isNew = (s.added || '') >= D.newSince;
+    var td = el('td', 'first');
+    var box = el('div', 'svc');
+    var av = el('div', 'avatar', (s.title.match(/[A-Za-z0-9]/) || ['?'])[0].toUpperCase());
+    av.style.setProperty('--h', hue(s.id));
+    av.setAttribute('aria-hidden', 'true');
+    box.appendChild(av);
+    var txt = el('div');
+    txt.appendChild(el('span', 'title', s.title));
+    if (isNew) { txt.appendChild(document.createTextNode(' ')); var nb = el('span', 'badge new', 'New'); nb.title = 'Added ' + s.added; txt.appendChild(nb); }
+    if (s.short) { txt.appendChild(el('br')); txt.appendChild(el('span', 'desc', s.short)); }
+    box.appendChild(txt);
+    td.appendChild(box);
     cells.name = td;
-    td = el('td'); lines(td, s.where.map(function (w) { return document.createTextNode(w); })); cells.where = td;
-    td = el('td'); lines(td, s.packageRepos.map(function (u) { return link(u); })); cells['package'] = td;
-    td = el('td'); lines(td, s.upstream ? [link(s.upstream)] : []); cells.upstream = td;
-    td = el('td', null, s.replaces && s.replaces !== '—' ? s.replaces : '—');
-    if (s.note) { td.appendChild(el('br')); td.appendChild(el('em', 'desc', s.note)); }
+    td = el('td'); var pw = el('div', 'pills');
+    s.where.forEach(function (w) { pw.appendChild(el('span', regNames[w] ? 'pill reg-on' : 'pill', w)); });
+    td.appendChild(pw); cells.where = td;
+    td = el('td'); lines(td, s.packageRepos.map(repoLink)); td.className = 'wide'; cells['package'] = td;
+    td = el('td'); lines(td, s.upstream ? [repoLink(s.upstream)] : []); td.className = 'wide'; cells.upstream = td;
+    td = el('td', 'alt');
+    if (s.replaces && s.replaces !== '—') td.appendChild(document.createTextNode(s.replaces));
+    else td.appendChild(el('span', 'empty', '—'));
+    if (s.note) td.appendChild(el('span', 'note', s.note));
     cells.replaces = td;
-    cells.categories = el('td', null, s.categories.join(', ') || '—');
+    td = el('td');
+    if (s.categories.length) { var pc = el('div', 'pills'); s.categories.forEach(function (c) { pc.appendChild(el('span', 'pill cat', c)); }); td.appendChild(pc); }
+    else td.appendChild(el('span', 'empty', '—'));
+    cells.categories = td;
     cells.license = el('td', null, s.license || '—');
     cells.updated = el('td', 'date', s.updated || '—');
     cells.added = el('td', 'date', s.added || '—');
-    COLS.forEach(function (c) { tr.appendChild(cells[c.key]); });
+    COLS.forEach(function (c) {
+      if (c.key !== 'name') cells[c.key].dataset.label = c.label;
+      tr.appendChild(cells[c.key]);
+    });
     var hay = [s.title, s.short, s.where.join(' '), s.packageRepos.join(' '), s.upstream, s.replaces, s.note,
       s.categories.join(' '), s.license, s.id].join(' ').toLowerCase();
     return { tr: tr, s: s, hay: hay, sortKeys: {
@@ -304,6 +552,10 @@ appeared in this list, not its release date.</footer>
   newCb.parentNode.appendChild(document.createTextNode(' (' + newCount + ')'));
   newCb.parentNode.title = 'First appeared in this list on or after ' + D.newSince + '. Not the release date.';
   document.getElementById('new-link').textContent = 'Services added in past week (' + newCount + ')';
+  document.getElementById('stat-svc').textContent = D.services.length;
+  document.getElementById('stat-reg').textContent = D.registries.length;
+  document.getElementById('stat-new').textContent = newCount;
+  document.getElementById('svc-total').textContent = D.services.length;
   function opt(sel, value, label) { var o = el('option', null, label); o.value = value; sel.appendChild(o); }
   opt(src, '', 'All sources');
   opt(src, '@reg', 'On any registry');
@@ -317,6 +569,7 @@ appeared in this list, not its release date.</footer>
 
   var svcBody = document.querySelector('#svc-table tbody');
   var countEl = document.getElementById('count');
+  var noRes = document.getElementById('noresults');
   var visible = [];
   function matches(r) {
     var v = src.value, s = r.s;
@@ -334,7 +587,8 @@ appeared in this list, not its release date.</footer>
     svcBody.textContent = '';
     visible = svcRows.filter(matches);
     visible.forEach(function (r) { svcBody.appendChild(r.tr); });
-    countEl.textContent = visible.length + ' of ' + svcRows.length + ' services';
+    countEl.textContent = 'Showing ' + visible.length + ' of ' + svcRows.length;
+    noRes.classList.toggle('hidden', visible.length > 0);
   }
   function applyCols() {
     COLS.forEach(function (c, i) {
@@ -343,17 +597,20 @@ appeared in this list, not its release date.</footer>
       });
     });
   }
+  var msort = document.getElementById('msort');
+  function sortTo(key, dir) { sortSvc(key, dir); var v = key + ':' + dir; if (msort.querySelector('option[value="' + v + '"]')) msort.value = v; }
+  msort.addEventListener('change', function () { var p = msort.value.split(':'); sortSvc(p[0], +p[1]); });
+  function showNew() { newCb.checked = true; sortTo('added', -1); }
+  function showAll() { newCb.checked = false; sortTo('name', 1); }
   [src, cat].forEach(function (e) { e.addEventListener('change', function () { renderSvc(); applyCols(); }); });
   // Turning on the past-week filter shows the newest first.
   newCb.addEventListener('change', function () {
-    if (newCb.checked) sortSvc('added', -1); else { renderSvc(); applyCols(); }
+    if (newCb.checked) sortTo('added', -1); else { renderSvc(); applyCols(); }
   });
-  document.getElementById('new-link').addEventListener('click', function () {
-    newCb.checked = true; sortSvc('added', -1);
-  });
-  document.getElementById('all-link').addEventListener('click', function () {
-    newCb.checked = false; sortSvc('name', 1);
-  });
+  document.getElementById('new-link').addEventListener('click', showNew);
+  document.getElementById('stat-new-link').addEventListener('click', showNew);
+  document.getElementById('all-link').addEventListener('click', showAll);
+  document.getElementById('stat-svc-link').addEventListener('click', showAll);
   q.addEventListener('input', function () { renderSvc(); applyCols(); });
   var sortSvc = sortable(document.getElementById('svc-table'), svcRows, function () { renderSvc(); applyCols(); }, { key: 'name', dir: 1 });
 
