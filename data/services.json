@@ -1348,12 +1348,12 @@
       ],
       "registries": {
         "community": "0.3.32:1",
-        "community-beta": "0.3.32:1"
+        "community-beta": "0.4.2:0"
       },
       "replaces": "—",
       "short": "Self-hosted Lightning payment server with BOLT12 support",
       "title": "BOLT12 Pay",
-      "updated": "2026-11-27",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/Alex71btc/lndk-pay",
       "website": "https://github.com/Alex71btc/lndk-pay"
     },
@@ -2859,7 +2859,7 @@
         "GitHub"
       ],
       "id": "drawio",
-      "lastPush": "2026-12-01",
+      "lastPush": "2026-12-03",
       "license": "Apache-2.0",
       "otherRepos": [],
       "packageRepos": [
@@ -2869,7 +2869,7 @@
       "replaces": "Lucidchart, Visio",
       "short": "draw.io is a diagram and whiteboard editor that runs entirely in the browser. ",
       "title": "draw.io",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/jgraph/drawio"
     },
     "easyappointments": {
@@ -3413,7 +3413,7 @@
         "GitHub"
       ],
       "id": "fleet-manager",
-      "lastPush": "2026-12-02",
+      "lastPush": "2026-12-03",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -3423,7 +3423,7 @@
       "replaces": "—",
       "short": "StartOS package for Manifold Fleet Manager (FMan)",
       "title": "Fleet Manager",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
     "flowee": {
@@ -4811,7 +4811,7 @@
         "GitHub"
       ],
       "id": "jam-xbt",
-      "lastPush": "2026-12-02",
+      "lastPush": "2026-12-03",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -4821,7 +4821,7 @@
       "replaces": "—",
       "short": "JoinMarket XBT (Jam) for StartOS: CoinJoin on the Bitcoin BLAKE2b chain",
       "title": "JoinBlaket",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/Kilombino/joinblaket"
     },
     "jellyfin": {
@@ -6065,7 +6065,7 @@
         "GitHub"
       ],
       "id": "mealie",
-      "lastPush": "2026-11-29",
+      "lastPush": "2026-12-03",
       "license": "AGPL-3.0",
       "otherRepos": [],
       "packageRepos": [
@@ -6075,7 +6075,7 @@
       "replaces": "Paprika",
       "short": "Mealie on StartOS 0.4 — self-hosted recipe manager, meal planner, and shopping list with an optional built-in OAuth MCP connector",
       "title": "Mealie",
-      "updated": "2026-11-29",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/mealie-recipes/mealie"
     },
     "memos": {
@@ -8466,12 +8466,12 @@
         "https://github.com/remcoros/rbitcoin-startos"
       ],
       "registries": {
-        "testnet4": "0.10.0:0"
+        "testnet4": "0.10.1:0"
       },
       "replaces": "—",
       "short": "Experimental Bitcoin full node",
       "title": "rbitcoin",
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
       "website": "https://github.com/rbitcoin-org/rbitcoin"
     },
@@ -8540,12 +8540,12 @@
         "https://github.com/remcoros/rbitcoin-startos"
       ],
       "registries": {
-        "testnet4": "0.10.0:0"
+        "testnet4": "0.10.1:0"
       },
       "replaces": "—",
       "short": "Experimental Bitcoin Testnet5 full node",
       "title": "rbitcoin Testnet5",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
       "website": "https://github.com/rbitcoin-org/rbitcoin"
     },
@@ -8663,7 +8663,7 @@
         "GitHub"
       ],
       "id": "roblosats-coordinator",
-      "lastPush": "2026-11-29",
+      "lastPush": "2026-12-03",
       "license": "AGPL-3.0",
       "otherRepos": [],
       "packageRepos": [
@@ -8673,7 +8673,7 @@
       "replaces": "—",
       "short": "Roblosats Coordinator for StartOS 0.4: run a coordinator of Roblosats (RoboSats for Bitcoin BLAKE2b) on a Start9 server",
       "title": "Roblosats Coordinator",
-      "updated": "2026-11-29",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/Kilombino/roblosats"
     },
     "robosats": {
