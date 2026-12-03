@@ -8108,7 +8108,8 @@
         "https://github.com/13Homer13/project-nomad-startos"
       ],
       "registries": {},
-      "short": null,
+      "replaces": "Prepper Disk, Doom Box",
+      "short": "Offline knowledge and education server with Wikipedia, courses, maps and local AI",
       "title": "Project NOMAD",
       "updated": "2026-12-02",
       "upstreamRepo": "https://github.com/Crosstalk-Solutions/project-nomad"

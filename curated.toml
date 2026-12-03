@@ -1366,3 +1366,7 @@ replaces = "—"
 
 [rbitcoin-space-testnet5]
 replaces = "—"
+
+[project-nomad]
+replaces = "Prepper Disk, Doom Box"
+short = "Offline knowledge and education server with Wikipedia, courses, maps and local AI"

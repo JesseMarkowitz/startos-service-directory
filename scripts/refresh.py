@@ -40,7 +40,9 @@ FIRST_SEEN = DATA / "first-seen.json"
 # an icon is fetched again only when its source changes (a new registry icon, a new push).
 SITE_ICONS = ROOT / "docs" / "icons"
 ICON_STATE = DATA / "icons.json"
-ICON_MAX = 200_000  # bytes; StartOS asks for 40 KiB, so anything far over it is not an icon
+ICON_FETCH_MAX = 8_000_000  # bytes to download; large PNGs are fine, they are scaled down
+ICON_MAX = 400_000  # bytes to serve (an SVG is served as is)
+ICON_RULES = 2  # raise when the icon code learns to find more, so services without one are tried again
 REG_ICON_DATA: dict[str, bytes] = {}  # "sha256:<hex>" -> bytes, for registries that embed icons
 NEW_DAYS = 7  # "added in the past week" window, ending on the data date
 UA = "startos-service-directory-refresh"
@@ -642,16 +644,18 @@ def forge_state(st: dict | None) -> str:
 def normalize_icon(raw: bytes, ext: str) -> tuple[bytes, str] | None:
     """Return icon bytes to serve: SVG as is (an <img> never runs its scripts), rasters scaled to
     128 px PNG when Pillow is present. None if it does not look like an icon."""
-    if len(raw) > ICON_MAX:
-        return None
+    if len(raw) > ICON_FETCH_MAX:
+        return None  # the download was cut off
     if ext == "svg":
+        if len(raw) > ICON_MAX:
+            return None
         head = raw[:400].lstrip().lower()
         return (raw, "svg") if head.startswith((b"<svg", b"<?xml", b"<!--")) and b"<svg" in raw[:4000].lower() else None
     try:
         import io
         from PIL import Image
     except ImportError:
-        return (raw, ext) if ext in ("png", "jpg", "webp", "gif") else None
+        return (raw, ext) if ext in ("png", "jpg", "webp", "gif") and len(raw) <= ICON_MAX else None
     try:
         im = Image.open(io.BytesIO(raw)).convert("RGBA")
         im.thumbnail((128, 128))
@@ -667,7 +671,7 @@ def fetch_bytes(url: str) -> bytes | None:
     try:
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=30) as r:
-            return r.read(ICON_MAX + 1)
+            return r.read(ICON_FETCH_MAX + 1)
     except urllib.error.HTTPError as e:
         return b"" if e.code == 404 else None
     except Exception:  # noqa: BLE001
@@ -682,6 +686,50 @@ def repo_icon_urls(info: dict) -> list[tuple[str, str]]:
     else:
         base = f"https://raw.githubusercontent.com/{full}/HEAD/"
     return [(base + f"icon.{e}", e) for e in ("svg", "png", "webp", "jpg")]
+
+
+def link_target(raw: bytes) -> str | None:
+    """A symlink's raw file is just the path it points to."""
+    if not raw or len(raw) > 300 or b"<" in raw:
+        return None
+    try:
+        t = raw.decode().strip()
+    except UnicodeDecodeError:
+        return None
+    return t if re.fullmatch(r"[\w@+ .\-/]+\.(svg|png|webp|jpe?g)", t, re.I) else None
+
+
+def follow_link(full: str, target: str) -> tuple[bytes | None, str]:
+    """Fetch what a GitHub repo's root icon symlink points to: a file in the same repo or, usually,
+    in the upstream project's git submodule at the commit the repo pins. Fetched without the token,
+    so only public files can be reached."""
+    import posixpath
+    path = posixpath.normpath(target)
+    ext = path.rsplit(".", 1)[-1].lower()
+    if path.startswith(("/", "..")):
+        return b"", ext
+    raw = fetch_bytes(f"https://raw.githubusercontent.com/{full}/HEAD/{urllib.parse.quote(path)}")
+    if raw != b"":
+        return raw, ext
+    t = gh_token()
+    headers = {"Accept": "application/vnd.github+json", **({"Authorization": f"Bearer {t}"} if t else {})}
+    parts = path.split("/")
+    for i in range(1, len(parts)):
+        sub = urllib.parse.quote("/".join(parts[:i]))
+        try:
+            r = http_json(f"https://api.github.com/repos/{full}/contents/{sub}", headers=headers)
+        except urllib.error.HTTPError as e:
+            return (b"" if e.code == 404 else None), ext
+        except Exception:  # noqa: BLE001
+            return None, ext
+        if isinstance(r, dict) and r.get("type") == "submodule":
+            m = re.match(r"(?:https://|git@|ssh://git@)github\.com[/:]([\w.\-]+/[\w.\-]+?)(?:\.git)?/?$",
+                         r.get("submodule_git_url") or "")
+            if not m:
+                return b"", ext  # a submodule on another host
+            rest = urllib.parse.quote("/".join(parts[i:]))
+            return fetch_bytes(f"https://raw.githubusercontent.com/{m.group(1)}/{r['sha']}/{rest}"), ext
+    return b"", ext
 
 
 def refresh_icons(result: dict, registries: list[dict], cache: dict) -> None:
@@ -709,7 +757,8 @@ def refresh_icons(result: dict, registries: list[dict], cache: dict) -> None:
             key = f"{info['url']}@{info.get('pushedAt')}"
             cands = repo_icon_urls(info)
         old = state.get(sid) or {}
-        if old.get("source") == key and (not old.get("file") or (SITE_ICONS / old["file"]).exists()):
+        if old.get("source") == key and ((SITE_ICONS / old["file"]).exists() if old.get("file")
+                                         else old.get("rules") == ICON_RULES):
             continue
         jobs.append((sid, key, src, cands))
 
@@ -721,6 +770,12 @@ def refresh_icons(result: dict, registries: list[dict], cache: dict) -> None:
             if raw is None:
                 failed = True
                 continue
+            target = link_target(raw) if url and url.startswith("https://raw.githubusercontent.com/") else None
+            if target:
+                raw, ext = follow_link("/".join(url.split("/")[3:5]), target)
+                if raw is None:
+                    failed = True
+                    continue
             got = normalize_icon(raw, {"jpeg": "jpg"}.get(ext, ext)) if raw else None
             if got:
                 return sid, key, got
@@ -741,7 +796,8 @@ def refresh_icons(result: dict, registries: list[dict], cache: dict) -> None:
             state[sid] = {"source": key, "file": f"{sid}.{ext}"}
             fetched += 1
         elif got is None:  # no icon at this source: keep any earlier one, look again when the source changes
-            state[sid] = {"source": key, "file": (state.get(sid) or {}).get("file")}
+            kept = (state.get(sid) or {}).get("file")
+            state[sid] = {"source": key, "file": kept, **({} if kept else {"rules": ICON_RULES})}
     listed = {sid for sid, s in result["services"].items() if not s.get("exclude")}
     state = {k: v for k, v in state.items() if k in listed}
     keep = {v["file"] for v in state.values() if v.get("file")}
