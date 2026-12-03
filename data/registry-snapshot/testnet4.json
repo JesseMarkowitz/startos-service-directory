@@ -163,11 +163,11 @@
     "long": "Experimental Bitcoin full node with optional JSON-RPC, Electrum, Esplora, compact block filters, a Silent Payment index, and Stratum v2 mining templates. No wallet or web frontend. RPC support covers a subset of Bitcoin Core methods. Mainnet only. Needs substantial disk space and an initial sync.",
     "marketingUrl": "https://github.com/rbitcoin-org/rbitcoin",
     "packageRepo": "https://github.com/remcoros/rbitcoin-startos",
-    "published": "2026-11-30",
+    "published": "2026-12-03",
     "short": "Experimental Bitcoin full node",
     "title": "rbitcoin",
     "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
-    "version": "0.10.0:0"
+    "version": "0.10.1:0"
   },
   "rbitcoin-space": {
     "categories": [
@@ -207,11 +207,11 @@
     "long": "Run a full node on Bitcoin Testnet5. Sync the chain, connect compatible wallets and explorers over Electrum, Esplora, or JSON-RPC, and serve Stratum v2 mining templates.",
     "marketingUrl": "https://github.com/rbitcoin-org/rbitcoin",
     "packageRepo": "https://github.com/remcoros/rbitcoin-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-03",
     "short": "Experimental Bitcoin Testnet5 full node",
     "title": "rbitcoin Testnet5",
     "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
-    "version": "0.10.0:0"
+    "version": "0.10.1:0"
   },
   "sparrow-webtop": {
     "categories": [

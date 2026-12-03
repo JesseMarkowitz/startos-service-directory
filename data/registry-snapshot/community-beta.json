@@ -271,14 +271,14 @@
     "donationUrl": "https://geyser.fund/project/bolt12pay",
     "icon": "blake3/m2wlnmfpp4ise24b2jfwqjfoidxxbrdirqrnxiom36z4zcnzr3ga.png",
     "license": "mit",
-    "long": "BOLT12 Pay brings BOLT12 Offers to your StartOS LND node using an integrated LNDK runtime. Create and receive Lightning payments with BOLT12, BIP353, LNURL, Nostr, Zaps and NWC. Connect an existing Phoenixd wallet as an alternative or additional payment backend. Switch between LND and Phoenixd while preserving wallet assignments, payment history and NWC connections. The StartOS package requires LND; Phoenixd is optional and may run on another server.",
+    "long": "BOLT12 Pay is a self-hosted Bitcoin and Lightning payment and identity platform supporting independent LND and Phoenixd backends. Choose LND + LNDK, Phoenixd only, or both. Send and receive payments using BOLT11, BOLT12, BIP353, LNURL and BIP21. Manage your existing node's on-chain wallet with transaction fees, UTXO selection and fee acceleration, depending on backend capabilities. Includes transaction history, fiat valuations, CSV exports, Nostr identities, Zaps, Nostr Wallet Connect and an Android Companion with encrypted payment notifications. StartOS grants LND access only when requested.",
     "marketingUrl": "https://github.com/Alex71btc/lndk-pay",
     "packageRepo": "https://github.com/Start9-Community/bolt12-pay-startos",
-    "published": "2026-11-27",
-    "short": "Self-hosted Lightning payment server with BOLT12 support",
+    "published": "2026-12-03",
+    "short": "Self-hosted Lightning payments, on-chain management and Nostr identity",
     "title": "BOLT12 Pay",
     "upstreamRepo": "https://github.com/Alex71btc/lndk-pay",
-    "version": "0.3.32:1"
+    "version": "0.4.2:0"
   },
   "btctx": {
     "categories": [],
