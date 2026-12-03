@@ -108,11 +108,11 @@
     "long": "Nutcracker is the Nutshell Cashu mint with changes upstream has not shipped yet. It issues and redeems Chaumian eCash backed by bitcoin, settles Lightning through your own phoenixd node, and can take deposits and pay withdrawals onchain (NUT-30), with your Fulcrum server as the chain source.",
     "marketingUrl": "https://cashu.space/",
     "packageRepo": "https://github.com/bobodread876/nutcracker-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-02",
     "short": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",
     "title": "Nutcracker",
     "upstreamRepo": "https://github.com/cashubtc/nutshell",
-    "version": "0.22.1:8"
+    "version": "0.22.1:10"
   },
   "paseo": {
     "categories": [],

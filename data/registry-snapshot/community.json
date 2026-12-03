@@ -229,11 +229,11 @@
     "long": "Bitcoin Knots SHA256 is Bitcoin Knots' patch series maintained on top of Bitcoin Core for the SHA256 chain, the chain Bitcoin Core follows. Consensus is never modified: this node accepts exactly the blocks Bitcoin Core accepts. What it adds is what Knots always added, the larger set of relay and mining policy controls (OP_RETURN limits, parasite and token filters, replacement rules, bare multisig and dust settings) with Knots' defaults. It does not carry BIP-110 (RDTS) or the BLAKE2b proof-of-work change that Bitcoin Knots adopted after 29.3; if you want those, install Bitcoin Knots (RDTS), which follows a different chain. This is a flavor of the bitcoind package: switch to it from Bitcoin Core or Bitcoin Knots (pre-RDTS) and keep your synced chain, and services that accept Bitcoin Core accept it. Releases are built from the public source repository and signed by the maintainer; the package verifies that signature before it installs a binary. Like the other bitcoind flavors it runs an embedded I2P router beside the node and an RPC proxy in front of it that, when the node is pruned, fetches missing blocks from peers.",
     "marketingUrl": "https://github.com/paulscode/knots-sha256",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-knots-sha256-startos",
-    "published": "2026-11-30",
+    "published": "2026-12-02",
     "short": "Bitcoin Knots for the SHA256 chain: a Bitcoin full node with Knots' policy controls, consensus-identical to Bitcoin Core",
     "title": "Bitcoin Knots (SHA256)",
     "upstreamRepo": "https://github.com/paulscode/knots-sha256",
-    "version": "#knotssha:32.1:4"
+    "version": "#knotssha:32.1:5"
   },
   "bitcoinmonetaryview": {
     "categories": [
@@ -315,23 +315,6 @@
     "upstreamRepo": "https://github.com/dsbaars/bunker46",
     "version": "0.1.0:10"
   },
-  "buzz-relay": {
-    "categories": [
-      "Files and Productivity",
-      "Nostr"
-    ],
-    "donationUrl": null,
-    "icon": "blake3/pwtyge4dmowbuw5agigsr3cmjygyk6i3oicbcys3d5yefjyapyxq.svg",
-    "license": "Apache-2.0",
-    "long": "Buzz is a team workspace built on a Nostr relay you own -- channels, direct messages, git repos, and AI agents all live as signed events in one auditable log. This package runs a closed, single-owner relay with PostgreSQL, Redis, and MinIO bundled.",
-    "marketingUrl": "https://buzz.xyz/",
-    "packageRepo": "https://github.com/Start9-Community/buzz-relay-startos",
-    "published": "2026-11-11",
-    "short": "A self-hostable Nostr relay where people and AI agents work together in one workspace.",
-    "title": "Buzz Relay",
-    "upstreamRepo": "https://github.com/block/buzz",
-    "version": "0.2.1:4"
-  },
   "canary": {
     "categories": [
       "Bitcoin"
@@ -358,11 +341,11 @@
     "long": "Castopod hosts your podcasts: upload episodes and it publishes the RSS feed that Apple Podcasts, Spotify and every other podcast app subscribes to, along with a website, embeddable players, listener analytics and video clips. Each podcast is also a fediverse account, so listeners on Mastodon and similar apps can follow, comment and share.",
     "marketingUrl": "https://castopod.org/",
     "packageRepo": "https://github.com/Start9-Community/castopod-startos",
-    "published": "2026-11-16",
+    "published": "2026-12-02",
     "short": "Self-hosted podcast hosting, built for the fediverse",
     "title": "Castopod",
     "upstreamRepo": "https://code.castopod.org/adaures/castopod",
-    "version": "1.15.6:1"
+    "version": "1.15.7:0"
   },
   "chama": {
     "categories": [
@@ -679,11 +662,11 @@
     "long": "Create P2P tunnels instantly that bypass any network, firewall, NAT restrictions and expose local services over peer-to-peer tunnels. No Dynamic DNS required",
     "marketingUrl": "https://holesail.io/",
     "packageRepo": "https://github.com/Start9-Community/holesail-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-03",
     "short": "P2P Tunnels for instant access",
     "title": "Holesail",
     "upstreamRepo": "https://github.com/holesail/holesail-docker",
-    "version": "2.4.1:14"
+    "version": "2.4.1:15"
   },
   "hoseki-sentinel": {
     "categories": [
@@ -888,11 +871,11 @@
     "long": "Manifold Fedimint Guardian lets you run guardian seats across multiple Fedimint federations from a single machine. Advertise your available capacity, get selected for federations, and provision guardian seats you operate. Each seat runs as a distinct guardian with its own fedimintd instance and key, so you can serve multiple communities and earn fees.\n\nAs part of a federation, you participate in setup and consensus with other guardians. No guardian controls a federation’s funds alone or sees users’ holdings.\n\nManifold Fedimint Guardian is part of Manifold, the protocol for accelerating the deployment and decentralisation of Fedimint federations.",
     "marketingUrl": "https://manifold.fedi.xyz/",
     "packageRepo": "https://github.com/Start9-Community/manifold-fedimint-guardian-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-02",
     "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
     "title": "Manifold Fedimint Guardian",
     "upstreamRepo": "https://github.com/fedibtc/manifold",
-    "version": "0.1.21:0"
+    "version": "0.1.22:0"
   },
   "maple-proxy": {
     "categories": [
@@ -1030,11 +1013,11 @@
     "long": "Nomad Network is a communicator for the Reticulum mesh: end-to-end encrypted messages, a browser for pages hosted on other nodes, and live group chat, with no accounts and no central servers. On StartOS it runs around the clock as your own node. It hosts your pages and files, holds messages for your devices while they are offline, and routes traffic for your phone or laptop. Use it from a terminal in your browser.",
     "marketingUrl": "https://reticulum.network/",
     "packageRepo": "https://github.com/Start9-Community/nomadnet-startos",
-    "published": "2026-11-23",
+    "published": "2026-12-02",
     "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
     "title": "Nomad Network",
     "upstreamRepo": "https://github.com/markqvist/NomadNet",
-    "version": "1.5.0:1"
+    "version": "1.5.1:0"
   },
   "nostr-vpn": {
     "categories": [
@@ -1063,11 +1046,11 @@
     "long": "Nutcracker is the Nutshell Cashu mint with changes upstream has not shipped yet. It issues and redeems Chaumian eCash backed by bitcoin, settles Lightning through your own phoenixd node, and can take deposits and pay withdrawals onchain (NUT-30), with your Fulcrum server as the chain source.",
     "marketingUrl": "https://cashu.space/",
     "packageRepo": "https://github.com/Start9-Community/nutcracker-startos",
-    "published": "2026-11-29",
+    "published": "2026-12-02",
     "short": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",
     "title": "Nutcracker",
     "upstreamRepo": "https://github.com/cashubtc/nutshell",
-    "version": "0.22.1:6"
+    "version": "0.22.1:7"
   },
   "onlyoffice-docs": {
     "categories": [
@@ -1079,11 +1062,11 @@
     "long": "ONLYOFFICE Docs edits documents, spreadsheets and presentations in your browser, alongside Nextcloud, with several people at once. It is the specialist choice: its native format is the one Word and Excel use, so it returns a file exactly as it found it. That is worth its weight only if you shuttle a large body of style-heavy documents back and forth with Microsoft Office — for everything else Collabora Online does the same job in a quarter of the memory. It has no interface of its own; Nextcloud serves the editor.",
     "marketingUrl": "https://www.onlyoffice.com/",
     "packageRepo": "https://github.com/Start9-Community/onlyoffice-docs-startos",
-    "published": "2026-11-10",
+    "published": "2026-12-02",
     "short": "The office suite behind the ONLYOFFICE app for Nextcloud",
     "title": "ONLYOFFICE Docs",
     "upstreamRepo": "https://github.com/ONLYOFFICE/DocumentServer",
-    "version": "10.0.0:1"
+    "version": "10.0.0:2"
   },
   "openclaw": {
     "categories": [
@@ -1304,11 +1287,11 @@
     "long": "RoboSats is a simple and private way to exchange bitcoin for national currencies. RoboSats simplifies the peer-to-peer user experience and uses lightning hold invoices to minimize custody and trust requirements. The deterministically generated avatars help users stick to best privacy practices.",
     "marketingUrl": "https://learn.robosats.com/",
     "packageRepo": "https://github.com/Start9-Community/robosats-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-02",
     "short": "A simple and private p2p bitcoin exchange",
     "title": "RoboSats",
     "upstreamRepo": "https://github.com/RoboSats/robosats",
-    "version": "0.8.8:1"
+    "version": "0.8.9:0"
   },
   "romm": {
     "categories": [
@@ -1418,11 +1401,11 @@
     "long": "SimpleX Websocket Bridge runs a headless SimpleX Chat client and exposes the SimpleX network over a token-authenticated Websocket API, so your apps, scripts, bots, and AI agents — or other StartOS services — can send and receive SimpleX messages and files programmatically. It is your software's on-ramp to SimpleX, not a human chat app: there is no inbox here to read or compose in (use the SimpleX mobile or desktop apps for that). SimpleX is the first messenger with no user identifiers — not even random numbers — and is fully open source, end-to-end encrypted, and metadata-resistant by design.",
     "marketingUrl": "https://simplex.chat/",
     "packageRepo": "https://github.com/Start9-Community/simplex-websocket-bridge-startos",
-    "published": "2026-11-03",
+    "published": "2026-12-02",
     "short": "A Websocket bridge to the SimpleX messaging network",
     "title": "SimpleX Websocket Bridge",
     "upstreamRepo": "https://github.com/simplex-chat/simplex-chat",
-    "version": "7.0.2:3"
+    "version": "7.1.5:0"
   },
   "specter": {
     "categories": [
@@ -1483,11 +1466,11 @@
     "long": "Strata is an inference engine that runs the 125-billion-parameter Qwen3.8-Flash-Next model on a single consumer graphics card by sharing the work across the GPU, RAM and disk. It serves OpenAI- and Anthropic-compatible APIs for chat apps, Open WebUI and coding agents, plus its own chat and monitor page. Requires an NVIDIA GPU, at least 32 GB of RAM and about 80 GB of free disk.",
     "marketingUrl": "https://github.com/Niko1221/Strata",
     "packageRepo": "https://github.com/Start9-Community/strata-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-02",
     "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
     "title": "Strata",
     "upstreamRepo": "https://github.com/Niko1221/Strata",
-    "version": "0.2.22:0"
+    "version": "0.2.23:0"
   },
   "tailscale": {
     "categories": [
