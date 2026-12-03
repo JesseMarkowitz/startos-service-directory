@@ -20,11 +20,11 @@
     "long": "Actual Budget is a super fast and privacy-focused app for managing your finances using the envelope budgeting methodology. Your data stays local with optional sync across devices.",
     "marketingUrl": "https://actualbudget.org/",
     "packageRepo": "https://github.com/Start9Labs/actual-budget-startos",
-    "published": "2026-11-02",
+    "published": "2026-12-02",
     "short": "A local-first personal finance app",
     "title": "Actual Budget",
     "upstreamRepo": "https://github.com/actualbudget/actual",
-    "version": "26.11.0:0"
+    "version": "26.12.0:0"
   },
   "albyhub": {
     "categories": [
@@ -36,11 +36,11 @@
     "long": "Alby Hub is the open-source, self-custodial Lightning wallet that puts you in control. With an integrated node, it's more than just a wallet—it's your gateway to Bitcoin. Manage channels, run apps, and take charge of your funds, all through one sleek, user-friendly interface. Empower your Bitcoin journey with simplicity and sovereignty",
     "marketingUrl": "https://albyhub.com/",
     "packageRepo": "https://github.com/Start9Labs/albyhub-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-02",
     "short": "Self-custodial Lightning wallet with integrated node",
     "title": "Alby Hub",
     "upstreamRepo": "https://github.com/getAlby/hub",
-    "version": "1.24.8:1"
+    "version": "1.24.9:0"
   },
   "am-i-exposed": {
     "categories": [
@@ -155,6 +155,23 @@
     "upstreamRepo": "https://github.com/btcpayserver/btcpayserver",
     "version": "2.4.7:6"
   },
+  "buzz-relay": {
+    "categories": [
+      "Files and Productivity",
+      "Nostr"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/pwtyge4dmowbuw5agigsr3cmjygyk6i3oicbcys3d5yefjyapyxq.svg",
+    "license": "Apache-2.0",
+    "long": "Buzz is a team workspace built on a Nostr relay you own -- channels, direct messages, git repos, and AI agents all live as signed events in one auditable log. This package runs a closed, single-owner relay with PostgreSQL, Redis, and MinIO bundled.",
+    "marketingUrl": "https://buzz.xyz/",
+    "packageRepo": "https://github.com/Start9Labs/buzz-relay-startos",
+    "published": "2026-12-02",
+    "short": "A self-hostable Nostr relay where people and AI agents work together in one workspace.",
+    "title": "Buzz Relay",
+    "upstreamRepo": "https://github.com/block/buzz",
+    "version": "0.3.0:1"
+  },
   "byparr": {
     "categories": [
       "Media"
@@ -181,11 +198,11 @@
     "long": "Core Lightning (CLN) (formerly c-lightning) is a lightweight, highly customizable, and standards compliant implementation of the Lightning Network protocol. It is optimized for performance and extensibility.",
     "marketingUrl": "https://blockstream.com/lightning",
     "packageRepo": "https://github.com/Start9Labs/cln-startos",
-    "published": "2026-11-29",
+    "published": "2026-12-03",
     "short": "An implementation of the Lightning Network protocol by Blockstream.",
     "title": "Core Lightning",
     "upstreamRepo": "https://github.com/ElementsProject/lightning",
-    "version": "26.6.10:15"
+    "version": "26.6.10:17"
   },
   "cal-diy": {
     "categories": [
@@ -341,11 +358,11 @@
     "long": "DocuSeal is an open-source platform for filling and signing PDF documents online. Build PDF forms with a drag-and-drop editor, collect signatures from multiple parties, and store completed documents on your own server.",
     "marketingUrl": "https://www.docuseal.com/",
     "packageRepo": "https://github.com/Start9Labs/docuseal-startos",
-    "published": "2026-11-30",
+    "published": "2026-12-02",
     "short": "Open-source document signing platform",
     "title": "DocuSeal",
     "upstreamRepo": "https://github.com/docusealco/docuseal",
-    "version": "3.4.1:0"
+    "version": "3.4.1:1"
   },
   "easyappointments": {
     "categories": [
@@ -373,11 +390,11 @@
     "long": "Eclair is ACINQ’s implementation of the Lightning Network, the payment layer that settles Bitcoin transactions instantly and for a fraction of a cent. It is built for routing nodes: splicing, taproot channels and Bolt12 offers all landed here first, and ACINQ runs Eclair to serve the Phoenix wallet. Eclair has no web interface of its own — you drive it through its JSON API, from a dashboard such as Ride The Lightning or from the command line. It funds its channels from a wallet in your own Bitcoin node.",
     "marketingUrl": "https://acinq.co/",
     "packageRepo": "https://github.com/Start9Labs/eclair-startos",
-    "published": "2026-11-29",
+    "published": "2026-12-02",
     "short": "A Scala implementation of the Lightning Network",
     "title": "Eclair",
     "upstreamRepo": "https://github.com/ACINQ/eclair",
-    "version": "0.14.6:8"
+    "version": "0.14.7:0"
   },
   "electrs": {
     "categories": [
@@ -437,7 +454,7 @@
     "long": "File Browser is no longer maintained. Its developers have ended the project: there will be no further releases and no security fixes, and installing it today means adopting software nobody is repairing. Install FileBrowser Quantum instead — a maintained fork of this very project, actively developed and offered under this same listing as a separate flavor, so existing users can switch to it and keep their files, accounts, and passwords. What File Browser does, for as long as you run it: a simple file managing interface to upload, download, organize, edit, and share your files, with multiple users who can each have their own directory.",
     "marketingUrl": "https://filebrowser.org/",
     "packageRepo": "https://github.com/Start9Labs/filebrowser-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-02",
     "short": "No longer maintained. Cloud data storage and sharing",
     "title": "File Browser (unsupported)",
     "upstreamRepo": "https://github.com/filebrowser/filebrowser",
@@ -453,11 +470,11 @@
     "long": "Firefly III tracks where your money goes, using proper double-entry accounting. Record income and spending across as many accounts as you keep, set budgets and watch them through the month, turn recurring payments into bills that remind you before they are due, and save toward goals with piggy banks. Rules categorise transactions as they arrive, and reports show you the shape of your finances over any period. The bundled Data Importer brings in transactions from CSV files or directly from your bank. Your financial history stays on your own server.",
     "marketingUrl": "https://firefly-iii.org/",
     "packageRepo": "https://github.com/Start9Labs/firefly-iii-startos",
-    "published": "2026-11-29",
+    "published": "2026-12-02",
     "short": "Double-entry personal finance manager",
     "title": "Firefly III",
     "upstreamRepo": "https://github.com/firefly-iii/firefly-iii",
-    "version": "6.7.14:0"
+    "version": "6.7.15:0"
   },
   "fmd-server": {
     "categories": [
@@ -502,11 +519,11 @@
     "long": "Run Forgejo Actions workflows for the Forgejo on this device, or for one on another server, with one runner registration. When KVM is available, jobs use separate disposable virtual machines by default. Optional container mode shares the StartOS kernel.",
     "marketingUrl": "https://forgejo.org/",
     "packageRepo": "https://github.com/Start9Labs/forgejo-runner-startos",
-    "published": "2026-11-22",
+    "published": "2026-12-02",
     "short": "A CI/CD runner for Forgejo Actions",
     "title": "Forgejo Runner",
     "upstreamRepo": "https://code.forgejo.org/forgejo/runner",
-    "version": "13.2.2:1"
+    "version": "13.3.0:0"
   },
   "frappe-helpdesk": {
     "categories": [
@@ -534,11 +551,11 @@
     "long": "Fulcrum is a high-performance Electrum server that indexes the Bitcoin blockchain from your own Bitcoin node. This allows you to connect hardware and software wallets to your own node, ensuring privacy and security. By acting as a bridge between your wallet and your node, Fulcrum provides a fast, reliable, and private way to manage your Bitcoin.",
     "marketingUrl": "https://github.com/cculianu/Fulcrum",
     "packageRepo": "https://github.com/Start9Labs/fulcrum-startos",
-    "published": "2026-11-19",
+    "published": "2026-12-02",
     "short": "A fast and efficient Electrum server that connects to your Bitcoin node.",
     "title": "Fulcrum",
     "upstreamRepo": "https://github.com/cculianu/Fulcrum",
-    "version": "2.1.4:5"
+    "version": "2.1.4:6"
   },
   "garage": {
     "categories": [
@@ -550,11 +567,11 @@
     "long": "Garage is a lightweight S3-compatible object store designed for self-hosted deployments. It provides a simple, reliable way to store and retrieve objects using the S3 API, with support for static website hosting via the S3 Web endpoint.",
     "marketingUrl": "https://garagehq.deuxfleurs.fr/",
     "packageRepo": "https://github.com/Start9Labs/garage-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-02",
     "short": "S3-compatible object storage for self-hosted deployments",
     "title": "Garage",
     "upstreamRepo": "https://git.deuxfleurs.fr/Deuxfleurs/garage",
-    "version": "2.6.0:0"
+    "version": "2.6.0:1"
   },
   "ghost": {
     "categories": [
@@ -567,11 +584,11 @@
     "long": "Ghost is a free and open source blogging platform written in JavaScript and distributed under the MIT License, designed to simplify the process of online publishing for individual bloggers as well as online publications.",
     "marketingUrl": "https://ghost.org/",
     "packageRepo": "https://github.com/Start9Labs/ghost-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-02",
     "short": "A self-hosted blogging platform",
     "title": "Ghost",
     "upstreamRepo": "https://github.com/TryGhost/ghost",
-    "version": "6.79.0:0"
+    "version": "6.80.0:0"
   },
   "gitea": {
     "categories": [
@@ -680,11 +697,11 @@
     "long": "Jellyfin is a free and open source media server that enables you to organize, manage, and stream your personal media collection to any device. It serves as a community-driven alternative to proprietary platforms like Emby and Plex, offering full control over your media without tracking or licensing restrictions.",
     "marketingUrl": "https://jellyfin.org/",
     "packageRepo": "https://github.com/Start9Labs/jellyfin-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-02",
     "short": "The Free Software Media System",
     "title": "Jellyfin",
     "upstreamRepo": "https://github.com/jellyfin/jellyfin",
-    "version": "12.4:6"
+    "version": "12.4:7"
   },
   "jitsi": {
     "categories": [
@@ -744,11 +761,11 @@
     "long": "A browser-based interface for managing channel liquidity on your self-hosted LND node. Visualize your channels and balances, perform submarine swaps via the Lightning Loop service, classify channels according to your node's operating mode, use Pool to earn sats by opening channels to those needing inbound liquidity.",
     "marketingUrl": "https://lightning.engineering/",
     "packageRepo": "https://github.com/Start9Labs/lightning-terminal-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-02",
     "short": "Your home for Lightning liquidity",
     "title": "Lightning Terminal",
     "upstreamRepo": "https://github.com/lightninglabs/lightning-terminal",
-    "version": "0.17.12:1"
+    "version": "0.17.12:2"
   },
   "linkwarden": {
     "categories": [
@@ -792,11 +809,11 @@
     "long": "A self-hosted Bitcoin Lightning wallet and accounts system. Manage wallets for family, friends, projects or business, make Lightning extensible with LNbits extensions, and build apps with its developer-friendly API.",
     "marketingUrl": "https://lnbits.com/",
     "packageRepo": "https://github.com/Start9Labs/lnbits-startos",
-    "published": "2026-11-30",
+    "published": "2026-12-02",
     "short": "A Bitcoin Lightning wallet and accounts system.",
     "title": "LNbits",
     "upstreamRepo": "https://github.com/lnbits/lnbits",
-    "version": "1.7.1:4"
+    "version": "1.7.1:5"
   },
   "lnd": {
     "categories": [
@@ -825,11 +842,11 @@
     "long": "Mattermost is a self-hosted, open source messaging and collaboration platform — a Slack-style chat workspace for teams. Organize conversations in channels, share files, run polls, integrate with developer tools, and keep every message and uploaded file on your own server.",
     "marketingUrl": "https://mattermost.com/",
     "packageRepo": "https://github.com/Start9Labs/mattermost-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-02",
     "short": "Open source team collaboration and messaging platform",
     "title": "Mattermost",
     "upstreamRepo": "https://github.com/mattermost/mattermost",
-    "version": "12.1.1:0"
+    "version": "12.1.1:1"
   },
   "memos": {
     "categories": [
@@ -906,11 +923,11 @@
     "long": "n8n is a fair-code workflow automation platform. Connect hundreds of apps and services, automate repetitive tasks, and build AI-powered workflows with a visual, node-based editor — all self-hosted on your own server, with your data and credentials under your control.",
     "marketingUrl": "https://n8n.io/",
     "packageRepo": "https://github.com/Start9Labs/n8n-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-02",
     "short": "Self-hosted workflow automation with AI",
     "title": "n8n",
     "upstreamRepo": "https://github.com/n8n-io/n8n",
-    "version": "3.4.1:0"
+    "version": "3.4.2:0"
   },
   "navidrome": {
     "categories": [
@@ -1116,11 +1133,11 @@
     "long": "Paperless-ngx scans, indexes, and archives your physical documents so you can find anything in seconds. It runs OCR, organizes by tags and correspondents, and exposes a fast searchable web interface.",
     "marketingUrl": "https://docs.paperless-ngx.com/",
     "packageRepo": "https://github.com/Start9Labs/paperless-ngx-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-03",
     "short": "Self-hosted document management system",
     "title": "Paperless-ngx",
     "upstreamRepo": "https://github.com/paperless-ngx/paperless-ngx",
-    "version": "3.5.1:2"
+    "version": "3.5.1:3"
   },
   "papra": {
     "categories": [

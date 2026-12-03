@@ -279,11 +279,11 @@
     "long": "Bitcoin Knots for the SHA256 chain, the chain Bitcoin Core follows, as a second node beside your existing Bitcoin or Bitcoin Knots service. It has its own id, its own ports and its own data, and it is pruned by default so both nodes fit on one machine. Run it when you want a node with Knots' policy defaults without replacing the node your other services depend on, or pair it with Datum Gateway (SHA256) Companion to mine this chain. Pruned nodes still serve dependents: an RPC proxy in front of the node fetches any pruned block from peers on demand. An I2P router runs beside it. It follows Bitcoin Knots SHA256 releases (Bitcoin Knots' patch series maintained on top of Bitcoin Core for the SHA256 chain) in lock-step with the drop-in Bitcoin Knots SHA256 package.",
     "marketingUrl": "https://github.com/paulscode/knots-sha256",
     "packageRepo": "https://github.com/paulscode/knots-prerdts-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-02",
     "short": "A pruned Bitcoin Knots node for the SHA256 chain, to run beside your main node",
     "title": "Bitcoin Knots (SHA256) Companion",
     "upstreamRepo": "https://github.com/paulscode/knots-sha256",
-    "version": "#knotsprerdts:32.1:2"
+    "version": "#knotsprerdts:32.1:3"
   },
   "lightning-fork": {
     "categories": [
@@ -301,7 +301,7 @@
     "short": "A Lightning Network node for the Bitcoin BLAKE2b chain, forked from LND",
     "title": "Lightning Fork",
     "upstreamRepo": "https://github.com/paulscode/lightning-fork",
-    "version": "0.21.8-beta.24.2.1:0"
+    "version": "0.21.8-beta.24.4:0"
   },
   "mempool-pruned": {
     "categories": [
@@ -317,7 +317,7 @@
     "short": "Be your own explorer® with The Mempool Open Source Project®",
     "title": "Mempool Pruned",
     "upstreamRepo": "https://github.com/mempool/mempool",
-    "version": "3.3.2:4"
+    "version": "3.3.2:5"
   },
   "outcrop": {
     "categories": [
@@ -351,7 +351,7 @@
     "short": "Rent Bitcoin hashrate on your own terms",
     "title": "Pickhash",
     "upstreamRepo": "https://github.com/paulscode/pickhash",
-    "version": "0.1.8:2"
+    "version": "0.1.8:3"
   },
   "serper": {
     "categories": [
