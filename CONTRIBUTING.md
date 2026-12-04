@@ -15,6 +15,7 @@ name = "My Registry"              # what StartOS shows
 url = "https://registry.example.com/"
 operator = "3rdParty"             # "Start9" or "3rdParty"
 note = "Bitcoin tools I maintain" # optional, one line
+channel = "beta"                  # only for a pre-release registry: "beta" or "test"
 ```
 
 Requirements:

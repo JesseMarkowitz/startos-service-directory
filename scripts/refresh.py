@@ -57,6 +57,14 @@ ACTIVE_DAYS = 365
 
 # ---------------------------------------------------------------- helpers
 
+PRERELEASE = ("beta", "test")
+
+
+def is_prerelease(reg: dict) -> bool:
+    """A beta or test registry (registries.toml `channel`): pre-release builds meant for testers."""
+    return reg.get("channel") in PRERELEASE
+
+
 def http_json(url: str, body: dict | None = None, headers: dict | None = None, timeout=60):
     data = json.dumps(body).encode() if body is not None else None
     h = {"User-Agent": UA, "Accept": "application/json"}
@@ -423,6 +431,7 @@ def refresh_forges() -> tuple[dict, dict]:
 
 def build(registries: list[dict], status: dict, cache: dict, curated: dict, forge_status: dict) -> dict:
     services: dict[str, dict] = {}
+    published: dict[str, dict[bool, list[str]]] = {}  # id -> {is pre-release: release dates}
     for reg in registries:
         path = SNAP / f"{reg['slug']}.json"
         if not path.exists():
@@ -436,7 +445,7 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
                                           "otherRepos": []})
             s["registries"][reg["slug"]] = m["version"]
             if m.get("published"):
-                s["updated"] = max(filter(None, [s.get("updated"), m["published"]]))
+                published.setdefault(pid, {}).setdefault(is_prerelease(reg), []).append(m["published"])
             for c in m["categories"]:
                 if c not in s["categories"]:
                     s["categories"].append(c)
@@ -450,6 +459,11 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
                 s["iconSource"] = {"registry": reg["slug"], "icon": m["icon"]}
             s["short"] = s["short"] or m["short"]
             s["license"] = s["license"] or m["license"]
+
+    # "Updated" is the newest release build; a beta or test build counts only for a service that has
+    # no release build anywhere.
+    for pid, by in published.items():
+        services[pid]["updated"] = max(by.get(False) or by[True])
 
     def repo_key(url: str | None) -> str:
         return re.sub(r"^https?://", "", url or "").rstrip("/").lower()
@@ -526,6 +540,8 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
     services = [s for s in result["services"].values() if not s.get("exclude")]
     on_reg = [s for s in services if s["registries"]]
     gh_only = [s for s in services if not s["registries"]]
+    pre = {r["slug"] for r in registries if is_prerelease(r)}
+    pre_only = [s for s in on_reg if set(s["registries"]) <= pre]
     since = new_since(as_of)
     new = [s for s in services if (s.get("added") or "") >= since]
 
@@ -554,12 +570,20 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
         "<kbd>S9</kbd> run by Start9 · <kbd>3rd</kbd> run by a third party. "
         "Svcs: services installable from it. Categories: services in each, as the registry assigns them._",
         "",
-        *registry_table(result, registries, embed),
+        *registry_table(result, [r for r in registries if not is_prerelease(r)], embed),
+        "",
+        "### Pre-release registries (beta and test)",
+        "",
+        "These carry pre-release builds for people testing them. Don't add them to a server you rely on. "
+        "On the site, a service found only here is labelled *Beta only* or *Test only*.",
+        "",
+        *registry_table(result, [r for r in registries if is_prerelease(r)], embed),
         "",
         "## Services",
         "",
         f"The full list of {len(services)} services is on the site: {site}. "
-        f"{len(on_reg)} are on at least one registry above; {len(gh_only)} are public `*-startos` "
+        f"{len(on_reg)} are on at least one registry above ({len(pre_only)} of them only on a beta or test "
+        f"registry); {len(gh_only)} are public `*-startos` "
         "repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any "
         "registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left "
         "out). The same data is in [`data/services.csv`](data/services.csv) and "
@@ -829,6 +853,7 @@ def site_data(result: dict, registries: list[dict], as_of: str) -> dict:
             mime = {"svg": "svg+xml", "jpg": "jpeg"}.get(ext, ext)
             icon = f"data:image/{mime};base64," + base64.b64encode((ICONS / info["icon"]).read_bytes()).decode()
         regs.append({"name": r["name"], "url": r["url"], "start9": r["operator"] == "Start9",
+                     "channel": r.get("channel") if is_prerelease(r) else None,
                      "ok": bool(st.get("ok")), "answered": bool(info), "description": info.get("description"),
                      "signers": info.get("signers") or [], "icon": icon,
                      "services": len([k for k in snap if k != "__categories__"]), "categories": counts})
@@ -843,7 +868,11 @@ def site_data(result: dict, registries: list[dict], as_of: str) -> dict:
             icon = None
         services.append({
             "id": s["id"], "title": s["title"], "short": s.get("short"), "onRegistry": on_reg,
-            "where": [names[k] for k in names if k in s["registries"]] if on_reg else (s.get("forges") or ["GitHub"]),
+            # release registries first, then beta and test ones
+            "where": [names[r["slug"]] for r in sorted(registries, key=is_prerelease) if r["slug"] in s["registries"]]
+                     if on_reg else (s.get("forges") or ["GitHub"]),
+            "preOnly": next((r["channel"] for r in registries if r["slug"] in s["registries"]), None)
+                       if on_reg and all(is_prerelease(r) for r in registries if r["slug"] in s["registries"]) else None,
             "packageRepos": s["packageRepos"], "upstream": s.get("upstreamRepo"),
             "replaces": s.get("replaces"), "note": s.get("note"), "categories": s["categories"],
             "license": s.get("license"), "updated": s.get("updated"), "added": s.get("added"),
@@ -878,12 +907,12 @@ def write_csv(data: dict) -> None:
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
     w.writerow(["id", "name", "description", "found_on", "on_registry", "package_repos", "upstream",
-                "alternative_to", "note", "categories", "license", "updated", "added"])
+                "alternative_to", "note", "categories", "license", "updated", "added", "prerelease_only"])
     for s in sorted(data["services"], key=lambda s: s["title"].lower()):
         w.writerow([safe(x) for x in [s["id"], s["title"], s["short"], "; ".join(s["where"]),
                     "yes" if s["onRegistry"] else "no", " ".join(s["packageRepos"]), s["upstream"],
                     s["replaces"], s["note"], "; ".join(s["categories"]), s["license"], s["updated"],
-                    s["added"]]])
+                    s["added"], s["preOnly"] or ""]])
     (DATA / "services.csv").write_text(buf.getvalue())
 
 
