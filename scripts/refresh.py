@@ -60,6 +60,21 @@ ACTIVE_DAYS = 365
 PRERELEASE = ("beta", "test")
 
 
+# Words a package uses to call itself unfinished, earliest stage first. Only the name, the short
+# description and the repo description are read: long descriptions mention "an experimental
+# feature" too often. curated.toml `stage = "..."` overrides this; `stage = ""` clears a false match.
+STAGES = [(r"pre-?alpha", "Pre-alpha"), (r"alpha", "Alpha"), (r"proof[- ]of[- ]concept", "Proof of concept"),
+          (r"prototype", "Prototype"), (r"wip|work[- ]in[- ]progress", "Work in progress"),
+          (r"experimental", "Experimental"), (r"beta", "Beta")]
+
+
+def self_stage(*texts: str | None) -> str | None:
+    for pat, label in STAGES:
+        if any(re.search(rf"\b(?:{pat})\b", t or "", re.I) for t in texts):
+            return label
+    return None
+
+
 def is_prerelease(reg: dict) -> bool:
     """A beta or test registry (registries.toml `channel`): pre-release builds meant for testers."""
     return reg.get("channel") in PRERELEASE
@@ -519,13 +534,14 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
         s["upstreamRepo"] = s["upstreamRepo"] or man.get("upstreamRepo")
         s["lastPush"] = max(filter(None, [s.get("lastPush"), info["pushedAt"][:10]]))
         s.setdefault("builds", []).append(info.get("build"))
+        s.setdefault("repoDescs", []).append(info.get("description"))
         s["updated"] = s["lastPush"]
 
     for pid, c in curated.items():
         if pid not in services:
             continue
         s = services[pid]
-        for k in ("replaces", "note", "exclude"):
+        for k in ("replaces", "note", "exclude", "stage"):
             if k in c:
                 s[k] = c[k]
         if c.get("short") and not s["registries"]:
@@ -539,6 +555,14 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
     for s in services.values():
         # Not on any registry, and no release on its code host has a .s9pk attached (None = not checked yet).
         b = s.pop("builds", None)
+        descs = s.pop("repoDescs", None) or []
+        if "stage" not in s:  # curated wins, even when empty
+            # every repo has to say it, so one experimental fork doesn't label the whole service
+            from_repos = [self_stage(d) for d in descs]
+            s["stage"] = self_stage(s["title"], s.get("short")) or \
+                (from_repos[0] if from_repos and len(set(from_repos)) == 1 else None)
+        if not s["stage"]:
+            s.pop("stage")
         if b and not s["registries"] and all(x is False for x in b):
             s["noBuild"] = True
         s["packageRepos"].sort()
@@ -570,6 +594,7 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
     on_reg = [s for s in services if s["registries"]]
     gh_only = [s for s in services if not s["registries"]]
     no_build = [s for s in gh_only if s.get("noBuild")]
+    staged = [s for s in services if s.get("stage")]
     pre = {r["slug"] for r in registries if is_prerelease(r)}
     pre_only = [s for s in on_reg if set(s["registries"]) <= pre]
     since = new_since(as_of)
@@ -617,7 +642,9 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
         "repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any "
         "registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left "
         f"out). {len(no_build)} of those have no release with a `.s9pk` file attached, which often means "
-        "the package is still being built; the site labels them *No published build*. The same data is in [`data/services.csv`](data/services.csv) and "
+        "the package is still being built; the site labels them *No published build*. "
+        f"Across the whole list, {len(staged)} services call themselves alpha, beta, experimental or similar, and are labelled with that word. "
+        "The same data is in [`data/services.csv`](data/services.csv) and "
         "[`data/services.json`](data/services.json).",
         "",
         f"**{len(new)} added to the list in the past {NEW_DAYS} days** (since {since}). On the site, "
@@ -905,7 +932,7 @@ def site_data(result: dict, registries: list[dict], as_of: str) -> dict:
             "preOnly": next((r["channel"] for r in registries if r["slug"] in s["registries"]), None)
                        if on_reg and all(is_prerelease(r) for r in registries if r["slug"] in s["registries"]) else None,
             "packageRepos": s["packageRepos"], "upstream": s.get("upstreamRepo"),
-            "noBuild": bool(s.get("noBuild")),
+            "noBuild": bool(s.get("noBuild")), "stage": s.get("stage"),
             "replaces": s.get("replaces"), "note": s.get("note"), "categories": s["categories"],
             "license": s.get("license"), "updated": s.get("updated"), "added": s.get("added"),
             "icon": f"icons/{icon}" if icon else None, "long": s.get("long"),
@@ -940,12 +967,13 @@ def write_csv(data: dict) -> None:
     w = csv.writer(buf, lineterminator="\n")
     w.writerow(["id", "name", "description", "found_on", "on_registry", "package_repos", "upstream",
                 "alternative_to", "note", "categories", "license", "updated", "added", "prerelease_only",
-                "no_release_build"])
+                "no_release_build", "self_described_stage"])
     for s in sorted(data["services"], key=lambda s: s["title"].lower()):
         w.writerow([safe(x) for x in [s["id"], s["title"], s["short"], "; ".join(s["where"]),
                     "yes" if s["onRegistry"] else "no", " ".join(s["packageRepos"]), s["upstream"],
                     s["replaces"], s["note"], "; ".join(s["categories"]), s["license"], s["updated"],
-                    s["added"], s["preOnly"] or "", "yes" if s["noBuild"] else ""]])
+                    s["added"], s["preOnly"] or "", "yes" if s["noBuild"] else "",
+                    s["stage"] or ""]])
     (DATA / "services.csv").write_text(buf.getvalue())
 
 

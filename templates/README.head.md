@@ -15,6 +15,12 @@ product it's an alternative to. Registries are listed below; services are on the
 > contain malware or simply be broken, and it runs on your server with whatever access you grant
 > it. Read the code, check who signed the package, and decide for yourself before installing
 > anything. Read the full [disclaimer](DISCLAIMER.md).
+>
+> **It mixes finished releases with unfinished work.** The site labels what can be detected:
+> *Beta only* / *Test only* (found only on a beta or test registry), *No published build* (source
+> code with nothing released), and *Alpha*, *Experimental* and similar (the author says it is
+> unfinished). A service with no label has not been vetted either. See
+> [How services are listed and labelled](#how-services-are-listed-and-labelled).
 
 "StartOS" is a name used by Start9 Labs; the names of other products appear only to identify them.
 
@@ -33,6 +39,30 @@ product it's an alternative to. Registries are listed below; services are on the
   opinion, not a feature-for-feature claim.
 - A scheduled GitHub Action reruns the refresh daily and keeps one pull request open with every change not yet merged.
   Changes reach the list only after a person reviews and merges them.
+
+## How services are listed and labelled
+
+**Listed:** every package on a registry below, plus public GitHub and GitLab repositories named
+`*-startos` that target StartOS 0.4 (a `startos/` folder), are not archived or forks, and were
+pushed to in the last 12 months.
+
+**Left out:** StartOS 0.3.x wrappers, archived repositories, forks, repositories idle for 12 months,
+manifests still titled "Hello World", and entries removed by hand (templates, test builds, personal
+one-offs; each with its reason in [`curated.toml`](curated.toml)).
+
+**Labels on the site:**
+
+| Label | Meaning |
+| --- | --- |
+| *New* | First appeared in this list in the past 7 days (not the release date). |
+| *Beta only* / *Test only* | Found only on a registry marked beta or test: pre-release builds for testers. |
+| *No published build* | On no registry, and no release in its repository has a `.s9pk` file attached (naming the file in the release notes doesn't count). Often still being built; you would build it yourself. |
+| *Alpha*, *Experimental* … | Its name, short description or repository description calls it pre-alpha, alpha, proof of concept, prototype, work in progress, experimental or beta; the label shows that word. With several repositories, all must say it. Long descriptions are not read. |
+| *S9* | On a registry run by Start9, which reviews what it carries. |
+| no label | Nothing detectable says it is unfinished. Not a sign of quality: apart from my own registry, nothing here is vetted. |
+
+Labels are worked out at each daily refresh from what registries and repositories say about
+themselves. A wrong one can be fixed in `curated.toml` (`stage = ""` clears a stage label).
 
 ## Using a registry from this list
 

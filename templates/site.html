@@ -149,6 +149,22 @@ kbd, .badge { display: inline-block; font: 600 0.7rem/1.5 ui-monospace, SFMono-R
   font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; }
 .badge.nobuild { font-family: inherit; background: transparent; border: 1px dashed var(--line-strong); color: var(--muted);
   font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.badge.stage { font-family: inherit; background: transparent; border: 1px solid var(--warn); color: var(--warn);
+  font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.labels-body { background: var(--card); border: 1px solid var(--line); border-top: 0; padding: 16px 18px 18px;
+  border-radius: 0 0 var(--radius) var(--radius); }
+.labels-body h3 { font-size: 0.95rem; margin: 14px 0 6px; }
+.labels-body h3:first-child { margin-top: 0; }
+.labels-body ul { margin: 0; padding-left: 20px; }
+.labels-body li { margin: 4px 0; }
+.label-table { border-collapse: collapse; width: 100%; font-size: 0.92em; }
+.label-table td { padding: 8px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+.label-table td:first-child { white-space: nowrap; width: 1%; }
+@media (max-width: 640px) {
+  .label-table tr { display: block; border-top: 1px solid var(--line); padding: 8px 0; }
+  .label-table td { display: block; border: 0; padding: 2px 0; width: auto; }
+  .label-table td:first-child { width: auto; }
+}
 .pre-group { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 14px; }
 .pre-group > summary { cursor: pointer; font-weight: 600; }
 .pre-group > summary .muted { font-weight: 400; }
@@ -342,6 +358,12 @@ footer ul { margin: 0; padding-left: 18px; }
     its own registries (marked <span class="badge s9">S9</span>), but it has not reviewed this list.
     <strong>I built this list by searching registries and code hosts, and I have not vetted what it
     contains.</strong> The only services I have tested and approved are the ones on my own registry.</p>
+    <p>It mixes finished releases with unfinished work. Labels mark what can be detected:
+    <span class="badge pre">Beta only</span> for a service found only on a beta or test registry,
+    <span class="badge nobuild">No published build</span> for source code with nothing released, and
+    <span class="badge stage">Alpha</span> <span class="badge stage">Experimental</span> and similar for a
+    service whose author says it is unfinished. A service with no label has not been vetted either.
+    <a href="#labels" class="labels-link">How services are listed and labelled</a>.</p>
     <p class="more">Being listed is not a recommendation. A package from a third-party registry or a code repository
     can contain malware or simply be broken, and it runs on your server with whatever access you grant
     it. Adding a registry to StartOS trusts its signing keys. Read the code, check who signed the
@@ -401,6 +423,50 @@ footer ul { margin: 0; padding-left: 18px; }
   <div class="wrap"><table id="svc-table"><thead><tr></tr></thead><tbody></tbody></table>
     <div class="noresults hidden" id="noresults">No services match these filters.</div></div>
 </section>
+
+<details class="section" id="labels">
+  <summary>
+    <span class="chev" aria-hidden="true">▶</span>
+    <h2>How services are listed and labelled</h2>
+    <span class="muted hint">Show</span>
+  </summary>
+  <div class="labels-body">
+    <h3>What gets listed</h3>
+    <ul>
+      <li><b>On a registry:</b> every package carried by a registry on this page. Registries are added by hand.</li>
+      <li><b>Not on a registry:</b> a public GitHub or GitLab repository named <code>*-startos</code> that targets
+      StartOS 0.4 (it has a <code>startos/</code> folder), is not archived or a fork, and was pushed to in the
+      last 12 months.</li>
+    </ul>
+    <h3>What is left out</h3>
+    <ul>
+      <li>StartOS 0.3.x wrappers, archived repositories, forks, and repositories not pushed to in 12 months.</li>
+      <li>Packages whose manifest is still titled "Hello World".</li>
+      <li>Entries removed by hand, such as templates, test builds and personal one-offs. Each one and its
+      reason is in <a class="curated-link" href="#">curated.toml</a>.</li>
+    </ul>
+    <h3>Labels</h3>
+    <table class="label-table">
+      <tr><td><span class="badge new">New</span></td><td>First appeared in this list in the past 7 days. It is not the release date.</td></tr>
+      <tr><td><span class="badge pre">Beta only</span> <span class="badge pre">Test only</span></td>
+        <td>Found only on a registry marked beta or test. Those registries carry pre-release builds for people testing them.</td></tr>
+      <tr><td><span class="badge nobuild">No published build</span></td>
+        <td>On no registry, and no release in its repository has a <code>.s9pk</code> file attached. Naming the file
+        in release notes doesn't count. It is often still being built, and you would have to build it yourself.</td></tr>
+      <tr><td><span class="badge stage">Alpha</span> <span class="badge stage">Experimental</span> …</td>
+        <td>Its name, short description or repository description calls it pre-alpha, alpha, proof of concept,
+        prototype, work in progress, experimental or beta; the label shows that word. When a service has several
+        repositories, all of them must say it. Long descriptions are not read, because they often mention a
+        single experimental feature. This solid label is the author's own word; the dashed
+        <span class="badge pre">Beta only</span> label comes from the registry.</td></tr>
+      <tr><td><span class="badge s9">S9</span></td><td>On a registry run by Start9, which reviews the services it carries.</td></tr>
+      <tr><td class="muted">No label</td><td>Nothing detectable says it is unfinished. That is not a sign of quality:
+        apart from my own registry, nothing on this list has been vetted.</td></tr>
+    </table>
+    <p class="muted">Labels are worked out at each daily refresh from what registries and repositories say about
+    themselves. If one is wrong, <a class="fix-link2" href="#">report a correction</a>.</p>
+  </div>
+</details>
 
 <footer>
   <div class="cols2">
@@ -519,6 +585,16 @@ footer ul { margin: 0; padding-left: 18px; }
   document.getElementById('repo-link').href = REPO + '#readme';
   document.getElementById('fix-link').href = REPO + '#corrections-additions-and-removals';
   document.getElementById('disclaimer-link').href = REPO + '/blob/main/DISCLAIMER.md';
+  document.querySelector('.curated-link').href = REPO + '/blob/main/curated.toml';
+  document.querySelector('.fix-link2').href = REPO + '#corrections-additions-and-removals';
+  // the criteria section starts collapsed; a link to it (or #labels in the address) opens it
+  var labSection = document.getElementById('labels');
+  var labHint = labSection.querySelector('.hint');
+  labSection.addEventListener('toggle', function () { labHint.textContent = labSection.open ? 'Hide' : 'Show'; });
+  document.querySelectorAll('a[href="#labels"]').forEach(function (a) {
+    a.addEventListener('click', function () { labSection.open = true; });
+  });
+  if (location.hash === '#labels') labSection.open = true;
   document.getElementById('asof').textContent = D.asOf;
 
   // ---- registries section starts collapsed; following a link to it opens it
@@ -644,13 +720,25 @@ footer ul { margin: 0; padding-left: 18px; }
     b.title = 'Found only on a pre-release (' + s.preOnly + ') registry: builds for testers, not for a server you rely on.';
     return b;
   }
-  // The one status label a service can carry: pre-release only, or (not on a registry) no published build.
-  function flag(s) {
-    if (s.preOnly) return preBadge(s);
-    if (!s.noBuild) return null;
-    var b = el('span', 'badge nobuild', 'No published build');
-    b.title = 'Not on any registry, and no release in its repo has a .s9pk file attached. It may still be in development.';
-    return b;
+  // Status labels: pre-release only, no published build (not on a registry), and the stage a
+  // package gives itself (alpha, experimental …). Criteria: the "How services are listed" section.
+  function flags(s) {
+    var out = [];
+    if (s.preOnly) out.push(preBadge(s));
+    if (s.noBuild) {
+      var b = el('span', 'badge nobuild', 'No published build');
+      b.title = 'Not on any registry, and no release in its repo has a .s9pk file attached. It may still be in development.';
+      out.push(b);
+    }
+    if (s.stage) {
+      var g = el('span', 'badge stage', s.stage);
+      g.title = 'Its own name or description calls it ' + s.stage.toLowerCase() + '. Expect bugs and breaking changes.';
+      out.push(g);
+    }
+    return out;
+  }
+  function addFlags(node, s, spaced) {
+    flags(s).forEach(function (b) { if (spaced) node.appendChild(document.createTextNode(' ')); node.appendChild(b); });
   }
   var svcRows = D.services.map(function (s) {
     var tr = el('tr');
@@ -662,7 +750,7 @@ footer ul { margin: 0; padding-left: 18px; }
     var txt = el('div');
     txt.appendChild(el('span', 'title', s.title));
     if (isNew) { txt.appendChild(document.createTextNode(' ')); var nb = el('span', 'badge new', 'New'); nb.title = 'Added ' + s.added; txt.appendChild(nb); }
-    if (flag(s)) { txt.appendChild(document.createTextNode(' ')); txt.appendChild(flag(s)); }
+    addFlags(txt, s, true);
     if (s.short) { txt.appendChild(el('br')); txt.appendChild(el('span', 'desc', s.short)); }
     box.appendChild(txt);
     td.appendChild(box);
@@ -694,7 +782,7 @@ footer ul { margin: 0; padding-left: 18px; }
     });
     tr.dataset.id = s.id; tr.tabIndex = 0;
     tr.setAttribute('aria-label', s.title + ': show details');
-    var hay = [s.title, s.short, s.where.join(' '), s.preOnly ? s.preOnly + ' only' : '', s.noBuild ? 'no published build' : '', s.packageRepos.join(' '), s.upstream, s.replaces, s.note,
+    var hay = [s.title, s.short, s.where.join(' '), s.preOnly ? s.preOnly + ' only' : '', s.noBuild ? 'no published build' : '', s.stage || '', s.packageRepos.join(' '), s.upstream, s.replaces, s.note,
       s.categories.join(' '), s.license, s.id].join(' ').toLowerCase();
     return { tr: tr, s: s, hay: hay, sortKeys: {
       name: s.title.toLowerCase(), where: s.where.join(', ').toLowerCase(),
@@ -721,6 +809,7 @@ footer ul { margin: 0; padding-left: 18px; }
   opt(src, '@pre', 'Only on beta/test registries');
   opt(src, '@none', 'Not on any registry');
   opt(src, '@nobuild', 'Not on a registry, no published build');
+  opt(src, '@stage', 'Calls itself alpha, beta or experimental');
   [['Registries', relRegs], ['Pre-release registries (beta and test)', preRegs]].forEach(function (g) {
     var og = el('optgroup'); og.label = g[0];
     g[1].forEach(function (r) { opt(og, 'r:' + r.name, r.name); });
@@ -744,6 +833,7 @@ footer ul { margin: 0; padding-left: 18px; }
     if (v === '@pre' && !s.preOnly) return false;
     if (v === '@none' && s.onRegistry) return false;
     if (v === '@nobuild' && !s.noBuild) return false;
+    if (v === '@stage' && !s.stage) return false;
     if (v.indexOf('r:') === 0 && s.where.indexOf(v.slice(2)) < 0) return false;
     if (v.indexOf('f:') === 0 && (s.onRegistry || s.where.indexOf(v.slice(2)) < 0)) return false;
     if (cat.value && s.categories.indexOf(cat.value) < 0) return false;
@@ -806,7 +896,7 @@ footer ul { margin: 0; padding-left: 18px; }
     var top = el('div', 'top'); top.appendChild(avatar(s));
     var t = el('div'); t.style.minWidth = '0';
     t.appendChild(el('div', 'title', s.title));
-    if (flag(s)) t.appendChild(flag(s));
+    if (flags(s).length) { var fl = el('div', 'pills'); addFlags(fl, s, false); t.appendChild(fl); }
     top.appendChild(t); c.appendChild(top);
     c.appendChild(el('div', 'desc', s.short || 'No description.'));
     c.appendChild(el('div', 'when', 'Added ' + fmtDate(s.added) + ' · ' + s.where.join(', ')));
@@ -831,7 +921,7 @@ footer ul { margin: 0; padding-left: 18px; }
     var ic = document.getElementById('p-icon'); ic.textContent = ''; ic.appendChild(avatar(s, true));
     var h = document.getElementById('p-title'); h.textContent = s.title;
     if ((s.added || '') >= D.newSince) { h.appendChild(document.createTextNode(' ')); h.appendChild(el('span', 'badge new', 'New')); }
-    if (flag(s)) { h.appendChild(document.createTextNode(' ')); h.appendChild(flag(s)); }
+    addFlags(h, s, true);
     document.getElementById('p-short').textContent = s.short || '';
     pBody.textContent = '';
     var acts = el('div', 'actions');
@@ -853,6 +943,7 @@ footer ul { margin: 0; padding-left: 18px; }
     } else where.textContent = s.where.join(', ') + ' (not on any registry)';
     kv(dl, 'Found on', where);
     if (s.preOnly) kv(dl, 'Pre-release', 'Found only on a ' + s.preOnly + ' registry. These builds are for testing; wait for a release before relying on it.');
+    if (s.stage) kv(dl, 'Stage', 'Its own name or description calls it ' + s.stage.toLowerCase() + '. Expect bugs and breaking changes; keep it away from data you can\'t lose.');
     if (s.noBuild) kv(dl, 'Published build', 'None found: no release in its repo has a .s9pk file attached. It may still be in development; check the repo before relying on it.');
     kv(dl, s.packageRepos.length > 1 ? 'Package repos' : 'Package repo', frag(s.packageRepos.map(function (u) { return link(u); })));
     kv(dl, 'Upstream project', frag(s.upstream ? [link(s.upstream)] : []));
@@ -939,12 +1030,12 @@ footer ul { margin: 0; padding-left: 18px; }
       if (/^[=+\-@\t\r]/.test(v)) v = "'" + v;   // keep spreadsheets from running it as a formula
       return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
     }
-    var head = ['id', 'name', 'description', 'found_on', 'on_registry', 'package_repos', 'upstream', 'alternative_to', 'note', 'categories', 'license', 'updated', 'added', 'prerelease_only', 'no_release_build'];
+    var head = ['id', 'name', 'description', 'found_on', 'on_registry', 'package_repos', 'upstream', 'alternative_to', 'note', 'categories', 'license', 'updated', 'added', 'prerelease_only', 'no_release_build', 'self_described_stage'];
     var out = [head.join(',')];
     visible.forEach(function (r) {
       var s = r.s;
       out.push([s.id, s.title, s.short, s.where.join('; '), s.onRegistry ? 'yes' : 'no', s.packageRepos.join(' '), s.upstream,
-        s.replaces, s.note, s.categories.join('; '), s.license, s.updated, s.added, s.preOnly || '', s.noBuild ? 'yes' : ''].map(q2).join(','));
+        s.replaces, s.note, s.categories.join('; '), s.license, s.updated, s.added, s.preOnly || '', s.noBuild ? 'yes' : '', s.stage || ''].map(q2).join(','));
     });
     var blob = new Blob(['﻿' + out.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });
     var a = el('a'); a.href = URL.createObjectURL(blob); a.download = 'startos-services-' + D.asOf + '.csv';

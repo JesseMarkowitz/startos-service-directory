@@ -16,6 +16,10 @@
   can read or destroy your data, leak secrets, or misuse your network. Packages from third-party
   registries and from GitHub repositories you build yourself carry the most risk, but packages
   on any registry can still be compromised.
+- **Unfinished work is listed.** The list includes pre-release builds, packages with no published
+  build, and packages their own authors call alpha or experimental. The site labels the ones it can
+  detect, but the labels are automatic and incomplete: an unlabelled package can be just as
+  unfinished.
 - **Self-reported data.** Names, descriptions, repository links and licenses come from what each
   package and registry declare about themselves. They may be wrong, out of date, or deliberately
   misleading. A link to an upstream project does not mean the package actually contains that

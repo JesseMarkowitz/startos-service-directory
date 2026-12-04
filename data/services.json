@@ -2658,6 +2658,7 @@
       "registries": {},
       "replaces": "Quizlet",
       "short": "Multiuser, Anki-compatible spaced-repetition server for classrooms and teams (pre-alpha)",
+      "stage": "Pre-alpha",
       "title": "DeckShare",
       "updated": "2026-11-17",
       "upstreamRepo": "https://github.com/Jolls/deckshare"
@@ -4208,6 +4209,7 @@
       "registries": {},
       "replaces": "—",
       "short": "Experimental StartOS package for Blake2b GridPool",
+      "stage": "Experimental",
       "title": "GridPool Blake2b (Experimental)",
       "updated": "2026-09-04",
       "upstreamRepo": "https://github.com/gridlabs-science/gridpool-blake2b"
@@ -4428,6 +4430,7 @@
       "registries": {},
       "replaces": "ChatGPT, Claude",
       "short": "Experimental StartOS wrapper for NousResearch Hermes Agent",
+      "stage": "Experimental",
       "title": "Hermes Agent",
       "updated": "2026-05-21",
       "upstreamRepo": "https://github.com/NousResearch/hermes-agent"
@@ -7822,6 +7825,7 @@
       "registries": {},
       "replaces": "—",
       "short": "Paperclip XBT wallet beta package for StartOS 0.4 with bundled pruned-node adapter",
+      "stage": "Beta",
       "title": "Paperclip Wallet Beta",
       "updated": "2026-12-02",
       "upstreamRepo": "https://github.com/connorslab/paperclip-wallet-app"
@@ -8652,6 +8656,7 @@
       },
       "replaces": "—",
       "short": "Experimental Bitcoin full node",
+      "stage": "Experimental",
       "title": "rbitcoin",
       "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
@@ -8726,6 +8731,7 @@
       },
       "replaces": "—",
       "short": "Experimental Bitcoin Testnet5 full node",
+      "stage": "Experimental",
       "title": "rbitcoin Testnet5",
       "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
@@ -9082,6 +9088,7 @@
       "registries": {},
       "replaces": "—",
       "short": "ALPHA · Wasabi Wallet daemon 2.8.0 + Wasabi-Desktop-style web UI, packaged for StartOS (coinjoin.nl)",
+      "stage": "Alpha",
       "title": "Sabi9",
       "updated": "2026-07-28",
       "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi"

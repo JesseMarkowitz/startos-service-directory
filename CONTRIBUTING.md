@@ -37,4 +37,8 @@ are reported as serving malicious packages, are removed.
 - **Labelled "No published build":** the package is on no registry and none of its repo's releases
   has a `.s9pk` file attached. Attach the built `.s9pk` to a GitHub or GitLab release (naming the
   file in the release notes is not enough); the label goes at the next daily refresh.
+- **Labelled "Alpha", "Experimental" or similar:** the label repeats a word from the package's own
+  name, short description or repo description. Change the description and it goes at the next
+  refresh. If the match is wrong, add `stage = ""` to the service in `curated.toml` (or
+  `stage = "Alpha"` to set one by hand).
 - **Removal:** if you maintain a package or registry and want it off the list, open an issue.
