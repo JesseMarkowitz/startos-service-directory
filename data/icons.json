@@ -385,7 +385,7 @@
   },
   "deadhop-payments": {
     "file": "deadhop-payments.svg",
-    "source": "https://github.com/deadhop/deadhop-payments-startos@2026-11-30T15:51:16Z"
+    "source": "https://github.com/deadhop/deadhop-payments-startos@2026-12-04T15:01:52Z"
   },
   "deckshare": {
     "file": "deckshare.png",
@@ -713,7 +713,7 @@
   },
   "inventree": {
     "file": "inventree.svg",
-    "source": "https://github.com/sovsender/inventree-startos@2026-12-04T05:23:10Z"
+    "source": "https://github.com/sovsender/inventree-startos@2026-12-04T17:01:52Z"
   },
   "invidious": {
     "file": "invidious.svg",
@@ -813,7 +813,7 @@
   },
   "knuth-bch": {
     "file": "knuth-bch.svg",
-    "source": "https://github.com/BitcoinCash1/knuth-bch-startos@2026-12-04T10:54:18Z"
+    "source": "https://github.com/BitcoinCash1/knuth-bch-startos@2026-12-04T18:34:09Z"
   },
   "kolibri": {
     "file": "kolibri.svg",
@@ -901,7 +901,7 @@
   },
   "makemkv": {
     "file": "makemkv.png",
-    "source": "https://github.com/sovsender/makemkv-startos@2026-12-04T04:18:13Z"
+    "source": "https://github.com/sovsender/makemkv-startos@2026-12-04T14:23:20Z"
   },
   "maloja": {
     "file": "maloja.svg",
@@ -1467,7 +1467,7 @@
   },
   "sovereign-swap-client": {
     "file": "sovereign-swap-client.png",
-    "source": "https://github.com/TwentyOneLife/sovereign-swap-client-startos@2026-11-20T14:55:24Z"
+    "source": "https://github.com/TwentyOneLife/sovereign-swap-client-startos@2026-12-04T14:55:07Z"
   },
   "sovereign-swap-relay": {
     "file": "sovereign-swap-relay.png",

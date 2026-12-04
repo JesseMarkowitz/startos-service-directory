@@ -31,7 +31,8 @@ product it's an alternative to. Registries are listed below; services are on the
 - **Code hosts.** [GitHub](https://github.com) and [GitLab](https://gitlab.com) are searched for public repositories named `*-startos`. That
   adds packages that aren't on any registry, as long as they target StartOS 0.4 and were pushed to
   in the last 12 months. Repos whose manifest is still titled "Hello World" are left
-  out as unfinished. [Codeberg](https://codeberg.org) does not allow automated or AI tools to search its repositories, so if you are developing StartOS services on Codeberg, you need to provide that information to us manually: open an issue or a pull request.
+  out as unfinished. A package with no release that has a `.s9pk` file attached is still listed,
+  labelled *No published build* on the site. [Codeberg](https://codeberg.org) does not allow automated or AI tools to search its repositories, so if you are developing StartOS services on Codeberg, you need to provide that information to us manually: open an issue or a pull request.
   Know of another public code host worth searching? Open an issue.
 - **"Open-source alternative to"** entries are written by hand in [`curated.toml`](curated.toml) and are
   opinion, not a feature-for-feature claim.
@@ -89,7 +90,7 @@ These carry pre-release builds for people testing them. Don't add them to a serv
 
 ## Services
 
-The full list of 421 services is on the site: [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/). 284 are on at least one registry above (12 of them only on a beta or test registry); 137 are public `*-startos` repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left out). The same data is in [`data/services.csv`](data/services.csv) and [`data/services.json`](data/services.json).
+The full list of 421 services is on the site: [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/). 284 are on at least one registry above (12 of them only on a beta or test registry); 137 are public `*-startos` repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left out). 56 of those have no release with a `.s9pk` file attached, which often means the package is still being built; the site labels them *No published build*. The same data is in [`data/services.csv`](data/services.csv) and [`data/services.json`](data/services.json).
 
 **16 added to the list in the past 7 days** (since 2026-11-28). On the site, tick *Added in the past week* or sort by the **Added** column. Added is the date a service first appeared here, not its release date.
 

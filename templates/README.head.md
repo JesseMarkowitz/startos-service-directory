@@ -26,7 +26,8 @@ product it's an alternative to. Registries are listed below; services are on the
 - **Code hosts.** [GitHub](https://github.com) and [GitLab](https://gitlab.com) are searched for public repositories named `*-startos`. That
   adds packages that aren't on any registry, as long as they target StartOS 0.4 and were pushed to
   in the last 12 months. Repos whose manifest is still titled "Hello World" are left
-  out as unfinished. [Codeberg](https://codeberg.org) does not allow automated or AI tools to search its repositories, so if you are developing StartOS services on Codeberg, you need to provide that information to us manually: open an issue or a pull request.
+  out as unfinished. A package with no release that has a `.s9pk` file attached is still listed,
+  labelled *No published build* on the site. [Codeberg](https://codeberg.org) does not allow automated or AI tools to search its repositories, so if you are developing StartOS services on Codeberg, you need to provide that information to us manually: open an issue or a pull request.
   Know of another public code host worth searching? Open an issue.
 - **"Open-source alternative to"** entries are written by hand in [`curated.toml`](curated.toml) and are
   opinion, not a feature-for-feature claim.

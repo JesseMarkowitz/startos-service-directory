@@ -8,6 +8,7 @@
     "url": "https://github.com/13Homer13/bisq-startos-legacy"
   },
   "github.com/13Homer13/gods-eye-view-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "13Homer13/gods-eye-view-startos",
@@ -23,6 +24,7 @@
     "url": "https://github.com/13Homer13/gods-eye-view-startos"
   },
   "github.com/13Homer13/project-nomad-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "13Homer13/project-nomad-startos",
@@ -38,6 +40,7 @@
     "url": "https://github.com/13Homer13/project-nomad-startos"
   },
   "github.com/4rkad/catapult-startos": {
+    "build": true,
     "description": "StartOS 0.4.0 package for Catapult — cross-chain CoinSwap app (BTC→Liquid→BTC) composing Middle Way + Boltz",
     "forge": "GitHub",
     "fullName": "4rkad/catapult-startos",
@@ -53,6 +56,7 @@
     "url": "https://github.com/4rkad/catapult-startos"
   },
   "github.com/4rkad/labelbase-startos": {
+    "build": true,
     "description": "Labelbase — self-hosted BIP-329 label manager, packaged for StartOS 0.4.0",
     "forge": "GitHub",
     "fullName": "4rkad/labelbase-startos",
@@ -68,6 +72,7 @@
     "url": "https://github.com/4rkad/labelbase-startos"
   },
   "github.com/4rkad/next-block-startos": {
+    "build": true,
     "description": "Next Block fee estimator by Dojo Open Source Project — packaged as s9pk for StartOS 0.4.0",
     "forge": "GitHub",
     "fullName": "4rkad/next-block-startos",
@@ -91,6 +96,7 @@
     "url": "https://github.com/AdilAhmedAhir/case-study-startos"
   },
   "github.com/Alex71btc/bolt12-pay-startos": {
+    "build": true,
     "description": "Self-hosted Lightning payment and identity server with native BOLT12 support for StartOS",
     "forge": "GitHub",
     "fullName": "Alex71btc/bolt12-pay-startos",
@@ -114,6 +120,7 @@
     "url": "https://github.com/Alex71btc/lnd-startos-bolt12"
   },
   "github.com/AwfulWaffleMining/-ckpool-bch-startos": {
+    "build": false,
     "description": "Start9 Bitcoin Cash node",
     "forge": "GitHub",
     "fullName": "AwfulWaffleMining/-ckpool-bch-startos",
@@ -129,6 +136,7 @@
     "url": "https://github.com/AwfulWaffleMining/-ckpool-bch-startos"
   },
   "github.com/AwfulWaffleMining/bitcoin-cash-startos": {
+    "build": false,
     "description": "StartOS package for Bitcoin Cash Node (BCHN) v29.0.1",
     "forge": "GitHub",
     "fullName": "AwfulWaffleMining/bitcoin-cash-startos",
@@ -144,6 +152,7 @@
     "url": "https://github.com/AwfulWaffleMining/bitcoin-cash-startos"
   },
   "github.com/AwfulWaffleMining/dogecoin-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "AwfulWaffleMining/dogecoin-startos",
@@ -159,6 +168,7 @@
     "url": "https://github.com/AwfulWaffleMining/dogecoin-startos"
   },
   "github.com/AwfulWaffleMining/dogeltc-dashboard-startos": {
+    "build": false,
     "description": "Solo merge-mine Dogecoin and Litecoin on StartOS, against your own nodes. Stratum + dashboard.",
     "forge": "GitHub",
     "fullName": "AwfulWaffleMining/dogeltc-dashboard-startos",
@@ -174,6 +184,7 @@
     "url": "https://github.com/AwfulWaffleMining/dogeltc-dashboard-startos"
   },
   "github.com/AwfulWaffleMining/go-quai-startos": {
+    "build": true,
     "description": "Quai Solo Node - Start9",
     "forge": "GitHub",
     "fullName": "AwfulWaffleMining/go-quai-startos",
@@ -189,6 +200,7 @@
     "url": "https://github.com/AwfulWaffleMining/go-quai-startos"
   },
   "github.com/AwfulWaffleMining/litecoin-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "AwfulWaffleMining/litecoin-startos",
@@ -204,6 +216,7 @@
     "url": "https://github.com/AwfulWaffleMining/litecoin-startos"
   },
   "github.com/AwfulWaffleMining/quai-dashboard-startos": {
+    "build": true,
     "description": "Quai Start9 solo mining dashboard",
     "forge": "GitHub",
     "fullName": "AwfulWaffleMining/quai-dashboard-startos",
@@ -227,6 +240,7 @@
     "url": "https://github.com/B0d45/cryptpad-startos-updated"
   },
   "github.com/BitcoinCash1/bch-asicseer-startos": {
+    "build": true,
     "description": "ASICSeer — BCH mining pool with pool & solo modes for StartOS.",
     "forge": "GitHub",
     "fullName": "BitcoinCash1/bch-asicseer-startos",
@@ -242,6 +256,7 @@
     "url": "https://github.com/BitcoinCash1/bch-asicseer-startos"
   },
   "github.com/BitcoinCash1/bch-elopool-startos": {
+    "build": true,
     "description": "EloPool — BCH mining pool with pool & solo modes for StartOS. Built on ckpool.",
     "forge": "GitHub",
     "fullName": "BitcoinCash1/bch-elopool-startos",
@@ -257,6 +272,7 @@
     "url": "https://github.com/BitcoinCash1/bch-elopool-startos"
   },
   "github.com/BitcoinCash1/bch-explorer-startos": {
+    "build": true,
     "description": "BCH Explorer — Self-hosted Bitcoin Cash block explorer for StartOS",
     "forge": "GitHub",
     "fullName": "BitcoinCash1/bch-explorer-startos",
@@ -272,6 +288,7 @@
     "url": "https://github.com/BitcoinCash1/bch-explorer-startos"
   },
   "github.com/BitcoinCash1/bitcoin-cash-daemon-startos": {
+    "build": true,
     "description": "Bitcoin Cash Daemon (BCHD) — Go-based BCH full node for StartOS.",
     "forge": "GitHub",
     "fullName": "BitcoinCash1/bitcoin-cash-daemon-startos",
@@ -287,6 +304,7 @@
     "url": "https://github.com/BitcoinCash1/bitcoin-cash-daemon-startos"
   },
   "github.com/BitcoinCash1/flowee-the-hub-startos": {
+    "build": true,
     "description": "Flowee the Hub - StartOS package",
     "forge": "GitHub",
     "fullName": "BitcoinCash1/flowee-the-hub-startos",
@@ -302,6 +320,7 @@
     "url": "https://github.com/BitcoinCash1/flowee-the-hub-startos"
   },
   "github.com/BitcoinCash1/fulcrum-bch-startos": {
+    "build": true,
     "description": "Fulcrum BCH — Electrum SPV server for Bitcoin Cash on StartOS",
     "forge": "GitHub",
     "fullName": "BitcoinCash1/fulcrum-bch-startos",
@@ -317,6 +336,7 @@
     "url": "https://github.com/BitcoinCash1/fulcrum-bch-startos"
   },
   "github.com/BitcoinCash1/knuth-bch-startos": {
+    "build": true,
     "description": "Knuth — High-performance C++ BCH full node for StartOS",
     "forge": "GitHub",
     "fullName": "BitcoinCash1/knuth-bch-startos",
@@ -328,10 +348,11 @@
       "title": "Knuth",
       "upstreamRepo": "https://github.com/k-nuth/kth"
     },
-    "pushedAt": "2026-12-04T10:54:18Z",
+    "pushedAt": "2026-12-04T18:34:09Z",
     "url": "https://github.com/BitcoinCash1/knuth-bch-startos"
   },
   "github.com/BitcoinMechanic/btc-cln-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "BitcoinMechanic/btc-cln-startos",
@@ -347,6 +368,7 @@
     "url": "https://github.com/BitcoinMechanic/btc-cln-startos"
   },
   "github.com/BitcoinMechanic/minecraft-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "BitcoinMechanic/minecraft-startos",
@@ -355,6 +377,7 @@
     "url": "https://github.com/BitcoinMechanic/minecraft-startos"
   },
   "github.com/BitcoinMechanic/swap-controller-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "BitcoinMechanic/swap-controller-startos",
@@ -370,6 +393,7 @@
     "url": "https://github.com/BitcoinMechanic/swap-controller-startos"
   },
   "github.com/BrashRatel/splayed-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "BrashRatel/splayed-startos",
@@ -385,6 +409,7 @@
     "url": "https://github.com/BrashRatel/splayed-startos"
   },
   "github.com/CyberAshven/bitcart-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "CyberAshven/bitcart-startos",
@@ -400,6 +425,7 @@
     "url": "https://github.com/CyberAshven/bitcart-startos"
   },
   "github.com/DeGrandis/proof-of-basis-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "DeGrandis/proof-of-basis-startos",
@@ -415,6 +441,7 @@
     "url": "https://github.com/DeGrandis/proof-of-basis-startos"
   },
   "github.com/DigiMonk73/BTCTX-StartOS": {
+    "build": true,
     "description": "Automatic copy of BitcoinTX's StartOS package (startos/ in DigiMonk73/BTCTX-MCP). Report problems at github.com/DigiMonk73/BTCTX-MCP/issues",
     "forge": "GitHub",
     "fullName": "DigiMonk73/BTCTX-StartOS",
@@ -430,6 +457,7 @@
     "url": "https://github.com/DigiMonk73/BTCTX-StartOS"
   },
   "github.com/DigiMonk73/adarkroom-startos": {
+    "build": true,
     "description": "A wrapper for building A Dark Room (adarkroom.s9pk) to run on StartOS",
     "forge": "GitHub",
     "fullName": "DigiMonk73/adarkroom-startos",
@@ -445,6 +473,7 @@
     "url": "https://github.com/DigiMonk73/adarkroom-startos"
   },
   "github.com/DigiMonk73/btcwhitepaper-startos": {
+    "build": true,
     "description": "View the Bitcoin whitepaper via StartOS.",
     "forge": "GitHub",
     "fullName": "DigiMonk73/btcwhitepaper-startos",
@@ -460,6 +489,7 @@
     "url": "https://github.com/DigiMonk73/btcwhitepaper-startos"
   },
   "github.com/DigiMonk73/empires-startos": {
+    "build": true,
     "description": "StartOS package for Empires",
     "forge": "GitHub",
     "fullName": "DigiMonk73/empires-startos",
@@ -475,6 +505,7 @@
     "url": "https://github.com/DigiMonk73/empires-startos"
   },
   "github.com/EKKOLearnAI/ekko-studio-startOS": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "EKKOLearnAI/ekko-studio-startOS",
@@ -490,6 +521,7 @@
     "url": "https://github.com/EKKOLearnAI/ekko-studio-startOS"
   },
   "github.com/FilmKnurd/urbit-startos": {
+    "build": false,
     "description": "Urbit Vere package for StartOS",
     "forge": "GitHub",
     "fullName": "FilmKnurd/urbit-startos",
@@ -505,6 +537,7 @@
     "url": "https://github.com/FilmKnurd/urbit-startos"
   },
   "github.com/GPTechinno/castor-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "GPTechinno/castor-startos",
@@ -520,6 +553,7 @@
     "url": "https://github.com/GPTechinno/castor-startos"
   },
   "github.com/GyroJack/haven-startos": {
+    "build": true,
     "description": "HAVEN nostr relay",
     "forge": "GitHub",
     "fullName": "GyroJack/haven-startos",
@@ -535,6 +569,7 @@
     "url": "https://github.com/GyroJack/haven-startos"
   },
   "github.com/GyroJack/routstrd-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "GyroJack/routstrd-startos",
@@ -550,14 +585,23 @@
     "url": "https://github.com/GyroJack/routstrd-startos"
   },
   "github.com/Horizon-btc/bitcoin-vibe-startos": {
+    "build": true,
     "description": "wrapper for building bitcoind.s9pk",
     "forge": "GitHub",
     "fullName": "Horizon-btc/bitcoin-vibe-startos",
-    "kind": "empty",
-    "pushedAt": "2026-12-04T10:37:42Z",
+    "kind": "v04",
+    "manifest": {
+      "id": "bitcoind",
+      "license": "MIT",
+      "packageRepo": "https://github.com/horizon-btc/bitcoin-vibe-startos",
+      "title": "Bitcoin Vibes",
+      "upstreamRepo": "https://github.com/bitcoinvibe/bitcoin"
+    },
+    "pushedAt": "2026-12-04T14:36:45Z",
     "url": "https://github.com/Horizon-btc/bitcoin-vibe-startos"
   },
   "github.com/Horizon-btc/umbrel-bitcoin-ui-startos": {
+    "build": true,
     "description": "Umbrel UI for startos",
     "forge": "GitHub",
     "fullName": "Horizon-btc/umbrel-bitcoin-ui-startos",
@@ -581,6 +625,7 @@
     "url": "https://github.com/JesseMarkowitz/admintools-startos"
   },
   "github.com/JesseMarkowitz/cryptpad-startos": {
+    "build": true,
     "description": "StartOS package for CryptPad, the end-to-end encrypted collaboration suite",
     "forge": "GitHub",
     "fullName": "JesseMarkowitz/cryptpad-startos",
@@ -596,6 +641,7 @@
     "url": "https://github.com/JesseMarkowitz/cryptpad-startos"
   },
   "github.com/JesseMarkowitz/magicwormholerelay-startos": {
+    "build": false,
     "description": "Self-hosted Magic Wormhole relay (mailbox + transit) packaged for StartOS",
     "forge": "GitHub",
     "fullName": "JesseMarkowitz/magicwormholerelay-startos",
@@ -611,6 +657,7 @@
     "url": "https://github.com/JesseMarkowitz/magicwormholerelay-startos"
   },
   "github.com/JesseMarkowitz/rustdesk-server-startos": {
+    "build": true,
     "description": "StartOS package for RustDesk Server: your own ID and relay server for RustDesk remote desktop",
     "forge": "GitHub",
     "fullName": "JesseMarkowitz/rustdesk-server-startos",
@@ -626,6 +673,7 @@
     "url": "https://github.com/JesseMarkowitz/rustdesk-server-startos"
   },
   "github.com/JesseMarkowitz/snikket-startos": {
+    "build": false,
     "description": "StartOS package for Snikket, the self-hosted XMPP chat server",
     "forge": "GitHub",
     "fullName": "JesseMarkowitz/snikket-startos",
@@ -641,6 +689,7 @@
     "url": "https://github.com/JesseMarkowitz/snikket-startos"
   },
   "github.com/JesseMarkowitz/twenty-startos": {
+    "build": false,
     "description": "StartOS package for Twenty, the open-source CRM",
     "forge": "GitHub",
     "fullName": "JesseMarkowitz/twenty-startos",
@@ -656,6 +705,7 @@
     "url": "https://github.com/JesseMarkowitz/twenty-startos"
   },
   "github.com/JesseMarkowitz/ups-watch-startos": {
+    "build": true,
     "description": "UPS Watch for StartOS: history charts and power alerts for the UPS your server monitors",
     "forge": "GitHub",
     "fullName": "JesseMarkowitz/ups-watch-startos",
@@ -671,6 +721,7 @@
     "url": "https://github.com/JesseMarkowitz/ups-watch-startos"
   },
   "github.com/JesseMarkowitz/vikunja-startos": {
+    "build": false,
     "description": "Vikunja (Task management with lists, Kanban, Gantt, and more) for StartOS",
     "forge": "GitHub",
     "fullName": "JesseMarkowitz/vikunja-startos",
@@ -686,6 +737,7 @@
     "url": "https://github.com/JesseMarkowitz/vikunja-startos"
   },
   "github.com/Jolls/beets-flask-startos": {
+    "build": false,
     "description": "Beets-flask StartOS package",
     "forge": "GitHub",
     "fullName": "Jolls/beets-flask-startos",
@@ -701,6 +753,7 @@
     "url": "https://github.com/Jolls/beets-flask-startos"
   },
   "github.com/Jolls/calibre-web-startos": {
+    "build": false,
     "description": "Calibre-Web StartOS package",
     "forge": "GitHub",
     "fullName": "Jolls/calibre-web-startos",
@@ -716,6 +769,7 @@
     "url": "https://github.com/Jolls/calibre-web-startos"
   },
   "github.com/Jolls/deckshare-startos": {
+    "build": false,
     "description": "DeckShare packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Jolls/deckshare-startos",
@@ -731,6 +785,7 @@
     "url": "https://github.com/Jolls/deckshare-startos"
   },
   "github.com/Jolls/karakeep-startos": {
+    "build": false,
     "description": "Karakeep StartOS package",
     "forge": "GitHub",
     "fullName": "Jolls/karakeep-startos",
@@ -746,6 +801,7 @@
     "url": "https://github.com/Jolls/karakeep-startos"
   },
   "github.com/Jolls/maloja-startos": {
+    "build": true,
     "description": "Maloja packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Jolls/maloja-startos",
@@ -761,6 +817,7 @@
     "url": "https://github.com/Jolls/maloja-startos"
   },
   "github.com/Jolls/miniflux-startos": {
+    "build": false,
     "description": "Miniflux packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Jolls/miniflux-startos",
@@ -776,6 +833,7 @@
     "url": "https://github.com/Jolls/miniflux-startos"
   },
   "github.com/Jolls/multi-scrobbler-startos": {
+    "build": true,
     "description": "StartOS package for multi-scrobbler (FoxxMD/multi-scrobbler)",
     "forge": "GitHub",
     "fullName": "Jolls/multi-scrobbler-startos",
@@ -791,6 +849,7 @@
     "url": "https://github.com/Jolls/multi-scrobbler-startos"
   },
   "github.com/Jolls/navidrome-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "Jolls/navidrome-startos",
@@ -806,6 +865,7 @@
     "url": "https://github.com/Jolls/navidrome-startos"
   },
   "github.com/Jolls/siftstr-startos": {
+    "build": false,
     "description": "Siftstr packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Jolls/siftstr-startos",
@@ -821,6 +881,7 @@
     "url": "https://github.com/Jolls/siftstr-startos"
   },
   "github.com/Juniormind1/satsage-startos": {
+    "build": false,
     "description": "Reines Wrapper-Repo: Es bindet das fertige SatSage-Image von ghcr ein. Ich prüfe, ob das 1.0.1-Image wirklich amd64 und arm64 enthält.",
     "forge": "GitHub",
     "fullName": "Juniormind1/satsage-startos",
@@ -852,6 +913,7 @@
     "url": "https://github.com/Kilombino/i2pd-startos"
   },
   "github.com/Kilombino/jam-xbt-startos": {
+    "build": true,
     "description": "JoinMarket XBT (Jam) for StartOS: CoinJoin on the Bitcoin BLAKE2b chain",
     "forge": "GitHub",
     "fullName": "Kilombino/jam-xbt-startos",
@@ -867,6 +929,7 @@
     "url": "https://github.com/Kilombino/jam-xbt-startos"
   },
   "github.com/Kilombino/kilojoin-startos": {
+    "build": true,
     "description": "StartOS 0.4 package for Kilojoin",
     "forge": "GitHub",
     "fullName": "Kilombino/kilojoin-startos",
@@ -882,6 +945,7 @@
     "url": "https://github.com/Kilombino/kilojoin-startos"
   },
   "github.com/Kilombino/kilowallet-startos": {
+    "build": true,
     "description": "Kilowallet (Bitcoin BLAKE2b / BTC wallet) packaged for StartOS 0.4: on your own node, web app made for the phone",
     "forge": "GitHub",
     "fullName": "Kilombino/kilowallet-startos",
@@ -905,6 +969,7 @@
     "url": "https://github.com/Kilombino/lightning-stream-startos"
   },
   "github.com/Kilombino/mempool-kilombino-startos": {
+    "build": true,
     "description": "StartOS package of Mempool Kilombino: the mempool.kilombino.com explorer for the Bitcoin BLAKE2b chain, with the nodes world map",
     "forge": "GitHub",
     "fullName": "Kilombino/mempool-kilombino-startos",
@@ -920,6 +985,7 @@
     "url": "https://github.com/Kilombino/mempool-kilombino-startos"
   },
   "github.com/Kilombino/mrr-command-center-startos": {
+    "build": true,
     "description": "StartOS package of MRR Command Center: rent BLAKE2b hashrate on MiningRigRentals by hand and audit it against your DATUM gateway",
     "forge": "GitHub",
     "fullName": "Kilombino/mrr-command-center-startos",
@@ -935,6 +1001,7 @@
     "url": "https://github.com/Kilombino/mrr-command-center-startos"
   },
   "github.com/Kilombino/roblosats-coordinator-startos": {
+    "build": true,
     "description": "Roblosats Coordinator for StartOS 0.4: run a coordinator of Roblosats (RoboSats for Bitcoin BLAKE2b) on a Start9 server",
     "forge": "GitHub",
     "fullName": "Kilombino/roblosats-coordinator-startos",
@@ -950,6 +1017,7 @@
     "url": "https://github.com/Kilombino/roblosats-coordinator-startos"
   },
   "github.com/Kilombino/roblosats-startos": {
+    "build": true,
     "description": "Roblosats (RoboSats for Bitcoin BLAKE2b) client for StartOS",
     "forge": "GitHub",
     "fullName": "Kilombino/roblosats-startos",
@@ -965,6 +1033,7 @@
     "url": "https://github.com/Kilombino/roblosats-startos"
   },
   "github.com/Kilombino/thunderhub-xbt-startos": {
+    "build": true,
     "description": "ThunderHub XBT (ThunderHub for the Bitcoin BLAKE2b chain) packaged for StartOS 0.4, managing a Lightning Fork node",
     "forge": "GitHub",
     "fullName": "Kilombino/thunderhub-xbt-startos",
@@ -988,6 +1057,7 @@
     "url": "https://github.com/Kilombino/tor-startos"
   },
   "github.com/Koscheybessmertniy/moneroblock-startos": {
+    "build": false,
     "description": "Lightweight MoneroBlock explorer packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Koscheybessmertniy/moneroblock-startos",
@@ -1003,6 +1073,7 @@
     "url": "https://github.com/Koscheybessmertniy/moneroblock-startos"
   },
   "github.com/Letdown2491/corvin-startos": {
+    "build": true,
     "description": "Start9 package for Corvin, a Rust-based sovereign Bitcoin wallet",
     "forge": "GitHub",
     "fullName": "Letdown2491/corvin-startos",
@@ -1018,6 +1089,7 @@
     "url": "https://github.com/Letdown2491/corvin-startos"
   },
   "github.com/Letdown2491/haven-kit-startos": {
+    "build": true,
     "description": "HAVEN relay for StartOS",
     "forge": "GitHub",
     "fullName": "Letdown2491/haven-kit-startos",
@@ -1033,6 +1105,7 @@
     "url": "https://github.com/Letdown2491/haven-kit-startos"
   },
   "github.com/Letdown2491/nip46-relay-startos": {
+    "build": true,
     "description": "Implementation of NIP46-Relay for StartOS",
     "forge": "GitHub",
     "fullName": "Letdown2491/nip46-relay-startos",
@@ -1048,6 +1121,7 @@
     "url": "https://github.com/Letdown2491/nip46-relay-startos"
   },
   "github.com/Letdown2491/satori-startos": {
+    "build": true,
     "description": "Satori is a privacy-respecting, self-hosted hypermedia Nostr client for StartOS 0.4.0+",
     "forge": "GitHub",
     "fullName": "Letdown2491/satori-startos",
@@ -1063,6 +1137,7 @@
     "url": "https://github.com/Letdown2491/satori-startos"
   },
   "github.com/Letdown2491/signet-startos": {
+    "build": true,
     "description": "Start9 package for Signet, a self-hosted Nostr bunker",
     "forge": "GitHub",
     "fullName": "Letdown2491/signet-startos",
@@ -1078,6 +1153,7 @@
     "url": "https://github.com/Letdown2491/signet-startos"
   },
   "github.com/MarkSierra/BitcoinMonetaryView-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "MarkSierra/BitcoinMonetaryView-startos",
@@ -1093,6 +1169,7 @@
     "url": "https://github.com/MarkSierra/BitcoinMonetaryView-startos"
   },
   "github.com/Maveth/datum-gateway-startos": {
+    "build": true,
     "description": "StartOS DATUM Gateway packaging with MaVeTh Blake multi-out coinbaser fix (sideload). Based on Retropex/Leo pow packaging.",
     "forge": "GitHub",
     "fullName": "Maveth/datum-gateway-startos",
@@ -1108,6 +1185,7 @@
     "url": "https://github.com/Maveth/datum-gateway-startos"
   },
   "github.com/MostroP2P/mostro-startos": {
+    "build": true,
     "description": "StartOS package for Mostro",
     "forge": "GitHub",
     "fullName": "MostroP2P/mostro-startos",
@@ -1131,6 +1209,7 @@
     "url": "https://github.com/Neo-Colonial/reticulum-startos"
   },
   "github.com/OpenSecretCloud/maple-proxy-startos": {
+    "build": false,
     "description": "Maple Proxy package for hosting on StartOS",
     "forge": "GitHub",
     "fullName": "OpenSecretCloud/maple-proxy-startos",
@@ -1146,6 +1225,7 @@
     "url": "https://github.com/OpenSecretCloud/maple-proxy-startos"
   },
   "github.com/PayPerQ/ppq-private-mode-startos": {
+    "build": false,
     "description": "StartOS (Start9) package for the PPQ.AI Private Mode encryption proxy — end-to-end encrypted private (TEE) AI models",
     "forge": "GitHub",
     "fullName": "PayPerQ/ppq-private-mode-startos",
@@ -1185,6 +1265,7 @@
     "url": "https://github.com/Retropex/DeepSea-startos"
   },
   "github.com/Scott-Sanderson/minecraft-startos-java-security": {
+    "build": true,
     "description": "minecraft server package for StartOS",
     "forge": "GitHub",
     "fullName": "Scott-Sanderson/minecraft-startos-java-security",
@@ -1200,6 +1281,7 @@
     "url": "https://github.com/Scott-Sanderson/minecraft-startos-java-security"
   },
   "github.com/Scott-Sanderson/nethermind-startos": {
+    "build": true,
     "description": "Nethermind Ethereum execution client package for StartOS",
     "forge": "GitHub",
     "fullName": "Scott-Sanderson/nethermind-startos",
@@ -1215,6 +1297,7 @@
     "url": "https://github.com/Scott-Sanderson/nethermind-startos"
   },
   "github.com/Scott-Sanderson/nimbus-startos": {
+    "build": true,
     "description": "Nimbus Ethereum consensus client package for StartOS",
     "forge": "GitHub",
     "fullName": "Scott-Sanderson/nimbus-startos",
@@ -1238,6 +1321,7 @@
     "url": "https://github.com/Spectre-Works/spectreworks-startos-registry"
   },
   "github.com/Start9-Community/bisq-startos": {
+    "build": true,
     "description": "Bisq for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/bisq-startos",
@@ -1253,6 +1337,7 @@
     "url": "https://github.com/Start9-Community/bisq-startos"
   },
   "github.com/Start9-Community/bitcoin-explorer-startos": {
+    "build": true,
     "description": "Bitcoin Explorer for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/bitcoin-explorer-startos",
@@ -1268,6 +1353,7 @@
     "url": "https://github.com/Start9-Community/bitcoin-explorer-startos"
   },
   "github.com/Start9-Community/bunker46-startos": {
+    "build": true,
     "description": "Bunker46 for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/bunker46-startos",
@@ -1283,6 +1369,7 @@
     "url": "https://github.com/Start9-Community/bunker46-startos"
   },
   "github.com/Start9-Community/chama-startos": {
+    "build": true,
     "description": "Chama for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/chama-startos",
@@ -1298,6 +1385,7 @@
     "url": "https://github.com/Start9-Community/chama-startos"
   },
   "github.com/Start9-Community/cronicle-startos": {
+    "build": true,
     "description": " Cronicle for StartOS ",
     "forge": "GitHub",
     "fullName": "Start9-Community/cronicle-startos",
@@ -1313,6 +1401,7 @@
     "url": "https://github.com/Start9-Community/cronicle-startos"
   },
   "github.com/Start9-Community/fedimint-gateway-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "Start9-Community/fedimint-gateway-startos",
@@ -1328,6 +1417,7 @@
     "url": "https://github.com/Start9-Community/fedimint-gateway-startos"
   },
   "github.com/Start9-Community/fedimint-guardian-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "Start9-Community/fedimint-guardian-startos",
@@ -1343,6 +1433,7 @@
     "url": "https://github.com/Start9-Community/fedimint-guardian-startos"
   },
   "github.com/Start9-Community/hashrate-autopilot-startos": {
+    "build": true,
     "description": "Hashrate Autopilot packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/hashrate-autopilot-startos",
@@ -1358,6 +1449,7 @@
     "url": "https://github.com/Start9-Community/hashrate-autopilot-startos"
   },
   "github.com/Start9-Community/hermes-agent-startos": {
+    "build": true,
     "description": "Hermes Agent for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/hermes-agent-startos",
@@ -1373,6 +1465,7 @@
     "url": "https://github.com/Start9-Community/hermes-agent-startos"
   },
   "github.com/Start9-Community/holesail-startos": {
+    "build": true,
     "description": "Holesail package for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/holesail-startos",
@@ -1388,6 +1481,7 @@
     "url": "https://github.com/Start9-Community/holesail-startos"
   },
   "github.com/Start9-Community/lightning-identity-startos": {
+    "build": true,
     "description": "Lightning Addresses, NIP-05 and Nostr Wallet Connect for LND on StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/lightning-identity-startos",
@@ -1403,6 +1497,7 @@
     "url": "https://github.com/Start9-Community/lightning-identity-startos"
   },
   "github.com/Start9-Community/metube-startos": {
+    "build": true,
     "description": "MeTube for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/metube-startos",
@@ -1418,6 +1513,7 @@
     "url": "https://github.com/Start9-Community/metube-startos"
   },
   "github.com/Start9-Community/myspeed-startos": {
+    "build": true,
     "description": "MySpeed for StartOS — unmaintained, removed from the community registry; open an issue to take it over",
     "forge": "GitHub",
     "fullName": "Start9-Community/myspeed-startos",
@@ -1433,6 +1529,7 @@
     "url": "https://github.com/Start9-Community/myspeed-startos"
   },
   "github.com/Start9-Community/onlyoffice-docs-startos": {
+    "build": true,
     "description": "wrapper for building onlyoffice-docs.s9pk",
     "forge": "GitHub",
     "fullName": "Start9-Community/onlyoffice-docs-startos",
@@ -1448,6 +1545,7 @@
     "url": "https://github.com/Start9-Community/onlyoffice-docs-startos"
   },
   "github.com/Start9-Community/openclaw-startos": {
+    "build": true,
     "description": "OpenClaw for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/openclaw-startos",
@@ -1463,6 +1561,7 @@
     "url": "https://github.com/Start9-Community/openclaw-startos"
   },
   "github.com/Start9-Community/phoenixd-startos": {
+    "build": true,
     "description": "phoenixd for StartOS is a minimal, specialized Lightning node designed for sending and receiving Lightning payments",
     "forge": "GitHub",
     "fullName": "Start9-Community/phoenixd-startos",
@@ -1478,6 +1577,7 @@
     "url": "https://github.com/Start9-Community/phoenixd-startos"
   },
   "github.com/Start9-Community/seerr-startos": {
+    "build": true,
     "description": "Seerr media discovery and requests packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/seerr-startos",
@@ -1493,6 +1593,7 @@
     "url": "https://github.com/Start9-Community/seerr-startos"
   },
   "github.com/Start9-Community/signal-messenger-bridge-startos": {
+    "build": true,
     "description": "Signal Messenger Bridge on StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/signal-messenger-bridge-startos",
@@ -1508,6 +1609,7 @@
     "url": "https://github.com/Start9-Community/signal-messenger-bridge-startos"
   },
   "github.com/Start9-Community/simplex-websocket-bridge-startos": {
+    "build": true,
     "description": "SimpleX Chat Client for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/simplex-websocket-bridge-startos",
@@ -1523,6 +1625,7 @@
     "url": "https://github.com/Start9-Community/simplex-websocket-bridge-startos"
   },
   "github.com/Start9-Community/strata-startos": {
+    "build": true,
     "description": "Strata (Qwen3.8-Flash-Next on one NVIDIA GPU) packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9-Community/strata-startos",
@@ -1538,6 +1641,7 @@
     "url": "https://github.com/Start9-Community/strata-startos"
   },
   "github.com/Start9Labs/am-i-exposed-startos": {
+    "build": true,
     "description": "Am I Exposed for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/am-i-exposed-startos",
@@ -1553,6 +1657,7 @@
     "url": "https://github.com/Start9Labs/am-i-exposed-startos"
   },
   "github.com/Start9Labs/archivebox-startos": {
+    "build": true,
     "description": "ArchiveBox for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/archivebox-startos",
@@ -1568,6 +1673,7 @@
     "url": "https://github.com/Start9Labs/archivebox-startos"
   },
   "github.com/Start9Labs/audiobookshelf-startos": {
+    "build": true,
     "description": "audiobookshelf for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/audiobookshelf-startos",
@@ -1583,6 +1689,7 @@
     "url": "https://github.com/Start9Labs/audiobookshelf-startos"
   },
   "github.com/Start9Labs/bark-web-startos": {
+    "build": true,
     "description": "Bark Wallet for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/bark-web-startos",
@@ -1598,6 +1705,7 @@
     "url": "https://github.com/Start9Labs/bark-web-startos"
   },
   "github.com/Start9Labs/bazarr-startos": {
+    "build": true,
     "description": "Bazarr for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/bazarr-startos",
@@ -1613,6 +1721,7 @@
     "url": "https://github.com/Start9Labs/bazarr-startos"
   },
   "github.com/Start9Labs/bitcoin-core-startos": {
+    "build": true,
     "description": "wrapper for building bitcoind.s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/bitcoin-core-startos",
@@ -1628,6 +1737,7 @@
     "url": "https://github.com/Start9Labs/bitcoin-core-startos"
   },
   "github.com/Start9Labs/blockstream-blind-oracle-startos": {
+    "build": true,
     "description": "Blockstream Jade Blind PIN Oracle packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/blockstream-blind-oracle-startos",
@@ -1643,6 +1753,7 @@
     "url": "https://github.com/Start9Labs/blockstream-blind-oracle-startos"
   },
   "github.com/Start9Labs/btcpayserver-startos": {
+    "build": true,
     "description": "BTCPay Server for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/btcpayserver-startos",
@@ -1658,6 +1769,7 @@
     "url": "https://github.com/Start9Labs/btcpayserver-startos"
   },
   "github.com/Start9Labs/buzz-relay-startos": {
+    "build": true,
     "description": "Buzz Relay for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/buzz-relay-startos",
@@ -1673,6 +1785,7 @@
     "url": "https://github.com/Start9Labs/buzz-relay-startos"
   },
   "github.com/Start9Labs/byparr-startos": {
+    "build": true,
     "description": "Byparr packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/byparr-startos",
@@ -1688,6 +1801,7 @@
     "url": "https://github.com/Start9Labs/byparr-startos"
   },
   "github.com/Start9Labs/cal-diy-startos": {
+    "build": true,
     "description": "Cal.diy on StartOS — self-hosted scheduling infrastructure",
     "forge": "GitHub",
     "fullName": "Start9Labs/cal-diy-startos",
@@ -1703,6 +1817,7 @@
     "url": "https://github.com/Start9Labs/cal-diy-startos"
   },
   "github.com/Start9Labs/cert-warden-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "Start9Labs/cert-warden-startos",
@@ -1718,6 +1833,7 @@
     "url": "https://github.com/Start9Labs/cert-warden-startos"
   },
   "github.com/Start9Labs/changedetection-startos": {
+    "build": true,
     "description": "Change Detection for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/changedetection-startos",
@@ -1733,6 +1849,7 @@
     "url": "https://github.com/Start9Labs/changedetection-startos"
   },
   "github.com/Start9Labs/cln-startos": {
+    "build": true,
     "description": "wrapper for building c-lightning.s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/cln-startos",
@@ -1748,6 +1865,7 @@
     "url": "https://github.com/Start9Labs/cln-startos"
   },
   "github.com/Start9Labs/collabora-online-startos": {
+    "build": true,
     "description": "wrapper for building collabora-online.s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/collabora-online-startos",
@@ -1763,6 +1881,7 @@
     "url": "https://github.com/Start9Labs/collabora-online-startos"
   },
   "github.com/Start9Labs/copyparty-startos": {
+    "build": true,
     "description": "copyparty packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/copyparty-startos",
@@ -1778,6 +1897,7 @@
     "url": "https://github.com/Start9Labs/copyparty-startos"
   },
   "github.com/Start9Labs/coturn-startos": {
+    "build": true,
     "description": "Coturn TURN/STUN relay server for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/coturn-startos",
@@ -1793,6 +1913,7 @@
     "url": "https://github.com/Start9Labs/coturn-startos"
   },
   "github.com/Start9Labs/discourse-startos": {
+    "build": true,
     "description": "Discourse for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/discourse-startos",
@@ -1808,6 +1929,7 @@
     "url": "https://github.com/Start9Labs/discourse-startos"
   },
   "github.com/Start9Labs/documenso-startos": {
+    "build": true,
     "description": "Documenso for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/documenso-startos",
@@ -1823,6 +1945,7 @@
     "url": "https://github.com/Start9Labs/documenso-startos"
   },
   "github.com/Start9Labs/docuseal-startos": {
+    "build": true,
     "description": "DocuSeal packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/docuseal-startos",
@@ -1838,6 +1961,7 @@
     "url": "https://github.com/Start9Labs/docuseal-startos"
   },
   "github.com/Start9Labs/easyappointments-startos": {
+    "build": true,
     "description": "Easy!Appointments on StartOS — appointment booking for a team",
     "forge": "GitHub",
     "fullName": "Start9Labs/easyappointments-startos",
@@ -1853,6 +1977,7 @@
     "url": "https://github.com/Start9Labs/easyappointments-startos"
   },
   "github.com/Start9Labs/eclair-startos": {
+    "build": true,
     "description": "wrapper for building eclair.s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/eclair-startos",
@@ -1864,10 +1989,11 @@
       "title": "Eclair",
       "upstreamRepo": "https://github.com/ACINQ/eclair"
     },
-    "pushedAt": "2026-12-02T17:34:05Z",
+    "pushedAt": "2026-12-04T16:28:14Z",
     "url": "https://github.com/Start9Labs/eclair-startos"
   },
   "github.com/Start9Labs/element-web-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "Start9Labs/element-web-startos",
@@ -1883,6 +2009,7 @@
     "url": "https://github.com/Start9Labs/element-web-startos"
   },
   "github.com/Start9Labs/erpnext-startos": {
+    "build": true,
     "description": "ERPNext packaged for StartOS — self-hosted double-entry accounting and business management",
     "forge": "GitHub",
     "fullName": "Start9Labs/erpnext-startos",
@@ -1898,6 +2025,7 @@
     "url": "https://github.com/Start9Labs/erpnext-startos"
   },
   "github.com/Start9Labs/filebrowser-quantum-startos": {
+    "build": true,
     "description": "FileBrowser Quantum packaged for StartOS (#quantum flavor of the filebrowser package)",
     "forge": "GitHub",
     "fullName": "Start9Labs/filebrowser-quantum-startos",
@@ -1913,6 +2041,7 @@
     "url": "https://github.com/Start9Labs/filebrowser-quantum-startos"
   },
   "github.com/Start9Labs/filebrowser-startos": {
+    "build": true,
     "description": "wrapper for building filebrowser.s9pk ",
     "forge": "GitHub",
     "fullName": "Start9Labs/filebrowser-startos",
@@ -1928,6 +2057,7 @@
     "url": "https://github.com/Start9Labs/filebrowser-startos"
   },
   "github.com/Start9Labs/firefly-iii-startos": {
+    "build": true,
     "description": "Firefly III packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/firefly-iii-startos",
@@ -1943,6 +2073,7 @@
     "url": "https://github.com/Start9Labs/firefly-iii-startos"
   },
   "github.com/Start9Labs/fmd-server-startos": {
+    "build": true,
     "description": "StartOS package for FMD Server",
     "forge": "GitHub",
     "fullName": "Start9Labs/fmd-server-startos",
@@ -1958,6 +2089,7 @@
     "url": "https://github.com/Start9Labs/fmd-server-startos"
   },
   "github.com/Start9Labs/forgejo-runner-startos": {
+    "build": true,
     "description": "Forgejo Runner for STartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/forgejo-runner-startos",
@@ -1973,6 +2105,7 @@
     "url": "https://github.com/Start9Labs/forgejo-runner-startos"
   },
   "github.com/Start9Labs/frappe-helpdesk-startos": {
+    "build": true,
     "description": "Frappe Helpdesk packaged for StartOS — self-hosted customer support ticketing with an email inbox and knowledge base",
     "forge": "GitHub",
     "fullName": "Start9Labs/frappe-helpdesk-startos",
@@ -1984,10 +2117,11 @@
       "title": "Frappe Helpdesk",
       "upstreamRepo": "https://github.com/frappe/helpdesk"
     },
-    "pushedAt": "2026-11-26T18:09:06Z",
+    "pushedAt": "2026-12-04T16:28:43Z",
     "url": "https://github.com/Start9Labs/frappe-helpdesk-startos"
   },
   "github.com/Start9Labs/ghost-startos": {
+    "build": true,
     "description": "Ghost for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/ghost-startos",
@@ -1999,10 +2133,11 @@
       "title": "Ghost",
       "upstreamRepo": "https://github.com/TryGhost/ghost"
     },
-    "pushedAt": "2026-12-02T19:47:24Z",
+    "pushedAt": "2026-12-04T16:29:08Z",
     "url": "https://github.com/Start9Labs/ghost-startos"
   },
   "github.com/Start9Labs/gitea-runner-startos": {
+    "build": true,
     "description": "act_runner for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/gitea-runner-startos",
@@ -2018,6 +2153,7 @@
     "url": "https://github.com/Start9Labs/gitea-runner-startos"
   },
   "github.com/Start9Labs/helix-home-startos": {
+    "build": false,
     "description": "wrapper for building a [service].s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/helix-home-startos",
@@ -2033,6 +2169,7 @@
     "url": "https://github.com/Start9Labs/helix-home-startos"
   },
   "github.com/Start9Labs/hello-world-startos": {
+    "build": true,
     "description": "wrapper for building a [service].s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/hello-world-startos",
@@ -2048,6 +2185,7 @@
     "url": "https://github.com/Start9Labs/hello-world-startos"
   },
   "github.com/Start9Labs/home-assistant-startos": {
+    "build": true,
     "description": "Home Assistant for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/home-assistant-startos",
@@ -2063,6 +2201,7 @@
     "url": "https://github.com/Start9Labs/home-assistant-startos"
   },
   "github.com/Start9Labs/jam-v2-startos": {
+    "build": true,
     "description": "wrapper for building jam.s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/jam-v2-startos",
@@ -2078,6 +2217,7 @@
     "url": "https://github.com/Start9Labs/jam-v2-startos"
   },
   "github.com/Start9Labs/jellyfin-startos": {
+    "build": true,
     "description": "Jellyfin for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/jellyfin-startos",
@@ -2093,6 +2233,7 @@
     "url": "https://github.com/Start9Labs/jellyfin-startos"
   },
   "github.com/Start9Labs/jitsi-startos": {
+    "build": true,
     "description": "Jitsi Meet for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/jitsi-startos",
@@ -2108,6 +2249,7 @@
     "url": "https://github.com/Start9Labs/jitsi-startos"
   },
   "github.com/Start9Labs/lidarr-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "Start9Labs/lidarr-startos",
@@ -2123,6 +2265,7 @@
     "url": "https://github.com/Start9Labs/lidarr-startos"
   },
   "github.com/Start9Labs/lightning-terminal-startos": {
+    "build": true,
     "description": "Lightning Terminal for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/lightning-terminal-startos",
@@ -2138,6 +2281,7 @@
     "url": "https://github.com/Start9Labs/lightning-terminal-startos"
   },
   "github.com/Start9Labs/llama-cpp-startos": {
+    "build": true,
     "description": "llama.cpp llama-server packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/llama-cpp-startos",
@@ -2149,10 +2293,11 @@
       "title": "llama.cpp",
       "upstreamRepo": "https://github.com/ggml-org/llama.cpp"
     },
-    "pushedAt": "2026-12-03T16:39:00Z",
+    "pushedAt": "2026-12-04T16:28:26Z",
     "url": "https://github.com/Start9Labs/llama-cpp-startos"
   },
   "github.com/Start9Labs/lnbits-startos": {
+    "build": true,
     "description": ".s9pk wrapper for LNBits",
     "forge": "GitHub",
     "fullName": "Start9Labs/lnbits-startos",
@@ -2168,6 +2313,7 @@
     "url": "https://github.com/Start9Labs/lnbits-startos"
   },
   "github.com/Start9Labs/lnd-startos": {
+    "build": true,
     "description": "wrapper for building lnd.s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/lnd-startos",
@@ -2183,6 +2329,7 @@
     "url": "https://github.com/Start9Labs/lnd-startos"
   },
   "github.com/Start9Labs/mattermost-startos": {
+    "build": true,
     "description": "Mattermost service package for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/mattermost-startos",
@@ -2198,6 +2345,7 @@
     "url": "https://github.com/Start9Labs/mattermost-startos"
   },
   "github.com/Start9Labs/mempool-startos": {
+    "build": true,
     "description": "Mempool for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/mempool-startos",
@@ -2213,6 +2361,7 @@
     "url": "https://github.com/Start9Labs/mempool-startos"
   },
   "github.com/Start9Labs/nextcloud-startos": {
+    "build": true,
     "description": "wrapper for building nextcloud.s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/nextcloud-startos",
@@ -2228,6 +2377,7 @@
     "url": "https://github.com/Start9Labs/nextcloud-startos"
   },
   "github.com/Start9Labs/nextcloud-talk-hpb-startos": {
+    "build": true,
     "description": "Nextcloud Talk High-Performance Backend for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/nextcloud-talk-hpb-startos",
@@ -2239,10 +2389,11 @@
       "title": "Nextcloud Talk HPB",
       "upstreamRepo": "https://github.com/strukturag/nextcloud-spreed-signaling"
     },
-    "pushedAt": "2026-11-20T23:20:47Z",
+    "pushedAt": "2026-12-04T16:28:35Z",
     "url": "https://github.com/Start9Labs/nextcloud-talk-hpb-startos"
   },
   "github.com/Start9Labs/nextexplorer-startos": {
+    "build": true,
     "description": "NextExplorer packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/nextexplorer-startos",
@@ -2258,6 +2409,7 @@
     "url": "https://github.com/Start9Labs/nextexplorer-startos"
   },
   "github.com/Start9Labs/node-red-startos": {
+    "build": true,
     "description": "Node-RED for StartOS, low-code flow-based programming for event-driven applications.",
     "forge": "GitHub",
     "fullName": "Start9Labs/node-red-startos",
@@ -2273,6 +2425,7 @@
     "url": "https://github.com/Start9Labs/node-red-startos"
   },
   "github.com/Start9Labs/nostr-rs-relay-startos": {
+    "build": true,
     "description": "Nostr RS Relay for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/nostr-rs-relay-startos",
@@ -2288,6 +2441,7 @@
     "url": "https://github.com/Start9Labs/nostr-rs-relay-startos"
   },
   "github.com/Start9Labs/nzbget-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "Start9Labs/nzbget-startos",
@@ -2303,6 +2457,7 @@
     "url": "https://github.com/Start9Labs/nzbget-startos"
   },
   "github.com/Start9Labs/ollama-startos": {
+    "build": true,
     "description": "Ollama for StartOS, a tool for self-hosting large language models.",
     "forge": "GitHub",
     "fullName": "Start9Labs/ollama-startos",
@@ -2318,6 +2473,7 @@
     "url": "https://github.com/Start9Labs/ollama-startos"
   },
   "github.com/Start9Labs/open-webui-startos": {
+    "build": true,
     "description": "Open WebUI for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/open-webui-startos",
@@ -2333,6 +2489,7 @@
     "url": "https://github.com/Start9Labs/open-webui-startos"
   },
   "github.com/Start9Labs/owncast-startos": {
+    "build": true,
     "description": "Owncast for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/owncast-startos",
@@ -2348,6 +2505,7 @@
     "url": "https://github.com/Start9Labs/owncast-startos"
   },
   "github.com/Start9Labs/owntracks-recorder-startos": {
+    "build": true,
     "description": "Owntracks Recorder for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/owntracks-recorder-startos",
@@ -2363,6 +2521,7 @@
     "url": "https://github.com/Start9Labs/owntracks-recorder-startos"
   },
   "github.com/Start9Labs/papra-startos": {
+    "build": true,
     "description": "Papra for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/papra-startos",
@@ -2378,6 +2537,7 @@
     "url": "https://github.com/Start9Labs/papra-startos"
   },
   "github.com/Start9Labs/peertube-startos": {
+    "build": true,
     "description": "PeerTube for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/peertube-startos",
@@ -2393,6 +2553,7 @@
     "url": "https://github.com/Start9Labs/peertube-startos"
   },
   "github.com/Start9Labs/pocket-id-startos": {
+    "build": true,
     "description": "Pocket ID StartOS package — passkey-first OIDC provider",
     "forge": "GitHub",
     "fullName": "Start9Labs/pocket-id-startos",
@@ -2408,6 +2569,7 @@
     "url": "https://github.com/Start9Labs/pocket-id-startos"
   },
   "github.com/Start9Labs/primal-web-startos": {
+    "build": true,
     "description": "Primal Nostr web client packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/primal-web-startos",
@@ -2423,6 +2585,7 @@
     "url": "https://github.com/Start9Labs/primal-web-startos"
   },
   "github.com/Start9Labs/proto-fleet-startos": {
+    "build": true,
     "description": "StartOS package for Proto Fleet",
     "forge": "GitHub",
     "fullName": "Start9Labs/proto-fleet-startos",
@@ -2438,6 +2601,7 @@
     "url": "https://github.com/Start9Labs/proto-fleet-startos"
   },
   "github.com/Start9Labs/prowlarr-startos": {
+    "build": true,
     "description": "Prowlarr packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/prowlarr-startos",
@@ -2453,6 +2617,7 @@
     "url": "https://github.com/Start9Labs/prowlarr-startos"
   },
   "github.com/Start9Labs/qbittorrent-startos": {
+    "build": true,
     "description": "qBittorrent packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/qbittorrent-startos",
@@ -2468,6 +2633,7 @@
     "url": "https://github.com/Start9Labs/qbittorrent-startos"
   },
   "github.com/Start9Labs/radarr-startos": {
+    "build": true,
     "description": "Radarr packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/radarr-startos",
@@ -2483,6 +2649,7 @@
     "url": "https://github.com/Start9Labs/radarr-startos"
   },
   "github.com/Start9Labs/radicale-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "Start9Labs/radicale-startos",
@@ -2498,6 +2665,7 @@
     "url": "https://github.com/Start9Labs/radicale-startos"
   },
   "github.com/Start9Labs/ride-the-lightning-startos": {
+    "build": true,
     "description": "wrapper for building ride-the-lightning.s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/ride-the-lightning-startos",
@@ -2513,6 +2681,7 @@
     "url": "https://github.com/Start9Labs/ride-the-lightning-startos"
   },
   "github.com/Start9Labs/searxng-startos": {
+    "build": true,
     "description": ".s9pk wrapper for SearXNG",
     "forge": "GitHub",
     "fullName": "Start9Labs/searxng-startos",
@@ -2528,6 +2697,7 @@
     "url": "https://github.com/Start9Labs/searxng-startos"
   },
   "github.com/Start9Labs/shelfarr-startos": {
+    "build": true,
     "description": "Shelfarr for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/shelfarr-startos",
@@ -2543,6 +2713,7 @@
     "url": "https://github.com/Start9Labs/shelfarr-startos"
   },
   "github.com/Start9Labs/sonarr-startos": {
+    "build": true,
     "description": "Sonarr packaged for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/sonarr-startos",
@@ -2558,6 +2729,7 @@
     "url": "https://github.com/Start9Labs/sonarr-startos"
   },
   "github.com/Start9Labs/stalwart-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "Start9Labs/stalwart-startos",
@@ -2569,10 +2741,11 @@
       "title": "Stalwart",
       "upstreamRepo": "https://github.com/stalwartlabs/stalwart"
     },
-    "pushedAt": "2026-11-30T16:06:44Z",
+    "pushedAt": "2026-12-04T16:28:23Z",
     "url": "https://github.com/Start9Labs/stalwart-startos"
   },
   "github.com/Start9Labs/start9-pages-startos": {
+    "build": true,
     "description": "Static website hosting on StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/start9-pages-startos",
@@ -2588,6 +2761,7 @@
     "url": "https://github.com/Start9Labs/start9-pages-startos"
   },
   "github.com/Start9Labs/startos-registry-startos": {
+    "build": true,
     "description": "Package registry for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/startos-registry-startos",
@@ -2603,6 +2777,7 @@
     "url": "https://github.com/Start9Labs/startos-registry-startos"
   },
   "github.com/Start9Labs/stratum-v2-pool-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "Start9Labs/stratum-v2-pool-startos",
@@ -2618,6 +2793,7 @@
     "url": "https://github.com/Start9Labs/stratum-v2-pool-startos"
   },
   "github.com/Start9Labs/stratum-v2-startos": {
+    "build": true,
     "description": "Stratum V2 for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/stratum-v2-startos",
@@ -2633,6 +2809,7 @@
     "url": "https://github.com/Start9Labs/stratum-v2-startos"
   },
   "github.com/Start9Labs/synapse-startos": {
+    "build": true,
     "description": "Synaspe for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/synapse-startos",
@@ -2648,6 +2825,7 @@
     "url": "https://github.com/Start9Labs/synapse-startos"
   },
   "github.com/Start9Labs/thunderhub-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "Start9Labs/thunderhub-startos",
@@ -2663,6 +2841,7 @@
     "url": "https://github.com/Start9Labs/thunderhub-startos"
   },
   "github.com/Start9Labs/tor-startos": {
+    "build": true,
     "description": "StartOS package for tor",
     "forge": "GitHub",
     "fullName": "Start9Labs/tor-startos",
@@ -2678,6 +2857,7 @@
     "url": "https://github.com/Start9Labs/tor-startos"
   },
   "github.com/Start9Labs/unmanic-startos": {
+    "build": true,
     "description": "Unmanic for StartOS",
     "forge": "GitHub",
     "fullName": "Start9Labs/unmanic-startos",
@@ -2693,6 +2873,7 @@
     "url": "https://github.com/Start9Labs/unmanic-startos"
   },
   "github.com/Start9Labs/vaultwarden-startos": {
+    "build": true,
     "description": "wrapper for building bitwarden.s9pk",
     "forge": "GitHub",
     "fullName": "Start9Labs/vaultwarden-startos",
@@ -2708,6 +2889,7 @@
     "url": "https://github.com/Start9Labs/vaultwarden-startos"
   },
   "github.com/Start9Labs/vllm-startos": {
+    "build": true,
     "description": "vLLM StartOS service package",
     "forge": "GitHub",
     "fullName": "Start9Labs/vllm-startos",
@@ -2723,6 +2905,7 @@
     "url": "https://github.com/Start9Labs/vllm-startos"
   },
   "github.com/Start9Labs/wordpress-startos": {
+    "build": false,
     "description": "WordPress on StartOS — host multiple WordPress sites, each with its own database and hostname",
     "forge": "GitHub",
     "fullName": "Start9Labs/wordpress-startos",
@@ -2738,6 +2921,7 @@
     "url": "https://github.com/Start9Labs/wordpress-startos"
   },
   "github.com/Strange-Tape/vintage-story-startos": {
+    "build": false,
     "description": "A vintage story server for startOS",
     "forge": "GitHub",
     "fullName": "Strange-Tape/vintage-story-startos",
@@ -2753,6 +2937,7 @@
     "url": "https://github.com/Strange-Tape/vintage-story-startos"
   },
   "github.com/SwapSha-com/swapsha-startos": {
+    "build": false,
     "description": "StartOS package for SwapSha. Test software, not live, not audited.",
     "forge": "GitHub",
     "fullName": "SwapSha-com/swapsha-startos",
@@ -2768,6 +2953,7 @@
     "url": "https://github.com/SwapSha-com/swapsha-startos"
   },
   "github.com/The-Cryptosquid/castopod-startos": {
+    "build": true,
     "description": "Castopod podcast hosting packaged for StartOS",
     "forge": "GitHub",
     "fullName": "The-Cryptosquid/castopod-startos",
@@ -2783,6 +2969,7 @@
     "url": "https://github.com/The-Cryptosquid/castopod-startos"
   },
   "github.com/The-Cryptosquid/keila-startos": {
+    "build": true,
     "description": "StartOS package for Keila, the open-source newsletter tool",
     "forge": "GitHub",
     "fullName": "The-Cryptosquid/keila-startos",
@@ -2798,6 +2985,7 @@
     "url": "https://github.com/The-Cryptosquid/keila-startos"
   },
   "github.com/The-Cryptosquid/nomadnet-startos": {
+    "build": true,
     "description": "Nomad Network packaged for StartOS",
     "forge": "GitHub",
     "fullName": "The-Cryptosquid/nomadnet-startos",
@@ -2813,6 +3001,7 @@
     "url": "https://github.com/The-Cryptosquid/nomadnet-startos"
   },
   "github.com/The-Cryptosquid/openhamclock-startos": {
+    "build": true,
     "description": "StartOS package for OpenHamClock, a real-time amateur radio dashboard",
     "forge": "GitHub",
     "fullName": "The-Cryptosquid/openhamclock-startos",
@@ -2828,6 +3017,7 @@
     "url": "https://github.com/The-Cryptosquid/openhamclock-startos"
   },
   "github.com/The-Cryptosquid/rrc-hub-startos": {
+    "build": true,
     "description": "RRC Hub: Reticulum Community Channels (rrcd) packaged for StartOS",
     "forge": "GitHub",
     "fullName": "The-Cryptosquid/rrc-hub-startos",
@@ -2843,6 +3033,7 @@
     "url": "https://github.com/The-Cryptosquid/rrc-hub-startos"
   },
   "github.com/Tunnelsats/tunnelsats-startos": {
+    "build": false,
     "description": "Native TunnelSats VPN companion package, storefront, and in-container clearnet routing for StartOS (LND, CLN & Eclair)",
     "forge": "GitHub",
     "fullName": "Tunnelsats/tunnelsats-startos",
@@ -2858,6 +3049,7 @@
     "url": "https://github.com/Tunnelsats/tunnelsats-startos"
   },
   "github.com/TwentyOneLife/shulcrum-startos": {
+    "build": true,
     "description": "StartOS .s9pk for Shulcrum, a BLAKE2b-PoW Electrum server for Bitcoin Blake2b (BitcoinB2B)",
     "forge": "GitHub",
     "fullName": "TwentyOneLife/shulcrum-startos",
@@ -2873,6 +3065,7 @@
     "url": "https://github.com/TwentyOneLife/shulcrum-startos"
   },
   "github.com/TwentyOneLife/sovereign-swap-client-startos": {
+    "build": true,
     "description": "StartOS package: the sovereign-swap client (daemon + web GUI) for BTC/xBTC atomic swaps",
     "forge": "GitHub",
     "fullName": "TwentyOneLife/sovereign-swap-client-startos",
@@ -2884,10 +3077,11 @@
       "title": "Sovereign Swap",
       "upstreamRepo": "https://github.com/TwentyOneLife/sovereign-swap"
     },
-    "pushedAt": "2026-11-20T14:55:24Z",
+    "pushedAt": "2026-12-04T14:55:07Z",
     "url": "https://github.com/TwentyOneLife/sovereign-swap-client-startos"
   },
   "github.com/TwentyOneLife/sovereign-swap-relay-startos": {
+    "build": true,
     "description": "StartOS .s9pk for sovereign-swap-relay: a hardened Nostr relay for BTC/xBTC swap messages",
     "forge": "GitHub",
     "fullName": "TwentyOneLife/sovereign-swap-relay-startos",
@@ -2903,6 +3097,7 @@
     "url": "https://github.com/TwentyOneLife/sovereign-swap-relay-startos"
   },
   "github.com/WantClue/pogolo-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "WantClue/pogolo-startos",
@@ -2918,6 +3113,7 @@
     "url": "https://github.com/WantClue/pogolo-startos"
   },
   "github.com/Warfields/act-runner-startos": {
+    "build": false,
     "description": "A port of act_runner for gitea packaged to startos",
     "forge": "GitHub",
     "fullName": "Warfields/act-runner-startos",
@@ -2933,6 +3129,7 @@
     "url": "https://github.com/Warfields/act-runner-startos"
   },
   "github.com/ZapriteApp/spaces-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "ZapriteApp/spaces-startos",
@@ -2948,6 +3145,7 @@
     "url": "https://github.com/ZapriteApp/spaces-startos"
   },
   "github.com/aldum/bewcloud-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "aldum/bewcloud-startos",
@@ -2963,6 +3161,7 @@
     "url": "https://github.com/aldum/bewcloud-startos"
   },
   "github.com/aldum/headscale-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "aldum/headscale-startos",
@@ -2978,6 +3177,7 @@
     "url": "https://github.com/aldum/headscale-startos"
   },
   "github.com/aldum/immich-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "aldum/immich-startos",
@@ -2993,6 +3193,7 @@
     "url": "https://github.com/aldum/immich-startos"
   },
   "github.com/aldum/monerod-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "aldum/monerod-startos",
@@ -3008,6 +3209,7 @@
     "url": "https://github.com/aldum/monerod-startos"
   },
   "github.com/alextab93/beszel-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "alextab93/beszel-startos",
@@ -3023,6 +3225,7 @@
     "url": "https://github.com/alextab93/beszel-startos"
   },
   "github.com/alextab93/browser-arcade-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "alextab93/browser-arcade-startos",
@@ -3038,6 +3241,7 @@
     "url": "https://github.com/alextab93/browser-arcade-startos"
   },
   "github.com/alextab93/dev-workspace-desktop-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "alextab93/dev-workspace-desktop-startos",
@@ -3053,6 +3257,7 @@
     "url": "https://github.com/alextab93/dev-workspace-desktop-startos"
   },
   "github.com/alextab93/dev-workspace-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "alextab93/dev-workspace-startos",
@@ -3068,6 +3273,7 @@
     "url": "https://github.com/alextab93/dev-workspace-startos"
   },
   "github.com/alextab93/inbucket-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "alextab93/inbucket-startos",
@@ -3083,6 +3289,7 @@
     "url": "https://github.com/alextab93/inbucket-startos"
   },
   "github.com/alextab93/pyblock-miner-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "alextab93/pyblock-miner-startos",
@@ -3098,6 +3305,7 @@
     "url": "https://github.com/alextab93/pyblock-miner-startos"
   },
   "github.com/alextab93/romm-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "alextab93/romm-startos",
@@ -3113,6 +3321,7 @@
     "url": "https://github.com/alextab93/romm-startos"
   },
   "github.com/alextab93/stirling-pdf-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "alextab93/stirling-pdf-startos",
@@ -3128,6 +3337,7 @@
     "url": "https://github.com/alextab93/stirling-pdf-startos"
   },
   "github.com/alextab93/todo-back-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "alextab93/todo-back-startos",
@@ -3143,6 +3353,7 @@
     "url": "https://github.com/alextab93/todo-back-startos"
   },
   "github.com/alru78/route96-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "alru78/route96-startos",
@@ -3158,6 +3369,7 @@
     "url": "https://github.com/alru78/route96-startos"
   },
   "github.com/alru78/tor-node-startos": {
+    "build": false,
     "description": "Tor node and bridge on StartOS",
     "forge": "GitHub",
     "fullName": "alru78/tor-node-startos",
@@ -3173,6 +3385,7 @@
     "url": "https://github.com/alru78/tor-node-startos"
   },
   "github.com/andycreed0x/hermes-startos": {
+    "build": false,
     "description": "Experimental StartOS wrapper for NousResearch Hermes Agent",
     "forge": "GitHub",
     "fullName": "andycreed0x/hermes-startos",
@@ -3196,6 +3409,7 @@
     "url": "https://github.com/andycreed0x/moltbot-startos"
   },
   "github.com/ariesbabu/cftunnel-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "ariesbabu/cftunnel-startos",
@@ -3211,6 +3425,7 @@
     "url": "https://github.com/ariesbabu/cftunnel-startos"
   },
   "github.com/ariesbabu/cloudflared-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "ariesbabu/cloudflared-startos",
@@ -3227,6 +3442,7 @@
     "url": "https://github.com/average-gary/sv2-startos"
   },
   "github.com/bisq-network/bisq2-startos": {
+    "build": false,
     "description": "StartOS package for a self-hosted Bisq 2 node, providing an always-on backend for Bisq Connect on Android and iOS.   Designed for private, sovereign mobile trading over Tor, with pairing, health checks, backups, and x86_64/ARM64 support.",
     "forge": "GitHub",
     "fullName": "bisq-network/bisq2-startos",
@@ -3242,6 +3458,7 @@
     "url": "https://github.com/bisq-network/bisq2-startos"
   },
   "github.com/bit-blik/bitblik-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "bit-blik/bitblik-startos",
@@ -3257,6 +3474,7 @@
     "url": "https://github.com/bit-blik/bitblik-startos"
   },
   "github.com/bitcoinRph/buzz-startos": {
+    "build": true,
     "description": "Buzz for StartOS ",
     "forge": "GitHub",
     "fullName": "bitcoinRph/buzz-startos",
@@ -3280,6 +3498,7 @@
     "url": "https://github.com/bitcoinRph/buzz-startos-sources"
   },
   "github.com/bitcoinRph/hyperframes-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "bitcoinRph/hyperframes-startos",
@@ -3295,6 +3514,7 @@
     "url": "https://github.com/bitcoinRph/hyperframes-startos"
   },
   "github.com/bitcoinRph/openwhispr-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "bitcoinRph/openwhispr-startos",
@@ -3310,6 +3530,7 @@
     "url": "https://github.com/bitcoinRph/openwhispr-startos"
   },
   "github.com/bitcoinRph/paperclip-startos": {
+    "build": false,
     "description": "Paperclip AI for StartOS",
     "forge": "GitHub",
     "fullName": "bitcoinRph/paperclip-startos",
@@ -3325,6 +3546,7 @@
     "url": "https://github.com/bitcoinRph/paperclip-startos"
   },
   "github.com/bitcoinismoral/dash-startos": {
+    "build": true,
     "description": "Dash Core full node and masternode for StartOS",
     "forge": "GitHub",
     "fullName": "bitcoinismoral/dash-startos",
@@ -3340,6 +3562,7 @@
     "url": "https://github.com/bitcoinismoral/dash-startos"
   },
   "github.com/bitcoinismoral/zebrad-startos": {
+    "build": true,
     "description": "Zcash full node (Zebra) + lightwalletd for StartOS",
     "forge": "GitHub",
     "fullName": "bitcoinismoral/zebrad-startos",
@@ -3355,6 +3578,7 @@
     "url": "https://github.com/bitcoinismoral/zebrad-startos"
   },
   "github.com/bitsagarob/payment-name-startos": {
+    "build": true,
     "description": "Get paid by name instead of a long random address. Publishes a BIP-353 record for your silent payment address, and tells you if anyone repoints it.",
     "forge": "GitHub",
     "fullName": "bitsagarob/payment-name-startos",
@@ -3370,6 +3594,7 @@
     "url": "https://github.com/bitsagarob/payment-name-startos"
   },
   "github.com/bitsagarob/spcommit-checkpoint-startos": {
+    "build": true,
     "description": "A second, independently-computed nostr checkpoint witness for the silentpayments.net BIP-352 tweak-index commitment chain (StartOS package)",
     "forge": "GitHub",
     "fullName": "bitsagarob/spcommit-checkpoint-startos",
@@ -3393,6 +3618,7 @@
     "url": "https://github.com/bobodread876/balanceofsatoshis-startos"
   },
   "github.com/bobodread876/farmos-startos": {
+    "build": true,
     "description": "StartOS package for farmos on the Atoll Marketplace",
     "forge": "GitHub",
     "fullName": "bobodread876/farmos-startos",
@@ -3408,6 +3634,7 @@
     "url": "https://github.com/bobodread876/farmos-startos"
   },
   "github.com/bobodread876/fedimintcard-till-startos": {
+    "build": true,
     "description": "fedimintcard till as a StartOS service",
     "forge": "GitHub",
     "fullName": "bobodread876/fedimintcard-till-startos",
@@ -3423,6 +3650,7 @@
     "url": "https://github.com/bobodread876/fedimintcard-till-startos"
   },
   "github.com/bobodread876/grampsweb-startos": {
+    "build": true,
     "description": "Gramps Web for StartOS. Collaborate on a family tree and preserve its sources, photos and records.",
     "forge": "GitHub",
     "fullName": "bobodread876/grampsweb-startos",
@@ -3438,6 +3666,7 @@
     "url": "https://github.com/bobodread876/grampsweb-startos"
   },
   "github.com/bobodread876/kathreftestr-atoll-startos": {
+    "build": false,
     "description": "Kathreftestr — StartOS package for the Island Bitcoin registry",
     "forge": "GitHub",
     "fullName": "bobodread876/kathreftestr-atoll-startos",
@@ -3453,6 +3682,7 @@
     "url": "https://github.com/bobodread876/kathreftestr-atoll-startos"
   },
   "github.com/bobodread876/kathreftestr-startos": {
+    "build": true,
     "description": "Kathreftestr — StartOS package for the Island Bitcoin registry",
     "forge": "GitHub",
     "fullName": "bobodread876/kathreftestr-startos",
@@ -3468,6 +3698,7 @@
     "url": "https://github.com/bobodread876/kathreftestr-startos"
   },
   "github.com/bobodread876/kathreftestr-startos-legacy": {
+    "build": false,
     "description": "StartOS (.s9pk) package for Kathreftestr — mirror a livestream to Nostr",
     "forge": "GitHub",
     "fullName": "bobodread876/kathreftestr-startos-legacy",
@@ -3483,6 +3714,7 @@
     "url": "https://github.com/bobodread876/kathreftestr-startos-legacy"
   },
   "github.com/bobodread876/kolibri-startos": {
+    "build": true,
     "description": "Kolibri offline learning for StartOS",
     "forge": "GitHub",
     "fullName": "bobodread876/kolibri-startos",
@@ -3506,6 +3738,7 @@
     "url": "https://github.com/bobodread876/lightning-jet-startos"
   },
   "github.com/bobodread876/lndg-startos": {
+    "build": true,
     "description": "wrapper for building lndg.s9pk ",
     "forge": "GitHub",
     "fullName": "bobodread876/lndg-startos",
@@ -3521,6 +3754,7 @@
     "url": "https://github.com/bobodread876/lndg-startos"
   },
   "github.com/bobodread876/maple-proxy-startos": {
+    "build": true,
     "description": "StartOS package for Maple Proxy — OpenAI-compatible proxy for Maple TEE infrastructure",
     "forge": "GitHub",
     "fullName": "bobodread876/maple-proxy-startos",
@@ -3536,6 +3770,7 @@
     "url": "https://github.com/bobodread876/maple-proxy-startos"
   },
   "github.com/bobodread876/pact-startos": {
+    "build": false,
     "description": "StartOS (.s9pk) package for Pact — sovereign agent relationship bonds over Nostr & Lightning",
     "forge": "GitHub",
     "fullName": "bobodread876/pact-startos",
@@ -3551,6 +3786,7 @@
     "url": "https://github.com/bobodread876/pact-startos"
   },
   "github.com/bobodread876/paseo-startos": {
+    "build": true,
     "description": "Paseo on StartOS - self-hosted AI agent command center",
     "forge": "GitHub",
     "fullName": "bobodread876/paseo-startos",
@@ -3574,6 +3810,7 @@
     "url": "https://github.com/bobodread876/phoenixd-startos"
   },
   "github.com/bobodread876/pretix-startos": {
+    "build": true,
     "description": "StartOS package for pretix on the Atoll Marketplace",
     "forge": "GitHub",
     "fullName": "bobodread876/pretix-startos",
@@ -3589,6 +3826,7 @@
     "url": "https://github.com/bobodread876/pretix-startos"
   },
   "github.com/bobodread876/snipe-it-startos": {
+    "build": true,
     "description": "Snipe-IT asset management for StartOS",
     "forge": "GitHub",
     "fullName": "bobodread876/snipe-it-startos",
@@ -3604,6 +3842,7 @@
     "url": "https://github.com/bobodread876/snipe-it-startos"
   },
   "github.com/bobodread876/syncthing-startos": {
+    "build": true,
     "description": "Syncthing file synchronization for StartOS",
     "forge": "GitHub",
     "fullName": "bobodread876/syncthing-startos",
@@ -3619,6 +3858,7 @@
     "url": "https://github.com/bobodread876/syncthing-startos"
   },
   "github.com/brendio/elements-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "brendio/elements-startos",
@@ -3634,6 +3874,7 @@
     "url": "https://github.com/brendio/elements-startos"
   },
   "github.com/brendio/peerswap-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "brendio/peerswap-startos",
@@ -3649,6 +3890,7 @@
     "url": "https://github.com/brendio/peerswap-startos"
   },
   "github.com/btcforplebs/nostr-vault-startos": {
+    "build": false,
     "description": "Nostr Vault packaged for StartOS",
     "forge": "GitHub",
     "fullName": "btcforplebs/nostr-vault-startos",
@@ -3664,6 +3906,7 @@
     "url": "https://github.com/btcforplebs/nostr-vault-startos"
   },
   "github.com/bytedevil/freellmapi-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "bytedevil/freellmapi-startos",
@@ -3679,6 +3922,7 @@
     "url": "https://github.com/bytedevil/freellmapi-startos"
   },
   "github.com/carbonatedberry/KamadoPool-StartOS": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "carbonatedberry/KamadoPool-StartOS",
@@ -3694,6 +3938,7 @@
     "url": "https://github.com/carbonatedberry/KamadoPool-StartOS"
   },
   "github.com/carlosjackkal/todo-startos": {
+    "build": false,
     "description": "todo app",
     "forge": "GitHub",
     "fullName": "carlosjackkal/todo-startos",
@@ -3741,6 +3986,7 @@
     "url": "https://github.com/connorslab/paperclip-cln-startos"
   },
   "github.com/connorslab/paperclip-wallet-startos": {
+    "build": true,
     "description": "Paperclip XBT wallet beta package for StartOS 0.4 with bundled pruned-node adapter",
     "forge": "GitHub",
     "fullName": "connorslab/paperclip-wallet-startos",
@@ -3756,6 +4002,7 @@
     "url": "https://github.com/connorslab/paperclip-wallet-startos"
   },
   "github.com/crissuper20/mcserver-startos": {
+    "build": false,
     "description": "Minecraft Server for StartOS",
     "forge": "GitHub",
     "fullName": "crissuper20/mcserver-startos",
@@ -3771,6 +4018,7 @@
     "url": "https://github.com/crissuper20/mcserver-startos"
   },
   "github.com/crossbill-wallet/crossbill-startos": {
+    "build": false,
     "description": "Crossbill Wallet (Bitcoin Blake2B) for StartOS",
     "forge": "GitHub",
     "fullName": "crossbill-wallet/crossbill-startos",
@@ -3786,6 +4034,7 @@
     "url": "https://github.com/crossbill-wallet/crossbill-startos"
   },
   "github.com/dav1dpgit/lijox-adapter-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "dav1dpgit/lijox-adapter-startos",
@@ -3801,6 +4050,7 @@
     "url": "https://github.com/dav1dpgit/lijox-adapter-startos"
   },
   "github.com/dav1dpgit/lnd-startos-terminus": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "dav1dpgit/lnd-startos-terminus",
@@ -3832,6 +4082,7 @@
     "url": "https://github.com/davelund110/xbt-regtest-startos"
   },
   "github.com/deadhop/deadhop-payments-startos": {
+    "build": true,
     "description": "deadhop payments for StartOS",
     "forge": "GitHub",
     "fullName": "deadhop/deadhop-payments-startos",
@@ -3843,10 +4094,11 @@
       "title": "deadhop payments",
       "upstreamRepo": "https://github.com/deadhop/server"
     },
-    "pushedAt": "2026-11-30T15:51:16Z",
+    "pushedAt": "2026-12-04T15:01:52Z",
     "url": "https://github.com/deadhop/deadhop-payments-startos"
   },
   "github.com/dennisreimann/kindle-display-startos": {
+    "build": false,
     "description": "Kindle Display Start OS package",
     "forge": "GitHub",
     "fullName": "dennisreimann/kindle-display-startos",
@@ -3862,6 +4114,7 @@
     "url": "https://github.com/dennisreimann/kindle-display-startos"
   },
   "github.com/dr-bonez/actual-budget-startos": {
+    "build": true,
     "description": "StartOS package for actualbudget/actual",
     "forge": "GitHub",
     "fullName": "dr-bonez/actual-budget-startos",
@@ -3877,6 +4130,7 @@
     "url": "https://github.com/dr-bonez/actual-budget-startos"
   },
   "github.com/dr-bonez/django-wedding-website-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "dr-bonez/django-wedding-website-startos",
@@ -3892,6 +4146,7 @@
     "url": "https://github.com/dr-bonez/django-wedding-website-startos"
   },
   "github.com/dr-bonez/documenso-startos": {
+    "build": false,
     "description": "Documenso is an open source alternative to DocuSign. Prepare, sign, and manage documents with a self-hosted signing platform. Supports templated agreements, multi-recipient workflows, and cryptographically signed PDFs using your own signing certificate.",
     "forge": "GitHub",
     "fullName": "dr-bonez/documenso-startos",
@@ -3907,6 +4162,7 @@
     "url": "https://github.com/dr-bonez/documenso-startos"
   },
   "github.com/dr-bonez/hypermind-startos": {
+    "build": true,
     "description": "StartOS package for lklynet/hypermind",
     "forge": "GitHub",
     "fullName": "dr-bonez/hypermind-startos",
@@ -3922,6 +4178,7 @@
     "url": "https://github.com/dr-bonez/hypermind-startos"
   },
   "github.com/dr-bonez/keycloak-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "dr-bonez/keycloak-startos",
@@ -3937,6 +4194,7 @@
     "url": "https://github.com/dr-bonez/keycloak-startos"
   },
   "github.com/dr-bonez/spliit-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "dr-bonez/spliit-startos",
@@ -3952,6 +4210,7 @@
     "url": "https://github.com/dr-bonez/spliit-startos"
   },
   "github.com/elsiribot/manifold-startos": {
+    "build": true,
     "description": "StartOS package for Manifold Fleet Manager (FMan)",
     "forge": "GitHub",
     "fullName": "elsiribot/manifold-startos",
@@ -3967,6 +4226,7 @@
     "url": "https://github.com/elsiribot/manifold-startos"
   },
   "github.com/epochbtc/satd-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "epochbtc/satd-startos",
@@ -3982,6 +4242,7 @@
     "url": "https://github.com/epochbtc/satd-startos"
   },
   "github.com/ericpp/dojo-startos": {
+    "build": true,
     "description": "Dojo for StartOS",
     "forge": "GitHub",
     "fullName": "ericpp/dojo-startos",
@@ -3997,6 +4258,7 @@
     "url": "https://github.com/ericpp/dojo-startos"
   },
   "github.com/f4phlyer2/Knots-startos": {
+    "build": false,
     "description": "StartOS",
     "forge": "GitHub",
     "fullName": "f4phlyer2/Knots-startos",
@@ -4012,6 +4274,7 @@
     "url": "https://github.com/f4phlyer2/Knots-startos"
   },
   "github.com/f4phlyer2/ocean-terminal-startos": {
+    "build": false,
     "description": "test",
     "forge": "GitHub",
     "fullName": "f4phlyer2/ocean-terminal-startos",
@@ -4027,6 +4290,7 @@
     "url": "https://github.com/f4phlyer2/ocean-terminal-startos"
   },
   "github.com/fedibtc/manifold-fedimint-guardian-startos": {
+    "build": true,
     "description": "Manifold Fedimint Guardian on StartOS",
     "forge": "GitHub",
     "fullName": "fedibtc/manifold-fedimint-guardian-startos",
@@ -4042,6 +4306,7 @@
     "url": "https://github.com/fedibtc/manifold-fedimint-guardian-startos"
   },
   "github.com/frnandu/allod-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "frnandu/allod-startos",
@@ -4057,6 +4322,7 @@
     "url": "https://github.com/frnandu/allod-startos"
   },
   "github.com/gStart9/3x-ui-startos": {
+    "build": false,
     "description": "3X-UI (Xray web panel) packaged for StartOS",
     "forge": "GitHub",
     "fullName": "gStart9/3x-ui-startos",
@@ -4072,6 +4338,7 @@
     "url": "https://github.com/gStart9/3x-ui-startos"
   },
   "github.com/gStart9/celerity-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "gStart9/celerity-startos",
@@ -4087,6 +4354,7 @@
     "url": "https://github.com/gStart9/celerity-startos"
   },
   "github.com/gStart9/echoip-startos": {
+    "build": false,
     "description": "StartOS package for echoip, the program behind ifconfig.co",
     "forge": "GitHub",
     "fullName": "gStart9/echoip-startos",
@@ -4102,6 +4370,7 @@
     "url": "https://github.com/gStart9/echoip-startos"
   },
   "github.com/gStart9/hiddify-manager-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "gStart9/hiddify-manager-startos",
@@ -4117,6 +4386,7 @@
     "url": "https://github.com/gStart9/hiddify-manager-startos"
   },
   "github.com/gStart9/mkp224o-web-startos": {
+    "build": false,
     "description": "StartOS package for mkp224o-web, a web front end for the mkp224o vanity onion address generator.",
     "forge": "GitHub",
     "fullName": "gStart9/mkp224o-web-startos",
@@ -4132,6 +4402,7 @@
     "url": "https://github.com/gStart9/mkp224o-web-startos"
   },
   "github.com/gStart9/slipgate-startos": {
+    "build": false,
     "description": "SlipGate (DNS tunnels and HTTPS proxies for the SlipNet app) packaged for StartOS",
     "forge": "GitHub",
     "fullName": "gStart9/slipgate-startos",
@@ -4147,6 +4418,7 @@
     "url": "https://github.com/gStart9/slipgate-startos"
   },
   "github.com/gStart9/veilid-startos": {
+    "build": false,
     "description": "Veilid node packaged for StartOS",
     "forge": "GitHub",
     "fullName": "gStart9/veilid-startos",
@@ -4162,6 +4434,7 @@
     "url": "https://github.com/gStart9/veilid-startos"
   },
   "github.com/gjbrr/blake-swap-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "gjbrr/blake-swap-startos",
@@ -4177,6 +4450,7 @@
     "url": "https://github.com/gjbrr/blake-swap-startos"
   },
   "github.com/glowleaf/hermes-agent-startos": {
+    "build": true,
     "description": "Unofficial installation for Hermes Agent to run on Start 9 Labs StartOS",
     "forge": "GitHub",
     "fullName": "glowleaf/hermes-agent-startos",
@@ -4192,6 +4466,7 @@
     "url": "https://github.com/glowleaf/hermes-agent-startos"
   },
   "github.com/gobrrrme/GoBrrr-Pool-StartOS": {
+    "build": true,
     "description": "GoBrrr Pool packaged for Start9 Nodes",
     "forge": "GitHub",
     "fullName": "gobrrrme/GoBrrr-Pool-StartOS",
@@ -4207,6 +4482,7 @@
     "url": "https://github.com/gobrrrme/GoBrrr-Pool-StartOS"
   },
   "github.com/gridlabs-science/gridpool-blake2b-startos": {
+    "build": true,
     "description": "Experimental StartOS package for Blake2b GridPool",
     "forge": "GitHub",
     "fullName": "gridlabs-science/gridpool-blake2b-startos",
@@ -4222,6 +4498,7 @@
     "url": "https://github.com/gridlabs-science/gridpool-blake2b-startos"
   },
   "github.com/gridlabs-science/gridpool-startos": {
+    "build": true,
     "description": "StartOS sideload package for the GridPool reference node and native Stratum V2 server",
     "forge": "GitHub",
     "fullName": "gridlabs-science/gridpool-startos",
@@ -4237,6 +4514,7 @@
     "url": "https://github.com/gridlabs-science/gridpool-startos"
   },
   "github.com/heatpunk/blisspoint-startos": {
+    "build": true,
     "description": "StartOS package for Blisspoint (SDK 3) — ASIC miner as a space heater",
     "forge": "GitHub",
     "fullName": "heatpunk/blisspoint-startos",
@@ -4260,6 +4538,7 @@
     "url": "https://github.com/hodlmateo/aubieeternal-startos"
   },
   "github.com/homebrew-gh/mealie-startos": {
+    "build": true,
     "description": "Mealie on StartOS 0.4 — self-hosted recipe manager, meal planner, and shopping list with an optional built-in OAuth MCP connector",
     "forge": "GitHub",
     "fullName": "homebrew-gh/mealie-startos",
@@ -4275,6 +4554,7 @@
     "url": "https://github.com/homebrew-gh/mealie-startos"
   },
   "github.com/horologger/bitnet-startos": {
+    "build": false,
     "description": "Run Microsoft BitNet 1-bit LLMs on CPU",
     "forge": "GitHub",
     "fullName": "horologger/bitnet-startos",
@@ -4298,6 +4578,7 @@
     "url": "https://github.com/horologger/btcshell-startos"
   },
   "github.com/horologger/cashu-startos": {
+    "build": false,
     "description": "Cashu Mint Server : StartOS Wrapper Repo",
     "forge": "GitHub",
     "fullName": "horologger/cashu-startos",
@@ -4321,6 +4602,7 @@
     "url": "https://github.com/horologger/n8n-startos"
   },
   "github.com/horologger/spaces-hex-tool-startos-ai": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "horologger/spaces-hex-tool-startos-ai",
@@ -4344,6 +4626,7 @@
     "url": "https://github.com/horologger/spaces-startos"
   },
   "github.com/horologger/supabase-startos": {
+    "build": false,
     "description": "Start9 Wrapper for Supabase",
     "forge": "GitHub",
     "fullName": "horologger/supabase-startos",
@@ -4359,6 +4642,7 @@
     "url": "https://github.com/horologger/supabase-startos"
   },
   "github.com/hoseki-inc/hoseki-sentinel-startos": {
+    "build": false,
     "description": "Our working copy for PRs to Start9-Community/hoseki-sentinel-startos (the published StartOS package).",
     "forge": "GitHub",
     "fullName": "hoseki-inc/hoseki-sentinel-startos",
@@ -4374,6 +4658,7 @@
     "url": "https://github.com/hoseki-inc/hoseki-sentinel-startos"
   },
   "github.com/islandbitcoin/atoll-recovery-startos": {
+    "build": true,
     "description": "Independent encrypted recovery copies and health notifications for StartOS",
     "forge": "GitHub",
     "fullName": "islandbitcoin/atoll-recovery-startos",
@@ -4389,6 +4674,7 @@
     "url": "https://github.com/islandbitcoin/atoll-recovery-startos"
   },
   "github.com/islandbitcoin/beszel-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "islandbitcoin/beszel-startos",
@@ -4404,6 +4690,7 @@
     "url": "https://github.com/islandbitcoin/beszel-startos"
   },
   "github.com/islandbitcoin/forgejo-startos": {
+    "build": true,
     "description": "StartOS package for Forgejo (self-hosted Git service)",
     "forge": "GitHub",
     "fullName": "islandbitcoin/forgejo-startos",
@@ -4419,6 +4706,7 @@
     "url": "https://github.com/islandbitcoin/forgejo-startos"
   },
   "github.com/islandbitcoin/joplin-server-startos": {
+    "build": true,
     "description": "StartOS package for Joplin Server (note-taking sync)",
     "forge": "GitHub",
     "fullName": "islandbitcoin/joplin-server-startos",
@@ -4434,6 +4722,7 @@
     "url": "https://github.com/islandbitcoin/joplin-server-startos"
   },
   "github.com/islandbitcoin/lightning-server-startos": {
+    "build": true,
     "description": "StartOS package for Lightning Server",
     "forge": "GitHub",
     "fullName": "islandbitcoin/lightning-server-startos",
@@ -4449,6 +4738,7 @@
     "url": "https://github.com/islandbitcoin/lightning-server-startos"
   },
   "github.com/islandbitcoin/maple-proxy-startos": {
+    "build": true,
     "description": "Maple Proxy (trymaple.ai) — StartOS package for the Island Bitcoin registry",
     "forge": "GitHub",
     "fullName": "islandbitcoin/maple-proxy-startos",
@@ -4464,6 +4754,7 @@
     "url": "https://github.com/islandbitcoin/maple-proxy-startos"
   },
   "github.com/islandbitcoin/memos-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "islandbitcoin/memos-startos",
@@ -4479,6 +4770,7 @@
     "url": "https://github.com/islandbitcoin/memos-startos"
   },
   "github.com/islandbitcoin/pact-startos": {
+    "build": true,
     "description": "Pact (pactd) — StartOS package for the Island Bitcoin registry",
     "forge": "GitHub",
     "fullName": "islandbitcoin/pact-startos",
@@ -4510,6 +4802,7 @@
     "url": "https://github.com/joinstr-startos/joinstr-startos"
   },
   "github.com/jonbotx/opencode-startos": {
+    "build": true,
     "description": "OpenCode for StartOS — self-hosted AI coding agent with a web interface",
     "forge": "GitHub",
     "fullName": "jonbotx/opencode-startos",
@@ -4525,6 +4818,7 @@
     "url": "https://github.com/jonbotx/opencode-startos"
   },
   "github.com/kenDilemma/crawl4ai-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "kenDilemma/crawl4ai-startos",
@@ -4548,6 +4842,7 @@
     "url": "https://github.com/kn0wmad/monerod-startos"
   },
   "github.com/kravens/sabi9-startos": {
+    "build": true,
     "description": "ALPHA · Wasabi Wallet daemon 2.8.0 + Wasabi-Desktop-style web UI, packaged for StartOS (coinjoin.nl)",
     "forge": "GitHub",
     "fullName": "kravens/sabi9-startos",
@@ -4563,6 +4858,7 @@
     "url": "https://github.com/kravens/sabi9-startos"
   },
   "github.com/kutlusoy/elektron-net-faucet-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "kutlusoy/elektron-net-faucet-startos",
@@ -4586,6 +4882,7 @@
     "url": "https://github.com/kutlusoy/elektron-net-mempool-startos"
   },
   "github.com/kutlusoy/elektron-net-pool-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "kutlusoy/elektron-net-pool-startos",
@@ -4601,6 +4898,7 @@
     "url": "https://github.com/kutlusoy/elektron-net-pool-startos"
   },
   "github.com/kutlusoy/elektron-net-ppool-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "kutlusoy/elektron-net-ppool-startos",
@@ -4616,6 +4914,7 @@
     "url": "https://github.com/kutlusoy/elektron-net-ppool-startos"
   },
   "github.com/kutlusoy/elektron-net-startos": {
+    "build": true,
     "description": "StartOS packaging wrapper for Elektron Net (elektron-net) – builds elektrond.s9pk via GitHub Actions",
     "forge": "GitHub",
     "fullName": "kutlusoy/elektron-net-startos",
@@ -4631,6 +4930,7 @@
     "url": "https://github.com/kutlusoy/elektron-net-startos"
   },
   "github.com/kutlusoy/elektron-seeder-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "kutlusoy/elektron-seeder-startos",
@@ -4654,6 +4954,7 @@
     "url": "https://github.com/kwadde-cmyk/scriptwerk-startos"
   },
   "github.com/kwsantiago/azerothcore-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "kwsantiago/azerothcore-startos",
@@ -4669,6 +4970,7 @@
     "url": "https://github.com/kwsantiago/azerothcore-startos"
   },
   "github.com/kwsantiago/isso-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "kwsantiago/isso-startos",
@@ -4692,6 +4994,7 @@
     "url": "https://github.com/kylemccullen/nudge-startos"
   },
   "github.com/lawalletio/lawallet-startos": {
+    "build": true,
     "description": "StartOS (Start9) service package for LaWallet NWC — Lightning Address platform with Nostr Wallet Connect",
     "forge": "GitHub",
     "fullName": "lawalletio/lawallet-startos",
@@ -4707,6 +5010,7 @@
     "url": "https://github.com/lawalletio/lawallet-startos"
   },
   "github.com/linkinparkrulz/ashigaru-desktop-startos": {
+    "build": false,
     "description": "The Ashigaru Desktop application packaged for StartOS",
     "forge": "GitHub",
     "fullName": "linkinparkrulz/ashigaru-desktop-startos",
@@ -4722,6 +5026,7 @@
     "url": "https://github.com/linkinparkrulz/ashigaru-desktop-startos"
   },
   "github.com/linkinparkrulz/bitcoin-cash-node-startos": {
+    "build": true,
     "description": "A bitcoin cash node for StartOS",
     "forge": "GitHub",
     "fullName": "linkinparkrulz/bitcoin-cash-node-startos",
@@ -4737,6 +5042,7 @@
     "url": "https://github.com/linkinparkrulz/bitcoin-cash-node-startos"
   },
   "github.com/linkinparkrulz/cuprate-startos": {
+    "build": false,
     "description": "A monero node for StartOS",
     "forge": "GitHub",
     "fullName": "linkinparkrulz/cuprate-startos",
@@ -4752,6 +5058,7 @@
     "url": "https://github.com/linkinparkrulz/cuprate-startos"
   },
   "github.com/lioranecho-cpu/lightning-control-center-startos": {
+    "build": false,
     "description": "StartOS package (.s9pk) for Lightning Control Center — browser-based LND dashboard",
     "forge": "GitHub",
     "fullName": "lioranecho-cpu/lightning-control-center-startos",
@@ -4767,6 +5074,7 @@
     "url": "https://github.com/lioranecho-cpu/lightning-control-center-startos"
   },
   "github.com/localaiguyy/authentik-startos": {
+    "build": true,
     "description": "Authentik Identity Provider (OIDC, SAML, LDAP, SCIM) packaged for StartOS 0.4.0",
     "forge": "GitHub",
     "fullName": "localaiguyy/authentik-startos",
@@ -4782,6 +5090,7 @@
     "url": "https://github.com/localaiguyy/authentik-startos"
   },
   "github.com/localaiguyy/cryptpad-startos": {
+    "build": false,
     "description": "StartOS 0.4.x service package for CryptPad — end-to-end encrypted collaboration suite",
     "forge": "GitHub",
     "fullName": "localaiguyy/cryptpad-startos",
@@ -4797,6 +5106,7 @@
     "url": "https://github.com/localaiguyy/cryptpad-startos"
   },
   "github.com/louieo/robosats-watcher-startos": {
+    "build": true,
     "description": "StartOS package wrapper for Robosats Watcher - https://github.com/louieo/robosats-watcher",
     "forge": "GitHub",
     "fullName": "louieo/robosats-watcher-startos",
@@ -4812,6 +5122,7 @@
     "url": "https://github.com/louieo/robosats-watcher-startos"
   },
   "github.com/martinbarilik/public-pool-web-startos": {
+    "build": false,
     "description": "Public Pool Web app for Public Pool",
     "forge": "GitHub",
     "fullName": "martinbarilik/public-pool-web-startos",
@@ -4827,6 +5138,7 @@
     "url": "https://github.com/martinbarilik/public-pool-web-startos"
   },
   "github.com/martinbarilik/scoredrop-startos": {
+    "build": false,
     "description": "Self-hosted sport event notifier.",
     "forge": "GitHub",
     "fullName": "martinbarilik/scoredrop-startos",
@@ -4842,6 +5154,7 @@
     "url": "https://github.com/martinbarilik/scoredrop-startos"
   },
   "github.com/mdubore/buzz-startos": {
+    "build": true,
     "description": "StartOS v0.4 sideload package for the Buzz collaboration relay and backend",
     "forge": "GitHub",
     "fullName": "mdubore/buzz-startos",
@@ -4857,6 +5170,7 @@
     "url": "https://github.com/mdubore/buzz-startos"
   },
   "github.com/mdubore/nutshell-startos": {
+    "build": true,
     "description": "Nutshell wrapped for StartOS",
     "forge": "GitHub",
     "fullName": "mdubore/nutshell-startos",
@@ -4872,6 +5186,7 @@
     "url": "https://github.com/mdubore/nutshell-startos"
   },
   "github.com/mkettn/route96-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "mkettn/route96-startos",
@@ -4887,6 +5202,7 @@
     "url": "https://github.com/mkettn/route96-startos"
   },
   "github.com/morgansolivane/bitcoin-roots-startos": {
+    "build": false,
     "description": "StartOS service package for Bitcoin Roots, a drop-in bitcoind flavor",
     "forge": "GitHub",
     "fullName": "morgansolivane/bitcoin-roots-startos",
@@ -4918,6 +5234,7 @@
     "url": "https://github.com/mstrofnone/namecoin-electrumx-startos"
   },
   "github.com/mstrofnone/namecoin-electrumx-startos-fix": {
+    "build": false,
     "description": "StartOS v0.4 port of Namecoin ElectrumX — builds from mstrofnone/electrumx@fix/pin-websockets, depends on the Start9-Community Namecoin Core package",
     "forge": "GitHub",
     "fullName": "mstrofnone/namecoin-electrumx-startos-fix",
@@ -4933,6 +5250,7 @@
     "url": "https://github.com/mstrofnone/namecoin-electrumx-startos-fix"
   },
   "github.com/mysticrooster/nocturne-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "mysticrooster/nocturne-startos",
@@ -4948,6 +5266,7 @@
     "url": "https://github.com/mysticrooster/nocturne-startos"
   },
   "github.com/nanoteks/valheim-server-startos": {
+    "build": true,
     "description": "Valheim dedicated server for StartOS",
     "forge": "GitHub",
     "fullName": "nanoteks/valheim-server-startos",
@@ -4963,6 +5282,7 @@
     "url": "https://github.com/nanoteks/valheim-server-startos"
   },
   "github.com/nzjess/2fiat-commander-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "nzjess/2fiat-commander-startos",
@@ -4978,6 +5298,7 @@
     "url": "https://github.com/nzjess/2fiat-commander-startos"
   },
   "github.com/ok/formbricks-startos": {
+    "build": false,
     "description": "Formbricks for StartOS",
     "forge": "GitHub",
     "fullName": "ok/formbricks-startos",
@@ -4993,6 +5314,7 @@
     "url": "https://github.com/ok/formbricks-startos"
   },
   "github.com/ok/mautrix-signal-startos": {
+    "build": false,
     "description": "mautrix-signal (Matrix ↔ Signal bridge) packaged for StartOS",
     "forge": "GitHub",
     "fullName": "ok/mautrix-signal-startos",
@@ -5008,6 +5330,7 @@
     "url": "https://github.com/ok/mautrix-signal-startos"
   },
   "github.com/ok/mirall-relay-startos": {
+    "build": true,
     "description": "StartOS package for mirall-relay",
     "forge": "GitHub",
     "fullName": "ok/mirall-relay-startos",
@@ -5023,6 +5346,7 @@
     "url": "https://github.com/ok/mirall-relay-startos"
   },
   "github.com/ok/obsidian-livesync-startos": {
+    "build": true,
     "description": "StartOS package for the Obsidian Self-hosted LiveSync sync server",
     "forge": "GitHub",
     "fullName": "ok/obsidian-livesync-startos",
@@ -5038,6 +5362,7 @@
     "url": "https://github.com/ok/obsidian-livesync-startos"
   },
   "github.com/ok/pagecase-startos": {
+    "build": true,
     "description": "Simple website deployments and hosting for StartOS",
     "forge": "GitHub",
     "fullName": "ok/pagecase-startos",
@@ -5053,6 +5378,7 @@
     "url": "https://github.com/ok/pagecase-startos"
   },
   "github.com/ok/paperless-startos": {
+    "build": true,
     "description": "Paperless for StartOS",
     "forge": "GitHub",
     "fullName": "ok/paperless-startos",
@@ -5068,6 +5394,7 @@
     "url": "https://github.com/ok/paperless-startos"
   },
   "github.com/ok/penpot-startos": {
+    "build": false,
     "description": "Penpot for StartOS",
     "forge": "GitHub",
     "fullName": "ok/penpot-startos",
@@ -5083,6 +5410,7 @@
     "url": "https://github.com/ok/penpot-startos"
   },
   "github.com/ok/taiga-startos": {
+    "build": false,
     "description": "Taiga for StartOS",
     "forge": "GitHub",
     "fullName": "ok/taiga-startos",
@@ -5098,6 +5426,7 @@
     "url": "https://github.com/ok/taiga-startos"
   },
   "github.com/onehothodler-building-for-sovereignty/hello-world-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "onehothodler-building-for-sovereignty/hello-world-startos",
@@ -5113,6 +5442,7 @@
     "url": "https://github.com/onehothodler-building-for-sovereignty/hello-world-startos"
   },
   "github.com/owencoles/click-miner-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "owencoles/click-miner-startos",
@@ -5128,6 +5458,7 @@
     "url": "https://github.com/owencoles/click-miner-startos"
   },
   "github.com/pang396/unifi-startos": {
+    "build": false,
     "description": "creating unifi network controller for start9",
     "forge": "GitHub",
     "fullName": "pang396/unifi-startos",
@@ -5143,6 +5474,7 @@
     "url": "https://github.com/pang396/unifi-startos"
   },
   "github.com/papier-krieger/ratum-gateway-startos": {
+    "build": true,
     "description": "StartOS package for Ratum Gateway with a Solo Mining switch",
     "forge": "GitHub",
     "fullName": "papier-krieger/ratum-gateway-startos",
@@ -5158,6 +5490,7 @@
     "url": "https://github.com/papier-krieger/ratum-gateway-startos"
   },
   "github.com/paulscode/agent-wallet-startos": {
+    "build": true,
     "description": "Start9 wrapper project for Agent Wallet - a self-custodial Bitcoin & Lightning wallet built for humans and AI agents",
     "forge": "GitHub",
     "fullName": "paulscode/agent-wallet-startos",
@@ -5173,6 +5506,7 @@
     "url": "https://github.com/paulscode/agent-wallet-startos"
   },
   "github.com/paulscode/cesspool-pruned-startos": {
+    "build": true,
     "description": "Start9 wrapper for Cesspool",
     "forge": "GitHub",
     "fullName": "paulscode/cesspool-pruned-startos",
@@ -5188,6 +5522,7 @@
     "url": "https://github.com/paulscode/cesspool-pruned-startos"
   },
   "github.com/paulscode/datum-blake2b-startos": {
+    "build": true,
     "description": "DATUM Gateway serving BLAKE2b work to Sia-style ASICs, packaged for StartOS 0.4.0.x. Solo mine the BLAKE2b side of Bitcoin's 30 August 2026 mainnet split with an ASIC you already own. Pairs with Bitcoin Knots (BLAKE2b) Companion.",
     "forge": "GitHub",
     "fullName": "paulscode/datum-blake2b-startos",
@@ -5203,6 +5538,7 @@
     "url": "https://github.com/paulscode/datum-blake2b-startos"
   },
   "github.com/paulscode/datum-gateway-blake2b-startos": {
+    "build": true,
     "description": "Datum Gateway (BLAKE2b) for StartOS: PaulsCode build of the #pow datum package",
     "forge": "GitHub",
     "fullName": "paulscode/datum-gateway-blake2b-startos",
@@ -5218,6 +5554,7 @@
     "url": "https://github.com/paulscode/datum-gateway-blake2b-startos"
   },
   "github.com/paulscode/datum-gateway-sha256-startos": {
+    "build": true,
     "description": "Datum Gateway (SHA256) for StartOS: PaulsCode build, drop-in for the official datum package",
     "forge": "GitHub",
     "fullName": "paulscode/datum-gateway-sha256-startos",
@@ -5233,6 +5570,7 @@
     "url": "https://github.com/paulscode/datum-gateway-sha256-startos"
   },
   "github.com/paulscode/datum-sha256-startos": {
+    "build": true,
     "description": "DATUM Gateway packaged for StartOS 0.4.0.x, paired with Bitcoin Knots (SHA256) Companion: mine the SHA256 chain with your own block templates, on a node that never enforces BIP-110",
     "forge": "GitHub",
     "fullName": "paulscode/datum-sha256-startos",
@@ -5248,6 +5586,7 @@
     "url": "https://github.com/paulscode/datum-sha256-startos"
   },
   "github.com/paulscode/electrs-liquid-startos": {
+    "build": true,
     "description": "A StartOS service that runs a Liquid full node and an Electrum indexer",
     "forge": "GitHub",
     "fullName": "paulscode/electrs-liquid-startos",
@@ -5263,6 +5602,7 @@
     "url": "https://github.com/paulscode/electrs-liquid-startos"
   },
   "github.com/paulscode/electrs-pruned-startos": {
+    "build": true,
     "description": "Electrs Pruned packaged for StartOS 0.4.0.x: an Electrum server that indexes from a pruned Bitcoin node, and follows the BLAKE2b header-v2 chain.",
     "forge": "GitHub",
     "fullName": "paulscode/electrs-pruned-startos",
@@ -5278,6 +5618,7 @@
     "url": "https://github.com/paulscode/electrs-pruned-startos"
   },
   "github.com/paulscode/frigate-blake2b-companion-startos": {
+    "build": true,
     "description": "StartOS package for Frigate, the Silent Payments Electrum server, on a pruned node: BLAKE2b chain companion",
     "forge": "GitHub",
     "fullName": "paulscode/frigate-blake2b-companion-startos",
@@ -5293,6 +5634,7 @@
     "url": "https://github.com/paulscode/frigate-blake2b-companion-startos"
   },
   "github.com/paulscode/frigate-sha256-companion-startos": {
+    "build": true,
     "description": "StartOS package for Frigate, the Silent Payments Electrum server, on a pruned node: SHA256 chain companion",
     "forge": "GitHub",
     "fullName": "paulscode/frigate-sha256-companion-startos",
@@ -5316,6 +5658,7 @@
     "url": "https://github.com/paulscode/garbageman-nm-startos"
   },
   "github.com/paulscode/gitlab-runner-startos": {
+    "build": true,
     "description": "GitLab Runner packaged for StartOS — runs CI/CD jobs in throwaway containers via rootless Podman",
     "forge": "GitHub",
     "fullName": "paulscode/gitlab-runner-startos",
@@ -5331,6 +5674,7 @@
     "url": "https://github.com/paulscode/gitlab-runner-startos"
   },
   "github.com/paulscode/gitlab-startos": {
+    "build": true,
     "description": "GitLab Community Edition packaged for StartOS 0.4.0.x",
     "forge": "GitHub",
     "fullName": "paulscode/gitlab-startos",
@@ -5346,6 +5690,7 @@
     "url": "https://github.com/paulscode/gitlab-startos"
   },
   "github.com/paulscode/knots-blake2b-startos": {
+    "build": true,
     "description": "Bitcoin Knots with BLAKE2b proof of work, packaged for StartOS 0.4.0.x. Follows the BLAKE2b side of Bitcoin's 30 August 2026 mainnet split, pruned by default and installable alongside the official Bitcoin Knots package.",
     "forge": "GitHub",
     "fullName": "paulscode/knots-blake2b-startos",
@@ -5361,6 +5706,7 @@
     "url": "https://github.com/paulscode/knots-blake2b-startos"
   },
   "github.com/paulscode/knots-prerdts-startos": {
+    "build": true,
     "description": "Bitcoin Knots (SHA256) Companion for StartOS 0.4.0.x: pinned to the last Knots release before BIP-110 (RDTS) enforcement, installable alongside the official Bitcoin service. Package id remains knots-prerdts.",
     "forge": "GitHub",
     "fullName": "paulscode/knots-prerdts-startos",
@@ -5376,6 +5722,7 @@
     "url": "https://github.com/paulscode/knots-prerdts-startos"
   },
   "github.com/paulscode/knots-sha256-startos": {
+    "build": true,
     "description": "StartOS package for Bitcoin Knots SHA256 (bitcoind flavour knotssha): Bitcoin Knots' patch series on Bitcoin Core for the SHA256 chain",
     "forge": "GitHub",
     "fullName": "paulscode/knots-sha256-startos",
@@ -5399,6 +5746,7 @@
     "url": "https://github.com/paulscode/lnd-startos-variants"
   },
   "github.com/paulscode/mempool-pruned-startos": {
+    "build": true,
     "description": "Mempool explorer for a pruned Bitcoin node, packaged for StartOS 0.4.0.x. Installs alongside the official Mempool.",
     "forge": "GitHub",
     "fullName": "paulscode/mempool-pruned-startos",
@@ -5422,6 +5770,7 @@
     "url": "https://github.com/paulscode/searxng-api-startos"
   },
   "github.com/paulscode/serper-startos": {
+    "build": true,
     "description": "Start9 Wrapper for the SearXNG Serper Bridge.  Provides a self-hosted clone of the Serper API for use with AI agents.",
     "forge": "GitHub",
     "fullName": "paulscode/serper-startos",
@@ -5437,6 +5786,7 @@
     "url": "https://github.com/paulscode/serper-startos"
   },
   "github.com/privkeyio/keep-startos": {
+    "build": true,
     "description": "Always-on FROST threshold co-signer node for Nostr and Bitcoin, packaged for StartOS",
     "forge": "GitHub",
     "fullName": "privkeyio/keep-startos",
@@ -5452,6 +5802,7 @@
     "url": "https://github.com/privkeyio/keep-startos"
   },
   "github.com/privkeyio/kimai-startos": {
+    "build": false,
     "description": "StartOS package for Kimai, the open-source time tracker",
     "forge": "GitHub",
     "fullName": "privkeyio/kimai-startos",
@@ -5467,6 +5818,7 @@
     "url": "https://github.com/privkeyio/kimai-startos"
   },
   "github.com/privkeyio/readstr-startos": {
+    "build": false,
     "description": "Development fork — the maintained readstr StartOS package is at github.com/Start9-Community/readstr-startos",
     "forge": "GitHub",
     "fullName": "privkeyio/readstr-startos",
@@ -5482,6 +5834,7 @@
     "url": "https://github.com/privkeyio/readstr-startos"
   },
   "github.com/privkeyio/standardnotes-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "privkeyio/standardnotes-startos",
@@ -5497,6 +5850,7 @@
     "url": "https://github.com/privkeyio/standardnotes-startos"
   },
   "github.com/privkeyio/wisp-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "privkeyio/wisp-startos",
@@ -5512,6 +5866,7 @@
     "url": "https://github.com/privkeyio/wisp-startos"
   },
   "github.com/purely-reclining/cloud-print-bridge-startos": {
+    "build": false,
     "description": "Cloud Print Bridge for StartOS — community-maintained Nextcloud-to-IPP printing service",
     "forge": "GitHub",
     "fullName": "purely-reclining/cloud-print-bridge-startos",
@@ -5535,6 +5890,7 @@
     "url": "https://github.com/rabbitholiness/evolu-relay-startos"
   },
   "github.com/remcoros/am-i-exposed-startos": {
+    "build": true,
     "description": "startos wrapper for am-i-exposed",
     "forge": "GitHub",
     "fullName": "remcoros/am-i-exposed-startos",
@@ -5550,6 +5906,7 @@
     "url": "https://github.com/remcoros/am-i-exposed-startos"
   },
   "github.com/remcoros/axeos-monitor-aio-startos": {
+    "build": true,
     "description": "All in one AxeOS/Bitaxe monitor solution for StartOS using Grafana and Prometheus",
     "forge": "GitHub",
     "fullName": "remcoros/axeos-monitor-aio-startos",
@@ -5565,6 +5922,7 @@
     "url": "https://github.com/remcoros/axeos-monitor-aio-startos"
   },
   "github.com/remcoros/buzz-startos": {
+    "build": false,
     "description": "buzz for StartOS (proof of concept)",
     "forge": "GitHub",
     "fullName": "remcoros/buzz-startos",
@@ -5580,6 +5938,7 @@
     "url": "https://github.com/remcoros/buzz-startos"
   },
   "github.com/remcoros/chaingraph-startos": {
+    "build": true,
     "description": "Chaingraph package for StartOS: watch-only Bitcoin analysis with mainnet and optional Testnet4.",
     "forge": "GitHub",
     "fullName": "remcoros/chaingraph-startos",
@@ -5595,6 +5954,7 @@
     "url": "https://github.com/remcoros/chaingraph-startos"
   },
   "github.com/remcoros/cloudflared-startos": {
+    "build": true,
     "description": "Cloudflare Tunnel for StartOS",
     "forge": "GitHub",
     "fullName": "remcoros/cloudflared-startos",
@@ -5610,6 +5970,7 @@
     "url": "https://github.com/remcoros/cloudflared-startos"
   },
   "github.com/remcoros/frigate-startos": {
+    "build": true,
     "description": "Frigate Electrum Server for StartOS",
     "forge": "GitHub",
     "fullName": "remcoros/frigate-startos",
@@ -5625,6 +5986,7 @@
     "url": "https://github.com/remcoros/frigate-startos"
   },
   "github.com/remcoros/public-pool-startos": {
+    "build": true,
     "description": "Public Pool wrapper for StartOS",
     "forge": "GitHub",
     "fullName": "remcoros/public-pool-startos",
@@ -5640,6 +6002,7 @@
     "url": "https://github.com/remcoros/public-pool-startos"
   },
   "github.com/remcoros/pushtx-startos": {
+    "build": true,
     "description": "NFC Push TX for StartOS",
     "forge": "GitHub",
     "fullName": "remcoros/pushtx-startos",
@@ -5655,6 +6018,7 @@
     "url": "https://github.com/remcoros/pushtx-startos"
   },
   "github.com/remcoros/rbitcoin-space-startos": {
+    "build": true,
     "description": "rbitcoin.space block explorer packaged for StartOS",
     "forge": "GitHub",
     "fullName": "remcoros/rbitcoin-space-startos",
@@ -5670,6 +6034,7 @@
     "url": "https://github.com/remcoros/rbitcoin-space-startos"
   },
   "github.com/remcoros/rbitcoin-startos": {
+    "build": true,
     "description": "rbitcoin Bitcoin full node for StartOS",
     "forge": "GitHub",
     "fullName": "remcoros/rbitcoin-startos",
@@ -5685,6 +6050,7 @@
     "url": "https://github.com/remcoros/rbitcoin-startos"
   },
   "github.com/remcoros/sparrow-webtop-startos": {
+    "build": true,
     "description": "Sparrow running in a webtop container for StartOS",
     "forge": "GitHub",
     "fullName": "remcoros/sparrow-webtop-startos",
@@ -5708,6 +6074,7 @@
     "url": "https://github.com/remcoros/uptime-kuma-startos"
   },
   "github.com/remcoros/wasabi-coordinator-startos": {
+    "build": true,
     "description": "Wasabi Coordinator on StartOS",
     "forge": "GitHub",
     "fullName": "remcoros/wasabi-coordinator-startos",
@@ -5723,6 +6090,7 @@
     "url": "https://github.com/remcoros/wasabi-coordinator-startos"
   },
   "github.com/remcoros/wasabi-webtop-startos": {
+    "build": true,
     "description": "Wasabi running in a webtop container for StartOS",
     "forge": "GitHub",
     "fullName": "remcoros/wasabi-webtop-startos",
@@ -5738,6 +6106,7 @@
     "url": "https://github.com/remcoros/wasabi-webtop-startos"
   },
   "github.com/remcoros/wireguard-startos": {
+    "build": true,
     "description": "WireGuard VPN for StartOS",
     "forge": "GitHub",
     "fullName": "remcoros/wireguard-startos",
@@ -5753,6 +6122,7 @@
     "url": "https://github.com/remcoros/wireguard-startos"
   },
   "github.com/rocket-morgan/kindle-md-reader-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "rocket-morgan/kindle-md-reader-startos",
@@ -5769,6 +6139,7 @@
     "url": "https://github.com/rodvar/bisq2-startos"
   },
   "github.com/rpriven/forgejo-startos": {
+    "build": false,
     "description": "Forgejo (community-governed Gitea fork) packaged for StartOS",
     "forge": "GitHub",
     "fullName": "rpriven/forgejo-startos",
@@ -5784,6 +6155,7 @@
     "url": "https://github.com/rpriven/forgejo-startos"
   },
   "github.com/rpriven/p2pool-startos": {
+    "build": false,
     "description": "One-click decentralized Monero mining — run your own P2Pool node on StartOS. 0% fees, non-custodial, no KYC.",
     "forge": "GitHub",
     "fullName": "rpriven/p2pool-startos",
@@ -5799,6 +6171,7 @@
     "url": "https://github.com/rpriven/p2pool-startos"
   },
   "github.com/rpriven/reticulum-meshchat-startos": {
+    "build": false,
     "description": "Reticulum MeshChat packaged for StartOS — encrypted mesh messaging over LXMF/Reticulum",
     "forge": "GitHub",
     "fullName": "rpriven/reticulum-meshchat-startos",
@@ -5814,6 +6187,7 @@
     "url": "https://github.com/rpriven/reticulum-meshchat-startos"
   },
   "github.com/rueckwaerts/electrs-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "rueckwaerts/electrs-startos",
@@ -5829,6 +6203,7 @@
     "url": "https://github.com/rueckwaerts/electrs-startos"
   },
   "github.com/rueckwaerts/n8n-startos": {
+    "build": true,
     "description": "n8n workflow automation for StartOS",
     "forge": "GitHub",
     "fullName": "rueckwaerts/n8n-startos",
@@ -5844,6 +6219,7 @@
     "url": "https://github.com/rueckwaerts/n8n-startos"
   },
   "github.com/salenjak/charge-lnd-startos": {
+    "build": true,
     "description": "Wrapper for building charge-lnd.s9pk ",
     "forge": "GitHub",
     "fullName": "salenjak/charge-lnd-startos",
@@ -5859,6 +6235,7 @@
     "url": "https://github.com/salenjak/charge-lnd-startos"
   },
   "github.com/sambitcoin/monetary-node-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "sambitcoin/monetary-node-startos",
@@ -5874,6 +6251,7 @@
     "url": "https://github.com/sambitcoin/monetary-node-startos"
   },
   "github.com/savewithstash/stash-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "savewithstash/stash-startos",
@@ -5889,6 +6267,7 @@
     "url": "https://github.com/savewithstash/stash-startos"
   },
   "github.com/schjonhaug/canary-mining-startos": {
+    "build": true,
     "description": "StartOS package for Canary Mining",
     "forge": "GitHub",
     "fullName": "schjonhaug/canary-mining-startos",
@@ -5904,6 +6283,7 @@
     "url": "https://github.com/schjonhaug/canary-mining-startos"
   },
   "github.com/schjonhaug/canary-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "schjonhaug/canary-startos",
@@ -5919,6 +6299,7 @@
     "url": "https://github.com/schjonhaug/canary-startos"
   },
   "github.com/serverstick/hermes-bridge-startos": {
+    "build": false,
     "description": "The bridge s9pk: FastAPI + Svelte 5 dashboard, the front-of-house StartOS package for a ServerStick box",
     "forge": "GitHub",
     "fullName": "serverstick/hermes-bridge-startos",
@@ -5934,6 +6315,7 @@
     "url": "https://github.com/serverstick/hermes-bridge-startos"
   },
   "github.com/serverstick/newt-startos": {
+    "build": false,
     "description": "Newt (Pangolin tunnel client) packaged as a StartOS s9pk",
     "forge": "GitHub",
     "fullName": "serverstick/newt-startos",
@@ -5949,6 +6331,7 @@
     "url": "https://github.com/serverstick/newt-startos"
   },
   "github.com/silent-suite/silentsuite-startos": {
+    "build": false,
     "description": "StartOS package for SilentSuite, end-to-end encrypted calendar, contacts, tasks and notes",
     "forge": "GitHub",
     "fullName": "silent-suite/silentsuite-startos",
@@ -5964,6 +6347,7 @@
     "url": "https://github.com/silent-suite/silentsuite-startos"
   },
   "github.com/snapetech-org/bookshelfng-startos": {
+    "build": false,
     "description": "StartOS wrapper for BookshelfNG",
     "forge": "GitHub",
     "fullName": "snapetech-org/bookshelfng-startos",
@@ -5979,6 +6363,7 @@
     "url": "https://github.com/snapetech-org/bookshelfng-startos"
   },
   "github.com/snapetech-org/seerrng-startos": {
+    "build": false,
     "description": "StartOS wrapper for SeerrNG",
     "forge": "GitHub",
     "fullName": "snapetech-org/seerrng-startos",
@@ -5994,6 +6379,7 @@
     "url": "https://github.com/snapetech-org/seerrng-startos"
   },
   "github.com/snapetech-org/slskdn-startos": {
+    "build": false,
     "description": "StartOS wrapper for slskdN",
     "forge": "GitHub",
     "fullName": "snapetech-org/slskdn-startos",
@@ -6009,6 +6395,7 @@
     "url": "https://github.com/snapetech-org/slskdn-startos"
   },
   "github.com/sovsender/adguard-home-startos": {
+    "build": true,
     "description": "AdGuard Home packaged for StartOS",
     "forge": "GitHub",
     "fullName": "sovsender/adguard-home-startos",
@@ -6024,6 +6411,7 @@
     "url": "https://github.com/sovsender/adguard-home-startos"
   },
   "github.com/sovsender/inventree-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "sovsender/inventree-startos",
@@ -6035,10 +6423,11 @@
       "title": "InvenTree",
       "upstreamRepo": "https://github.com/inventree/InvenTree"
     },
-    "pushedAt": "2026-12-04T05:23:10Z",
+    "pushedAt": "2026-12-04T17:01:52Z",
     "url": "https://github.com/sovsender/inventree-startos"
   },
   "github.com/sovsender/kavita-startos": {
+    "build": true,
     "description": "Kavita packaged for StartOS",
     "forge": "GitHub",
     "fullName": "sovsender/kavita-startos",
@@ -6054,6 +6443,7 @@
     "url": "https://github.com/sovsender/kavita-startos"
   },
   "github.com/sovsender/lidarr-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "sovsender/lidarr-startos",
@@ -6069,6 +6459,7 @@
     "url": "https://github.com/sovsender/lidarr-startos"
   },
   "github.com/sovsender/makemkv-startos": {
+    "build": true,
     "description": "StartOS package for MakeMKV (tests the opticalDrives manifest flag)",
     "forge": "GitHub",
     "fullName": "sovsender/makemkv-startos",
@@ -6080,10 +6471,11 @@
       "title": "MakeMKV",
       "upstreamRepo": "https://github.com/jlesage/docker-makemkv"
     },
-    "pushedAt": "2026-12-04T04:18:13Z",
+    "pushedAt": "2026-12-04T14:23:20Z",
     "url": "https://github.com/sovsender/makemkv-startos"
   },
   "github.com/sovsender/pia-startos": {
+    "build": true,
     "description": "StartOS package: a self-renewing Private Internet Access WireGuard relay, used as a StartOS gateway",
     "forge": "GitHub",
     "fullName": "sovsender/pia-startos",
@@ -6099,6 +6491,7 @@
     "url": "https://github.com/sovsender/pia-startos"
   },
   "github.com/sovsender/slskd-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "sovsender/slskd-startos",
@@ -6114,6 +6507,7 @@
     "url": "https://github.com/sovsender/slskd-startos"
   },
   "github.com/spacesops/buzz-relay-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "spacesops/buzz-relay-startos",
@@ -6129,6 +6523,7 @@
     "url": "https://github.com/spacesops/buzz-relay-startos"
   },
   "github.com/spacesops/findme-startos": {
+    "build": false,
     "description": "FindMe StartOS wrapper package",
     "forge": "GitHub",
     "fullName": "spacesops/findme-startos",
@@ -6144,6 +6539,7 @@
     "url": "https://github.com/spacesops/findme-startos"
   },
   "github.com/spacesops/spaces-hex-tool-startos": {
+    "build": false,
     "description": "StartOS Wrapper repo for Spaces Hex Tool",
     "forge": "GitHub",
     "fullName": "spacesops/spaces-hex-tool-startos",
@@ -6159,6 +6555,7 @@
     "url": "https://github.com/spacesops/spaces-hex-tool-startos"
   },
   "github.com/stupleb/airtrail-startos": {
+    "build": true,
     "description": "AirTrail, a self-hosted flight tracker, packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/airtrail-startos",
@@ -6174,6 +6571,7 @@
     "url": "https://github.com/stupleb/airtrail-startos"
   },
   "github.com/stupleb/anytype-sync-startos": {
+    "build": true,
     "description": "Anytype Sync Server (any-sync) packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/anytype-sync-startos",
@@ -6189,6 +6587,7 @@
     "url": "https://github.com/stupleb/anytype-sync-startos"
   },
   "github.com/stupleb/bentopdf-startos": {
+    "build": true,
     "description": "BentoPDF is a powerful, privacy-first, client-side PDF toolkit that is self hostable and allows you to manipulate, edit, merge, and process PDF files directly in your browser. No server-side processing is required, ensuring your files remain secure and private.",
     "forge": "GitHub",
     "fullName": "stupleb/bentopdf-startos",
@@ -6204,6 +6603,7 @@
     "url": "https://github.com/stupleb/bentopdf-startos"
   },
   "github.com/stupleb/blossom-server-startos": {
+    "build": true,
     "description": "A content-addressed blob storage server implementing the Blossom protocol. Files are stored and retrieved by their SHA-256 hash. Built with Deno 2, Hono, and LibSQL for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/blossom-server-startos",
@@ -6219,6 +6619,7 @@
     "url": "https://github.com/stupleb/blossom-server-startos"
   },
   "github.com/stupleb/cooktrace-startos": {
+    "build": true,
     "description": "CookTrace packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/cooktrace-startos",
@@ -6234,6 +6635,7 @@
     "url": "https://github.com/stupleb/cooktrace-startos"
   },
   "github.com/stupleb/dawarich-startos": {
+    "build": true,
     "description": "Dawarich, a self-hostable alternative to Google Timeline, packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/dawarich-startos",
@@ -6249,6 +6651,7 @@
     "url": "https://github.com/stupleb/dawarich-startos"
   },
   "github.com/stupleb/drawio-startos": {
+    "build": true,
     "description": "draw.io is a diagram and whiteboard editor that runs entirely in the browser. ",
     "forge": "GitHub",
     "fullName": "stupleb/drawio-startos",
@@ -6264,6 +6667,7 @@
     "url": "https://github.com/stupleb/drawio-startos"
   },
   "github.com/stupleb/heyform-startos": {
+    "build": true,
     "description": "HeyForm packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/heyform-startos",
@@ -6279,6 +6683,7 @@
     "url": "https://github.com/stupleb/heyform-startos"
   },
   "github.com/stupleb/imgcompress-startos": {
+    "build": true,
     "description": "ImgCompress packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/imgcompress-startos",
@@ -6294,6 +6699,7 @@
     "url": "https://github.com/stupleb/imgcompress-startos"
   },
   "github.com/stupleb/immichframe-startos": {
+    "build": true,
     "description": "ImmichFrame turns a browser, tablet, TV or photo frame into a slideshow of photos from one or more Immich servers.",
     "forge": "GitHub",
     "fullName": "stupleb/immichframe-startos",
@@ -6309,6 +6715,7 @@
     "url": "https://github.com/stupleb/immichframe-startos"
   },
   "github.com/stupleb/invidious-startos": {
+    "build": true,
     "description": "Invidious is an alternative front-end to YouTube, packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/invidious-startos",
@@ -6324,6 +6731,7 @@
     "url": "https://github.com/stupleb/invidious-startos"
   },
   "github.com/stupleb/jumble-startos": {
+    "build": true,
     "description": "Jumble packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/jumble-startos",
@@ -6339,6 +6747,7 @@
     "url": "https://github.com/stupleb/jumble-startos"
   },
   "github.com/stupleb/lifttrace-startos": {
+    "build": true,
     "description": "LiftTrace, a self-hosted strength-training log, packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/lifttrace-startos",
@@ -6354,6 +6763,7 @@
     "url": "https://github.com/stupleb/lifttrace-startos"
   },
   "github.com/stupleb/nitter-startos": {
+    "build": true,
     "description": "Nitter (alternative X/Twitter front-end) packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/nitter-startos",
@@ -6369,6 +6779,7 @@
     "url": "https://github.com/stupleb/nitter-startos"
   },
   "github.com/stupleb/nutritrace-startos": {
+    "build": true,
     "description": "NutriTrace packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/nutritrace-startos",
@@ -6384,6 +6795,7 @@
     "url": "https://github.com/stupleb/nutritrace-startos"
   },
   "github.com/stupleb/penpot-startos": {
+    "build": true,
     "description": "Penpot packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/penpot-startos",
@@ -6399,6 +6811,7 @@
     "url": "https://github.com/stupleb/penpot-startos"
   },
   "github.com/stupleb/photon-startos": {
+    "build": true,
     "description": "Photon, komoot's OpenStreetMap geocoder, packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/photon-startos",
@@ -6414,6 +6827,7 @@
     "url": "https://github.com/stupleb/photon-startos"
   },
   "github.com/stupleb/privatebin-startos": {
+    "build": true,
     "description": "PrivateBin packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/privatebin-startos",
@@ -6429,6 +6843,7 @@
     "url": "https://github.com/stupleb/privatebin-startos"
   },
   "github.com/stupleb/seerr-startos": {
+    "build": true,
     "description": "Seerr packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/seerr-startos",
@@ -6444,6 +6859,7 @@
     "url": "https://github.com/stupleb/seerr-startos"
   },
   "github.com/stupleb/solidtime-startos": {
+    "build": true,
     "description": "solidtime packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/solidtime-startos",
@@ -6459,6 +6875,7 @@
     "url": "https://github.com/stupleb/solidtime-startos"
   },
   "github.com/stupleb/strfry-startos": {
+    "build": true,
     "description": "strfry packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/strfry-startos",
@@ -6474,6 +6891,7 @@
     "url": "https://github.com/stupleb/strfry-startos"
   },
   "github.com/stupleb/teapot-startos": {
+    "build": true,
     "description": "teapot (privacy-focused Twitter/X frontend) for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/teapot-startos",
@@ -6489,6 +6907,7 @@
     "url": "https://github.com/stupleb/teapot-startos"
   },
   "github.com/stupleb/trek-startos": {
+    "build": true,
     "description": "TREK packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/trek-startos",
@@ -6504,6 +6923,7 @@
     "url": "https://github.com/stupleb/trek-startos"
   },
   "github.com/stupleb/umami-startos": {
+    "build": true,
     "description": "Umami, privacy-focused web analytics, packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/umami-startos",
@@ -6519,6 +6939,7 @@
     "url": "https://github.com/stupleb/umami-startos"
   },
   "github.com/stupleb/ytptube-startos": {
+    "build": true,
     "description": "YTPTube is a self-hosted WebUI for yt-dlp with concurrent downloads support, presets and scheduled tasks, packaged for StartOS",
     "forge": "GitHub",
     "fullName": "stupleb/ytptube-startos",
@@ -6534,6 +6955,7 @@
     "url": "https://github.com/stupleb/ytptube-startos"
   },
   "github.com/sudo-bakar/camofox-browser-startos": {
+    "build": false,
     "description": "Camofox Browser for StartOS",
     "forge": "GitHub",
     "fullName": "sudo-bakar/camofox-browser-startos",
@@ -6549,6 +6971,7 @@
     "url": "https://github.com/sudo-bakar/camofox-browser-startos"
   },
   "github.com/sudo-bakar/crawl4ai-startos": {
+    "build": false,
     "description": "Crawl4ai for StartOS",
     "forge": "GitHub",
     "fullName": "sudo-bakar/crawl4ai-startos",
@@ -6564,6 +6987,7 @@
     "url": "https://github.com/sudo-bakar/crawl4ai-startos"
   },
   "github.com/sudo-bakar/linkwarden-startos": {
+    "build": false,
     "description": "Linkwarden for StartOS",
     "forge": "GitHub",
     "fullName": "sudo-bakar/linkwarden-startos",
@@ -6579,6 +7003,7 @@
     "url": "https://github.com/sudo-bakar/linkwarden-startos"
   },
   "github.com/sudo-bakar/memos-startos": {
+    "build": false,
     "description": "Memos for StartOS",
     "forge": "GitHub",
     "fullName": "sudo-bakar/memos-startos",
@@ -6594,6 +7019,7 @@
     "url": "https://github.com/sudo-bakar/memos-startos"
   },
   "github.com/sudo-bakar/openserp-startos": {
+    "build": false,
     "description": "OpenSERP for StartOS",
     "forge": "GitHub",
     "fullName": "sudo-bakar/openserp-startos",
@@ -6609,6 +7035,7 @@
     "url": "https://github.com/sudo-bakar/openserp-startos"
   },
   "github.com/sudocarlos/jam-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "sudocarlos/jam-startos",
@@ -6624,6 +7051,7 @@
     "url": "https://github.com/sudocarlos/jam-startos"
   },
   "github.com/supersuryaansh/test-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "supersuryaansh/test-startos",
@@ -6639,6 +7067,7 @@
     "url": "https://github.com/supersuryaansh/test-startos"
   },
   "github.com/syedasaadbilal-afk/hashrate-autopilot-startos": {
+    "build": false,
     "description": null,
     "forge": "GitHub",
     "fullName": "syedasaadbilal-afk/hashrate-autopilot-startos",
@@ -6654,6 +7083,7 @@
     "url": "https://github.com/syedasaadbilal-afk/hashrate-autopilot-startos"
   },
   "github.com/tbtproductions/verge-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "tbtproductions/verge-startos",
@@ -6669,6 +7099,7 @@
     "url": "https://github.com/tbtproductions/verge-startos"
   },
   "github.com/tfriberg/snowflake-startos-sideloader": {
+    "build": false,
     "description": "An attempt to make it possible to sideload Snowflake into StartOS",
     "forge": "GitHub",
     "fullName": "tfriberg/snowflake-startos-sideloader",
@@ -6684,6 +7115,7 @@
     "url": "https://github.com/tfriberg/snowflake-startos-sideloader"
   },
   "github.com/tgr-braiins/braiins-manager-agent-startos": {
+    "build": true,
     "description": "Braiins Manager Agent packaged for StartOS 0.4.x",
     "forge": "GitHub",
     "fullName": "tgr-braiins/braiins-manager-agent-startos",
@@ -6699,6 +7131,7 @@
     "url": "https://github.com/tgr-braiins/braiins-manager-agent-startos"
   },
   "github.com/tronsington/browserless-startos": {
+    "build": true,
     "description": "StartOS package for browserless — headless Chrome as a service (browserless/browserless), the bot-computer layer for agent packages like rakazo",
     "forge": "GitHub",
     "fullName": "tronsington/browserless-startos",
@@ -6714,6 +7147,7 @@
     "url": "https://github.com/tronsington/browserless-startos"
   },
   "github.com/tronsington/monica-startos": {
+    "build": true,
     "description": "StartOS service package for Monica (personal CRM) — monicahq/monica, digest-pinned",
     "forge": "GitHub",
     "fullName": "tronsington/monica-startos",
@@ -6729,6 +7163,7 @@
     "url": "https://github.com/tronsington/monica-startos"
   },
   "github.com/tronsington/odoo-startos": {
+    "build": true,
     "description": "StartOS package for Odoo Community Edition (odoo:20.0 digest-pinned + postgres:16 sidecar)",
     "forge": "GitHub",
     "fullName": "tronsington/odoo-startos",
@@ -6744,6 +7179,7 @@
     "url": "https://github.com/tronsington/odoo-startos"
   },
   "github.com/tronsington/outline-startos": {
+    "build": true,
     "description": "StartOS service package for Outline (team knowledge base) — wraps outlinewiki/outline with OIDC setup",
     "forge": "GitHub",
     "fullName": "tronsington/outline-startos",
@@ -6759,6 +7195,7 @@
     "url": "https://github.com/tronsington/outline-startos"
   },
   "github.com/tronsington/rakazo-startos": {
+    "build": true,
     "description": null,
     "forge": "GitHub",
     "fullName": "tronsington/rakazo-startos",
@@ -6774,6 +7211,7 @@
     "url": "https://github.com/tronsington/rakazo-startos"
   },
   "github.com/tronsington/twenty-startos": {
+    "build": true,
     "description": "StartOS package for Twenty CRM (twentycrm/twenty) — digest-pinned, postgres+redis sidecars",
     "forge": "GitHub",
     "fullName": "tronsington/twenty-startos",
@@ -6789,6 +7227,7 @@
     "url": "https://github.com/tronsington/twenty-startos"
   },
   "github.com/usuallymark/openclaw-extrabutter-startos": {
+    "build": true,
     "description": "OpenClaw for StartOS, with extra butter: Qdrant memory, helper agents, self-hosted connectors, webchat. Installs alongside the community package.",
     "forge": "GitHub",
     "fullName": "usuallymark/openclaw-extrabutter-startos",
@@ -6804,6 +7243,7 @@
     "url": "https://github.com/usuallymark/openclaw-extrabutter-startos"
   },
   "github.com/usuallymark/syslog-collector-startos": {
+    "build": true,
     "description": "syslog-collector-startos",
     "forge": "GitHub",
     "fullName": "usuallymark/syslog-collector-startos",
@@ -6819,6 +7259,7 @@
     "url": "https://github.com/usuallymark/syslog-collector-startos"
   },
   "github.com/usuallymark/trilium-startos": {
+    "build": true,
     "description": "trilium-startos",
     "forge": "GitHub",
     "fullName": "usuallymark/trilium-startos",
@@ -6842,6 +7283,7 @@
     "url": "https://github.com/vikramrp/CGPT-StartOS"
   },
   "github.com/wahidsaleemi/bitcoin-family-dashboard-startos": {
+    "build": true,
     "description": "StartOS package for Bitcoin Family Dashboard — a family BTC holdings dashboard",
     "forge": "GitHub",
     "fullName": "wahidsaleemi/bitcoin-family-dashboard-startos",
@@ -6857,6 +7299,7 @@
     "url": "https://github.com/wahidsaleemi/bitcoin-family-dashboard-startos"
   },
   "github.com/wahidsaleemi/blockclock-adapter-startos": {
+    "build": true,
     "description": "Blockclock Adapter for StartOS v0.4.0 — push Bitcoin data to a Coinkite BLOCKCLOCK mini without internet",
     "forge": "GitHub",
     "fullName": "wahidsaleemi/blockclock-adapter-startos",
@@ -6872,6 +7315,7 @@
     "url": "https://github.com/wahidsaleemi/blockclock-adapter-startos"
   },
   "github.com/wtj-0527/ekko-studio-startos": {
+    "build": false,
     "description": "StartOS packaging for Ekko Studio. Initial Community Registry submission; StartOS device acceptance pending.",
     "forge": "GitHub",
     "fullName": "wtj-0527/ekko-studio-startos",
@@ -6887,6 +7331,7 @@
     "url": "https://github.com/wtj-0527/ekko-studio-startos"
   },
   "gitlab.com/CyberAshven/bitcoin-cash-node-startos": {
+    "build": false,
     "description": "Bitcoin Cash Node for StartOS",
     "forge": "GitLab",
     "fullName": "CyberAshven/bitcoin-cash-node-startos",
@@ -6910,6 +7355,7 @@
     "url": "https://gitlab.com/CyberAshven/fulcrum-startos"
   },
   "gitlab.com/arkpool/arkpool-gateway-startos": {
+    "build": true,
     "description": "",
     "forge": "GitLab",
     "fullName": "arkpool/arkpool-gateway-startos",
@@ -6925,6 +7371,7 @@
     "url": "https://gitlab.com/arkpool/arkpool-gateway-startos"
   },
   "gitlab.com/astrolexis-group1/laguz-startos": {
+    "build": false,
     "description": "StartOS 0.4 package for Laguz Hub — self-custodial Lightning hub for XBT (Bitcoin BLAKE2b) on Lightning Fork",
     "forge": "GitLab",
     "fullName": "astrolexis-group1/laguz-startos",

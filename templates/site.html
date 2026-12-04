@@ -147,6 +147,8 @@ kbd, .badge { display: inline-block; font: 600 0.7rem/1.5 ui-monospace, SFMono-R
 .pill.reg-pre { background: transparent; border: 1px dashed var(--line-strong); color: var(--faint); }
 .badge.pre { font-family: inherit; background: transparent; border: 1px dashed var(--warn); color: var(--warn);
   font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.badge.nobuild { font-family: inherit; background: transparent; border: 1px dashed var(--line-strong); color: var(--muted);
+  font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; }
 .pre-group { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 14px; }
 .pre-group > summary { cursor: pointer; font-weight: 600; }
 .pre-group > summary .muted { font-weight: 400; }
@@ -413,7 +415,9 @@ footer ul { margin: 0; padding-left: 18px; }
       registry and package say about themselves and are not checked. "Alternative to" is opinion, not a
       feature-for-feature claim; product names belong to their owners. "Added" is the date a service first
       appeared in this list, not its release date. "Updated" is the newest release build; a beta or test
-      build counts only for a service that has no release build.</p>
+      build counts only for a service that has no release build. "No published build" marks a service that
+      is on no registry and has no release with a <code>.s9pk</code> file in its repo, which often means it is
+      still being developed.</p>
     </div>
   </div>
 </footer>
@@ -640,6 +644,14 @@ footer ul { margin: 0; padding-left: 18px; }
     b.title = 'Found only on a pre-release (' + s.preOnly + ') registry: builds for testers, not for a server you rely on.';
     return b;
   }
+  // The one status label a service can carry: pre-release only, or (not on a registry) no published build.
+  function flag(s) {
+    if (s.preOnly) return preBadge(s);
+    if (!s.noBuild) return null;
+    var b = el('span', 'badge nobuild', 'No published build');
+    b.title = 'Not on any registry, and no release in its repo has a .s9pk file attached. It may still be in development.';
+    return b;
+  }
   var svcRows = D.services.map(function (s) {
     var tr = el('tr');
     var cells = {};
@@ -650,7 +662,7 @@ footer ul { margin: 0; padding-left: 18px; }
     var txt = el('div');
     txt.appendChild(el('span', 'title', s.title));
     if (isNew) { txt.appendChild(document.createTextNode(' ')); var nb = el('span', 'badge new', 'New'); nb.title = 'Added ' + s.added; txt.appendChild(nb); }
-    if (s.preOnly) { txt.appendChild(document.createTextNode(' ')); txt.appendChild(preBadge(s)); }
+    if (flag(s)) { txt.appendChild(document.createTextNode(' ')); txt.appendChild(flag(s)); }
     if (s.short) { txt.appendChild(el('br')); txt.appendChild(el('span', 'desc', s.short)); }
     box.appendChild(txt);
     td.appendChild(box);
@@ -682,7 +694,7 @@ footer ul { margin: 0; padding-left: 18px; }
     });
     tr.dataset.id = s.id; tr.tabIndex = 0;
     tr.setAttribute('aria-label', s.title + ': show details');
-    var hay = [s.title, s.short, s.where.join(' '), s.preOnly ? s.preOnly + ' only' : '', s.packageRepos.join(' '), s.upstream, s.replaces, s.note,
+    var hay = [s.title, s.short, s.where.join(' '), s.preOnly ? s.preOnly + ' only' : '', s.noBuild ? 'no published build' : '', s.packageRepos.join(' '), s.upstream, s.replaces, s.note,
       s.categories.join(' '), s.license, s.id].join(' ').toLowerCase();
     return { tr: tr, s: s, hay: hay, sortKeys: {
       name: s.title.toLowerCase(), where: s.where.join(', ').toLowerCase(),
@@ -708,6 +720,7 @@ footer ul { margin: 0; padding-left: 18px; }
   opt(src, '@rel', 'On a release registry');
   opt(src, '@pre', 'Only on beta/test registries');
   opt(src, '@none', 'Not on any registry');
+  opt(src, '@nobuild', 'Not on a registry, no published build');
   [['Registries', relRegs], ['Pre-release registries (beta and test)', preRegs]].forEach(function (g) {
     var og = el('optgroup'); og.label = g[0];
     g[1].forEach(function (r) { opt(og, 'r:' + r.name, r.name); });
@@ -730,6 +743,7 @@ footer ul { margin: 0; padding-left: 18px; }
     if (v === '@rel' && (!s.onRegistry || s.preOnly)) return false;
     if (v === '@pre' && !s.preOnly) return false;
     if (v === '@none' && s.onRegistry) return false;
+    if (v === '@nobuild' && !s.noBuild) return false;
     if (v.indexOf('r:') === 0 && s.where.indexOf(v.slice(2)) < 0) return false;
     if (v.indexOf('f:') === 0 && (s.onRegistry || s.where.indexOf(v.slice(2)) < 0)) return false;
     if (cat.value && s.categories.indexOf(cat.value) < 0) return false;
@@ -792,7 +806,7 @@ footer ul { margin: 0; padding-left: 18px; }
     var top = el('div', 'top'); top.appendChild(avatar(s));
     var t = el('div'); t.style.minWidth = '0';
     t.appendChild(el('div', 'title', s.title));
-    if (s.preOnly) t.appendChild(preBadge(s));
+    if (flag(s)) t.appendChild(flag(s));
     top.appendChild(t); c.appendChild(top);
     c.appendChild(el('div', 'desc', s.short || 'No description.'));
     c.appendChild(el('div', 'when', 'Added ' + fmtDate(s.added) + ' · ' + s.where.join(', ')));
@@ -817,7 +831,7 @@ footer ul { margin: 0; padding-left: 18px; }
     var ic = document.getElementById('p-icon'); ic.textContent = ''; ic.appendChild(avatar(s, true));
     var h = document.getElementById('p-title'); h.textContent = s.title;
     if ((s.added || '') >= D.newSince) { h.appendChild(document.createTextNode(' ')); h.appendChild(el('span', 'badge new', 'New')); }
-    if (s.preOnly) { h.appendChild(document.createTextNode(' ')); h.appendChild(preBadge(s)); }
+    if (flag(s)) { h.appendChild(document.createTextNode(' ')); h.appendChild(flag(s)); }
     document.getElementById('p-short').textContent = s.short || '';
     pBody.textContent = '';
     var acts = el('div', 'actions');
@@ -839,6 +853,7 @@ footer ul { margin: 0; padding-left: 18px; }
     } else where.textContent = s.where.join(', ') + ' (not on any registry)';
     kv(dl, 'Found on', where);
     if (s.preOnly) kv(dl, 'Pre-release', 'Found only on a ' + s.preOnly + ' registry. These builds are for testing; wait for a release before relying on it.');
+    if (s.noBuild) kv(dl, 'Published build', 'None found: no release in its repo has a .s9pk file attached. It may still be in development; check the repo before relying on it.');
     kv(dl, s.packageRepos.length > 1 ? 'Package repos' : 'Package repo', frag(s.packageRepos.map(function (u) { return link(u); })));
     kv(dl, 'Upstream project', frag(s.upstream ? [link(s.upstream)] : []));
     var alt = el('div', null, s.replaces && s.replaces !== '—' ? s.replaces : '—');
@@ -924,12 +939,12 @@ footer ul { margin: 0; padding-left: 18px; }
       if (/^[=+\-@\t\r]/.test(v)) v = "'" + v;   // keep spreadsheets from running it as a formula
       return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
     }
-    var head = ['id', 'name', 'description', 'found_on', 'on_registry', 'package_repos', 'upstream', 'alternative_to', 'note', 'categories', 'license', 'updated', 'added', 'prerelease_only'];
+    var head = ['id', 'name', 'description', 'found_on', 'on_registry', 'package_repos', 'upstream', 'alternative_to', 'note', 'categories', 'license', 'updated', 'added', 'prerelease_only', 'no_release_build'];
     var out = [head.join(',')];
     visible.forEach(function (r) {
       var s = r.s;
       out.push([s.id, s.title, s.short, s.where.join('; '), s.onRegistry ? 'yes' : 'no', s.packageRepos.join(' '), s.upstream,
-        s.replaces, s.note, s.categories.join('; '), s.license, s.updated, s.added, s.preOnly || ''].map(q2).join(','));
+        s.replaces, s.note, s.categories.join('; '), s.license, s.updated, s.added, s.preOnly || '', s.noBuild ? 'yes' : ''].map(q2).join(','));
     });
     var blob = new Blob(['﻿' + out.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });
     var a = el('a'); a.href = URL.createObjectURL(blob); a.download = 'startos-services-' + D.asOf + '.csv';

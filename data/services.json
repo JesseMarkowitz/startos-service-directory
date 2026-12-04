@@ -83,6 +83,7 @@
       "id": "2fiat-commander",
       "lastPush": "2026-11-02",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/nzjess/2fiat-commander-startos"
@@ -103,6 +104,7 @@
       "id": "3x-ui",
       "lastPush": "2026-11-24",
       "license": "GPL-3.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/gStart9/3x-ui-startos"
@@ -123,6 +125,7 @@
       "id": "act-runner",
       "lastPush": "2026-03-09",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Warfields/act-runner-startos"
@@ -792,6 +795,7 @@
       "id": "beets-flask",
       "lastPush": "2026-09-01",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Jolls/beets-flask-startos"
@@ -867,6 +871,7 @@
       "id": "bewcloud",
       "lastPush": "2025-12-09",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/aldum/bewcloud-startos"
@@ -993,6 +998,7 @@
       "id": "bitcoin-cash",
       "lastPush": "2026-05-27",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/AwfulWaffleMining/bitcoin-cash-startos"
@@ -1127,6 +1133,7 @@
       "license": "MIT",
       "long": "Bitcoin is an innovative payment network and a new kind of money. Bitcoin uses peer-to-peer technology to operate with no central authority or banks; managing transactions and the issuing of bitcoins is carried out collectively by the network. Bitcoin is open-source; its design is public, nobody owns or controls Bitcoin and everyone can take part. Through many of its unique properties, Bitcoin allows exciting uses that could not be covered by any previous payment system.",
       "otherRepos": [
+        "https://github.com/Horizon-btc/bitcoin-vibe-startos",
         "https://github.com/morgansolivane/bitcoin-roots-startos"
       ],
       "packageRepos": [
@@ -1138,7 +1145,7 @@
       "registries": {
         "community": "#knotssha:32.1:5",
         "community-beta": "#knotssha:32.1:5",
-        "mempool-guide": "#knots:29.5.1:2",
+        "mempool-guide": "#knots:29.5.1:3",
         "paulscode": "#knotssha:32.1:2",
         "spectreworks": "#knots:29.5.1:2",
         "start9": "32.1:7",
@@ -1147,7 +1154,7 @@
       "replaces": "—",
       "short": "A Bitcoin Full Node by Bitcoin Core",
       "title": "Bitcoin Core",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/bitcoin/bitcoin",
       "website": "https://bitcoincore.org/"
     },
@@ -1216,6 +1223,7 @@
       "id": "bitnet",
       "lastPush": "2026-05-13",
       "license": "Apache-2.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/horologger/bitnet-startos"
@@ -1236,6 +1244,7 @@
       "id": "blake-swap",
       "lastPush": "2026-12-01",
       "license": null,
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/gjbrr/blake-swap-startos"
@@ -1386,6 +1395,7 @@
       "id": "bookshelfng",
       "lastPush": "2026-11-21",
       "license": "GPL-3.0-only",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/snapetech-org/bookshelfng-startos"
@@ -1710,6 +1720,7 @@
       "id": "calibre-web",
       "lastPush": "2026-10-13",
       "license": "GPL-3.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Jolls/calibre-web-startos"
@@ -1730,6 +1741,7 @@
       "id": "camofox-browser",
       "lastPush": "2026-10-07",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/sudo-bakar/camofox-browser-startos"
@@ -1804,6 +1816,7 @@
       "id": "cashu",
       "lastPush": "2026-07-07",
       "license": "mit",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/horologger/cashu-startos"
@@ -1854,6 +1867,7 @@
       "id": "castor",
       "lastPush": "2026-12-01",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/GPTechinno/castor-startos"
@@ -1894,6 +1908,7 @@
       "id": "celerity",
       "lastPush": "2026-11-25",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/gStart9/celerity-startos"
@@ -1914,6 +1929,7 @@
       "id": "cert-warden",
       "lastPush": "2026-10-27",
       "license": "custom",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Start9Labs/cert-warden-startos"
@@ -1961,6 +1977,7 @@
       "id": "cftunnel",
       "lastPush": "2026-04-28",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/ariesbabu/cftunnel-startos"
@@ -2091,6 +2108,7 @@
       "id": "ckpool-bch",
       "lastPush": "2026-05-27",
       "license": "GPL-3.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/AwfulWaffleMining/-ckpool-bch-startos"
@@ -2111,6 +2129,7 @@
       "id": "click-miner",
       "lastPush": "2026-10-09",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/owencoles/click-miner-startos"
@@ -2405,6 +2424,7 @@
       "id": "crossbill",
       "lastPush": "2026-11-10",
       "license": "Apache-2.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/crossbill-wallet/crossbill-startos"
@@ -2457,6 +2477,7 @@
       "id": "cuprate",
       "lastPush": "2025-12-16",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/linkinparkrulz/cuprate-startos"
@@ -2607,7 +2628,7 @@
         "GitHub"
       ],
       "id": "deadhop-payments",
-      "lastPush": "2026-11-30",
+      "lastPush": "2026-12-04",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -2617,7 +2638,7 @@
       "replaces": "Stripe, BitPay",
       "short": "deadhop payments for StartOS",
       "title": "deadhop payments",
-      "updated": "2026-11-30",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/deadhop/server"
     },
     "deckshare": {
@@ -2629,6 +2650,7 @@
       "id": "deckshare",
       "lastPush": "2026-11-17",
       "license": "AGPL-3.0-or-later",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Jolls/deckshare-startos"
@@ -2677,6 +2699,7 @@
       "id": "dev-workspace",
       "lastPush": "2026-11-25",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/alextab93/dev-workspace-startos"
@@ -2697,6 +2720,7 @@
       "id": "dev-workspace-desktop",
       "lastPush": "2026-11-25",
       "license": "GPL-3.0-only",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/alextab93/dev-workspace-desktop-startos"
@@ -2745,6 +2769,7 @@
       "id": "django-wedding-website",
       "lastPush": "2026-07-14",
       "license": "Apache-2.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/dr-bonez/django-wedding-website-startos"
@@ -2821,6 +2846,7 @@
       "id": "dogecoin",
       "lastPush": "2026-10-20",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/AwfulWaffleMining/dogecoin-startos"
@@ -2841,6 +2867,7 @@
       "id": "dogeltc-dashboard",
       "lastPush": "2026-10-22",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/AwfulWaffleMining/dogeltc-dashboard-startos"
@@ -2942,6 +2969,7 @@
       "id": "echoip",
       "lastPush": "2026-11-24",
       "license": "BSD-3-Clause",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/gStart9/echoip-startos"
@@ -3584,6 +3612,7 @@
       "id": "formbricks",
       "lastPush": "2026-06-19",
       "license": "AGPL-3.0-only",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/ok/formbricks-startos"
@@ -3631,6 +3660,7 @@
       "id": "freellmapi",
       "lastPush": "2026-09-17",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/bytedevil/freellmapi-startos"
@@ -4297,6 +4327,7 @@
       "id": "headscale",
       "lastPush": "2026-11-27",
       "license": "BSD-3-Clause",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/aldum/headscale-startos"
@@ -4345,6 +4376,7 @@
       "id": "helix-home",
       "lastPush": "2026-08-12",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Start9Labs/helix-home-startos"
@@ -4388,6 +4420,7 @@
       "id": "hermes",
       "lastPush": "2026-05-21",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/andycreed0x/hermes-startos"
@@ -4437,6 +4470,7 @@
       "id": "hermes-bridge",
       "lastPush": "2026-08-12",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/serverstick/hermes-bridge-startos"
@@ -4481,6 +4515,7 @@
       "id": "hiddify-manager",
       "lastPush": "2026-11-25",
       "license": "CC-BY-NC-SA-4.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/gStart9/hiddify-manager-startos"
@@ -4760,6 +4795,7 @@
       "id": "inventree",
       "lastPush": "2026-12-04",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/sovsender/inventree-startos"
@@ -4960,6 +4996,7 @@
       "id": "joinmarket-ng",
       "lastPush": "2026-11-28",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/sudocarlos/jam-startos"
@@ -5146,7 +5183,7 @@
       ],
       "registries": {
         "community": "0.14.1:0",
-        "community-beta": "0.14.1:0"
+        "community-beta": "0.15.0:0"
       },
       "replaces": "—",
       "short": "Always-on FROST threshold co-signer for Nostr and Bitcoin",
@@ -5221,6 +5258,7 @@
       "id": "keycloak",
       "lastPush": "2026-01-09",
       "license": "Apache-2.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/dr-bonez/keycloak-startos"
@@ -5341,6 +5379,7 @@
       "id": "kindle-md-reader",
       "lastPush": "2026-03-16",
       "license": null,
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/rocket-morgan/kindle-md-reader-startos"
@@ -5362,6 +5401,7 @@
       "id": "knots",
       "lastPush": "2026-01-12",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/f4phlyer2/Knots-startos"
@@ -5502,6 +5542,7 @@
       "id": "laguz",
       "lastPush": "2026-10-26",
       "license": "Apache-2.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://gitlab.com/astrolexis-group1/laguz-startos"
@@ -5840,6 +5881,7 @@
       "id": "litecoin",
       "lastPush": "2026-10-20",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/AwfulWaffleMining/litecoin-startos"
@@ -5973,6 +6015,7 @@
       "id": "magicwormholerelay",
       "lastPush": "2026-07-10",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/JesseMarkowitz/magicwormholerelay-startos"
@@ -6131,6 +6174,7 @@
       "id": "mautrix-signal",
       "lastPush": "2026-10-15",
       "license": "AGPL-3.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/ok/mautrix-signal-startos"
@@ -6151,6 +6195,7 @@
       "id": "mcserver",
       "lastPush": "2026-03-13",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/crissuper20/mcserver-startos"
@@ -6411,6 +6456,7 @@
       "id": "mkp224o-web",
       "lastPush": "2026-11-25",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/gStart9/mkp224o-web-startos"
@@ -6764,6 +6810,7 @@
       "id": "newt",
       "lastPush": "2026-08-12",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/serverstick/newt-startos"
@@ -6953,6 +7000,7 @@
       "id": "nocturne",
       "lastPush": "2026-07-02",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/mysticrooster/nocturne-startos"
@@ -7059,6 +7107,7 @@
       "id": "nostr-vault",
       "lastPush": "2026-11-28",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/btcforplebs/nostr-vault-startos"
@@ -7264,6 +7313,7 @@
       "id": "ocean-terminal",
       "lastPush": "2026-01-12",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/f4phlyer2/ocean-terminal-startos"
@@ -7744,6 +7794,7 @@
       "id": "paperclip",
       "lastPush": "2026-05-29",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/bitcoinRph/paperclip-startos"
@@ -8233,6 +8284,7 @@
       "id": "project-nomad",
       "lastPush": "2026-12-02",
       "license": "Apache-2.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/13Homer13/project-nomad-startos"
@@ -8926,6 +8978,7 @@
       "id": "routstr",
       "lastPush": "2026-06-13",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/GyroJack/routstrd-startos"
@@ -9042,6 +9095,7 @@
       "id": "satd",
       "lastPush": "2026-10-16",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/epochbtc/satd-startos"
@@ -9082,6 +9136,7 @@
       "id": "satsage",
       "lastPush": "2026-10-26",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Juniormind1/satsage-startos"
@@ -9102,6 +9157,7 @@
       "id": "scoredrop",
       "lastPush": "2026-10-31",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/martinbarilik/scoredrop-startos"
@@ -9207,6 +9263,7 @@
       "id": "seerrng",
       "lastPush": "2026-11-21",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/snapetech-org/seerrng-startos"
@@ -9305,6 +9362,7 @@
       "id": "siftstr",
       "lastPush": "2026-10-22",
       "license": "AGPL-3.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Jolls/siftstr-startos"
@@ -9372,6 +9430,7 @@
       "id": "silentsuite",
       "lastPush": "2026-11-27",
       "license": "AGPL-3.0-only",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/silent-suite/silentsuite-startos"
@@ -9448,6 +9507,7 @@
       "id": "slipgate",
       "lastPush": "2026-11-24",
       "license": "AGPL-3.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/gStart9/slipgate-startos"
@@ -9488,6 +9548,7 @@
       "id": "slskdn",
       "lastPush": "2026-11-21",
       "license": "AGPL-3.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/snapetech-org/slskdn-startos"
@@ -9508,6 +9569,7 @@
       "id": "snikket",
       "lastPush": "2026-10-07",
       "license": "AGPL-3.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/JesseMarkowitz/snikket-startos"
@@ -9635,7 +9697,7 @@
         "GitHub"
       ],
       "id": "sovereign-swap-client",
-      "lastPush": "2026-11-20",
+      "lastPush": "2026-12-04",
       "license": "AGPL-3.0-or-later",
       "otherRepos": [],
       "packageRepos": [
@@ -9645,7 +9707,7 @@
       "replaces": "—",
       "short": "StartOS package: the sovereign-swap client (daemon + web GUI) for BTC/xBTC atomic swaps",
       "title": "Sovereign Swap",
-      "updated": "2026-11-20",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/TwentyOneLife/sovereign-swap"
     },
     "sovereign-swap-relay": {
@@ -9704,6 +9766,7 @@
       "id": "spaces-hex-tool",
       "lastPush": "2026-03-29",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/horologger/spaces-hex-tool-startos-ai"
@@ -9799,6 +9862,7 @@
       "id": "splayed",
       "lastPush": "2026-11-14",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/BrashRatel/splayed-startos"
@@ -10130,6 +10194,7 @@
       "id": "supabase",
       "lastPush": "2026-03-24",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/horologger/supabase-startos"
@@ -10172,6 +10237,7 @@
       "id": "swapsha",
       "lastPush": "2026-11-11",
       "license": "AGPL-3.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/SwapSha-com/swapsha-startos"
@@ -10266,6 +10332,7 @@
       "id": "taiga",
       "lastPush": "2026-06-19",
       "license": "AGPL-3.0-only",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/ok/taiga-startos"
@@ -10338,6 +10405,7 @@
       "id": "test",
       "lastPush": "2025-12-21",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/supersuryaansh/test-startos"
@@ -10406,6 +10474,7 @@
       "id": "todo",
       "lastPush": "2026-04-21",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/carlosjackkal/todo-startos"
@@ -10427,6 +10496,7 @@
       "id": "todo-back",
       "lastPush": "2026-08-09",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/alextab93/todo-back-startos"
@@ -10656,6 +10726,7 @@
       "id": "unifi-network-application",
       "lastPush": "2026-08-16",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/pang396/unifi-startos"
@@ -10761,6 +10832,7 @@
       "id": "urbit",
       "lastPush": "2026-09-05",
       "license": "MIT",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/FilmKnurd/urbit-startos"
@@ -10857,6 +10929,7 @@
       "id": "veilid",
       "lastPush": "2026-11-25",
       "license": "MPL-2.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/gStart9/veilid-startos"
@@ -11095,6 +11168,7 @@
       "id": "wordpress",
       "lastPush": "2026-11-04",
       "license": "GPL-2.0-or-later",
+      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Start9Labs/wordpress-startos"

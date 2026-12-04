@@ -34,4 +34,7 @@ are reported as serving malicious packages, are removed.
 - **Not showing up:** services come from the registries and from public GitHub repositories
   named `*-startos` that target StartOS 0.4 and were pushed to in the last 12 months. Fix the
   package's manifest, or open an issue.
+- **Labelled "No published build":** the package is on no registry and none of its repo's releases
+  has a `.s9pk` file attached. Attach the built `.s9pk` to a GitHub or GitLab release (naming the
+  file in the release notes is not enough); the label goes at the next daily refresh.
 - **Removal:** if you maintain a package or registry and want it off the list, open an issue.

@@ -301,6 +301,11 @@ class GitHub(Forge):
             return base64.b64decode(r["content"]).decode("utf-8", "replace")
         return None
 
+    def builds(self, repo: dict) -> bool:
+        r = self.get(f"https://api.github.com/repos/{repo['fullName']}/releases", per_page=100)
+        return any(a.get("name", "").lower().endswith(".s9pk") for rel in r if not rel.get("draft")
+                   for a in rel.get("assets") or [])
+
 
 class GitLab(Forge):
     host, name = "gitlab.com", "GitLab"
@@ -332,6 +337,12 @@ class GitLab(Forge):
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=60) as f:
             return f.read().decode("utf-8", "replace")
+
+    def builds(self, repo: dict) -> bool:
+        r = self.get(f"{self.api}/projects/{repo['id']}/releases", per_page=100)
+        return any(".s9pk" in (x.get("name", "") + " " + x.get("url", "")).lower()
+                   for rel in r for x in (rel.get("assets") or {}).get("links") or []) or \
+            any(re.search(r"\.s9pk\)", rel.get("description") or "", re.I) for rel in r)
 
 
 FORGES = [("GitHub", lambda: GitHub()), ("GitLab", lambda: GitLab())]
@@ -418,6 +429,19 @@ def refresh_forges() -> tuple[dict, dict]:
                 cache[forge.key(r["fullName"])] = info
         for r in active:  # descriptions can change without a push
             cache[forge.key(r["fullName"])]["description"] = r["description"]
+        # A release can be published without a push, so a package with no release build is asked
+        # again every run; one that has a build is asked again when its repo changes.
+        ask = [r for r in active if cache[forge.key(r["fullName"])].get("kind") == "v04"
+               and (r in todo or cache[forge.key(r["fullName"])].get("build") is not True)]
+
+        def builds(r):
+            try:
+                return forge.builds(r)
+            except Exception:  # noqa: BLE001
+                return cache[forge.key(r["fullName"])].get("build")  # keep what we knew
+        with cf.ThreadPoolExecutor(6) as ex:
+            for r, b in zip(ask, ex.map(builds, ask)):
+                cache[forge.key(r["fullName"])]["build"] = b
         live = {forge.key(r["fullName"]) for r in active}
         cache = {k: v for k, v in cache.items() if v.get("forge") != label or k in live}
         status[label] = {"ok": True, "repos": len(found), "active": len(active)}
@@ -494,6 +518,7 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
         s["short"] = s["short"] or info.get("description")
         s["upstreamRepo"] = s["upstreamRepo"] or man.get("upstreamRepo")
         s["lastPush"] = max(filter(None, [s.get("lastPush"), info["pushedAt"][:10]]))
+        s.setdefault("builds", []).append(info.get("build"))
         s["updated"] = s["lastPush"]
 
     for pid, c in curated.items():
@@ -512,6 +537,10 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
         if s["title"].strip().lower() == "hello world":
             s.setdefault("exclude", "manifest is still titled Hello World")
     for s in services.values():
+        # Not on any registry, and no release on its code host has a .s9pk attached (None = not checked yet).
+        b = s.pop("builds", None)
+        if b and not s["registries"] and all(x is False for x in b):
+            s["noBuild"] = True
         s["packageRepos"].sort()
         s["otherRepos"].sort()
     return {"registries": status, "forges": forge_status, "services": dict(sorted(services.items()))}
@@ -540,6 +569,7 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
     services = [s for s in result["services"].values() if not s.get("exclude")]
     on_reg = [s for s in services if s["registries"]]
     gh_only = [s for s in services if not s["registries"]]
+    no_build = [s for s in gh_only if s.get("noBuild")]
     pre = {r["slug"] for r in registries if is_prerelease(r)}
     pre_only = [s for s in on_reg if set(s["registries"]) <= pre]
     since = new_since(as_of)
@@ -586,7 +616,8 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
         f"registry); {len(gh_only)} are public `*-startos` "
         "repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any "
         "registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left "
-        "out). The same data is in [`data/services.csv`](data/services.csv) and "
+        f"out). {len(no_build)} of those have no release with a `.s9pk` file attached, which often means "
+        "the package is still being built; the site labels them *No published build*. The same data is in [`data/services.csv`](data/services.csv) and "
         "[`data/services.json`](data/services.json).",
         "",
         f"**{len(new)} added to the list in the past {NEW_DAYS} days** (since {since}). On the site, "
@@ -874,6 +905,7 @@ def site_data(result: dict, registries: list[dict], as_of: str) -> dict:
             "preOnly": next((r["channel"] for r in registries if r["slug"] in s["registries"]), None)
                        if on_reg and all(is_prerelease(r) for r in registries if r["slug"] in s["registries"]) else None,
             "packageRepos": s["packageRepos"], "upstream": s.get("upstreamRepo"),
+            "noBuild": bool(s.get("noBuild")),
             "replaces": s.get("replaces"), "note": s.get("note"), "categories": s["categories"],
             "license": s.get("license"), "updated": s.get("updated"), "added": s.get("added"),
             "icon": f"icons/{icon}" if icon else None, "long": s.get("long"),
@@ -907,12 +939,13 @@ def write_csv(data: dict) -> None:
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
     w.writerow(["id", "name", "description", "found_on", "on_registry", "package_repos", "upstream",
-                "alternative_to", "note", "categories", "license", "updated", "added", "prerelease_only"])
+                "alternative_to", "note", "categories", "license", "updated", "added", "prerelease_only",
+                "no_release_build"])
     for s in sorted(data["services"], key=lambda s: s["title"].lower()):
         w.writerow([safe(x) for x in [s["id"], s["title"], s["short"], "; ".join(s["where"]),
                     "yes" if s["onRegistry"] else "no", " ".join(s["packageRepos"]), s["upstream"],
                     s["replaces"], s["note"], "; ".join(s["categories"]), s["license"], s["updated"],
-                    s["added"], s["preOnly"] or ""]])
+                    s["added"], s["preOnly"] or "", "yes" if s["noBuild"] else ""]])
     (DATA / "services.csv").write_text(buf.getvalue())
 
 
