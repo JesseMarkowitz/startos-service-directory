@@ -4765,7 +4765,8 @@
         "https://github.com/sovsender/inventree-startos"
       ],
       "registries": {},
-      "short": null,
+      "replaces": "Sortly, inFlow Inventory",
+      "short": "Inventory and parts management with stock tracking, bills of materials and purchasing",
       "title": "InvenTree",
       "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/inventree/InvenTree"
@@ -5118,7 +5119,8 @@
         "https://github.com/sovsender/kavita-startos"
       ],
       "registries": {},
-      "short": "Kavita packaged for StartOS",
+      "replaces": "Kindle, ComiXology",
+      "short": "Reading server for manga, comics and ebooks",
       "title": "Kavita",
       "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/Kareadita/Kavita"

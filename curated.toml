@@ -1370,3 +1370,11 @@ replaces = "—"
 [project-nomad]
 replaces = "Prepper Disk, Doom Box"
 short = "Offline knowledge and education server with Wikipedia, courses, maps and local AI"
+
+[inventree]
+replaces = "Sortly, inFlow Inventory"
+short = "Inventory and parts management with stock tracking, bills of materials and purchasing"
+
+[kavita]
+replaces = "Kindle, ComiXology"
+short = "Reading server for manga, comics and ebooks"
