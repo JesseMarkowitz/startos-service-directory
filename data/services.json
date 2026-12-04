@@ -1,9 +1,9 @@
 {
   "forges": {
     "GitHub": {
-      "active": 479,
+      "active": 482,
       "ok": true,
-      "repos": 600
+      "repos": 603
     },
     "GitLab": {
       "active": 4,
@@ -18,11 +18,11 @@
     },
     "community": {
       "ok": true,
-      "packages": 98
+      "packages": 100
     },
     "community-beta": {
       "ok": true,
-      "packages": 108
+      "packages": 110
     },
     "jessemarkowitz": {
       "ok": true,
@@ -59,6 +59,10 @@
     "start9-beta": {
       "ok": true,
       "packages": 104
+    },
+    "stupleb": {
+      "ok": true,
+      "packages": 26
     },
     "testnet4": {
       "ok": true,
@@ -238,22 +242,26 @@
     "airtrail": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/wqhf5ejl5w4yk36qdy2nivspjj3n7teml7rcd45dm6afshfzww7a.svg",
+        "registry": "stupleb"
+      },
       "id": "airtrail",
-      "lastPush": "2026-11-23",
       "license": "GPL-3.0",
+      "long": "AirTrail keeps your flight history: every flight on an interactive world map, with statistics, visited countries and imports from other flight trackers. Each person gets their own account, and flights can be shared between them.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/airtrail-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "3.14.0:1"
+      },
       "replaces": "Flighty, TripIt",
-      "short": "AirTrail, a self-hosted flight tracker, packaged for StartOS",
+      "short": "Personal flight tracker with a world map and statistics",
       "title": "AirTrail",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/johanohly/AirTrail"
+      "upstreamRepo": "https://github.com/johanohly/AirTrail",
+      "website": "https://airtrail.johan.ohly.dk/"
     },
     "albyhub": {
       "added": "2026-11-20",
@@ -357,22 +365,26 @@
     "anytype-sync": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/poi33xo5ieh5yhavf4nm6lla4n3hvxm73ikuimeyrdviz23zrxwa.png",
+        "registry": "stupleb"
+      },
       "id": "anytype-sync",
-      "lastPush": "2026-11-23",
       "license": "MIT",
+      "long": "Runs your own any-sync network so the Anytype desktop and mobile apps sync through your server instead of through Anytype’s. Channels (formerly Spaces) are end-to-end encrypted either way, so this is not about hiding your notes from anyone — it removes the account, the storage quota, and the dependency on infrastructure you do not control. Your channels keep syncing whatever happens to the company.\n\nThere is no web interface to log in to. This service generates a network configuration file, which you download from it and load into the Anytype app when choosing your network at sign-in. Desktop, iOS and Android all support this.\n\nClients reach the server over your local network, a VPN, or a forwarded port. Tor is not an option: the Anytype apps have no proxy support and cannot dial an onion address. A self-hosted network is a separate identity from an anytype.io account, so existing channels must be exported and re-imported.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/anytype-sync-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "0.13.4:2"
+      },
       "replaces": "—",
-      "short": "Anytype Sync Server (any-sync) packaged for StartOS",
+      "short": "Sync backend for the Anytype apps, keeping channels current across your devices.",
       "title": "Anytype Sync Server",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/anyproto/any-sync"
+      "upstreamRepo": "https://github.com/anyproto/any-sync",
+      "website": "https://anytype.io/"
     },
     "archivebox": {
       "added": "2026-11-20",
@@ -794,22 +806,26 @@
     "bentopdf": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/cxv3xzxyvnpbtneh5ls4jmeuxjigecpj3gareq4v2aolcv53fpca.svg",
+        "registry": "stupleb"
+      },
       "id": "bentopdf",
-      "lastPush": "2026-11-23",
       "license": "AGPL-3.0",
+      "long": "BentoPDF is a browser-based PDF toolkit with 50+ tools for merging, splitting, editing, converting, signing, and OCR. All processing happens client-side in your browser — your files never leave your device. On StartOS, the libraries, fonts and OCR data BentoPDF would otherwise download from public CDNs come from your server; only OCR in a language outside the 18 bundled ones downloads its data from jsDelivr.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/bentopdf-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "2.8.12:0"
+      },
       "replaces": "Adobe Acrobat, Smallpdf",
-      "short": "BentoPDF is a powerful, privacy-first, client-side PDF toolkit that is self hostable and allows you to manipulate, edit, merge, and process PDF files directly in your browser. No server-side processing is required, ensuring your files remain secure and private.",
+      "short": "Privacy-first, in-browser PDF toolkit",
       "title": "BentoPDF",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/alam00000/bentopdf"
+      "upstreamRepo": "https://github.com/alam00000/bentopdf",
+      "website": "https://www.bentopdf.com/"
     },
     "beszel": {
       "added": "2026-11-20",
@@ -1250,13 +1266,13 @@
         "https://github.com/Start9-Community/blisspoint-startos"
       ],
       "registries": {
-        "community": "0.6.5:0",
-        "community-beta": "0.6.5:0"
+        "community": "0.6.5:12",
+        "community-beta": "0.6.5:12"
       },
       "replaces": "—",
       "short": "Run your bitcoin miner as a space heater, with one simple slider.",
       "title": "Blisspoint",
-      "updated": "2026-11-27",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/heatpunk/blisspoint",
       "website": "https://github.com/heatpunk/blisspoint"
     },
@@ -1310,22 +1326,26 @@
     "blossom-server": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/yeggulacq67cyxcvupjfrmzfmzg5rscwxlrzxqsgw7sb35534pwq.svg",
+        "registry": "stupleb"
+      },
       "id": "blossom-server",
-      "lastPush": "2026-11-24",
       "license": "MIT",
+      "long": "Blossom Server is a Nostr-authenticated blob storage server. Clients upload files and retrieve them by SHA-256 hash, with retention governed by configurable MIME-type rules. Authentication is via Nostr-signed events (kind 24242); no traditional user accounts. Includes a built-in admin dashboard for managing blobs, users, and reports.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/blossom-server-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "6.5.0:0"
+      },
       "replaces": "—",
-      "short": "A content-addressed blob storage server implementing the Blossom protocol. Files are stored and retrieved by their SHA-256 hash. Built with Deno 2, Hono, and LibSQL for StartOS",
+      "short": "Content-addressed blob storage server for the Nostr Blossom protocol",
       "title": "Blossom Server",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/hzrd149/blossom-server"
+      "upstreamRepo": "https://github.com/hzrd149/blossom-server",
+      "website": "https://github.com/hzrd149/blossom"
     },
     "bolt12-pay": {
       "added": "2026-11-20",
@@ -1339,7 +1359,7 @@
       },
       "id": "bolt12-pay",
       "license": "mit",
-      "long": "BOLT12 Pay brings BOLT12 Offers to your StartOS LND node using an integrated LNDK runtime. Create and receive Lightning payments with BOLT12, BIP353, LNURL, Nostr, Zaps and NWC. Connect an existing Phoenixd wallet as an alternative or additional payment backend. Switch between LND and Phoenixd while preserving wallet assignments, payment history and NWC connections. The StartOS package requires LND; Phoenixd is optional and may run on another server.",
+      "long": "BOLT12 Pay is a self-hosted Bitcoin and Lightning payment and identity platform supporting independent LND and Phoenixd backends. Choose LND + LNDK, Phoenixd only, or both. Send and receive payments using BOLT11, BOLT12, BIP353, LNURL and BIP21. Manage your existing node's on-chain wallet with transaction fees, UTXO selection and fee acceleration, depending on backend capabilities. Includes transaction history, fiat valuations, CSV exports, Nostr identities, Zaps, Nostr Wallet Connect and an Android Companion with encrypted payment notifications. StartOS grants LND access only when requested.",
       "otherRepos": [
         "https://github.com/Alex71btc/bolt12-pay-startos"
       ],
@@ -1347,13 +1367,13 @@
         "https://github.com/Start9-Community/bolt12-pay-startos"
       ],
       "registries": {
-        "community": "0.3.32:1",
+        "community": "0.4.2:0",
         "community-beta": "0.4.2:0"
       },
       "replaces": "—",
-      "short": "Self-hosted Lightning payment server with BOLT12 support",
+      "short": "Self-hosted Lightning payments, on-chain management and Nostr identity",
       "title": "BOLT12 Pay",
-      "updated": "2026-11-27",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/Alex71btc/lndk-pay",
       "website": "https://github.com/Alex71btc/lndk-pay"
     },
@@ -2192,22 +2212,27 @@
     "cooktrace": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "donation": "https://ko-fi.com/traceapps",
+      "iconSource": {
+        "icon": "blake3/snsgnhinerhd223dhxn2d3uyachaj7vj4ujwvjknbyleqrnfpdlq.webp",
+        "registry": "stupleb"
+      },
       "id": "cooktrace",
-      "lastPush": "2026-11-12",
       "license": "AGPL-3.0",
+      "long": "CookTrace is a self-hosted recipe manager. Import recipes from websites, PDFs and photos, or bring a whole collection over from Mealie, Tandoor or Paprika. Scale them as you cook, track what is in your pantry, plan meals in the cook diary, and build a shopping list from a recipe. Cookbooks and Kitchens share recipes with your household, and there are Android and Wear OS apps. Your recipes stay on your server.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/cooktrace-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "1.4.1:2"
+      },
       "replaces": "Paprika",
-      "short": "Recipe manager with a web app and an Android app",
+      "short": "Private recipe manager with a pantry, cook diary and shopping list",
       "title": "CookTrace",
       "updated": "2026-11-12",
-      "upstreamRepo": "https://github.com/TraceApps/cooktrace"
+      "upstreamRepo": "https://github.com/TraceApps/cooktrace",
+      "website": "https://traceapps.github.io/docs/cooktrace/"
     },
     "copyparty": {
       "added": "2026-11-20",
@@ -2553,22 +2578,27 @@
     "dawarich": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "donation": "https://ko-fi.com/H2H3IDYDD",
+      "iconSource": {
+        "icon": "blake3/rwhn6tn6ivvrf44nbp7ll6hmu4azensejfypjjfwjob6u57zcxsa.svg",
+        "registry": "stupleb"
+      },
       "id": "dawarich",
-      "lastPush": "2026-12-01",
       "license": "AGPL-3.0",
+      "long": "Dawarich is a self-hosted alternative to Google Timeline. Phone apps such as Dawarich for iOS and Android, OwnTracks, Overland and GPSLogger send it your position, and it imports existing history from Google Takeout, GPX, GeoJSON, OwnTracks and more. Explore where you have been as a map, a timeline, visits, trips and statistics, share your location with family members, and see where your Immich photos were taken. It can also import and follow the users of OwnTracks Recorder on this server.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/dawarich-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "1.24.0:0"
+      },
       "replaces": "Google Timeline",
-      "short": "Dawarich, a self-hostable alternative to Google Timeline, packaged for StartOS",
+      "short": "Your location history on your own server",
       "title": "Dawarich",
       "updated": "2026-12-01",
-      "upstreamRepo": "https://github.com/Freika/dawarich"
+      "upstreamRepo": "https://github.com/Freika/dawarich",
+      "website": "https://dawarich.app/"
     },
     "deadhop-payments": {
       "added": "2026-11-30",
@@ -2855,22 +2885,26 @@
     "drawio": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/sfmcmm7hprop62cejrbe4nnvisazlq627gv6oly7dhlez3h5iata.svg",
+        "registry": "stupleb"
+      },
       "id": "drawio",
-      "lastPush": "2026-12-03",
       "license": "Apache-2.0",
+      "long": "draw.io is a diagramming and whiteboarding editor for flowcharts, network diagrams, UML, org charts and more. Your server delivers the editor; diagrams are saved to your own device, or to Nextcloud through its draw.io app, never to the server.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/drawio-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "32.8.0:0"
+      },
       "replaces": "Lucidchart, Visio",
-      "short": "draw.io is a diagram and whiteboard editor that runs entirely in the browser. ",
+      "short": "Diagram and whiteboard editor that runs in your browser",
       "title": "draw.io",
       "updated": "2026-12-03",
-      "upstreamRepo": "https://github.com/jgraph/drawio"
+      "upstreamRepo": "https://github.com/jgraph/drawio",
+      "website": "https://www.drawio.com/"
     },
     "easyappointments": {
       "added": "2026-11-20",
@@ -3214,13 +3248,13 @@
         "https://github.com/Start9Labs/erpnext-startos"
       ],
       "registries": {
-        "start9": "16.61.0:0",
-        "start9-beta": "16.61.0:0"
+        "start9": "16.62.0:0",
+        "start9-beta": "16.62.0:0"
       },
       "replaces": "QuickBooks, NetSuite",
       "short": "Accounting and business management for small companies",
       "title": "ERPNext",
-      "updated": "2026-11-27",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/frappe/erpnext",
       "website": "https://frappe.io/erpnext"
     },
@@ -3413,7 +3447,7 @@
         "GitHub"
       ],
       "id": "fleet-manager",
-      "lastPush": "2026-12-03",
+      "lastPush": "2026-12-04",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -3423,7 +3457,7 @@
       "replaces": "—",
       "short": "StartOS package for Manifold Fleet Manager (FMan)",
       "title": "Fleet Manager",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
     "flowee": {
@@ -3628,14 +3662,14 @@
         "https://github.com/Start9-Community/frigate-startos"
       ],
       "registries": {
-        "community": "1.6.1:7",
-        "community-beta": "1.6.1:7",
-        "testnet4": "1.6.1:7"
+        "community": "1.6.2:0",
+        "community-beta": "1.6.2:0",
+        "testnet4": "1.6.2:0"
       },
       "replaces": "—",
       "short": "Electrum server with Silent Payments scanning",
       "title": "Frigate Electrum Server",
-      "updated": "2026-11-21",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/sparrowwallet/frigate",
       "website": "https://github.com/sparrowwallet/frigate"
     },
@@ -4417,22 +4451,26 @@
     "heyform": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/dhxqq7ul5gxpmbserxml6t4yazlmhbrfmv2ur4eg23o4q4q62sfa.svg",
+        "registry": "stupleb"
+      },
       "id": "heyform",
-      "lastPush": "2026-11-24",
       "license": "AGPL-3.0",
+      "long": "HeyForm builds conversational forms, surveys, quizzes and polls with conditional logic, hidden fields, file uploads, webhooks and CSV export. Every response stays on your server.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/heyform-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "3.0.8:0"
+      },
       "replaces": "Typeform, Google Forms",
-      "short": "HeyForm packaged for StartOS",
+      "short": "Open-source form builder for surveys, quizzes and polls",
       "title": "HeyForm",
       "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/heyform/heyform"
+      "upstreamRepo": "https://github.com/heyform/heyform",
+      "website": "https://heyform.net/"
     },
     "hiddify-manager": {
       "added": "2026-11-25",
@@ -4498,13 +4536,13 @@
         "https://github.com/Start9Labs/home-assistant-startos"
       ],
       "registries": {
-        "start9": "2026.11.3:0",
-        "start9-beta": "2026.11.3:0"
+        "start9": "2026.12.0:0",
+        "start9-beta": "2026.12.0:0"
       },
       "replaces": "SmartThings, Google Home, Apple Home",
       "short": "Open source home automation that puts local control and privacy first",
       "title": "Home Assistant",
-      "updated": "2026-11-24",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/home-assistant/core",
       "website": "https://homeassistant.io/"
     },
@@ -4608,22 +4646,27 @@
     "imgcompress": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "donation": "https://github.com/sponsors/karimz1",
+      "iconSource": {
+        "icon": "blake3/2s63jnpqr5ofsdwqnomayt4oqmghvuxpqlcybpdexkdrsdrfjesq.webp",
+        "registry": "stupleb"
+      },
       "id": "imgcompress",
-      "lastPush": "2026-11-10",
       "license": "GPL-3.0",
+      "long": "ImgCompress compresses, converts, resizes and edits images in bulk. It reads 71 formats, including HEIC, PSD, SVG and PDF, and writes JPEG, PNG, WebP, AVIF, ICO or PDF. Its AI models remove backgrounds and upscale images on your server, so your images never leave it.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/imgcompress-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "1.0.0:0"
+      },
       "replaces": "TinyPNG",
-      "short": "ImgCompress packaged for StartOS",
+      "short": "Compress, convert and resize images, and remove backgrounds",
       "title": "ImgCompress",
       "updated": "2026-11-10",
-      "upstreamRepo": "https://github.com/karimz1/imgcompress"
+      "upstreamRepo": "https://github.com/karimz1/imgcompress",
+      "website": "https://imgcompress.karimzouine.com/"
     },
     "immich": {
       "added": "2026-11-20",
@@ -4658,22 +4701,26 @@
     "immichframe": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/4lparvqc4rkrxoiqt6vqisubrwwbhtctkwxino63xxuoja6f6jkq.svg",
+        "registry": "stupleb"
+      },
       "id": "immichframe",
-      "lastPush": "2026-11-17",
       "license": "GPL-3.0",
+      "long": "ImmichFrame shows a slideshow of photos from Immich on any screen: a browser, a tablet, a TV, or an inexpensive photo frame. Choose albums, people, tags or memories, and add a clock, weather and calendar events.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/immichframe-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "1.0.40.0:0"
+      },
       "replaces": "Aura Frames, Nixplay",
-      "short": "ImmichFrame turns a browser, tablet, TV or photo frame into a slideshow of photos from one or more Immich servers.",
+      "short": "A digital photo frame for your Immich library",
       "title": "ImmichFrame",
       "updated": "2026-11-17",
-      "upstreamRepo": "https://github.com/immichFrame/ImmichFrame"
+      "upstreamRepo": "https://github.com/immichFrame/ImmichFrame",
+      "website": "https://immichframe.dev/"
     },
     "inbucket": {
       "added": "2026-11-20",
@@ -4704,25 +4751,49 @@
       "upstreamRepo": "https://github.com/inbucket/inbucket",
       "website": "https://www.inbucket.org/"
     },
-    "invidious": {
-      "added": "2026-11-20",
+    "inventree": {
+      "added": "2026-12-04",
       "categories": [],
       "forges": [
         "GitHub"
       ],
+      "id": "inventree",
+      "lastPush": "2026-12-04",
+      "license": "MIT",
+      "otherRepos": [],
+      "packageRepos": [
+        "https://github.com/sovsender/inventree-startos"
+      ],
+      "registries": {},
+      "short": null,
+      "title": "InvenTree",
+      "updated": "2026-12-04",
+      "upstreamRepo": "https://github.com/inventree/InvenTree"
+    },
+    "invidious": {
+      "added": "2026-11-20",
+      "categories": [],
+      "donation": "https://invidious.io/donate/",
+      "iconSource": {
+        "icon": "blake3/vbljoflsau4yxn3yjsbmrepbgijrmephqqqxzaq4lgacuhthfpca.svg",
+        "registry": "stupleb"
+      },
       "id": "invidious",
-      "lastPush": "2026-11-24",
       "license": "AGPL-3.0",
+      "long": "Invidious is an open source alternative frontend to YouTube. Browse, search, and watch YouTube videos and subscribe to channels without ads, tracking, or a Google account. Subscriptions and playlists are stored locally on your server.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/invidious-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "2.20261114.0:0"
+      },
       "replaces": "YouTube Premium",
-      "short": "Invidious is an alternative front-end to YouTube, packaged for StartOS",
+      "short": "Private, ad-free YouTube frontend.",
       "title": "Invidious",
-      "updated": "2026-11-24",
-      "upstreamRepo": "https://github.com/iv-org/invidious"
+      "updated": "2026-11-14",
+      "upstreamRepo": "https://github.com/iv-org/invidious",
+      "website": "https://invidious.io/"
     },
     "ipfs": {
       "added": "2026-11-20",
@@ -4869,13 +4940,13 @@
         "https://github.com/Start9Labs/jitsi-startos"
       ],
       "registries": {
-        "start9": "2.0.11509:2",
+        "start9": "2.0.11509.2:0",
         "start9-beta": "2.0.11509:3"
       },
       "replaces": "Zoom, Google Meet",
       "short": "Self-hosted video conferencing with Jitsi Meet",
       "title": "Jitsi Meet",
-      "updated": "2026-11-28",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/jitsi/docker-jitsi-meet",
       "website": "https://jitsi.org/"
     },
@@ -4922,22 +4993,26 @@
     "jumble": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/fwxique7k2syi32dpm2uqe7ywwnrlsoi2iu3vzyzn2qvzqn5fboa.png",
+        "registry": "stupleb"
+      },
       "id": "jumble",
-      "lastPush": "2026-11-23",
       "license": "MIT",
+      "long": "Jumble is a Nostr client that runs in your browser and is built around relays: follow a single relay or a set of relays as a feed, alongside your usual timeline. Your keys and settings stay in your browser. Your server serves the app, and if you turn on link previews it fetches them itself, so the links you view never go to a third-party service.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/jumble-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "26.11.2:0"
+      },
       "replaces": "—",
-      "short": "Jumble packaged for StartOS",
+      "short": "A Nostr web client for browsing relays and relay sets",
       "title": "Jumble",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/CodyTseng/jumble"
+      "upstreamRepo": "https://github.com/CodyTseng/jumble",
+      "website": "https://jumble.social/"
     },
     "kamado-pool": {
       "added": "2026-11-20",
@@ -5029,6 +5104,25 @@
       "upstreamRepo": "https://github.com/bobodread876/kathreftestr",
       "website": "https://bobodread876.github.io/kathreftestr/"
     },
+    "kavita": {
+      "added": "2026-12-04",
+      "categories": [],
+      "forges": [
+        "GitHub"
+      ],
+      "id": "kavita",
+      "lastPush": "2026-12-03",
+      "license": "GPL-3.0",
+      "otherRepos": [],
+      "packageRepos": [
+        "https://github.com/sovsender/kavita-startos"
+      ],
+      "registries": {},
+      "short": "Kavita packaged for StartOS",
+      "title": "Kavita",
+      "updated": "2026-12-03",
+      "upstreamRepo": "https://github.com/Kareadita/Kavita"
+    },
     "keep": {
       "added": "2026-11-20",
       "categories": [
@@ -5061,11 +5155,13 @@
     },
     "keila": {
       "added": "2026-11-20",
-      "categories": [],
+      "categories": [
+        "Files and Productivity"
+      ],
       "donation": "https://github.com/sponsors/pentacent",
       "iconSource": {
         "icon": "blake3/oqcackrr2ymdl7i7kb47idbqdxnchzw5y3hzlj4t6gq2xom4z5va.svg",
-        "registry": "community-beta"
+        "registry": "community"
       },
       "id": "keila",
       "license": "AGPL-3.0",
@@ -5077,12 +5173,13 @@
         "https://github.com/Start9-Community/keila-startos"
       ],
       "registries": {
+        "community": "0.40.2:0",
         "community-beta": "0.40.2:0"
       },
       "replaces": "Mailchimp, Substack",
       "short": "Open-source newsletter tool: write and send email campaigns",
       "title": "Keila",
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/pentacent/keila",
       "website": "https://www.keila.io/"
     },
@@ -5335,7 +5432,7 @@
         "GitHub"
       ],
       "id": "knuth-bch",
-      "lastPush": "2026-12-03",
+      "lastPush": "2026-12-04",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -5345,7 +5442,7 @@
       "replaces": "—",
       "short": "Knuth — High-performance C++ BCH full node for StartOS",
       "title": "Knuth",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/k-nuth/kth"
     },
     "kolibri": {
@@ -5476,22 +5573,27 @@
     "lifttrace": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "donation": "https://ko-fi.com/traceapps",
+      "iconSource": {
+        "icon": "blake3/o3e2nm4zoszywy4vrrhlmcqwqs2uzc7uipmc46qpqp33pifqnz6q.webp",
+        "registry": "stupleb"
+      },
       "id": "lifttrace",
-      "lastPush": "2026-11-12",
       "license": "AGPL-3.0",
+      "long": "LiftTrace is a self-hosted strength-training log. Log sets, supersets and timed holds against your programs, follow progress and personal records, and train with a coach on the same server. It has Android and Wear OS apps that keep logging offline, a music player for your own music server, and can send each workout to NutriTrace. Your training history stays on your server.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/lifttrace-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "1.4.0:2"
+      },
       "replaces": "Strong, Hevy",
-      "short": "LiftTrace, a self-hosted strength-training log, packaged for StartOS",
+      "short": "Private strength-training log with programs, stats and coaching",
       "title": "LiftTrace",
       "updated": "2026-11-12",
-      "upstreamRepo": "https://github.com/TraceApps/lifttrace"
+      "upstreamRepo": "https://github.com/TraceApps/lifttrace",
+      "website": "https://traceapps.github.io/docs/lifttrace/"
     },
     "lightning-control-center": {
       "added": "2026-11-20",
@@ -5887,7 +5989,7 @@
         "GitHub"
       ],
       "id": "makemkv",
-      "lastPush": "2026-11-24",
+      "lastPush": "2026-12-04",
       "license": "Proprietary",
       "otherRepos": [],
       "packageRepos": [
@@ -5897,7 +5999,7 @@
       "replaces": "—",
       "short": "StartOS package for MakeMKV (tests the opticalDrives manifest flag)",
       "title": "MakeMKV",
-      "updated": "2026-11-24",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/jlesage/docker-makemkv"
     },
     "maloja": {
@@ -6147,7 +6249,7 @@
         "GitHub"
       ],
       "id": "mempool-kilombino",
-      "lastPush": "2026-12-02",
+      "lastPush": "2026-12-04",
       "license": "AGPL",
       "otherRepos": [],
       "packageRepos": [
@@ -6157,7 +6259,7 @@
       "replaces": "—",
       "short": "StartOS package of Mempool Kilombino: the mempool.kilombino.com explorer for the Bitcoin BLAKE2b chain, with the nodes world map",
       "title": "Mempool Kilombino",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/Kilombino/mempool-bip110"
     },
     "mempool-pruned": {
@@ -6533,13 +6635,13 @@
         "https://github.com/Start9Labs/n8n-startos"
       ],
       "registries": {
-        "start9": "3.4.2:0",
-        "start9-beta": "3.4.2:0"
+        "start9": "3.4.3:0",
+        "start9-beta": "3.4.3:0"
       },
       "replaces": "Zapier, Make",
       "short": "Self-hosted workflow automation with AI",
       "title": "n8n",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/n8n-io/n8n",
       "website": "https://n8n.io/"
     },
@@ -6829,7 +6931,8 @@
       ],
       "registries": {
         "community": "2026.8.24:4",
-        "community-beta": "2026.8.24:4"
+        "community-beta": "2026.8.24:4",
+        "stupleb": "2026.8.24:4"
       },
       "replaces": "—",
       "short": "Privacy-respecting front-end for X (Twitter)",
@@ -6908,7 +7011,7 @@
       ],
       "registries": {
         "community": "1.5.1:0",
-        "community-beta": "1.5.1:0"
+        "community-beta": "1.5.2:0"
       },
       "replaces": "—",
       "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
@@ -7054,22 +7157,27 @@
     "nutritrace": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "donation": "https://ko-fi.com/traceapps",
+      "iconSource": {
+        "icon": "blake3/bk4mhamzwd35o2fcxihwn2ibwwwgew4xpvynciuctn7c7l7ayrfq.webp",
+        "registry": "stupleb"
+      },
       "id": "nutritrace",
-      "lastPush": "2026-11-12",
       "license": "AGPL-3.0",
+      "long": "NutriTrace is a self-hosted nutrition tracker. Log food by barcode or search, build meals and recipes, and track calories, macros, water and fasting against your goals. It can import weight and activity from Fitbit, Garmin, Withings and Health Connect, and it has an Android app. Your diary stays on your server.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/nutritrace-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "1.4.0:3"
+      },
       "replaces": "MyFitnessPal, Cronometer",
-      "short": "NutriTrace packaged for StartOS",
+      "short": "Private nutrition tracker with a food diary, recipes and goals",
       "title": "NutriTrace",
       "updated": "2026-11-12",
-      "upstreamRepo": "https://github.com/TraceApps/nutritrace"
+      "upstreamRepo": "https://github.com/TraceApps/nutritrace",
+      "website": "https://traceapps.github.io/docs/nutritrace/"
     },
     "nutshell": {
       "added": "2026-11-20",
@@ -7342,22 +7450,28 @@
     "openhamclock": {
       "added": "2026-11-23",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/q3vpubkbnfsglbhrw3dqnoooozp73in6fh5gaenoxkij62rmzzia.png",
+        "registry": "community-beta"
+      },
       "id": "openhamclock",
-      "lastPush": "2026-11-29",
       "license": "MIT",
-      "otherRepos": [],
-      "packageRepos": [
+      "long": "OpenHamClock is a real-time dashboard for amateur radio operators, built in the spirit of HamClock. It shows solar and geomagnetic conditions, HF band predictions, DX cluster and Reverse Beacon spots, POTA and SOTA activations, satellites and weather on a world map, set up for your callsign and grid square. Open it on any screen on your network, and feed it from WSJT-X or N1MM on your LAN.",
+      "otherRepos": [
         "https://github.com/The-Cryptosquid/openhamclock-startos"
       ],
-      "registries": {},
+      "packageRepos": [
+        "https://github.com/Start9-Community/openhamclock-startos"
+      ],
+      "registries": {
+        "community-beta": "26.11.2:0"
+      },
       "replaces": "—",
-      "short": "StartOS package for OpenHamClock, a real-time amateur radio dashboard",
+      "short": "Ham radio dashboard: space weather, band conditions and DX spots",
       "title": "OpenHamClock",
-      "updated": "2026-11-29",
-      "upstreamRepo": "https://github.com/accius/openhamclock"
+      "updated": "2026-12-03",
+      "upstreamRepo": "https://github.com/accius/openhamclock",
+      "website": "https://openhamclock.com/"
     },
     "openserp": {
       "added": "2026-11-20",
@@ -7529,7 +7643,8 @@
       ],
       "registries": {
         "start9": "1.0.7:1",
-        "start9-beta": "1.0.7:1"
+        "start9-beta": "1.0.7:1",
+        "stupleb": "1.0.7:1"
       },
       "replaces": "Life360, Google Maps Timeline",
       "short": "Self-hosted location tracking for the OwnTracks apps",
@@ -7809,36 +7924,41 @@
         "https://github.com/Start9Labs/peertube-startos"
       ],
       "registries": {
-        "start9": "8.3.2:0",
-        "start9-beta": "8.3.2:0"
+        "start9": "9.0.0:0",
+        "start9-beta": "9.0.0:0"
       },
       "replaces": "YouTube, Vimeo",
       "short": "Federated video hosting and live streaming with peer-to-peer playback",
       "title": "PeerTube",
-      "updated": "2026-11-16",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/Chocobozzz/PeerTube",
       "website": "https://joinpeertube.org/"
     },
     "penpot": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/ubjmwmub2zybd5pgo3zmmuygrrcneezefr5mr4j5tu6bqwbe4pqq.png",
+        "registry": "stupleb"
+      },
       "id": "penpot",
-      "lastPush": "2026-11-26",
       "license": "MPL-2.0",
-      "otherRepos": [],
+      "long": "Penpot is a browser-based design and prototyping tool. Lay out screens, link them into clickable prototypes, and share view links where collaborators leave comments on the design. Files, comments and uploads stay on your server.",
+      "otherRepos": [
+        "https://github.com/ok/penpot-startos"
+      ],
       "packageRepos": [
-        "https://github.com/ok/penpot-startos",
         "https://github.com/stupleb/penpot-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "2.19.5:0"
+      },
       "replaces": "Figma",
-      "short": "Penpot for StartOS",
+      "short": "Open-source design and prototyping for teams",
       "title": "Penpot",
       "updated": "2026-11-26",
-      "upstreamRepo": "https://github.com/penpot/penpot"
+      "upstreamRepo": "https://github.com/penpot/penpot",
+      "website": "https://penpot.app/"
     },
     "phoenixd": {
       "added": "2026-11-20",
@@ -7870,22 +7990,26 @@
     "photon": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/axlksus5jil5kmabsixbw4btjjaj6y5gsgno4itss3uhtzszhzoa.png",
+        "registry": "stupleb"
+      },
       "id": "photon",
-      "lastPush": "2026-11-14",
       "license": "Apache-2.0",
+      "long": "Photon is komoot’s open-source geocoder for OpenStreetMap data. It finds places and addresses as you type, in several languages, and turns coordinates back into addresses. Choose the countries you need: Photon downloads ready-made data for them from GraphHopper and builds its own search index, so apps and services that support Photon can look up locations on your server instead of a public geocoding service. Building the index needs about 2.5 GB of free memory while it runs.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/photon-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "1.3.0:2"
+      },
       "replaces": "Google Geocoding API, Mapbox",
-      "short": "Photon, komoot's OpenStreetMap geocoder, packaged for StartOS",
+      "short": "Address search and reverse geocoding for OpenStreetMap, country by country",
       "title": "Photon",
       "updated": "2026-11-14",
-      "upstreamRepo": "https://github.com/komoot/photon"
+      "upstreamRepo": "https://github.com/komoot/photon",
+      "website": "https://photon.komoot.io/"
     },
     "pia": {
       "added": "2026-11-20",
@@ -8077,22 +8201,26 @@
     "privatebin": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/mye4ooujcnhxp2ec2upxjk5fuovv2uxjy664dgjjqmrf6oivueta.svg",
+        "registry": "stupleb"
+      },
       "id": "privatebin",
-      "lastPush": "2026-11-13",
       "license": "Zlib",
+      "long": "PrivateBin is a minimalist pastebin where the server never sees what you paste. Text and attachments are encrypted in your browser, and the key travels only in the link you share, so anyone with the link can read the paste and your server cannot. Pastes can expire, burn after reading, or carry a password of their own. On StartOS, creating pastes needs a password you set, while anyone with a link can read.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/privatebin-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "2.1.1:0"
+      },
       "replaces": "Pastebin",
-      "short": "PrivateBin packaged for StartOS",
+      "short": "Pastebin that encrypts every paste in the browser",
       "title": "PrivateBin",
       "updated": "2026-11-13",
-      "upstreamRepo": "https://github.com/PrivateBin/PrivateBin"
+      "upstreamRepo": "https://github.com/PrivateBin/PrivateBin",
+      "website": "https://privatebin.info/"
     },
     "project-nomad": {
       "added": "2026-12-03",
@@ -9051,15 +9179,15 @@
       "id": "seerr",
       "license": "MIT",
       "long": "Discover movies and television, request additions to your Jellyfin library, and manage approvals. Optional Radarr and Sonarr connections automatically use their StartOS addresses and API keys. Discovery and metadata require internet access to TMDB.",
-      "otherRepos": [
-        "https://github.com/stupleb/seerr-startos"
-      ],
+      "otherRepos": [],
       "packageRepos": [
-        "https://github.com/Start9-Community/seerr-startos"
+        "https://github.com/Start9-Community/seerr-startos",
+        "https://github.com/stupleb/seerr-startos"
       ],
       "registries": {
         "community": "3.5.2:0",
-        "community-beta": "3.5.2:0"
+        "community-beta": "3.5.2:0",
+        "stupleb": "3.5.2:0"
       },
       "replaces": "—",
       "short": "Media discovery and requests for Jellyfin",
@@ -9157,12 +9285,12 @@
         "https://github.com/Maveth/filter_sidecar"
       ],
       "registries": {
-        "mempool-guide": "#sift:0.1.1:1"
+        "mempool-guide": "#sift:0.1.1:2"
       },
       "replaces": "—",
       "short": "Mark mempool transactions so Knots leaves them out of the block",
       "title": "Sift",
-      "updated": "2026-11-29",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/Maveth/filter_sidecar",
       "website": "https://github.com/Maveth/filter_sidecar"
     },
@@ -9448,22 +9576,27 @@
     "solidtime": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "donation": "https://github.com/sponsors/solidtime-io",
+      "iconSource": {
+        "icon": "blake3/2ftalsswdwv2oqmln5tuvrpuvarwgdaejtwhnklqowokfjlmyrjq.svg",
+        "registry": "stupleb"
+      },
       "id": "solidtime",
-      "lastPush": "2026-11-23",
       "license": "AGPL-3.0",
+      "long": "solidtime is an open-source time tracker for freelancers and teams: projects, clients, tasks, billable rates, reports and exports, with desktop and browser apps that sync to your own server.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/solidtime-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "0.23.0:0"
+      },
       "replaces": "Toggl Track, Clockify",
-      "short": "solidtime packaged for StartOS",
+      "short": "Track time across projects, clients and teams",
       "title": "solidtime",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/solidtime-io/solidtime"
+      "upstreamRepo": "https://github.com/solidtime-io/solidtime",
+      "website": "https://www.solidtime.io/"
     },
     "sonarr": {
       "added": "2026-11-20",
@@ -9520,7 +9653,7 @@
         "GitHub"
       ],
       "id": "sovereign-swap-relay",
-      "lastPush": "2026-11-19",
+      "lastPush": "2026-12-03",
       "license": "AGPL-3.0-or-later",
       "otherRepos": [],
       "packageRepos": [
@@ -9530,7 +9663,7 @@
       "replaces": "—",
       "short": "StartOS .s9pk for sovereign-swap-relay: a hardened Nostr relay for BTC/xBTC swap messages",
       "title": "Sovereign Swap Relay",
-      "updated": "2026-11-19",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/TwentyOneLife/sovereign-swap"
     },
     "spaces": {
@@ -9964,22 +10097,26 @@
     "strfry": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/kjynjtc3jqmpm7x4fqjbeudmahj3v65exloek7wuwi4aelse2x3a.svg",
+        "registry": "stupleb"
+      },
       "id": "strfry",
-      "lastPush": "2026-11-27",
       "license": "GPL-3.0",
+      "long": "strfry is a fast Nostr relay that keeps every event in an embedded database. Use it as your own relay, a relay for a group, or a public one. On StartOS you choose who can publish: only the public keys you list, those keys plus anyone tagging them, or anyone, and you can sell write access through a public sign-up page paid with LNbits or BTCPay Server. Anyone can read what it stores. Actions set the relay information clients show, import a public key's history from another relay, copy events from another strfry relay with negentropy sync, and delete events by author or ID.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/strfry-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "1.1.3:3"
+      },
       "replaces": "—",
-      "short": "strfry packaged for StartOS",
+      "short": "Nostr relay where you choose who can publish",
       "title": "strfry",
       "updated": "2026-11-27",
-      "upstreamRepo": "https://github.com/hoytech/strfry"
+      "upstreamRepo": "https://github.com/hoytech/strfry",
+      "website": "https://github.com/hoytech/strfry"
     },
     "supabase": {
       "added": "2026-11-20",
@@ -10155,35 +10292,39 @@
         "https://github.com/Start9-Community/tailscale-startos"
       ],
       "registries": {
-        "community": "1.104.7:1",
-        "community-beta": "1.104.7:1"
+        "community": "1.106.3:0",
+        "community-beta": "1.106.3:0"
       },
       "replaces": "—",
       "short": "Tailscale Serve and Funnel for your StartOS service interfaces",
       "title": "Tailscale",
-      "updated": "2026-11-20",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/tailscale/tailscale",
       "website": "https://tailscale.com/"
     },
     "teapot": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/2u7acktox6hmd77s2hdbsj6vcmnp5notfh7bvomr3l7ouwt2ns7a.png",
+        "registry": "stupleb"
+      },
       "id": "teapot",
-      "lastPush": "2026-11-23",
       "license": "AGPL-3.0-only",
+      "long": "teapot is a lightweight, privacy-focused frontend for Twitter/X. Browse profiles and posts with no JavaScript, no tracking, and no ads; subscribe to user timelines via RSS; and share links that render rich Discord embeds. Requires session tokens from a Twitter/X account (a throwaway account is recommended).",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/teapot-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "0.1.0:8"
+      },
       "replaces": "—",
-      "short": "teapot (privacy-focused Twitter/X frontend) for StartOS",
+      "short": "Privacy-focused Twitter/X frontend",
       "title": "teapot",
       "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/amaanq/teapot"
+      "upstreamRepo": "https://github.com/amaanq/teapot",
+      "website": "https://github.com/amaanq/teapot"
     },
     "test": {
       "added": "2026-11-20",
@@ -10313,13 +10454,13 @@
         "https://github.com/Start9Labs/tor-startos"
       ],
       "registries": {
-        "start9": "0.4.9.17:4",
-        "start9-beta": "0.4.9.17:4"
+        "start9": "0.4.9.18:0",
+        "start9-beta": "0.4.9.18:0"
       },
       "replaces": "—",
       "short": "Anonymity network for onion services and private browsing",
       "title": "Tor",
-      "updated": "2026-11-27",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor",
       "website": "https://www.torproject.org/"
     },
@@ -10343,35 +10484,40 @@
         "https://github.com/Start9Labs/tor-relay-startos"
       ],
       "registries": {
-        "start9": "0.4.9.17:3",
-        "start9-beta": "0.4.9.17:3"
+        "start9": "0.4.9.18:0",
+        "start9-beta": "0.4.9.18:0"
       },
       "replaces": "—",
       "short": "Run a non-exit Tor relay or an obfs4 bridge",
       "title": "Tor Relay",
-      "updated": "2026-11-29",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor",
       "website": "https://community.torproject.org/relay/"
     },
     "trek": {
       "added": "2026-11-25",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "donation": "https://ko-fi.com/mauriceboe",
+      "iconSource": {
+        "icon": "blake3/ponrim357vstami2gspwyitd66wvm2j637hloiszok7idffczehq.svg",
+        "registry": "stupleb"
+      },
       "id": "trek",
-      "lastPush": "2026-12-01",
       "license": "AGPL-3.0",
+      "long": "TREK is a collaborative trip planner: day-by-day plans with places on a map, flights, hotels and other bookings, budgets and shared costs, packing lists, to-dos and travel journals, edited together in real time. It exports to PDF, GPX and calendars, works offline as a phone web app, and lets AI apps read and edit trips over MCP.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/trek-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "5.2.2:0"
+      },
       "replaces": "TripIt, Wanderlog",
-      "short": "TREK packaged for StartOS",
+      "short": "Plan trips together, from bookings to packing lists",
       "title": "TREK",
       "updated": "2026-12-01",
-      "upstreamRepo": "https://github.com/liketrek/TREK"
+      "upstreamRepo": "https://github.com/liketrek/TREK",
+      "website": "https://liketrek.com/"
     },
     "trilium": {
       "added": "2026-11-20",
@@ -10447,22 +10593,26 @@
     "umami": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/4h4fvgaaglw3tpthixvsrj5o5hi7djssp3qqs5k5zubjnwwr7lkq.png",
+        "registry": "stupleb"
+      },
       "id": "umami",
-      "lastPush": "2026-11-23",
       "license": "MIT",
+      "long": "Umami counts visits, pages, referrers, countries and devices on your websites without cookies or collecting personal data. Add one script tag to a site and its traffic appears in a dashboard you host yourself.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/umami-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "3.5.1:1"
+      },
       "replaces": "Google Analytics",
-      "short": "Umami, privacy-focused web analytics, packaged for StartOS",
+      "short": "Simple, privacy-focused web analytics",
       "title": "Umami",
-      "updated": "2026-11-23",
-      "upstreamRepo": "https://github.com/umami-software/umami"
+      "updated": "2026-12-03",
+      "upstreamRepo": "https://github.com/umami-software/umami",
+      "website": "https://umami.is/"
     },
     "umbrel-bitcoin-ui": {
       "added": "2026-11-20",
@@ -10544,10 +10694,12 @@
     },
     "ups-watch": {
       "added": "2026-11-23",
-      "categories": [],
+      "categories": [
+        "Files and Productivity"
+      ],
       "iconSource": {
         "icon": "blake3/l24y7ouk5kl7jnfwj2a5yvb5djwjuvg7vmcbfyh5ektgl36ay7wa.svg",
-        "registry": "community-beta"
+        "registry": "community"
       },
       "id": "ups-watch",
       "license": "AGPL-3.0",
@@ -10558,6 +10710,7 @@
         "https://github.com/Start9-Community/ups-watch-startos"
       ],
       "registries": {
+        "community": "13.3.2:0",
         "community-beta": "13.3.2:0",
         "jessemarkowitz": "13.3.2:0",
         "jessemarkowitz-test": "13.3.2:0"
@@ -10565,7 +10718,7 @@
       "replaces": "—",
       "short": "History charts and power alerts for the UPS your server monitors",
       "title": "UPS Watch",
-      "updated": "2026-11-29",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/grafana/grafana",
       "website": "https://networkupstools.org/"
     },
@@ -10766,22 +10919,28 @@
     "vintage-story": {
       "added": "2026-11-29",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/qwv7kj7vvzmisss36jrp2vkvlj2j4kspdbnhtwl5f2halvrcbnta.png",
+        "registry": "community-beta"
+      },
       "id": "vintage-story",
-      "lastPush": "2026-11-29",
       "license": "LicenseRef-Proprietary",
-      "otherRepos": [],
-      "packageRepos": [
+      "long": "Host your own Vintage Story multiplayer world. Choose the server name, password, player limit and world seed, and manage the whitelist and admins from StartOS. Players need their own Vintage Story account.",
+      "otherRepos": [
         "https://github.com/Strange-Tape/vintage-story-startos"
       ],
-      "registries": {},
+      "packageRepos": [
+        "https://github.com/Start9-Community/vintage-story-startos"
+      ],
+      "registries": {
+        "community-beta": "1.22.7:3"
+      },
       "replaces": "—",
-      "short": "A vintage story server for startOS",
+      "short": "Dedicated server for the survival sandbox game Vintage Story",
       "title": "Vintage Story",
-      "updated": "2026-11-29",
-      "upstreamRepo": "https://www.vintagestory.at"
+      "updated": "2026-12-03",
+      "upstreamRepo": "https://www.vintagestory.at",
+      "website": "https://www.vintagestory.at/"
     },
     "vllm": {
       "added": "2026-11-20",
@@ -10948,22 +11107,26 @@
     "ytptube": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/hjang44icg75tgv5pdotyk2u5gx6yd4ex6t7f5dvvfszhfdta5kq.png",
+        "registry": "stupleb"
+      },
       "id": "ytptube",
-      "lastPush": "2026-12-01",
       "license": "MIT",
+      "long": "YTPTube is a web interface for yt-dlp that lets you download video and audio from YouTube and many other sites, with support for queued and concurrent downloads, scheduling, presets, and notifications.",
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/stupleb/ytptube-startos"
       ],
-      "registries": {},
+      "registries": {
+        "stupleb": "2.8.3:0"
+      },
       "replaces": "—",
-      "short": "YTPTube is a self-hosted WebUI for yt-dlp with concurrent downloads support, presets and scheduled tasks, packaged for StartOS",
+      "short": "Self-hosted web GUI for yt-dlp",
       "title": "YTPTube",
       "updated": "2026-12-01",
-      "upstreamRepo": "https://github.com/arabcoders/ytptube"
+      "upstreamRepo": "https://github.com/arabcoders/ytptube",
+      "website": "https://github.com/arabcoders/ytptube"
     },
     "zebrad": {
       "added": "2026-11-20",

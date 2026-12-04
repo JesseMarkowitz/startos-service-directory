@@ -261,11 +261,11 @@
     "long": "Blisspoint turns a bitcoin ASIC miner into an ordinary household appliance. Open it on your phone, see how much heat the miner is making, and slide its power up or down. The ceiling is captured from the miner on first connect and locked, so nobody can push the machine past how it was set up. Hashrate, power draw, chip temperature and fan speed refresh every few seconds, and one tap pauses or resumes mining. Many firmwares are supported through the open asic-rs library.",
     "marketingUrl": "https://github.com/heatpunk/blisspoint",
     "packageRepo": "https://github.com/Start9-Community/blisspoint-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-03",
     "short": "Run your bitcoin miner as a space heater, with one simple slider.",
     "title": "Blisspoint",
     "upstreamRepo": "https://github.com/heatpunk/blisspoint",
-    "version": "0.6.5:0"
+    "version": "0.6.5:12"
   },
   "bolt12-pay": {
     "categories": [
@@ -274,14 +274,14 @@
     "donationUrl": "https://geyser.fund/project/bolt12pay",
     "icon": "blake3/m2wlnmfpp4ise24b2jfwqjfoidxxbrdirqrnxiom36z4zcnzr3ga.png",
     "license": "mit",
-    "long": "BOLT12 Pay brings BOLT12 Offers to your StartOS LND node using an integrated LNDK runtime. Create and receive Lightning payments with BOLT12, BIP353, LNURL, Nostr, Zaps and NWC. Connect an existing Phoenixd wallet as an alternative or additional payment backend. Switch between LND and Phoenixd while preserving wallet assignments, payment history and NWC connections. The StartOS package requires LND; Phoenixd is optional and may run on another server.",
+    "long": "BOLT12 Pay is a self-hosted Bitcoin and Lightning payment and identity platform supporting independent LND and Phoenixd backends. Choose LND + LNDK, Phoenixd only, or both. Send and receive payments using BOLT11, BOLT12, BIP353, LNURL and BIP21. Manage your existing node's on-chain wallet with transaction fees, UTXO selection and fee acceleration, depending on backend capabilities. Includes transaction history, fiat valuations, CSV exports, Nostr identities, Zaps, Nostr Wallet Connect and an Android Companion with encrypted payment notifications. StartOS grants LND access only when requested.",
     "marketingUrl": "https://github.com/Alex71btc/lndk-pay",
     "packageRepo": "https://github.com/Start9-Community/bolt12-pay-startos",
-    "published": "2026-11-27",
-    "short": "Self-hosted Lightning payment server with BOLT12 support",
+    "published": "2026-12-03",
+    "short": "Self-hosted Lightning payments, on-chain management and Nostr identity",
     "title": "BOLT12 Pay",
     "upstreamRepo": "https://github.com/Alex71btc/lndk-pay",
-    "version": "0.3.32:1"
+    "version": "0.4.2:0"
   },
   "btctx": {
     "categories": [
@@ -550,11 +550,11 @@
     "long": "Frigate is an experimental Electrum server from the Sparrow Wallet team. It scans the blockchain for Silent Payments (BIP352) on behalf of wallets, using ephemeral client keys so the server never learns which payments belong to whom, and can offload the scan to a GPU. Pair it with Fulcrum or Electrs to serve ordinary address lookups alongside Silent Payments.",
     "marketingUrl": "https://github.com/sparrowwallet/frigate",
     "packageRepo": "https://github.com/Start9-Community/frigate-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-03",
     "short": "Electrum server with Silent Payments scanning",
     "title": "Frigate Electrum Server",
     "upstreamRepo": "https://github.com/sparrowwallet/frigate",
-    "version": "1.6.1:7"
+    "version": "1.6.2:0"
   },
   "fulcrum-bch": {
     "categories": [
@@ -748,6 +748,22 @@
     "title": "Keep",
     "upstreamRepo": "https://github.com/privkeyio/keep",
     "version": "0.14.1:0"
+  },
+  "keila": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": "https://github.com/sponsors/pentacent",
+    "icon": "blake3/oqcackrr2ymdl7i7kb47idbqdxnchzw5y3hzlj4t6gq2xom4z5va.svg",
+    "license": "AGPL-3.0",
+    "long": "Keila is an open-source alternative to Mailchimp. Manage contacts, build signup forms, write campaigns in a visual or Markdown editor, and send them through your own SMTP server or a provider such as Amazon SES, Mailgun, Postmark or Sendgrid. Subscribers open the links in your emails over the internet, so Keila needs a public domain, set up with StartTunnel or port forwarding.",
+    "marketingUrl": "https://www.keila.io/",
+    "packageRepo": "https://github.com/Start9-Community/keila-startos",
+    "published": "2026-12-03",
+    "short": "Open-source newsletter tool: write and send email campaigns",
+    "title": "Keila",
+    "upstreamRepo": "https://github.com/pentacent/keila",
+    "version": "0.40.2:0"
   },
   "kimai": {
     "categories": [
@@ -1482,11 +1498,11 @@
     "long": "Tailscale on StartOS runs the official Tailscale client as a persistent node and uses Tailscale Serve to expose selected StartOS service interfaces through it — privately on your tailnet, or publicly with Funnel. Sign the node in with an action — a sign-in link or an auth key, to Tailscale or a self-hosted control server such as Headscale — then add or remove a serve from any other service’s URL list. This does not put your whole StartOS host on the tailnet — only the interfaces you choose.",
     "marketingUrl": "https://tailscale.com/",
     "packageRepo": "https://github.com/Start9-Community/tailscale-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-03",
     "short": "Tailscale Serve and Funnel for your StartOS service interfaces",
     "title": "Tailscale",
     "upstreamRepo": "https://github.com/tailscale/tailscale",
-    "version": "1.104.7:1"
+    "version": "1.106.3:0"
   },
   "tunnelsats": {
     "categories": [
@@ -1520,6 +1536,22 @@
     "title": "Umbrel Bitcoin UI",
     "upstreamRepo": "https://github.com/Retropex/umbrel-bitcoin",
     "version": "1.2.0:1"
+  },
+  "ups-watch": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/l24y7ouk5kl7jnfwj2a5yvb5djwjuvg7vmcbfyh5ektgl36ay7wa.svg",
+    "license": "AGPL-3.0",
+    "long": "UPS Watch adds history and alerts to the UPS Monitor built into StartOS. It reads the uninterruptible power supply (UPS) your server already monitors and records battery charge, runtime, load and input voltage, so you can look back over days and weeks and see every power outage on a timeline. It sends a StartOS notification when the UPS switches to battery, when wall power returns, when the charge drops below a level you choose, and when the UPS stops answering. Alerts can also go to an ntfy topic or a webhook. Charts are shown in Grafana, with Prometheus storing the history. StartOS's own UPS Monitor still handles the safe shutdown; UPS Watch only reads.",
+    "marketingUrl": "https://networkupstools.org/",
+    "packageRepo": "https://github.com/Start9-Community/ups-watch-startos",
+    "published": "2026-12-03",
+    "short": "History charts and power alerts for the UPS your server monitors",
+    "title": "UPS Watch",
+    "upstreamRepo": "https://github.com/grafana/grafana",
+    "version": "13.3.2:0"
   },
   "utxoracle": {
     "categories": [

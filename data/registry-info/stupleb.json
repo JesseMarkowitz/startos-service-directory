@@ -1,0 +1,8 @@
+{
+  "description": "StuPleb's StartOS Registry",
+  "icon": "stupleb.jpg",
+  "name": "StuPleb Registry",
+  "signers": [
+    "StuPleb"
+  ]
+}

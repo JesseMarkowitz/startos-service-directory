@@ -114,11 +114,11 @@
     "long": "Reads the mempool of Bitcoin Knots on this server and marks the transactions the rules name. Knots then builds the block without them. The Sift page holds the rules. This package does not write bitcoin.conf and does not restart Knots. StartOS 0.4 only.",
     "marketingUrl": "https://github.com/Maveth/filter_sidecar",
     "packageRepo": "https://github.com/Maveth/filter_sidecar",
-    "published": "2026-11-29",
+    "published": "2026-12-04",
     "short": "Mark mempool transactions so Knots leaves them out of the block",
     "title": "Sift",
     "upstreamRepo": "https://github.com/Maveth/filter_sidecar",
-    "version": "#sift:0.1.1:1"
+    "version": "#sift:0.1.1:2"
   },
   "umbrel-bitcoin-ui": {
     "categories": [],

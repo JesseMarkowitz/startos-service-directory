@@ -260,11 +260,11 @@
     "long": "Blisspoint turns a bitcoin ASIC miner into an ordinary household appliance. Open it on your phone, see how much heat the miner is making, and slide its power up or down. The ceiling is captured from the miner on first connect and locked, so nobody can push the machine past how it was set up. Hashrate, power draw, chip temperature and fan speed refresh every few seconds, and one tap pauses or resumes mining. Many firmwares are supported through the open asic-rs library.",
     "marketingUrl": "https://github.com/heatpunk/blisspoint",
     "packageRepo": "https://github.com/Start9-Community/blisspoint-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-03",
     "short": "Run your bitcoin miner as a space heater, with one simple slider.",
     "title": "Blisspoint",
     "upstreamRepo": "https://github.com/heatpunk/blisspoint",
-    "version": "0.6.5:0"
+    "version": "0.6.5:12"
   },
   "bolt12-pay": {
     "categories": [],
@@ -526,11 +526,11 @@
     "long": "Frigate is an experimental Electrum server from the Sparrow Wallet team. It scans the blockchain for Silent Payments (BIP352) on behalf of wallets, using ephemeral client keys so the server never learns which payments belong to whom, and can offload the scan to a GPU. Pair it with Fulcrum or Electrs to serve ordinary address lookups alongside Silent Payments.",
     "marketingUrl": "https://github.com/sparrowwallet/frigate",
     "packageRepo": "https://github.com/Start9-Community/frigate-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-03",
     "short": "Electrum server with Silent Payments scanning",
     "title": "Frigate Electrum Server",
     "upstreamRepo": "https://github.com/sparrowwallet/frigate",
-    "version": "1.6.1:7"
+    "version": "1.6.2:0"
   },
   "fulcrum-bch": {
     "categories": [],
@@ -988,11 +988,11 @@
     "long": "Nomad Network is a communicator for the Reticulum mesh: end-to-end encrypted messages, a browser for pages hosted on other nodes, and live group chat, with no accounts and no central servers. On StartOS it runs around the clock as your own node. It hosts your pages and files, holds messages for your devices while they are offline, and routes traffic for your phone or laptop. Use it from a terminal in your browser.",
     "marketingUrl": "https://reticulum.network/",
     "packageRepo": "https://github.com/Start9-Community/nomadnet-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-04",
     "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
     "title": "Nomad Network",
     "upstreamRepo": "https://github.com/markqvist/NomadNet",
-    "version": "1.5.1:0"
+    "version": "1.5.2:0"
   },
   "nostr-vpn": {
     "categories": [],
@@ -1063,6 +1063,20 @@
     "title": "OpenCode",
     "upstreamRepo": "https://github.com/anomalyco/opencode",
     "version": "2.4.1:2"
+  },
+  "openhamclock": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/q3vpubkbnfsglbhrw3dqnoooozp73in6fh5gaenoxkij62rmzzia.png",
+    "license": "MIT",
+    "long": "OpenHamClock is a real-time dashboard for amateur radio operators, built in the spirit of HamClock. It shows solar and geomagnetic conditions, HF band predictions, DX cluster and Reverse Beacon spots, POTA and SOTA activations, satellites and weather on a world map, set up for your callsign and grid square. Open it on any screen on your network, and feed it from WSJT-X or N1MM on your LAN.",
+    "marketingUrl": "https://openhamclock.com/",
+    "packageRepo": "https://github.com/Start9-Community/openhamclock-startos",
+    "published": "2026-12-03",
+    "short": "Ham radio dashboard: space weather, band conditions and DX spots",
+    "title": "OpenHamClock",
+    "upstreamRepo": "https://github.com/accius/openhamclock",
+    "version": "26.11.2:0"
   },
   "openserp": {
     "categories": [],
@@ -1408,11 +1422,11 @@
     "long": "Tailscale on StartOS runs the official Tailscale client as a persistent node and uses Tailscale Serve to expose selected StartOS service interfaces through it — privately on your tailnet, or publicly with Funnel. Sign the node in with an action — a sign-in link or an auth key, to Tailscale or a self-hosted control server such as Headscale — then add or remove a serve from any other service’s URL list. This does not put your whole StartOS host on the tailnet — only the interfaces you choose.",
     "marketingUrl": "https://tailscale.com/",
     "packageRepo": "https://github.com/Start9-Community/tailscale-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-03",
     "short": "Tailscale Serve and Funnel for your StartOS service interfaces",
     "title": "Tailscale",
     "upstreamRepo": "https://github.com/tailscale/tailscale",
-    "version": "1.104.7:1"
+    "version": "1.106.3:0"
   },
   "tunnelsats": {
     "categories": [],
@@ -1469,6 +1483,20 @@
     "title": "UTXOracle",
     "upstreamRepo": "https://utxo.live/oracle",
     "version": "0.9.6:12"
+  },
+  "vintage-story": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/qwv7kj7vvzmisss36jrp2vkvlj2j4kspdbnhtwl5f2halvrcbnta.png",
+    "license": "LicenseRef-Proprietary",
+    "long": "Host your own Vintage Story multiplayer world. Choose the server name, password, player limit and world seed, and manage the whitelist and admins from StartOS. Players need their own Vintage Story account.",
+    "marketingUrl": "https://www.vintagestory.at/",
+    "packageRepo": "https://github.com/Start9-Community/vintage-story-startos",
+    "published": "2026-12-03",
+    "short": "Dedicated server for the survival sandbox game Vintage Story",
+    "title": "Vintage Story",
+    "upstreamRepo": "https://www.vintagestory.at",
+    "version": "1.22.7:3"
   },
   "wasabi-webtop": {
     "categories": [],

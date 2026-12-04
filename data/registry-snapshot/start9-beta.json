@@ -372,11 +372,11 @@
     "long": "ERPNext is a full double-entry accounting and business management suite: general ledger, accounts payable and receivable, bank reconciliation, invoicing, inventory, purchasing, and financial statements. It is a self-hosted alternative to QuickBooks and Xero, and includes a United States module with multi-state sales tax and 1099 vendor reporting. Every document type is reachable over a REST API, so payroll journals and itemized purchases can be imported from outside systems.",
     "marketingUrl": "https://frappe.io/erpnext",
     "packageRepo": "https://github.com/Start9Labs/erpnext-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-03",
     "short": "Accounting and business management for small companies",
     "title": "ERPNext",
     "upstreamRepo": "https://github.com/frappe/erpnext",
-    "version": "16.61.0:0"
+    "version": "16.62.0:0"
   },
   "filebrowser": {
     "categories": [],
@@ -540,11 +540,11 @@
     "long": "Open source home automation that puts local control and privacy first. Powered by a worldwide community of tinkerers and DIY enthusiasts",
     "marketingUrl": "https://homeassistant.io/",
     "packageRepo": "https://github.com/Start9Labs/home-assistant-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-03",
     "short": "Open source home automation that puts local control and privacy first",
     "title": "Home Assistant",
     "upstreamRepo": "https://github.com/home-assistant/core",
-    "version": "2026.11.3:0"
+    "version": "2026.12.0:0"
   },
   "i2pd": {
     "categories": [],
@@ -624,7 +624,7 @@
     "long": "Jitsi Meet is a free, open-source video conferencing platform that requires no account. Create or join meetings directly from your browser with end-to-end encryption support.",
     "marketingUrl": "https://jitsi.org/",
     "packageRepo": "https://github.com/Start9Labs/jitsi-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-03",
     "short": "Self-hosted video conferencing with Jitsi Meet",
     "title": "Jitsi Meet",
     "upstreamRepo": "https://github.com/jitsi/docker-jitsi-meet",
@@ -806,11 +806,11 @@
     "long": "n8n is a fair-code workflow automation platform. Connect hundreds of apps and services, automate repetitive tasks, and build AI-powered workflows with a visual, node-based editor — all self-hosted on your own server, with your data and credentials under your control.",
     "marketingUrl": "https://n8n.io/",
     "packageRepo": "https://github.com/Start9Labs/n8n-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-03",
     "short": "Self-hosted workflow automation with AI",
     "title": "n8n",
     "upstreamRepo": "https://github.com/n8n-io/n8n",
-    "version": "3.4.2:0"
+    "version": "3.4.3:0"
   },
   "navidrome": {
     "categories": [],
@@ -1016,11 +1016,11 @@
     "long": "PeerTube is a self-hosted alternative to YouTube. Publish videos and live streams on channels you own, transcoded for every screen, and federate with other PeerTube instances and the wider Fediverse so people can follow and comment from their own servers. Viewers share the video they are watching with each other over WebRTC, taking load off your server.",
     "marketingUrl": "https://joinpeertube.org/",
     "packageRepo": "https://github.com/Start9Labs/peertube-startos",
-    "published": "2026-11-13",
+    "published": "2026-12-03",
     "short": "Federated video hosting and live streaming with peer-to-peer playback",
     "title": "PeerTube",
     "upstreamRepo": "https://github.com/Chocobozzz/PeerTube",
-    "version": "8.3.2:0"
+    "version": "9.0.0:0"
   },
   "pocket-id": {
     "categories": [],
@@ -1366,11 +1366,11 @@
     "long": "Run onion services (.onion addresses) to make your installed apps accessible over the Tor network. Provides a SOCKS5 proxy your other services use to reach the Tor network.",
     "marketingUrl": "https://www.torproject.org/",
     "packageRepo": "https://github.com/Start9Labs/tor-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-03",
     "short": "Anonymity network for onion services and private browsing",
     "title": "Tor",
     "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor",
-    "version": "0.4.9.17:4"
+    "version": "0.4.9.18:0"
   },
   "tor-relay": {
     "categories": [],
@@ -1380,11 +1380,11 @@
     "long": "Contribute bandwidth to the Tor network as a non-exit relay, or help censored users connect as an obfs4 bridge. This package runs Tor only as a relay or bridge, never with onion services, and only on a public IPv4 you confirm, such as a VPS address routed to your server through StartTunnel. It keeps a separate identity for each mode and can import an existing relay identity. Run it only somewhere that shares no power, internet connection or location with a server hosting onion services, or the two can be linked.",
     "marketingUrl": "https://community.torproject.org/relay/",
     "packageRepo": "https://github.com/Start9Labs/tor-relay-startos",
-    "published": "2026-11-29",
+    "published": "2026-12-03",
     "short": "Run a non-exit Tor relay or an obfs4 bridge",
     "title": "Tor Relay",
     "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor",
-    "version": "0.4.9.17:3"
+    "version": "0.4.9.18:0"
   },
   "unmanic": {
     "categories": [],

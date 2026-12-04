@@ -91,3 +91,9 @@ name = "JesseMarkowitz Test Registry"
 url = "https://test-registry.markowitz.me/"
 operator = "3rdParty"
 channel = "test"
+
+[[registry]]
+slug = "stupleb"
+name = "StuPleb Registry"
+url = "https://startos.stupleb.xyz/"
+operator = "3rdParty"
