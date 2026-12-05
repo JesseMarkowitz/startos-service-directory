@@ -330,11 +330,11 @@
     "long": "Eclair is ACINQ’s implementation of the Lightning Network, the payment layer that settles Bitcoin transactions instantly and for a fraction of a cent. It is built for routing nodes: splicing, taproot channels and Bolt12 offers all landed here first, and ACINQ runs Eclair to serve the Phoenix wallet. Eclair has no web interface of its own — you drive it through its JSON API, from a dashboard such as Ride The Lightning or from the command line. It funds its channels from a wallet in your own Bitcoin node.",
     "marketingUrl": "https://acinq.co/",
     "packageRepo": "https://github.com/Start9Labs/eclair-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-04",
     "short": "A Scala implementation of the Lightning Network",
     "title": "Eclair",
     "upstreamRepo": "https://github.com/ACINQ/eclair",
-    "version": "0.14.7:0"
+    "version": "0.14.8:0"
   },
   "electrs": {
     "categories": [],
@@ -456,11 +456,11 @@
     "long": "Frappe Helpdesk turns customer email into a shared ticket queue your team works from. Tickets arrive by email or through a customer portal, get routed by assignment rules, and are tracked against service level agreements with response and resolution timers. Agents reply from the ticket thread, leave internal comments, and reuse saved replies; customers follow their own tickets and search a knowledge base of help articles. Self-hosting it keeps every support conversation — and the personal details customers put in them — on your own server.",
     "marketingUrl": "https://frappe.io/helpdesk",
     "packageRepo": "https://github.com/Start9Labs/frappe-helpdesk-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-04",
     "short": "Customer support ticketing with an email inbox and knowledge base",
     "title": "Frappe Helpdesk",
     "upstreamRepo": "https://github.com/frappe/helpdesk",
-    "version": "16.2.2:0"
+    "version": "16.3.0:0"
   },
   "fulcrum": {
     "categories": [],
@@ -498,11 +498,11 @@
     "long": "Ghost is a free and open source blogging platform written in JavaScript and distributed under the MIT License, designed to simplify the process of online publishing for individual bloggers as well as online publications.",
     "marketingUrl": "https://ghost.org/",
     "packageRepo": "https://github.com/Start9Labs/ghost-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-04",
     "short": "A self-hosted blogging platform",
     "title": "Ghost",
     "upstreamRepo": "https://github.com/TryGhost/ghost",
-    "version": "6.80.0:0"
+    "version": "6.81.0:0"
   },
   "gitea": {
     "categories": [],
@@ -694,11 +694,11 @@
     "long": "llama.cpp is a high-performance C/C++ runtime for running large language models in GGUF format. This package wraps the official `llama-server` binary, exposing an OpenAI-compatible HTTP API and built-in web chat UI. Pick a curated model preset sized for your hardware, or supply a custom HuggingFace GGUF — the server downloads weights on first start and serves them locally with no third-party calls.",
     "marketingUrl": "https://github.com/ggml-org/llama.cpp",
     "packageRepo": "https://github.com/Start9Labs/llama-cpp-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-04",
     "short": "OpenAI-compatible LLM inference server (llama.cpp)",
     "title": "llama.cpp",
     "upstreamRepo": "https://github.com/ggml-org/llama.cpp",
-    "version": "12110:2"
+    "version": "12977:0"
   },
   "lnbits": {
     "categories": [],
@@ -806,11 +806,11 @@
     "long": "n8n is a fair-code workflow automation platform. Connect hundreds of apps and services, automate repetitive tasks, and build AI-powered workflows with a visual, node-based editor — all self-hosted on your own server, with your data and credentials under your control.",
     "marketingUrl": "https://n8n.io/",
     "packageRepo": "https://github.com/Start9Labs/n8n-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-04",
     "short": "Self-hosted workflow automation with AI",
     "title": "n8n",
     "upstreamRepo": "https://github.com/n8n-io/n8n",
-    "version": "3.4.3:0"
+    "version": "3.4.4:0"
   },
   "navidrome": {
     "categories": [],
@@ -848,11 +848,11 @@
     "long": "The signaling server, Janus media server and TURN relay that let Nextcloud Talk hold calls with more than a handful of participants. Each participant sends their video once and the server forwards it to everyone else, instead of every browser sending to every other. Nextcloud configures Talk to use it automatically.",
     "marketingUrl": "https://nextcloud-talk.readthedocs.io/en/latest/quick-install/",
     "packageRepo": "https://github.com/Start9Labs/nextcloud-talk-hpb-startos",
-    "published": "2026-11-21",
+    "published": "2026-12-04",
     "short": "Group video calls for Nextcloud Talk",
     "title": "Nextcloud Talk HPB",
     "upstreamRepo": "https://github.com/strukturag/nextcloud-spreed-signaling",
-    "version": "2.2.0:2"
+    "version": "2.2.0:3"
   },
   "nextexplorer": {
     "categories": [],
@@ -1254,11 +1254,11 @@
     "long": "Stalwart is a modern mail server that speaks SMTP, IMAP, JMAP, POP3, ManageSieve, CalDAV, CardDAV and WebDAV, with a built-in spam filter, DKIM/SPF/DMARC, automatic TLS certificates and a web-based administration console. Host email for your own domain on your own server.",
     "marketingUrl": "https://stalw.art/",
     "packageRepo": "https://github.com/Start9Labs/stalwart-startos",
-    "published": "2026-11-30",
+    "published": "2026-12-04",
     "short": "All-in-one mail and collaboration server",
     "title": "Stalwart",
     "upstreamRepo": "https://github.com/stalwartlabs/stalwart",
-    "version": "1.2.2:0"
+    "version": "1.2.3:0"
   },
   "start9-pages": {
     "categories": [],

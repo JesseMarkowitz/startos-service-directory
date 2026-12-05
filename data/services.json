@@ -1,7 +1,7 @@
 {
   "forges": {
     "GitHub": {
-      "active": 482,
+      "active": 481,
       "ok": true,
       "repos": 603
     },
@@ -657,7 +657,7 @@
         "GitHub"
       ],
       "id": "bazarr",
-      "lastPush": "2026-12-03",
+      "lastPush": "2026-12-04",
       "license": "GPL-3.0",
       "otherRepos": [],
       "packageRepos": [
@@ -667,7 +667,7 @@
       "replaces": "—",
       "short": "Bazarr for StartOS",
       "title": "Bazarr",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/morpheus65535/bazarr"
     },
     "bch-asicseer": {
@@ -1147,7 +1147,7 @@
         "community-beta": "#knotssha:32.1:5",
         "mempool-guide": "#knots:29.5.1:3",
         "paulscode": "#knotssha:32.1:2",
-        "spectreworks": "#knots:29.5.1:2",
+        "spectreworks": "#knots:29.5.1:3",
         "start9": "32.1:7",
         "start9-beta": "32.1:7"
       },
@@ -1927,9 +1927,8 @@
         "GitHub"
       ],
       "id": "cert-warden",
-      "lastPush": "2026-10-27",
+      "lastPush": "2026-12-04",
       "license": "custom",
-      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Start9Labs/cert-warden-startos"
@@ -1938,7 +1937,7 @@
       "replaces": "—",
       "short": null,
       "title": "Cert Warden",
-      "updated": "2026-10-27",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/gregtwallace/certwarden"
     },
     "cesspool-pruned": {
@@ -2424,7 +2423,6 @@
       "id": "crossbill",
       "lastPush": "2026-11-10",
       "license": "Apache-2.0",
-      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/crossbill-wallet/crossbill-startos"
@@ -2999,13 +2997,13 @@
         "https://github.com/Start9Labs/eclair-startos"
       ],
       "registries": {
-        "start9": "0.14.7:0",
-        "start9-beta": "0.14.7:0"
+        "start9": "0.14.8:0",
+        "start9-beta": "0.14.8:0"
       },
       "replaces": "—",
       "short": "A Scala implementation of the Lightning Network",
       "title": "Eclair",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/ACINQ/eclair",
       "website": "https://acinq.co/"
     },
@@ -3642,13 +3640,13 @@
         "https://github.com/Start9Labs/frappe-helpdesk-startos"
       ],
       "registries": {
-        "start9": "16.2.2:0",
-        "start9-beta": "16.2.2:0"
+        "start9": "16.3.0:0",
+        "start9-beta": "16.3.0:0"
       },
       "replaces": "Zendesk, Freshdesk",
       "short": "Customer support ticketing with an email inbox and knowledge base",
       "title": "Frappe Helpdesk",
-      "updated": "2026-11-27",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/frappe/helpdesk",
       "website": "https://frappe.io/helpdesk"
     },
@@ -3948,13 +3946,13 @@
         "https://github.com/Start9Labs/ghost-startos"
       ],
       "registries": {
-        "start9": "6.80.0:0",
-        "start9-beta": "6.80.0:0"
+        "start9": "6.81.0:0",
+        "start9-beta": "6.81.0:0"
       },
       "replaces": "Substack, Medium",
       "short": "A self-hosted blogging platform",
       "title": "Ghost",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/TryGhost/ghost",
       "website": "https://ghost.org/"
     },
@@ -4376,7 +4374,7 @@
         "GitHub"
       ],
       "id": "helix-home",
-      "lastPush": "2026-08-12",
+      "lastPush": "2026-12-04",
       "license": "MIT",
       "noBuild": true,
       "otherRepos": [],
@@ -4387,7 +4385,7 @@
       "replaces": "—",
       "short": "wrapper for building a [service].s9pk",
       "title": "Hello World",
-      "updated": "2026-08-12",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "hello-world": {
@@ -4398,7 +4396,7 @@
         "GitHub"
       ],
       "id": "hello-world",
-      "lastPush": "2026-10-07",
+      "lastPush": "2026-12-04",
       "license": "MIT",
       "otherRepos": [],
       "packageRepos": [
@@ -4409,7 +4407,7 @@
       "replaces": "—",
       "short": "wrapper for building a [service].s9pk",
       "title": "Hello World",
-      "updated": "2026-10-07",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
     "hermes": {
@@ -5913,13 +5911,13 @@
         "https://github.com/Start9Labs/llama-cpp-startos"
       ],
       "registries": {
-        "start9": "12110:2",
-        "start9-beta": "12110:2"
+        "start9": "12977:0",
+        "start9-beta": "12977:0"
       },
       "replaces": "OpenAI API",
       "short": "OpenAI-compatible LLM inference server (llama.cpp)",
       "title": "llama.cpp",
-      "updated": "2026-11-28",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/ggml-org/llama.cpp",
       "website": "https://github.com/ggml-org/llama.cpp"
     },
@@ -6686,13 +6684,13 @@
         "https://github.com/Start9Labs/n8n-startos"
       ],
       "registries": {
-        "start9": "3.4.3:0",
-        "start9-beta": "3.4.3:0"
+        "start9": "3.4.4:0",
+        "start9-beta": "3.4.4:0"
       },
       "replaces": "Zapier, Make",
       "short": "Self-hosted workflow automation with AI",
       "title": "n8n",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/n8n-io/n8n",
       "website": "https://n8n.io/"
     },
@@ -6874,7 +6872,9 @@
     },
     "nextcloud-talk-hpb": {
       "added": "2026-11-20",
-      "categories": [],
+      "categories": [
+        "Files and Productivity"
+      ],
       "iconSource": {
         "icon": "blake3/scdgryjindayc5iji47izhjyiery27mwymj76i52l5ost6yl4n5q.svg",
         "registry": "start9"
@@ -6887,13 +6887,13 @@
         "https://github.com/Start9Labs/nextcloud-talk-hpb-startos"
       ],
       "registries": {
-        "start9": "2.2.0:2",
-        "start9-beta": "2.2.0:2"
+        "start9": "2.2.0:3",
+        "start9-beta": "2.2.0:3"
       },
       "replaces": "Zoom, Google Meet",
       "short": "Group video calls for Nextcloud Talk",
       "title": "Nextcloud Talk HPB",
-      "updated": "2026-11-22",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/strukturag/nextcloud-spreed-signaling",
       "website": "https://nextcloud-talk.readthedocs.io/en/latest/quick-install/"
     },
@@ -9929,13 +9929,13 @@
         "https://github.com/Start9Labs/stalwart-startos"
       ],
       "registries": {
-        "start9": "1.2.2:0",
-        "start9-beta": "1.2.2:0"
+        "start9": "1.2.3:0",
+        "start9-beta": "1.2.3:0"
       },
       "replaces": "Google Workspace, Microsoft 365",
       "short": "All-in-one mail and collaboration server",
       "title": "Stalwart",
-      "updated": "2026-11-30",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/stalwartlabs/stalwart",
       "website": "https://stalw.art/"
     },
@@ -11008,9 +11008,7 @@
       "id": "vintage-story",
       "license": "LicenseRef-Proprietary",
       "long": "Host your own Vintage Story multiplayer world. Choose the server name, password, player limit and world seed, and manage the whitelist and admins from StartOS. Players need their own Vintage Story account.",
-      "otherRepos": [
-        "https://github.com/Strange-Tape/vintage-story-startos"
-      ],
+      "otherRepos": [],
       "packageRepos": [
         "https://github.com/Start9-Community/vintage-story-startos"
       ],
@@ -11173,9 +11171,8 @@
         "GitHub"
       ],
       "id": "wordpress",
-      "lastPush": "2026-11-04",
+      "lastPush": "2026-12-04",
       "license": "GPL-2.0-or-later",
-      "noBuild": true,
       "otherRepos": [],
       "packageRepos": [
         "https://github.com/Start9Labs/wordpress-startos"
@@ -11184,7 +11181,7 @@
       "replaces": "Squarespace, Wix",
       "short": "WordPress on StartOS — host multiple WordPress sites, each with its own database and hostname",
       "title": "WordPress",
-      "updated": "2026-11-04",
+      "updated": "2026-12-04",
       "upstreamRepo": "https://github.com/WordPress/WordPress"
     },
     "ytptube": {
