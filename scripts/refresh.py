@@ -1115,8 +1115,9 @@ def main():
     data = site_data(result, registries, as_of)
     write_site(data)
     write_csv(data)
+    # Only services on a registry need a "replaces"; the site hides the rest by default.
     missing = [s["id"] for s in result["services"].values()
-               if not s.get("exclude") and not s.get("replaces")]
+               if s["registries"] and not s.get("exclude") and not s.get("replaces")]
     print(f"services: {len(result['services'])}; without a curated 'replaces': {len(missing)}",
           file=sys.stderr)
 

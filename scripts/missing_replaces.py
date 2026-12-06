@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Print the Markdown for the rolling PR body: how many listed services still have no curated
-`replaces`, and a ready-to-fill curated.toml block for each one.
+"""Print the Markdown for the rolling PR body: how many services on a registry still have no
+curated `replaces`, and a ready-to-fill curated.toml block for each one. Services that are not on
+a registry don't need one (the site hides them by default); add one for them only if you want to.
 
 Each block carries the service's description, its upstream's own GitHub description (fetched
 here, one API call per GitHub-hosted upstream) and both repository links, so filling it in is a
@@ -38,8 +39,9 @@ def one_line(text: str | None) -> str:
 
 def main() -> None:
     services = json.loads((DATA / "services.json").read_text())["services"]
-    missing = [s for s in services.values() if not s.get("exclude") and not s.get("replaces")]
-    print(f'Services without a curated "replaces" entry: {len(missing)}')
+    missing = [s for s in services.values()
+               if s.get("registries") and not s.get("exclude") and not s.get("replaces")]
+    print(f'Services on a registry without a curated "replaces" entry: {len(missing)}')
     if not missing:
         return
     token = gh_token()

@@ -45,7 +45,9 @@ jobs:
           git add -A
           git commit -m "Refresh service list ($today)"
           git push -f origin "$branch"
-          # The count plus a ready-to-fill curated.toml block for each service still missing one.
+          # What the refresh adds, removes and changes compared with main (the branch is main + this run).
+          summary=$(python3 scripts/pr_summary.py HEAD~1)
+          # The count plus a ready-to-fill curated.toml block for each registry service still missing one.
           missing=$(python3 scripts/missing_replaces.py)
           # Icons are summed up in one line: listing each file could overrun the PR body's size limit.
           stat=$(git diff --stat HEAD~1 -- . ':(exclude)docs/icons')
@@ -53,7 +55,7 @@ jobs:
           if [ "$icons" -gt 0 ]; then
             stat=$(printf '%s\n%s service icon file(s) added, changed or removed in docs/icons/' "$stat" "$icons")
           fi
-          body=$(printf 'Automated daily refresh, last updated %s. Each run replaces this branch, so this PR always holds every change not yet merged.\n\nReview before merging: new entries are unvetted.\n\n```\n%s\n```\n\n%s\n' "$today" "$stat" "$missing")
+          body=$(printf 'Automated daily refresh, last updated %s. Each run replaces this branch, so this PR always holds every change not yet merged.\n\nReview before merging: new entries are unvetted.\n\n%s\n\n%s\n\n<details><summary>Files changed</summary>\n\n```\n%s\n```\n\n</details>\n' "$today" "$summary" "$missing" "$stat")
           if gh pr view "$branch" --json state --jq .state 2>/dev/null | grep -q OPEN; then
             gh pr edit "$branch" --title "Refresh service list (through $today)" --body "$body"
           else

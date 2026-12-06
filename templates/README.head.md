@@ -38,9 +38,11 @@ product it's an alternative to. Registries are listed below; services are on the
   labelled *No published build* on the site. [Codeberg](https://codeberg.org) does not allow automated or AI tools to search its repositories, so if you are developing StartOS services on Codeberg, you need to provide that information to us manually: open an issue or a pull request.
   Know of another public code host worth searching? Open an issue.
 - **"Open-source alternative to"** entries are written by hand in [`curated.toml`](curated.toml) and are
-  opinion, not a feature-for-feature claim.
+  opinion, not a feature-for-feature claim. Every service on a registry gets one; a service found
+  only on a code host may have none.
 - A scheduled GitHub Action reruns the refresh daily and keeps one pull request open with every change not yet merged.
-  Changes reach the list only after a person reviews and merges them.
+  Its description summarises the new, removed and changed services. Changes reach the list only after a person
+  reviews and merges them.
 
 ## How services are listed and labelled
 
