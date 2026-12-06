@@ -22,6 +22,7 @@
   "azerothcore": "2026-11-20",
   "balanceofsatoshis": "2026-11-20",
   "bark-web": "2026-11-20",
+  "basicswap": "2026-12-06",
   "bazarr": "2026-11-20",
   "bch-asicseer": "2026-11-20",
   "bch-elopool": "2026-11-20",
@@ -410,6 +411,7 @@
   "satsage": "2026-11-20",
   "scoredrop": "2026-11-20",
   "scriptwerk": "2026-11-20",
+  "scruple": "2026-12-06",
   "searxng": "2026-11-20",
   "seerr": "2026-11-20",
   "seerrng": "2026-11-20",
@@ -440,6 +442,7 @@
   "sparrow-webtop": "2026-11-20",
   "spcommit-checkpoint": "2026-11-20",
   "specter": "2026-11-20",
+  "splash-monitor-agent": "2026-12-06",
   "splayed": "2026-11-20",
   "spliit": "2026-11-20",
   "stalwart": "2026-11-20",
@@ -497,5 +500,7 @@
   "wisp": "2026-11-20",
   "wordpress": "2026-11-20",
   "ytptube": "2026-11-20",
+  "zcash": "2026-12-06",
+  "zcash-dashboard": "2026-12-06",
   "zebrad": "2026-11-20"
 }

@@ -678,11 +678,11 @@
     "long": "Bitcoin Control Center is privacy-first accounting for your stack. Connect hardware wallets, watch-only accounts, exchanges, and ETFs to track Bitcoin balances over time. Be your own bank with cryptographically verified proof-of-ownership statements. Self-custody balances come from your own Electrum server, and your data stays local.",
     "marketingUrl": "https://www.bitcoincontrolcenter.com/",
     "packageRepo": "https://github.com/Start9-Community/hoseki-sentinel-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-05",
     "short": "Privacy-first Bitcoin accounting for your stack",
     "title": "Bitcoin Control Center",
     "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
-    "version": "1.4.5:0"
+    "version": "1.4.6:0"
   },
   "inbucket": {
     "categories": [
