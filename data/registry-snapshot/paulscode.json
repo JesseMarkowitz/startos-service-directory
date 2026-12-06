@@ -115,11 +115,11 @@
     "long": "Enables a user to self host an Electrum server without keeping a full copy of the blockchain, so Bitcoin may stay pruned. Blocks that Bitcoin has already discarded are fetched on demand through the RPC proxy that the Bitcoin service runs whenever pruning is enabled. The server indexes the entire Bitcoin blockchain, and the resulting index enables fast queries for any given user wallet, allowing the user to keep real-time track of balances and transaction history using the Electrum wallet. Since it runs on the users own machine, there is no need for the wallet to communicate with external Electrum servers, thus preserving the privacy of the users addresses and balances.",
     "marketingUrl": "https://github.com/romanz/electrs/",
     "packageRepo": "https://github.com/paulscode/electrs-pruned-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-05",
     "short": "An efficient re-implementation of Electrum Server in Rust, for pruned Bitcoin nodes",
     "title": "Electrs Pruned",
     "upstreamRepo": "https://github.com/romanz/electrs",
-    "version": "0.11.1:49"
+    "version": "0.11.1:51"
   },
   "frigate-blake2b-companion": {
     "categories": [
@@ -297,11 +297,11 @@
     "long": "Lightning Fork is a fork of LND (Lightning Network Daemon) that follows the Bitcoin BLAKE2b chain: the Bitcoin Knots hard fork that replaced SHA256d proof of work with BLAKE2b at block 961640 on 30 August 2026. It creates and closes channels, routes payments, sends and receives over the Lightning Network on that chain, and keeps a fully validated channel graph, exactly as LND does on the SHA256 chain.\n\nThe BLAKE2b chain shares its history, addresses and keys with the SHA256 chain, so a Lightning node cannot tell the two apart by any ordinary check. Lightning Fork therefore refuses to start against a node on the SHA256d chain, and marks its peer handshakes, invoices and offers with a required feature bit that a Lightning node or wallet on the SHA256 chain following the specification refuses, and refuses any invoice or offer without it. Nothing here can connect to, pay, or be paid from the SHA256 chain's Lightning network by accident.\n\nIt runs against a Bitcoin Knots node (29.4.1 or later) or the Bitcoin Knots (BLAKE2b) Companion, chosen under Select Node. The Chain Identity health check shows which chain the node is on.",
     "marketingUrl": "https://github.com/paulscode/lightning-fork",
     "packageRepo": "https://github.com/paulscode/lightning-fork-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-05",
     "short": "A Lightning Network node for the Bitcoin BLAKE2b chain, forked from LND",
     "title": "Lightning Fork",
     "upstreamRepo": "https://github.com/paulscode/lightning-fork",
-    "version": "0.21.8-beta.24.4:0"
+    "version": "0.21.8-beta.24.5:0"
   },
   "mempool-pruned": {
     "categories": [
@@ -313,11 +313,11 @@
     "long": "Mempool is a fully featured visualizer, explorer, and API service that runs locally on your server, an open source project developed and operated for the benefit of the Bitcoin community, with a focus on the emerging transaction fee market to help our transition into a multi-layer ecosystem.",
     "marketingUrl": "https://mempool.space/",
     "packageRepo": "https://github.com/paulscode/mempool-pruned-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-05",
     "short": "Be your own explorer® with The Mempool Open Source Project®",
     "title": "Mempool Pruned",
     "upstreamRepo": "https://github.com/mempool/mempool",
-    "version": "3.3.2:5"
+    "version": "3.3.2:6"
   },
   "outcrop": {
     "categories": [
