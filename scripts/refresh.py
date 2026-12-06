@@ -704,7 +704,7 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
     parts = [
         title,
         "",
-        f"**Browse all {len(services)} services:** {site} (search, filter, sort, choose columns) · "
+        f"**Browse the {len(on_reg)} services on registries:** {site} (search, filter, sort, choose columns) · "
         "**Download:** [CSV](data/services.csv) · [JSON](data/services.json)",
         "",
         "> [!TIP]",
@@ -736,18 +736,22 @@ def render(result: dict, registries: list[dict], as_of: str, embed: bool = False
         "",
         "## Services",
         "",
-        f"The full list of {len(services)} services is on the site: {site}. "
+        f"The services are on the site: {site}. "
         f"{len(on_reg)} are on at least one registry above ({len(pre_only)} of them only on a beta or test "
-        f"registry); {len(gh_only)} are public `*-startos` "
+        "registry), and those are what the site shows. "
+        f"It also keeps {len(gh_only)} public `*-startos` "
         "repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any "
-        "registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left "
-        f"out). {len(no_build)} of those have no release with a `.s9pk` file attached, which often means "
-        "the package is still being built; the site labels them *No published build*. "
+        "registry, so you can see who else has packaged a service. They are hidden until you tick "
+        "*Include services not on a registry* (you would have to download or build them and sideload them "
+        f"yourself; older 0.3.x wrappers are left out). {len(no_build)} of those have no release with a "
+        "`.s9pk` file attached, which often means the package is still being built; the site labels them "
+        "*No published build*. "
         f"Across the whole list, {len(staged)} services call themselves alpha, beta, experimental or similar, and are labelled with that word. "
         "The same data is in [`data/services.csv`](data/services.csv) and "
         "[`data/services.json`](data/services.json).",
         "",
-        f"**{len(new)} added to the list in the past {NEW_DAYS} days** (since {since}). On the site, "
+        f"**{len(new)} added to the list in the past {NEW_DAYS} days** (since {since}; "
+        f"{sum(1 for s in new if s['registries'])} on a registry). On the site, "
         "tick *Added in the past week* or sort by the **Added** column. Added is the date a service "
         "first appeared here, not its release date.",
         "",
@@ -1051,7 +1055,8 @@ def write_site(data: dict) -> None:
     page = (ROOT / "templates" / "site.html").read_text()
     blob = json.dumps(data, ensure_ascii=False, sort_keys=True).replace("</", "<\\/")
     # Link previews (Open Graph) are read without running the page's script, so the counts go in here.
-    summary = (f"{len(data['services'])} StartOS services and {len(data['registries'])} registries in one "
+    on_reg = sum(1 for s in data["services"] if s["onRegistry"])
+    summary = (f"{on_reg} services from {len(data['registries'])} StartOS registries in one "
                "searchable list: where each is found, its packaging code, the project it wraps and "
                "what it replaces. Not approved by Start9.")
     page = page.replace("{{SUMMARY}}", summary).replace("{{SITE_URL}}", SITE_URL)

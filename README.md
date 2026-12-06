@@ -1,6 +1,6 @@
 # StartOS Service Directory
 
-**Browse all 474 services:** [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/) (search, filter, sort, choose columns) · **Download:** [CSV](data/services.csv) · [JSON](data/services.json)
+**Browse the 299 services on registries:** [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/) (search, filter, sort, choose columns) · **Download:** [CSV](data/services.csv) · [JSON](data/services.json)
 
 > [!TIP]
 > Looking for something? Open the [service list](https://jessemarkowitz.github.io/startos-service-directory/) and type a service name, a registry name, a category, or a word like *bitcoin* or *photos* into its filter box.
@@ -36,7 +36,9 @@ product it's an alternative to. Registries are listed below; services are on the
   about itself in its manifest. They are not checked against anything else.
 - **Code hosts.** [GitHub](https://github.com) and [GitLab](https://gitlab.com) are searched for public repositories named `*-startos`. That
   adds packages that aren't on any registry, as long as they target StartOS 0.4 and were pushed to
-  in the last 12 months. Repos whose manifest is still titled "Hello World" are left
+  in the last 12 months. They are kept for reference, to show who else has packaged a service: the
+  site hides them until you tick *Include services not on a registry* or choose a code host as the
+  source, and then lists them below the registry services. Repos whose manifest is still titled "Hello World" are left
   out as unfinished. A package with no release that has a `.s9pk` file attached is still listed,
   labelled *No published build* on the site. [Codeberg](https://codeberg.org) does not allow automated or AI tools to search its repositories, so if you are developing StartOS services on Codeberg, you need to provide that information to us manually: open an issue or a pull request.
   Know of another public code host worth searching? Open an issue.
@@ -51,8 +53,15 @@ product it's an alternative to. Registries are listed below; services are on the
 `*-startos` that target StartOS 0.4 (a `startos/` folder), are not archived or forks, and were
 pushed to in the last 12 months. Each package repository is one listing (registries publishing the
 same repository share it), so packages that use the same ID but come from different repositories,
-such as Bitcoin Core and the Bitcoin Knots packages, are listed separately. An author's own
-repository joins the listing of the registry package that was forked from it.
+such as Bitcoin Core and the Bitcoin Knots packages, are listed separately. Each shows who packaged
+it after its name ("Syncthing · paulscode"), and its details list every other package with that ID,
+on a registry or not. The package that first held the ID keeps it; the others get `<id>~<owner>`,
+which never changes once given. An author's own repository joins the listing of the registry
+package that was forked from it, shown as a related repo.
+
+**Shown:** the site's counts, newest services and table cover services on a registry. Services that
+are not on a registry are hidden until you ask for them (*Include services not on a registry*, or a
+code host as the source); a search that matches only hidden ones offers to show them.
 
 **Left out:** StartOS 0.3.x wrappers, archived repositories, forks, repositories idle for 12 months,
 manifests still titled "Hello World", and entries removed by hand (templates, test builds, personal
@@ -123,9 +132,9 @@ These carry pre-release builds for people testing them. Don't add them to a serv
 
 ## Services
 
-The full list of 474 services is on the site: [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/). 299 are on at least one registry above (12 of them only on a beta or test registry); 175 are public `*-startos` repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left out). 77 of those have no release with a `.s9pk` file attached, which often means the package is still being built; the site labels them *No published build*. Across the whole list, 7 services call themselves alpha, beta, experimental or similar, and are labelled with that word. The same data is in [`data/services.csv`](data/services.csv) and [`data/services.json`](data/services.json).
+The services are on the site: [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/). 299 are on at least one registry above (12 of them only on a beta or test registry), and those are what the site shows. It also keeps 175 public `*-startos` repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any registry, so you can see who else has packaged a service. They are hidden until you tick *Include services not on a registry* (you would have to download or build them and sideload them yourself; older 0.3.x wrappers are left out). 77 of those have no release with a `.s9pk` file attached, which often means the package is still being built; the site labels them *No published build*. Across the whole list, 7 services call themselves alpha, beta, experimental or similar, and are labelled with that word. The same data is in [`data/services.csv`](data/services.csv) and [`data/services.json`](data/services.json).
 
-**13 added to the list in the past 7 days** (since 2026-11-29). On the site, tick *Added in the past week* or sort by the **Added** column. Added is the date a service first appeared here, not its release date.
+**13 added to the list in the past 7 days** (since 2026-11-29; 8 on a registry). On the site, tick *Added in the past week* or sort by the **Added** column. Added is the date a service first appeared here, not its release date.
 
 Code hosts searched:
 

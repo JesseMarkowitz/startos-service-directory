@@ -31,7 +31,9 @@ product it's an alternative to. Registries are listed below; services are on the
   about itself in its manifest. They are not checked against anything else.
 - **Code hosts.** [GitHub](https://github.com) and [GitLab](https://gitlab.com) are searched for public repositories named `*-startos`. That
   adds packages that aren't on any registry, as long as they target StartOS 0.4 and were pushed to
-  in the last 12 months. Repos whose manifest is still titled "Hello World" are left
+  in the last 12 months. They are kept for reference, to show who else has packaged a service: the
+  site hides them until you tick *Include services not on a registry* or choose a code host as the
+  source, and then lists them below the registry services. Repos whose manifest is still titled "Hello World" are left
   out as unfinished. A package with no release that has a `.s9pk` file attached is still listed,
   labelled *No published build* on the site. [Codeberg](https://codeberg.org) does not allow automated or AI tools to search its repositories, so if you are developing StartOS services on Codeberg, you need to provide that information to us manually: open an issue or a pull request.
   Know of another public code host worth searching? Open an issue.
@@ -46,8 +48,15 @@ product it's an alternative to. Registries are listed below; services are on the
 `*-startos` that target StartOS 0.4 (a `startos/` folder), are not archived or forks, and were
 pushed to in the last 12 months. Each package repository is one listing (registries publishing the
 same repository share it), so packages that use the same ID but come from different repositories,
-such as Bitcoin Core and the Bitcoin Knots packages, are listed separately. An author's own
-repository joins the listing of the registry package that was forked from it.
+such as Bitcoin Core and the Bitcoin Knots packages, are listed separately. Each shows who packaged
+it after its name ("Syncthing · paulscode"), and its details list every other package with that ID,
+on a registry or not. The package that first held the ID keeps it; the others get `<id>~<owner>`,
+which never changes once given. An author's own repository joins the listing of the registry
+package that was forked from it, shown as a related repo.
+
+**Shown:** the site's counts, newest services and table cover services on a registry. Services that
+are not on a registry are hidden until you ask for them (*Include services not on a registry*, or a
+code host as the source); a search that matches only hidden ones offers to show them.
 
 **Left out:** StartOS 0.3.x wrappers, archived repositories, forks, repositories idle for 12 months,
 manifests still titled "Hello World", and entries removed by hand (templates, test builds, personal

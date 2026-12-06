@@ -246,6 +246,15 @@ td.date { white-space: nowrap; color: var(--muted); font-variant-numeric: tabula
 /* clickable rows */
 #svc-table tbody tr { cursor: pointer; }
 #svc-table tbody tr:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+/* services not on a registry: hidden unless asked for, then shown below a divider and muted */
+#svc-table tbody tr.divider { cursor: default; background: var(--head); }
+#svc-table tbody tr.divider:hover { background: var(--head); }
+tr.divider td { padding: 12px 14px; font-size: 0.88em; color: var(--muted); border-top: 2px solid var(--line-strong); }
+tr.divider b { color: var(--fg); }
+tr.offreg .title { color: var(--muted); }
+tr.offreg .avatar { filter: grayscale(.7); opacity: .7; }
+.linkbtn { height: auto; padding: 0; border: 0; background: none; color: var(--accent); font-weight: 500; font-size: inherit; }
+.linkbtn:hover { text-decoration: underline; }
 
 /* detail panel */
 .scrim { position: fixed; inset: 0; background: rgba(10, 12, 20, .45); z-index: 40; opacity: 0;
@@ -317,6 +326,7 @@ footer ul { margin: 0; padding-left: 18px; }
     text-transform: uppercase; letter-spacing: 0.04em; color: var(--faint); }
   #svc-table td.first::before { display: none; }
   #svc-table td.first { padding-bottom: 6px; }
+  #svc-table tr.divider { display: block; padding: 12px 14px; }
   .svc { max-width: none; }
 }
 </style>
@@ -327,7 +337,7 @@ footer ul { margin: 0; padding-left: 18px; }
     <a class="brand" href="#top"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3730a3"/><stop offset="1" stop-color="#0e7490"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#lg)"/><rect x="14" y="14" width="15" height="15" rx="4" fill="#fff"/><rect x="35" y="14" width="15" height="15" rx="4" fill="#fff" opacity=".55"/><rect x="14" y="35" width="15" height="15" rx="4" fill="#fff" opacity=".55"/><rect x="35" y="35" width="15" height="15" rx="4" fill="#fff"/></svg><span><span class="full">StartOS </span>Service Directory</span></a>
     <nav aria-label="Sections">
       <a id="reg-link" href="#registries">Registries</a>
-      <a id="all-link" href="#services">All services</a>
+      <a id="all-link" href="#services">Services</a>
       <a id="new-link" href="#services">Services added in past week</a>
       <a id="fix-link" href="#">Corrections, Additions, Removals</a>
       <a id="repo-link" href="#">Source</a>
@@ -338,10 +348,11 @@ footer ul { margin: 0; padding-left: 18px; }
 <div class="hero" id="top">
   <div class="container">
     <h1>StartOS Service Directory</h1>
-    <p class="lede">Every StartOS service I could find: which registry carries it or which code host it lives on,
-    where its packaging code is, the open-source project it wraps, and the paid product it's an alternative to.</p>
+    <p class="lede">Every service on the StartOS registries I could find: which registries carry it, where its
+    packaging code is, the open-source project it wraps, and the paid product it's an alternative to.
+    Packages found only as source code on GitHub or GitLab are kept for reference and shown when you ask for them.</p>
     <div class="stats">
-      <a class="stat" href="#services" id="stat-svc-link"><span class="txt"><b id="stat-svc">—</b><span class="lbl">Browse all services</span></span><span class="go" aria-hidden="true">→</span></a>
+      <a class="stat" href="#services" id="stat-svc-link"><span class="txt"><b id="stat-svc">—</b><span class="lbl">Browse services on registries</span></span><span class="go" aria-hidden="true">→</span></a>
       <a class="stat" href="#registries" id="stat-reg-link"><span class="txt"><b id="stat-reg">—</b><span class="lbl">View registries</span></span><span class="go" aria-hidden="true">→</span></a>
       <a class="stat" href="#services" id="stat-new-link"><span class="txt"><b id="stat-new">—</b><span class="lbl">Added in the past week</span></span><span class="go" aria-hidden="true">→</span></a>
     </div>
@@ -361,7 +372,8 @@ footer ul { margin: 0; padding-left: 18px; }
     contains.</strong> The only services I have tested and approved are the ones on my own registry.</p>
     <p>It mixes finished releases with unfinished work. Labels mark what can be detected:
     <span class="badge pre">Beta only</span> for a service found only on a beta or test registry,
-    <span class="badge nobuild">No published build</span> for source code with nothing released, and
+    <span class="badge nobuild">No published build</span> for source code with nothing released (services
+    that are not on a registry are hidden unless you ask for them), and
     <span class="badge stage">Alpha</span> <span class="badge stage">Experimental</span> and similar for a
     service whose author says it is unfinished. A service with no label has not been vetted either.
     <a href="#labels" class="labels-link">How services are listed and labelled</a>.</p>
@@ -409,6 +421,7 @@ footer ul { margin: 0; padding-left: 18px; }
     <select id="src" aria-label="Source"></select>
     <select id="cat" aria-label="Category"></select>
     <label class="toggle" id="new-toggle"><input type="checkbox" id="new"> Added in the past week</label>
+    <label class="toggle" id="off-toggle"><input type="checkbox" id="off"> Include services not on a registry</label>
     <div class="subbar">
       <span id="count"></span>
       <details class="cols"><summary>Columns</summary><div id="colpick"></div></details>
@@ -434,15 +447,22 @@ footer ul { margin: 0; padding-left: 18px; }
   <div class="labels-body">
     <h3>What gets listed</h3>
     <ul>
-      <li><b>On a registry:</b> every package carried by a registry on this page. Registries are added by hand.</li>
-      <li><b>Not on a registry:</b> a public GitHub or GitLab repository named <code>*-startos</code> that targets
-      StartOS 0.4 (it has a <code>startos/</code> folder), is not archived or a fork, and was pushed to in the
-      last 12 months.</li>
+      <li><b>On a registry (shown):</b> every package carried by a registry on this page. Registries are
+      added by hand. This is the list the counts, the newest services and the table show.</li>
+      <li><b>Not on a registry (hidden unless you ask):</b> a public GitHub or GitLab repository named
+      <code>*-startos</code> that targets StartOS 0.4 (it has a <code>startos/</code> folder), is not archived
+      or a fork, and was pushed to in the last 12 months. These are kept so you can see who else has
+      packaged a service. Tick <b>Include services not on a registry</b>, or choose a code host under
+      Source, and they appear below the registry services, greyed. When a search matches only these, the
+      count under the search box offers to show them.</li>
       <li><b>One listing per package:</b> each package repository is its own listing, and registries that
       publish the same repository share one. Packages that use the same ID but come from different
-      repositories, such as Bitcoin Core and the Bitcoin Knots packages, are listed separately, each with the
-      name of whoever packaged it. An author's own repository joins the listing of the registry package that
-      was forked from it.</li>
+      repositories, such as Bitcoin Core and the Bitcoin Knots packages, are listed separately. Each one shows
+      who packaged it after its name (for example "Syncthing · paulscode"). Its details list every other
+      package with that ID under <b>Same package ID</b>, on a registry or not, so one service's details show
+      every package found for it. The package that first held the ID keeps it; the others get
+      <code>&lt;id&gt;~&lt;owner&gt;</code>, which never changes once given. An author's own repository joins
+      the listing of the registry package that was forked from it, shown as a related repo.</li>
     </ul>
     <h3>What is left out</h3>
     <ul>
@@ -794,8 +814,9 @@ footer ul { margin: 0; padding-left: 18px; }
       tr.appendChild(cells[c.key]);
     });
     tr.dataset.id = s.id; tr.tabIndex = 0;
+    if (!s.onRegistry) tr.className = 'offreg';
     tr.setAttribute('aria-label', s.title + ': show details');
-    var hay = [s.title, s.short, s.where.join(' '), s.preOnly ? s.preOnly + ' only' : '', s.noBuild ? 'no published build' : '', s.stage || '', s.by || '', s.packageId, s.otherRepos.join(' '), s.packageRepos.join(' '), s.upstream, s.replaces, s.note,
+    var hay = [s.title, s.short, s.where.join(' '), s.preOnly ? s.preOnly + ' only' : '', s.noBuild ? 'no published build' : '', s.onRegistry ? '' : 'not on a registry', s.stage || '', s.by || '', s.packageId, s.otherRepos.join(' '), s.packageRepos.join(' '), s.upstream, s.replaces, s.note,
       s.categories.join(' '), s.license, s.id].join(' ').toLowerCase();
     return { tr: tr, s: s, hay: hay, sortKeys: {
       name: s.title.toLowerCase(), where: s.where.join(', ').toLowerCase(),
@@ -807,15 +828,21 @@ footer ul { margin: 0; padding-left: 18px; }
 
   // filters
   var src = document.getElementById('src'), cat = document.getElementById('cat'), q = document.getElementById('q');
-  var newCb = document.getElementById('new');
-  var newCount = D.services.filter(function (s) { return (s.added || '') >= D.newSince; }).length;
+  var newCb = document.getElementById('new'), offCb = document.getElementById('off');
+  // Registries are the way in: counts, the newest strip and the default table cover services on a
+  // registry. Services found only on a code host are there for reference, behind the "Include" toggle.
+  var onReg = D.services.filter(function (s) { return s.onRegistry; });
+  var offCount = D.services.length - onReg.length;
+  var newCount = onReg.filter(function (s) { return (s.added || '') >= D.newSince; }).length;
   newCb.parentNode.appendChild(document.createTextNode(' (' + newCount + ')'));
   newCb.parentNode.title = 'First appeared in this list on or after ' + D.newSince + '. Not the release date.';
+  offCb.parentNode.appendChild(document.createTextNode(' (' + offCount + ')'));
+  offCb.parentNode.title = 'Public *-startos repositories on GitHub or GitLab that no registry carries. Shown below the registry services.';
   document.getElementById('new-link').textContent = 'Services added in past week (' + newCount + ')';
-  document.getElementById('stat-svc').textContent = D.services.length;
+  document.getElementById('stat-svc').textContent = onReg.length;
   document.getElementById('stat-reg').textContent = relRegs.length;
   document.getElementById('stat-new').textContent = newCount;
-  document.getElementById('svc-total').textContent = D.services.length;
+  document.getElementById('svc-total').textContent = onReg.length;
   function opt(sel, value, label) { var o = el('option', null, label); o.value = value; sel.appendChild(o); }
   opt(src, '', 'All sources');
   opt(src, '@rel', 'On a release registry');
@@ -840,6 +867,16 @@ footer ul { margin: 0; padding-left: 18px; }
   var countEl = document.getElementById('count');
   var noRes = document.getElementById('noresults');
   var visible = [];
+  var divider = el('tr', 'divider'), divTd = el('td');
+  divTd.colSpan = COLS.length; divider.appendChild(divTd);
+  function showOff() { offCb.checked = true; renderSvc(); applyCols(); }
+  function showOffBtn(label) {
+    var b = el('button', 'linkbtn', label); b.type = 'button';
+    b.addEventListener('click', showOff);
+    return b;
+  }
+  // Choosing a source that only holds services not on a registry turns the toggle on.
+  function srcIsOff() { var v = src.value; return v === '@none' || v === '@nobuild' || v.indexOf('f:') === 0; }
   function matches(r) {
     var v = src.value, s = r.s;
     if (v === '@rel' && (!s.onRegistry || s.preOnly)) return false;
@@ -857,14 +894,39 @@ footer ul { margin: 0; padding-left: 18px; }
   }
   function renderSvc() {
     svcBody.textContent = '';
-    visible = svcRows.filter(matches);
-    visible.forEach(function (r) { svcBody.appendChild(r.tr); });
-    countEl.textContent = 'Showing ' + visible.length + ' of ' + svcRows.length;
+    var hit = svcRows.filter(matches);
+    var reg = hit.filter(function (r) { return r.s.onRegistry; });
+    var off = hit.filter(function (r) { return !r.s.onRegistry; });
+    visible = offCb.checked ? reg.concat(off) : reg;
+    reg.forEach(function (r) { svcBody.appendChild(r.tr); });
+    countEl.textContent = '';
+    if (offCb.checked) {
+      if (off.length) {
+        divTd.textContent = '';
+        divTd.appendChild(el('b', null, 'Not on a registry (' + off.length + ')'));
+        divTd.appendChild(document.createTextNode(' · Source code on GitHub or GitLab that no registry carries. To use one you would download its .s9pk from the repository\'s releases, or build it, and sideload it.'));
+        svcBody.appendChild(divider);
+        off.forEach(function (r) { svcBody.appendChild(r.tr); });
+      }
+      countEl.textContent = 'Showing ' + reg.length + ' on registries and ' + off.length + ' not on a registry';
+    } else {
+      countEl.textContent = 'Showing ' + reg.length + ' of ' + onReg.length + ' services on registries';
+      if (off.length) {
+        countEl.appendChild(document.createTextNode(' · '));
+        countEl.appendChild(showOffBtn(off.length + ' more not on a registry'));
+      }
+    }
+    noRes.textContent = '';
+    noRes.appendChild(document.createTextNode(reg.length || offCb.checked ? 'No services match these filters.' : 'No services on a registry match these filters.'));
+    if (!visible.length && off.length) {
+      noRes.appendChild(el('br'));
+      noRes.appendChild(showOffBtn('Show ' + off.length + ' not on a registry'));
+    }
     noRes.classList.toggle('hidden', visible.length > 0);
   }
   function applyCols() {
     COLS.forEach(function (c, i) {
-      document.querySelectorAll('#svc-table tr > :nth-child(' + (i + 1) + ')').forEach(function (cell) {
+      document.querySelectorAll('#svc-table tr:not(.divider) > :nth-child(' + (i + 1) + ')').forEach(function (cell) {
         cell.classList.toggle('hidden', !!hidden[c.key]);
       });
     });
@@ -874,7 +936,10 @@ footer ul { margin: 0; padding-left: 18px; }
   msort.addEventListener('change', function () { var p = msort.value.split(':'); sortSvc(p[0], +p[1]); });
   function showNew() { newCb.checked = true; sortTo('added', -1); }
   function showAll() { newCb.checked = false; sortTo('name', 1); }
-  [src, cat].forEach(function (e) { e.addEventListener('change', function () { renderSvc(); applyCols(); }); });
+  [src, cat, offCb].forEach(function (e) { e.addEventListener('change', function () {
+    if (e === src && srcIsOff()) offCb.checked = true;
+    renderSvc(); applyCols();
+  }); });
   // Turning on the past-week filter shows the newest first.
   newCb.addEventListener('change', function () {
     if (newCb.checked) sortTo('added', -1); else { renderSvc(); applyCols(); }
@@ -901,7 +966,7 @@ footer ul { margin: 0; padding-left: 18px; }
     return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+p[1] - 1] + ' ' + (+p[2]) + ', ' + p[0];
   }
   var strip = document.getElementById('strip');
-  D.services.slice().sort(function (a, b) {
+  onReg.slice().sort(function (a, b) {
     return (b.added || '').localeCompare(a.added || '') || (b.updated || '').localeCompare(a.updated || '') ||
       a.title.localeCompare(b.title);
   }).slice(0, 12).forEach(function (s) {
@@ -954,7 +1019,8 @@ footer ul { margin: 0; padding-left: 18px; }
         if (r && r.channel) { where.appendChild(document.createTextNode(' ')); where.appendChild(el('span', 'badge pre', r.channel === 'test' ? 'Test' : 'Beta')); }
         if (s.versions && s.versions[w]) { where.appendChild(document.createTextNode(' ')); where.appendChild(el('span', 'ver', s.versions[w])); }
       });
-    } else where.textContent = s.where.join(', ') + ' (not on any registry)';
+    } else where.textContent = s.where.join(', ') + ', not on any registry. To use it, download a .s9pk from the repository\'s releases' +
+      (s.noBuild ? ' (it has none yet) or build it yourself' : ' or build it yourself') + ', and sideload it.';
     kv(dl, 'Found on', where);
     if (s.preOnly) kv(dl, 'Pre-release', 'Found only on a ' + s.preOnly + ' registry. These builds are for testing; wait for a release before relying on it.');
     if (s.stage) kv(dl, 'Stage', 'Its own name or description calls it ' + s.stage.toLowerCase() + '. Expect bugs and breaking changes; keep it away from data you can\'t lose.');
@@ -968,7 +1034,7 @@ footer ul { margin: 0; padding-left: 18px; }
     kv(dl, 'Upstream project', frag(s.upstream ? [link(s.upstream)] : []));
     if (shared(s)) {
       var sib = el('div');
-      byPkg[s.packageId].forEach(function (o) {
+      byPkg[s.packageId].slice().sort(function (a, b) { return b.onRegistry - a.onRegistry; }).forEach(function (o) {
         if (o === s) return;
         if (sib.childNodes.length) sib.appendChild(el('br'));
         var a = el('a', null, o.title + (o.by ? ' (' + o.by + ')' : '')); a.href = '#s/' + encodeURIComponent(o.id);
