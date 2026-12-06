@@ -3,6 +3,10 @@
     "root": "github.com/13homer13/gods-eye-view-startos",
     "self": "github.com/13homer13/gods-eye-view-startos"
   },
+  "github.com/aldum/headscale-startos": {
+    "root": "github.com/aldum/headscale-startos",
+    "self": "github.com/aldum/headscale-startos"
+  },
   "github.com/aldum/immich-startos": {
     "root": "github.com/aldum/immich-startos",
     "self": "github.com/aldum/immich-startos"
@@ -170,6 +174,10 @@
   "github.com/fedibtc/manifold-fedimint-guardian-startos": {
     "root": "github.com/fedibtc/manifold-fedimint-guardian-startos",
     "self": "github.com/fedibtc/manifold-fedimint-guardian-startos"
+  },
+  "github.com/fljlk/headscale-startos": {
+    "root": "github.com/fljlk/headscale-startos",
+    "self": "github.com/fljlk/headscale-startos"
   },
   "github.com/glowleaf/hermes-agent-startos": {
     "root": "github.com/glowleaf/hermes-agent-startos",

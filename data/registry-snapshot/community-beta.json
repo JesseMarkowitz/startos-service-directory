@@ -288,11 +288,11 @@
     "long": "BitcoinTX is a Bitcoin tax tracker for your self-custody wallets, exchange accounts and banks, each wallet and exchange with its own cost basis. From 2025, cost basis is figured wallet by wallet and account by account; unless you identify the coins you sell, first in, first out within each, by the date first acquired (Treas. Reg. §1.1012-1(j)). It keeps double-entry books with per-wallet FIFO cost basis (in a self-custody wallet you can choose which coins leave, if you chose them when they left) and fills IRS Form 8949 and Schedule D, including the Form 1099-DA boxes for each exchange. It imports any exchange's CSV export, ready-made for River, Coinbase, Kraken, Strike, Swan and Cash App or by matching another's columns, and leaves out rows already in your ledger. A change to the figures of an earlier tax year, one you may already have filed, shows what changes and asks first; BitcoinTX copies your ledger before saving it. Optional AI entry, off until you turn it on: connect an AI assistant over MCP to enter transactions from pasted exchange emails, wallet history or plain English, with a preview before anything is saved. BitcoinTX sends your ledger nowhere, and a local model keeps AI entry on your own hardware too (a cloud AI sends what it reads to its provider). Prices can come from your own mempool server, and nothing is contacted until you choose. The app is in English and produces US (IRS) tax forms. BitcoinTX is software, not tax, legal or financial advice. It works from the records you enter: check its figures with a tax professional before you file.",
     "marketingUrl": "https://digimonk73.github.io/btctx-site/",
     "packageRepo": "https://github.com/Start9-Community/BTCTX-StartOS",
-    "published": "2026-11-29",
+    "published": "2026-12-06",
     "short": "Bitcoin tax tracker for multiple wallets and exchanges, with optional AI entry",
     "title": "BitcoinTX",
     "upstreamRepo": "https://github.com/DigiMonk73/BTCTX-MCP",
-    "version": "2.0.3:0"
+    "version": "2.0.4:0"
   },
   "bunker46": {
     "categories": [],
@@ -568,11 +568,11 @@
     "long": "God's Eye View renders live public data on a photorealistic 3D globe: aircraft transponders, ship beacons, satellite orbits, earthquakes, wildfires, traffic and public webcams. Most layers work with no API key at all; you can add your own keys for Google 3D tiles, voice control and the metered feeds. Note that this service is a client for third-party APIs — it makes outbound requests to Google and others from your server, so it is not a private service.",
     "marketingUrl": "https://www.spatialintelligence.ai/p/i-open-sourced-gods-eye-view",
     "packageRepo": "https://github.com/Start9-Community/gods-eye-view-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-06",
     "short": "Live 3D globe of public sensor data",
     "title": "God's Eye View",
     "upstreamRepo": "https://github.com/bilawalsidhu/gods-eye-view",
-    "version": "0.3.0:1"
+    "version": "0.4.0:0"
   },
   "hashrate-autopilot": {
     "categories": [],

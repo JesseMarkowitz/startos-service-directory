@@ -91,9 +91,13 @@
     "file": "bark-web.png",
     "source": "start9:blake3/6vytdajlmuyam7b2ajrhlsncka76fesrwhyqad6jxz66kem4tyia.png"
   },
+  "basicswap": {
+    "file": "basicswap.svg",
+    "source": "https://github.com/connorslab/basicswap-startos@2026-12-06T04:49:15Z"
+  },
   "bazarr": {
     "file": "bazarr.png",
-    "source": "https://github.com/Start9Labs/bazarr-startos@2026-12-04T23:29:16Z"
+    "source": "https://github.com/Start9Labs/bazarr-startos@2026-12-06T00:10:46Z"
   },
   "bch-asicseer": {
     "file": "bch-asicseer.svg",
@@ -231,6 +235,10 @@
     "file": "braiins-manager-agent.svg",
     "source": "https://github.com/tgr-braiins/braiins-manager-agent-startos@2026-08-07T08:48:11Z"
   },
+  "brokerbane": {
+    "file": "brokerbane.svg",
+    "source": "https://github.com/fljlk/brokerbane-startos@2026-12-06T17:50:06Z"
+  },
   "browser-arcade": {
     "file": "browser-arcade.svg",
     "source": "https://github.com/alextab93/browser-arcade-startos@2026-08-14T06:19:30Z"
@@ -361,7 +369,7 @@
   },
   "ckpool-bch": {
     "file": "ckpool-bch.svg",
-    "source": "https://github.com/AwfulWaffleMining/-ckpool-bch-startos@2026-05-27T09:41:38Z"
+    "source": "https://github.com/AwfulWaffleMining/-ckpool-bch-startos@2026-12-05T20:37:26Z"
   },
   "click-miner": {
     "file": "click-miner.svg",
@@ -554,7 +562,7 @@
   },
   "elektron-net-pool": {
     "file": "elektron-net-pool.svg",
-    "source": "https://github.com/kutlusoy/elektron-net-pool-startos@2026-11-19T05:47:24Z"
+    "source": "https://github.com/kutlusoy/elektron-net-pool-startos@2026-12-06T15:40:29Z"
   },
   "elektron-net-pool~kutlusoy": {
     "file": "elektron-net-pool~kutlusoy.svg",
@@ -566,7 +574,7 @@
   },
   "elektrond": {
     "file": "elektrond.svg",
-    "source": "https://github.com/kutlusoy/elektron-net-startos@2026-11-23T08:06:23Z"
+    "source": "https://github.com/kutlusoy/elektron-net-startos@2026-12-06T15:46:03Z"
   },
   "element-web": {
     "file": "element-web.svg",
@@ -610,7 +618,7 @@
   },
   "filebrowser~start9labs": {
     "file": "filebrowser~start9labs.svg",
-    "source": "https://github.com/Start9Labs/filebrowser-quantum-startos@2026-12-04T22:24:05Z"
+    "source": "https://github.com/Start9Labs/filebrowser-quantum-startos@2026-12-05T23:47:56Z"
   },
   "findme": {
     "file": "findme.svg",
@@ -694,7 +702,7 @@
   },
   "fulcrum~twentyonelife": {
     "file": "fulcrum~twentyonelife.png",
-    "source": "https://github.com/TwentyOneLife/shulcrum-startos@2026-11-14T11:22:44Z"
+    "source": "https://github.com/TwentyOneLife/shulcrum-startos@2026-12-06T17:11:03Z"
   },
   "garage": {
     "file": "garage.svg",
@@ -772,6 +780,10 @@
     "file": "headscale.svg",
     "source": "https://github.com/aldum/headscale-startos@2026-11-27T10:11:42Z"
   },
+  "headscale~fljlk": {
+    "file": "headscale~fljlk.svg",
+    "source": "https://github.com/fljlk/headscale-startos@2026-12-06T17:22:19Z"
+  },
   "helipad": {
     "file": "helipad.svg",
     "source": "community:blake3/4dkqhic2mybonswch2lbwstwgzk3ouu7frwrwpjnclmt2x7oiobq.svg"
@@ -810,7 +822,7 @@
   },
   "hyperframes": {
     "file": "hyperframes.svg",
-    "source": "https://github.com/bitcoinRph/hyperframes-startos@2026-12-05T17:38:10Z"
+    "source": "https://github.com/bitcoinRph/hyperframes-startos@2026-12-05T22:02:44Z"
   },
   "hypermind": {
     "file": "hypermind.svg",
@@ -838,7 +850,7 @@
   },
   "inventree": {
     "file": "inventree.svg",
-    "source": "https://github.com/sovsender/inventree-startos@2026-12-04T17:01:52Z"
+    "source": "https://github.com/sovsender/inventree-startos@2026-12-06T16:59:10Z"
   },
   "invidious": {
     "file": "invidious.svg",
@@ -858,7 +870,7 @@
   },
   "jam-xbt": {
     "file": "jam-xbt.png",
-    "source": "https://github.com/Kilombino/jam-xbt-startos@2026-12-03T14:39:40Z"
+    "source": "https://github.com/Kilombino/jam-xbt-startos@2026-12-06T16:49:49Z"
   },
   "jellyfin": {
     "file": "jellyfin.svg",
@@ -926,7 +938,7 @@
   },
   "kilowallet": {
     "file": "kilowallet.png",
-    "source": "https://github.com/Kilombino/kilowallet-startos@2026-11-29T12:28:35Z"
+    "source": "https://github.com/Kilombino/kilowallet-startos@2026-12-06T02:26:14Z"
   },
   "kimai": {
     "file": "kimai.png",
@@ -1163,7 +1175,7 @@
   },
   "my-speed": {
     "file": "my-speed.svg",
-    "source": "https://github.com/Start9-Community/myspeed-startos@2026-09-15T20:04:44Z"
+    "source": "https://github.com/Start9-Community/myspeed-startos@2026-12-06T06:19:23Z"
   },
   "n8n": {
     "file": "n8n.svg",
@@ -1344,7 +1356,7 @@
   },
   "paperclip-wallet": {
     "file": "paperclip-wallet.svg",
-    "source": "https://github.com/connorslab/paperclip-wallet-startos@2026-12-02T00:03:17Z"
+    "source": "https://github.com/connorslab/paperclip-wallet-startos@2026-12-06T03:30:09Z"
   },
   "paperless-ngx": {
     "file": "paperless-ngx.svg",
@@ -1571,6 +1583,10 @@
     "file": "scriptwerk.png",
     "source": "community:blake3/fyv3nvf5ltb5gmb5j7qs5uqfxzg3aojsi5euorgf2oupchf6ivxa.png"
   },
+  "scruple": {
+    "file": "scruple.svg",
+    "source": "https://github.com/TurkeyNostr/scruple-startos@2026-12-06T17:58:00Z"
+  },
   "searxng": {
     "file": "searxng.svg",
     "source": "start9:blake3/fmgpi7pjvk4lalokjqkb3sfskathvdrlqivdwe7dpga4dpiwqgzq.svg"
@@ -1657,11 +1673,11 @@
   },
   "sovereign-swap-client": {
     "file": "sovereign-swap-client.png",
-    "source": "https://github.com/TwentyOneLife/sovereign-swap-client-startos@2026-12-04T14:55:07Z"
+    "source": "https://github.com/TwentyOneLife/sovereign-swap-client-startos@2026-12-06T16:04:34Z"
   },
   "sovereign-swap-relay": {
     "file": "sovereign-swap-relay.png",
-    "source": "https://github.com/TwentyOneLife/sovereign-swap-relay-startos@2026-12-03T18:45:24Z"
+    "source": "https://github.com/TwentyOneLife/sovereign-swap-relay-startos@2026-12-06T15:35:27Z"
   },
   "spaces": {
     "file": "spaces.png",
@@ -1690,6 +1706,10 @@
   "specter": {
     "file": "specter.png",
     "source": "community:blake3/g4kcmayi6ztcjtdrc5xudwqi5ijp6wu43pkzxxefqlmubihrwsoa.png"
+  },
+  "splash-monitor-agent": {
+    "file": "splash-monitor-agent.svg",
+    "source": "https://github.com/SplashPool-US/splash-monitor-agent-startos@2026-12-06T00:58:45Z"
   },
   "splayed": {
     "file": "splayed.svg",
@@ -1894,6 +1914,14 @@
   "ytptube": {
     "file": "ytptube.png",
     "source": "stupleb:blake3/hjang44icg75tgv5pdotyk2u5gx6yd4ex6t7f5dvvfszhfdta5kq.png"
+  },
+  "zcash": {
+    "file": "zcash.svg",
+    "source": "https://github.com/AwfulWaffleMining/zcash-startos@2026-12-05T15:06:08Z"
+  },
+  "zcash-dashboard": {
+    "file": "zcash-dashboard.svg",
+    "source": "https://github.com/AwfulWaffleMining/zcash-dashboard-startos@2026-12-05T20:45:45Z"
   },
   "zebrad": {
     "file": "zebrad.svg",

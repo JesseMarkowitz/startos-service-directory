@@ -122,11 +122,11 @@
     "long": "Paseo is the agentic development environment: run many coding agents at once on your StartOS server and drive them from the web, desktop, or your phone. This package runs the official Paseo daemon with its bundled web UI, plus the Claude Code, Codex, and OpenCode CLIs preinstalled.",
     "marketingUrl": "https://paseo.sh/",
     "packageRepo": "https://github.com/bobodread876/paseo-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-06",
     "short": "Run coding agents on your server, from anywhere",
     "title": "Paseo",
     "upstreamRepo": "https://github.com/getpaseo/paseo",
-    "version": "0.18.1:0"
+    "version": "0.19.2:0"
   },
   "pretix": {
     "categories": [
