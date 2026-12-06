@@ -1,6 +1,6 @@
 # StartOS Service Directory
 
-**Browse all 421 services:** [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/) (search, filter, sort, choose columns) · **Download:** [CSV](data/services.csv) · [JSON](data/services.json)
+**Browse all 474 services:** [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/) (search, filter, sort, choose columns) · **Download:** [CSV](data/services.csv) · [JSON](data/services.json)
 
 > [!TIP]
 > Looking for something? Open the [service list](https://jessemarkowitz.github.io/startos-service-directory/) and type a service name, a registry name, a category, or a word like *bitcoin* or *photos* into its filter box.
@@ -49,7 +49,10 @@ product it's an alternative to. Registries are listed below; services are on the
 
 **Listed:** every package on a registry below, plus public GitHub and GitLab repositories named
 `*-startos` that target StartOS 0.4 (a `startos/` folder), are not archived or forks, and were
-pushed to in the last 12 months.
+pushed to in the last 12 months. Each package repository is one listing (registries publishing the
+same repository share it), so packages that use the same ID but come from different repositories,
+such as Bitcoin Core and the Bitcoin Knots packages, are listed separately. An author's own
+repository joins the listing of the registry package that was forked from it.
 
 **Left out:** StartOS 0.3.x wrappers, archived repositories, forks, repositories idle for 12 months,
 manifests still titled "Hello World", and entries removed by hand (templates, test builds, personal
@@ -97,7 +100,7 @@ _Table as of 2026-12-05. ⚠️ the registry did not answer at the last check (l
 |---|---|---|---|---|
 | <kbd><img src="https://raw.githubusercontent.com/JesseMarkowitz/startos-service-directory/main/data/registry-icons/start9.png" alt="Start9 Registry icon" width="40" height="40"></kbd> | <kbd>S9</kbd> **Start9 Registry**<br>[https://registry.start9.com/](https://registry.start9.com/)<br>The primary registry for StartOS, run by Start9.<br>Every service here is **maintained**, **recommended**, and **supported** by Start9. | Start9, drbonez, matthill | 102 | AI&nbsp;(5), Bitcoin&nbsp;(20), Developer&nbsp;Tools&nbsp;(5), Files&nbsp;and&nbsp;Productivity&nbsp;(43), Finance&nbsp;(4), Media&nbsp;(15), Networking&nbsp;(7), Nostr&nbsp;(3), Social&nbsp;(13) |
 | <kbd><img src="https://raw.githubusercontent.com/JesseMarkowitz/startos-service-directory/main/data/registry-icons/community.png" alt="Start9 Community Registry icon" width="40" height="40"></kbd> | <kbd>S9</kbd> **Start9 Community Registry**<br>[https://community-registry.start9.com/](https://community-registry.start9.com/)<br>The open registry for StartOS. Each service is maintained by its own developer.<br>To list a service of your own, follow the [packaging guide](https://docs.start9.com/packaging); help is in the [service packaging room](https://matrix.to/#/#dev-service-packaging:matrix.start9labs.com) on Matrix. | Start9, drbonez, matthill | 100 | AI&nbsp;(8), Bitcoin&nbsp;(40), Crypto&nbsp;(13), Files&nbsp;and&nbsp;Productivity&nbsp;(17), Finance&nbsp;(2), Media&nbsp;(9), Networking&nbsp;(6), Nostr&nbsp;(8), Social&nbsp;(5) |
-| <kbd><img src="https://raw.githubusercontent.com/JesseMarkowitz/startos-service-directory/main/data/registry-icons/paulscode.png" alt="PaulsCode icon" width="40" height="40"></kbd> | <kbd>3rd</kbd> **PaulsCode**<br>[https://start9.paulscode.com/](https://start9.paulscode.com/)<br>_No description provided by the registry owner._ | — | 22 | AI&nbsp;(3), Bitcoin&nbsp;(14), Data&nbsp;(1), Developer&nbsp;Tools&nbsp;(2), Featured&nbsp;(14), Lightning&nbsp;(2) |
+| <kbd><img src="https://raw.githubusercontent.com/JesseMarkowitz/startos-service-directory/main/data/registry-icons/paulscode.png" alt="PaulsCode icon" width="40" height="40"></kbd> | <kbd>3rd</kbd> **PaulsCode**<br>[https://start9.paulscode.com/](https://start9.paulscode.com/)<br>_No description provided by the registry owner._ | — | 23 | AI&nbsp;(3), Bitcoin&nbsp;(14), Data&nbsp;(2), Developer&nbsp;Tools&nbsp;(2), Featured&nbsp;(15), Lightning&nbsp;(2) |
 | <kbd><img src="https://raw.githubusercontent.com/JesseMarkowitz/startos-service-directory/main/data/registry-icons/testnet4.png" alt="registry.testnet4.info icon" width="40" height="40"></kbd> | <kbd>3rd</kbd> **registry.testnet4.info**<br>[https://registry.testnet4.info/](https://registry.testnet4.info/)<br>Maintained by [remcoros](https://github.com/remcoros).<br>Personal StartOS registry with general services and testnet4 packages. Support is best-effort through the issue tracker linked by each package. | github.com/remcoros | 17 | Bitcoin&nbsp;(11), Mining&nbsp;(2), Networking&nbsp;(2), Testnet&nbsp;4&nbsp;(2), Wallets&nbsp;(3) |
 | <kbd><img src="https://raw.githubusercontent.com/JesseMarkowitz/startos-service-directory/main/data/registry-icons/atoll.png" alt="Atoll Registry icon" width="40" height="40"></kbd> | <kbd>3rd</kbd> **Atoll Registry**<br>[https://start9.bobodread.com/](https://start9.bobodread.com/)<br>_No description provided by the registry owner._ | Dread | 11 | AI&nbsp;(0), Files&nbsp;and&nbsp;Productivity&nbsp;(6), Lighting&nbsp;(1), Media&nbsp;(1), Networking&nbsp;(0) |
 | <kbd><img src="https://raw.githubusercontent.com/JesseMarkowitz/startos-service-directory/main/data/registry-icons/mempool-guide.jpg" alt="start9.mempool.guide icon" width="40" height="40"></kbd> | <kbd>3rd</kbd> **start9.mempool.guide**<br>[https://start9.mempool.guide/](https://start9.mempool.guide/)<br>_No description provided by the registry owner._ | horizon, kyle | 9 | Bitcoin&nbsp;(3) |
@@ -120,9 +123,9 @@ These carry pre-release builds for people testing them. Don't add them to a serv
 
 ## Services
 
-The full list of 421 services is on the site: [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/). 284 are on at least one registry above (12 of them only on a beta or test registry); 137 are public `*-startos` repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left out). 53 of those have no release with a `.s9pk` file attached, which often means the package is still being built; the site labels them *No published build*. Across the whole list, 6 services call themselves alpha, beta, experimental or similar, and are labelled with that word. The same data is in [`data/services.csv`](data/services.csv) and [`data/services.json`](data/services.json).
+The full list of 474 services is on the site: [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/). 299 are on at least one registry above (12 of them only on a beta or test registry); 175 are public `*-startos` repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any registry (you would have to build and sideload these yourself; older 0.3.x wrappers are left out). 77 of those have no release with a `.s9pk` file attached, which often means the package is still being built; the site labels them *No published build*. Across the whole list, 7 services call themselves alpha, beta, experimental or similar, and are labelled with that word. The same data is in [`data/services.csv`](data/services.csv) and [`data/services.json`](data/services.json).
 
-**12 added to the list in the past 7 days** (since 2026-11-29). On the site, tick *Added in the past week* or sort by the **Added** column. Added is the date a service first appeared here, not its release date.
+**13 added to the list in the past 7 days** (since 2026-11-29). On the site, tick *Added in the past week* or sort by the **Added** column. Added is the date a service first appeared here, not its release date.
 
 Code hosts searched:
 

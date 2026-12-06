@@ -1,0 +1,1034 @@
+{
+  "github.com/13homer13/gods-eye-view-startos": {
+    "root": "github.com/13homer13/gods-eye-view-startos",
+    "self": "github.com/13homer13/gods-eye-view-startos"
+  },
+  "github.com/aldum/immich-startos": {
+    "root": "github.com/aldum/immich-startos",
+    "self": "github.com/aldum/immich-startos"
+  },
+  "github.com/aldum/monerod-startos": {
+    "root": "github.com/aldum/monerod-startos",
+    "self": "github.com/aldum/monerod-startos"
+  },
+  "github.com/alex71btc/bolt12-pay-startos": {
+    "root": "github.com/alex71btc/bolt12-pay-startos",
+    "self": "github.com/alex71btc/bolt12-pay-startos"
+  },
+  "github.com/alextab93/beszel-startos": {
+    "root": "github.com/alextab93/beszel-startos",
+    "self": "github.com/alextab93/beszel-startos"
+  },
+  "github.com/alextab93/inbucket-startos": {
+    "root": "github.com/alextab93/inbucket-startos",
+    "self": "github.com/alextab93/inbucket-startos"
+  },
+  "github.com/alextab93/romm-startos": {
+    "root": "github.com/alextab93/romm-startos",
+    "self": "github.com/alextab93/romm-startos"
+  },
+  "github.com/alextab93/stirling-pdf-startos": {
+    "root": "github.com/alextab93/stirling-pdf-startos",
+    "self": "github.com/alextab93/stirling-pdf-startos"
+  },
+  "github.com/alru78/route96-startos": {
+    "root": "github.com/alru78/route96-startos",
+    "self": "github.com/alru78/route96-startos"
+  },
+  "github.com/alru78/tor-node-startos": {
+    "root": "github.com/alru78/tor-node-startos",
+    "self": "github.com/alru78/tor-node-startos"
+  },
+  "github.com/ariesbabu/cloudflared-startos": {
+    "root": "github.com/ariesbabu/cloudflared-startos",
+    "self": "github.com/ariesbabu/cloudflared-startos"
+  },
+  "github.com/awfulwafflemining/go-quai-startos": {
+    "root": "github.com/awfulwafflemining/go-quai-startos",
+    "self": "github.com/awfulwafflemining/go-quai-startos"
+  },
+  "github.com/awfulwafflemining/quai-dashboard-startos": {
+    "root": "github.com/awfulwafflemining/quai-dashboard-startos",
+    "self": "github.com/awfulwafflemining/quai-dashboard-startos"
+  },
+  "github.com/bisq-network/bisq2-startos": {
+    "root": "github.com/bisq-network/bisq2-startos",
+    "self": "github.com/bisq-network/bisq2-startos"
+  },
+  "github.com/bit-blik/bitblik-startos": {
+    "root": "github.com/bit-blik/bitblik-startos",
+    "self": "github.com/bit-blik/bitblik-startos"
+  },
+  "github.com/bitcoincash1/bch-asicseer-startos": {
+    "root": "github.com/bitcoincash1/bch-asicseer-startos",
+    "self": "github.com/bitcoincash1/bch-asicseer-startos"
+  },
+  "github.com/bitcoincash1/bch-elopool-startos": {
+    "root": "github.com/bitcoincash1/bch-elopool-startos",
+    "self": "github.com/bitcoincash1/bch-elopool-startos"
+  },
+  "github.com/bitcoincash1/bch-explorer-startos": {
+    "root": "github.com/bitcoincash1/bch-explorer-startos",
+    "self": "github.com/bitcoincash1/bch-explorer-startos"
+  },
+  "github.com/bitcoincash1/bitcoin-cash-daemon-startos": {
+    "root": "github.com/bitcoincash1/bitcoin-cash-daemon-startos",
+    "self": "github.com/bitcoincash1/bitcoin-cash-daemon-startos"
+  },
+  "github.com/bitcoincash1/flowee-the-hub-startos": {
+    "root": "github.com/bitcoincash1/flowee-the-hub-startos",
+    "self": "github.com/bitcoincash1/flowee-the-hub-startos"
+  },
+  "github.com/bitcoincash1/fulcrum-bch-startos": {
+    "root": "github.com/bitcoincash1/fulcrum-bch-startos",
+    "self": "github.com/bitcoincash1/fulcrum-bch-startos"
+  },
+  "github.com/bitcoinmechanic/btc-cln-startos": {
+    "root": "github.com/bitcoinmechanic/btc-cln-startos",
+    "self": "github.com/bitcoinmechanic/btc-cln-startos"
+  },
+  "github.com/bitcoinmechanic/minecraft-startos": {
+    "root": "github.com/bitcoinmechanic/minecraft-startos",
+    "self": "github.com/bitcoinmechanic/minecraft-startos"
+  },
+  "github.com/bitcoinrph/buzz-startos": {
+    "root": "github.com/bitcoinrph/buzz-startos",
+    "self": "github.com/bitcoinrph/buzz-startos"
+  },
+  "github.com/bitsagarob/payment-name-startos": {
+    "root": "github.com/bitsagarob/payment-name-startos",
+    "self": "github.com/bitsagarob/payment-name-startos"
+  },
+  "github.com/bobodread876/kathreftestr-atoll-startos": {
+    "root": "github.com/bobodread876/kathreftestr-atoll-startos",
+    "self": "github.com/bobodread876/kathreftestr-atoll-startos"
+  },
+  "github.com/bobodread876/kathreftestr-startos": {
+    "root": "github.com/bobodread876/kathreftestr-startos",
+    "self": "github.com/bobodread876/kathreftestr-startos"
+  },
+  "github.com/bobodread876/kathreftestr-startos-legacy": {
+    "root": "github.com/bobodread876/kathreftestr-startos-legacy",
+    "self": "github.com/bobodread876/kathreftestr-startos-legacy"
+  },
+  "github.com/bobodread876/lndg-startos": {
+    "root": "github.com/bobodread876/lndg-startos",
+    "self": "github.com/bobodread876/lndg-startos"
+  },
+  "github.com/bobodread876/maple-proxy-startos": {
+    "root": "github.com/bobodread876/maple-proxy-startos",
+    "self": "github.com/bobodread876/maple-proxy-startos"
+  },
+  "github.com/bobodread876/nutcracker-startos": {
+    "root": "github.com/mdubore/nutshell-startos",
+    "self": "github.com/bobodread876/nutcracker-startos"
+  },
+  "github.com/bobodread876/pact-startos": {
+    "root": "github.com/bobodread876/pact-startos",
+    "self": "github.com/bobodread876/pact-startos"
+  },
+  "github.com/bobodread876/syncthing-startos": {
+    "root": "github.com/bobodread876/syncthing-startos",
+    "self": "github.com/bobodread876/syncthing-startos"
+  },
+  "github.com/carbonatedberry/kamadopool-startos": {
+    "root": "github.com/carbonatedberry/kamadopool-startos",
+    "self": "github.com/carbonatedberry/kamadopool-startos"
+  },
+  "github.com/dav1dpgit/lnd-startos-terminus": {
+    "root": "github.com/dav1dpgit/lnd-startos-terminus",
+    "self": "github.com/dav1dpgit/lnd-startos-terminus"
+  },
+  "github.com/dennisreimann/kindle-display-startos": {
+    "root": "github.com/dennisreimann/kindle-display-startos",
+    "self": "github.com/dennisreimann/kindle-display-startos"
+  },
+  "github.com/digimonk73/btctx-startos": {
+    "root": "github.com/digimonk73/btctx-startos",
+    "self": "github.com/digimonk73/btctx-startos"
+  },
+  "github.com/dr-bonez/actual-budget-startos": {
+    "root": "github.com/dr-bonez/actual-budget-startos",
+    "self": "github.com/dr-bonez/actual-budget-startos"
+  },
+  "github.com/dr-bonez/documenso-startos": {
+    "root": "github.com/dr-bonez/documenso-startos",
+    "self": "github.com/dr-bonez/documenso-startos"
+  },
+  "github.com/dr-bonez/spliit-startos": {
+    "root": "github.com/dr-bonez/spliit-startos",
+    "self": "github.com/dr-bonez/spliit-startos"
+  },
+  "github.com/ekkolearnai/ekko-studio-startos": {
+    "root": "github.com/ekkolearnai/ekko-studio-startos",
+    "self": "github.com/ekkolearnai/ekko-studio-startos"
+  },
+  "github.com/ericpp/dojo-startos": {
+    "root": "github.com/ericpp/dojo-startos",
+    "self": "github.com/ericpp/dojo-startos"
+  },
+  "github.com/fedibtc/manifold-fedimint-guardian-startos": {
+    "root": "github.com/fedibtc/manifold-fedimint-guardian-startos",
+    "self": "github.com/fedibtc/manifold-fedimint-guardian-startos"
+  },
+  "github.com/glowleaf/hermes-agent-startos": {
+    "root": "github.com/glowleaf/hermes-agent-startos",
+    "self": "github.com/glowleaf/hermes-agent-startos"
+  },
+  "github.com/gyrojack/haven-startos": {
+    "root": "github.com/gyrojack/haven-startos",
+    "self": "github.com/gyrojack/haven-startos"
+  },
+  "github.com/heatpunk/blisspoint-startos": {
+    "root": "github.com/heatpunk/blisspoint-startos",
+    "self": "github.com/heatpunk/blisspoint-startos"
+  },
+  "github.com/horizon-btc/bitcoin-vibe-startos": {
+    "root": "github.com/horizon-btc/bitcoin-vibe-startos",
+    "self": "github.com/horizon-btc/bitcoin-vibe-startos"
+  },
+  "github.com/horizon-btc/datum-gateway-startos": {
+    "root": "github.com/ocean-xyz/datum-gateway-startos",
+    "self": "github.com/horizon-btc/datum-gateway-startos"
+  },
+  "github.com/horizon-btc/knots-startos": {
+    "root": "github.com/start9labs/bitcoin-core-startos",
+    "self": "github.com/horizon-btc/knots-startos"
+  },
+  "github.com/horizon-btc/umbrel-bitcoin-ui-startos": {
+    "root": "github.com/horizon-btc/umbrel-bitcoin-ui-startos",
+    "self": "github.com/horizon-btc/umbrel-bitcoin-ui-startos"
+  },
+  "github.com/horologger/spaces-startos": {
+    "root": "github.com/horologger/spaces-startos",
+    "self": "github.com/horologger/spaces-startos"
+  },
+  "github.com/hoseki-inc/hoseki-sentinel-startos": {
+    "root": "github.com/hoseki-inc/hoseki-sentinel-startos",
+    "self": "github.com/hoseki-inc/hoseki-sentinel-startos"
+  },
+  "github.com/islandbitcoin/beszel-startos": {
+    "root": "github.com/islandbitcoin/beszel-startos",
+    "self": "github.com/islandbitcoin/beszel-startos"
+  },
+  "github.com/islandbitcoin/forgejo-startos": {
+    "root": "github.com/islandbitcoin/forgejo-startos",
+    "self": "github.com/islandbitcoin/forgejo-startos"
+  },
+  "github.com/islandbitcoin/kathreftestr-startos": {
+    "root": "github.com/bobodread876/kathreftestr-startos",
+    "self": "github.com/bobodread876/kathreftestr-startos"
+  },
+  "github.com/islandbitcoin/maple-proxy-startos": {
+    "root": "github.com/islandbitcoin/maple-proxy-startos",
+    "self": "github.com/islandbitcoin/maple-proxy-startos"
+  },
+  "github.com/islandbitcoin/memos-startos": {
+    "root": "github.com/islandbitcoin/memos-startos",
+    "self": "github.com/islandbitcoin/memos-startos"
+  },
+  "github.com/islandbitcoin/pact-startos": {
+    "root": "github.com/islandbitcoin/pact-startos",
+    "self": "github.com/islandbitcoin/pact-startos"
+  },
+  "github.com/jessemarkowitz/cryptpad-startos": {
+    "root": "github.com/jessemarkowitz/cryptpad-startos",
+    "self": "github.com/jessemarkowitz/cryptpad-startos"
+  },
+  "github.com/jessemarkowitz/rustdesk-server-startos": {
+    "root": "github.com/jessemarkowitz/rustdesk-server-startos",
+    "self": "github.com/jessemarkowitz/rustdesk-server-startos"
+  },
+  "github.com/jessemarkowitz/twenty-startos": {
+    "root": "github.com/jessemarkowitz/twenty-startos",
+    "self": "github.com/jessemarkowitz/twenty-startos"
+  },
+  "github.com/jessemarkowitz/ups-watch-startos": {
+    "root": "github.com/jessemarkowitz/ups-watch-startos",
+    "self": "github.com/jessemarkowitz/ups-watch-startos"
+  },
+  "github.com/jessemarkowitz/vikunja-startos": {
+    "root": "github.com/jessemarkowitz/vikunja-startos",
+    "self": "github.com/jessemarkowitz/vikunja-startos"
+  },
+  "github.com/jolls/karakeep-startos": {
+    "root": "github.com/jolls/karakeep-startos",
+    "self": "github.com/jolls/karakeep-startos"
+  },
+  "github.com/jolls/maloja-startos": {
+    "root": "github.com/jolls/maloja-startos",
+    "self": "github.com/jolls/maloja-startos"
+  },
+  "github.com/jolls/miniflux-startos": {
+    "root": "github.com/jolls/miniflux-startos",
+    "self": "github.com/jolls/miniflux-startos"
+  },
+  "github.com/jolls/multi-scrobbler-startos": {
+    "root": "github.com/jolls/multi-scrobbler-startos",
+    "self": "github.com/jolls/multi-scrobbler-startos"
+  },
+  "github.com/jolls/navidrome-startos": {
+    "root": "github.com/jolls/navidrome-startos",
+    "self": "github.com/jolls/navidrome-startos"
+  },
+  "github.com/jonbotx/opencode-startos": {
+    "root": "github.com/jonbotx/opencode-startos",
+    "self": "github.com/jonbotx/opencode-startos"
+  },
+  "github.com/kendilemma/crawl4ai-startos": {
+    "root": "github.com/kendilemma/crawl4ai-startos",
+    "self": "github.com/kendilemma/crawl4ai-startos"
+  },
+  "github.com/koscheybessmertniy/moneroblock-startos": {
+    "root": "github.com/koscheybessmertniy/moneroblock-startos",
+    "self": "github.com/koscheybessmertniy/moneroblock-startos"
+  },
+  "github.com/kutlusoy/elektron-net-pool-startos": {
+    "root": "github.com/kutlusoy/elektron-net-pool-startos",
+    "self": "github.com/kutlusoy/elektron-net-pool-startos"
+  },
+  "github.com/kutlusoy/elektron-net-ppool-startos": {
+    "root": "github.com/kutlusoy/elektron-net-ppool-startos",
+    "self": "github.com/kutlusoy/elektron-net-ppool-startos"
+  },
+  "github.com/kwsantiago/azerothcore-startos": {
+    "root": "github.com/kwsantiago/azerothcore-startos",
+    "self": "github.com/kwsantiago/azerothcore-startos"
+  },
+  "github.com/kwsantiago/isso-startos": {
+    "root": "github.com/kwsantiago/isso-startos",
+    "self": "github.com/kwsantiago/isso-startos"
+  },
+  "github.com/lawalletio/lawallet-startos": {
+    "root": "github.com/lawalletio/lawallet-startos",
+    "self": "github.com/lawalletio/lawallet-startos"
+  },
+  "github.com/letdown2491/haven-kit-startos": {
+    "root": "github.com/letdown2491/haven-kit-startos",
+    "self": "github.com/letdown2491/haven-kit-startos"
+  },
+  "github.com/linkinparkrulz/ashigaru-desktop-startos": {
+    "root": "github.com/linkinparkrulz/ashigaru-desktop-startos",
+    "self": "github.com/linkinparkrulz/ashigaru-desktop-startos"
+  },
+  "github.com/linkinparkrulz/bitcoin-cash-node-startos": {
+    "root": "github.com/linkinparkrulz/bitcoin-cash-node-startos",
+    "self": "github.com/linkinparkrulz/bitcoin-cash-node-startos"
+  },
+  "github.com/lioranecho-cpu/lightning-control-center-startos": {
+    "root": "github.com/lioranecho-cpu/lightning-control-center-startos",
+    "self": "github.com/lioranecho-cpu/lightning-control-center-startos"
+  },
+  "github.com/localaiguyy/cryptpad-startos": {
+    "root": "github.com/localaiguyy/cryptpad-startos",
+    "self": "github.com/localaiguyy/cryptpad-startos"
+  },
+  "github.com/marksierra/bitcoinmonetaryview-startos": {
+    "root": "github.com/marksierra/bitcoinmonetaryview-startos",
+    "self": "github.com/marksierra/bitcoinmonetaryview-startos"
+  },
+  "github.com/martinbarilik/public-pool-web-startos": {
+    "root": "github.com/martinbarilik/public-pool-web-startos",
+    "self": "github.com/martinbarilik/public-pool-web-startos"
+  },
+  "github.com/maveth/datum-gateway-startos": {
+    "root": "github.com/maveth/datum-gateway-startos",
+    "self": "github.com/maveth/datum-gateway-startos"
+  },
+  "github.com/mdubore/buzz-startos": {
+    "root": "github.com/mdubore/buzz-startos",
+    "self": "github.com/mdubore/buzz-startos"
+  },
+  "github.com/mkettn/route96-startos": {
+    "root": "github.com/mkettn/route96-startos",
+    "self": "github.com/mkettn/route96-startos"
+  },
+  "github.com/morgansolivane/bitcoin-roots-startos": {
+    "root": "github.com/morgansolivane/bitcoin-roots-startos",
+    "self": "github.com/morgansolivane/bitcoin-roots-startos"
+  },
+  "github.com/mostrop2p/mostro-startos": {
+    "root": "github.com/mostrop2p/mostro-startos",
+    "self": "github.com/mostrop2p/mostro-startos"
+  },
+  "github.com/mstrofnone/namecoin-electrumx-startos-fix": {
+    "root": "github.com/mstrofnone/namecoin-electrumx-startos-fix",
+    "self": "github.com/mstrofnone/namecoin-electrumx-startos-fix"
+  },
+  "github.com/ok/paperless-startos": {
+    "root": "github.com/ok/paperless-startos",
+    "self": "github.com/ok/paperless-startos"
+  },
+  "github.com/ok/penpot-startos": {
+    "root": "github.com/ok/penpot-startos",
+    "self": "github.com/ok/penpot-startos"
+  },
+  "github.com/onehothodler-building-for-sovereignty/hello-world-startos": {
+    "root": "github.com/onehothodler-building-for-sovereignty/hello-world-startos",
+    "self": "github.com/onehothodler-building-for-sovereignty/hello-world-startos"
+  },
+  "github.com/opensecretcloud/maple-proxy-startos": {
+    "root": "github.com/opensecretcloud/maple-proxy-startos",
+    "self": "github.com/opensecretcloud/maple-proxy-startos"
+  },
+  "github.com/paulscode/datum-gateway-blake2b-startos": {
+    "root": "github.com/paulscode/datum-gateway-blake2b-startos",
+    "self": "github.com/paulscode/datum-gateway-blake2b-startos"
+  },
+  "github.com/paulscode/datum-gateway-sha256-startos": {
+    "root": "github.com/paulscode/datum-gateway-sha256-startos",
+    "self": "github.com/paulscode/datum-gateway-sha256-startos"
+  },
+  "github.com/paulscode/knots-sha256-startos": {
+    "root": "github.com/paulscode/knots-sha256-startos",
+    "self": "github.com/paulscode/knots-sha256-startos"
+  },
+  "github.com/paulscode/syncthing-startos": {
+    "root": "github.com/paulscode/syncthing-startos",
+    "self": "github.com/paulscode/syncthing-startos"
+  },
+  "github.com/payperq/ppq-private-mode-startos": {
+    "root": "github.com/payperq/ppq-private-mode-startos",
+    "self": "github.com/payperq/ppq-private-mode-startos"
+  },
+  "github.com/privkeyio/canary-startos": {
+    "root": "github.com/schjonhaug/canary-startos",
+    "self": "github.com/privkeyio/canary-startos"
+  },
+  "github.com/privkeyio/cln-startos": {
+    "root": "github.com/start9labs/cln-startos",
+    "self": "github.com/privkeyio/cln-startos"
+  },
+  "github.com/privkeyio/fulcrum-startos": {
+    "root": "github.com/chrisguida/fulcrum-wrapper",
+    "self": "github.com/privkeyio/fulcrum-startos"
+  },
+  "github.com/privkeyio/keep-startos": {
+    "root": "github.com/privkeyio/keep-startos",
+    "self": "github.com/privkeyio/keep-startos"
+  },
+  "github.com/privkeyio/kimai-startos": {
+    "root": "github.com/privkeyio/kimai-startos",
+    "self": "github.com/privkeyio/kimai-startos"
+  },
+  "github.com/privkeyio/readstr-startos": {
+    "root": "github.com/privkeyio/readstr-startos",
+    "self": "github.com/privkeyio/readstr-startos"
+  },
+  "github.com/privkeyio/standardnotes-startos": {
+    "root": "github.com/privkeyio/standardnotes-startos",
+    "self": "github.com/privkeyio/standardnotes-startos"
+  },
+  "github.com/privkeyio/wisp-startos": {
+    "root": "github.com/privkeyio/wisp-startos",
+    "self": "github.com/privkeyio/wisp-startos"
+  },
+  "github.com/purely-reclining/cloud-print-bridge-startos": {
+    "root": "github.com/purely-reclining/cloud-print-bridge-startos",
+    "self": "github.com/purely-reclining/cloud-print-bridge-startos"
+  },
+  "github.com/remcoros/axeos-monitor-aio-startos": {
+    "root": "github.com/remcoros/axeos-monitor-aio-startos",
+    "self": "github.com/remcoros/axeos-monitor-aio-startos"
+  },
+  "github.com/remcoros/buzz-startos": {
+    "root": "github.com/remcoros/buzz-startos",
+    "self": "github.com/remcoros/buzz-startos"
+  },
+  "github.com/remcoros/cloudflared-startos": {
+    "root": "github.com/remcoros/cloudflared-startos",
+    "self": "github.com/remcoros/cloudflared-startos"
+  },
+  "github.com/remcoros/frigate-startos": {
+    "root": "github.com/remcoros/frigate-startos",
+    "self": "github.com/remcoros/frigate-startos"
+  },
+  "github.com/remcoros/public-pool-startos": {
+    "root": "github.com/remcoros/public-pool-startos",
+    "self": "github.com/remcoros/public-pool-startos"
+  },
+  "github.com/remcoros/wasabi-webtop-startos": {
+    "root": "github.com/remcoros/wasabi-webtop-startos",
+    "self": "github.com/remcoros/wasabi-webtop-startos"
+  },
+  "github.com/remcoros/wireguard-startos": {
+    "root": "github.com/remcoros/wireguard-startos",
+    "self": "github.com/remcoros/wireguard-startos"
+  },
+  "github.com/retropex/mempool-startos": {
+    "root": "github.com/start9labs/mempool-startos",
+    "self": "github.com/horizon-btc/mempool-startos"
+  },
+  "github.com/retropex/umbrel-bitcoin-ui-startos": {
+    "root": "github.com/horizon-btc/umbrel-bitcoin-ui-startos",
+    "self": "github.com/retropex/umbrel-bitcoin-ui-startos"
+  },
+  "github.com/rpriven/forgejo-startos": {
+    "root": "github.com/rpriven/forgejo-startos",
+    "self": "github.com/rpriven/forgejo-startos"
+  },
+  "github.com/rpriven/p2pool-startos": {
+    "root": "github.com/rpriven/p2pool-startos",
+    "self": "github.com/rpriven/p2pool-startos"
+  },
+  "github.com/rpriven/reticulum-meshchat-startos": {
+    "root": "github.com/rpriven/reticulum-meshchat-startos",
+    "self": "github.com/rpriven/reticulum-meshchat-startos"
+  },
+  "github.com/rueckwaerts/electrs-startos": {
+    "root": "github.com/rueckwaerts/electrs-startos",
+    "self": "github.com/rueckwaerts/electrs-startos"
+  },
+  "github.com/rueckwaerts/n8n-startos": {
+    "root": "github.com/rueckwaerts/n8n-startos",
+    "self": "github.com/rueckwaerts/n8n-startos"
+  },
+  "github.com/salenjak/charge-lnd-startos": {
+    "root": "github.com/salenjak/charge-lnd-startos",
+    "self": "github.com/salenjak/charge-lnd-startos"
+  },
+  "github.com/savewithstash/stash-startos": {
+    "root": "github.com/savewithstash/stash-startos",
+    "self": "github.com/savewithstash/stash-startos"
+  },
+  "github.com/schjonhaug/canary-startos": {
+    "root": "github.com/schjonhaug/canary-startos",
+    "self": "github.com/schjonhaug/canary-startos"
+  },
+  "github.com/scott-sanderson/minecraft-startos": {
+    "root": "github.com/scott-sanderson/minecraft-startos",
+    "self": "github.com/scott-sanderson/minecraft-startos"
+  },
+  "github.com/sovsender/adguard-home-startos": {
+    "root": "github.com/sovsender/adguard-home-startos",
+    "self": "github.com/sovsender/adguard-home-startos"
+  },
+  "github.com/sovsender/lidarr-startos": {
+    "root": "github.com/sovsender/lidarr-startos",
+    "self": "github.com/sovsender/lidarr-startos"
+  },
+  "github.com/spacesops/buzz-relay-startos": {
+    "root": "github.com/spacesops/buzz-relay-startos",
+    "self": "github.com/spacesops/buzz-relay-startos"
+  },
+  "github.com/spacesops/spaces-hex-tool-startos": {
+    "root": "github.com/spacesops/spaces-hex-tool-startos",
+    "self": "github.com/spacesops/spaces-hex-tool-startos"
+  },
+  "github.com/start9-community/adguard-home-startos": {
+    "root": "github.com/sovsender/adguard-home-startos",
+    "self": "github.com/start9-community/adguard-home-startos"
+  },
+  "github.com/start9-community/ashigaru-desktop-startos": {
+    "root": "github.com/linkinparkrulz/ashigaru-desktop-startos",
+    "self": "github.com/start9-community/ashigaru-desktop-startos"
+  },
+  "github.com/start9-community/axeos-monitor-aio-startos": {
+    "root": "github.com/remcoros/axeos-monitor-aio-startos",
+    "self": "github.com/start9-community/axeos-monitor-aio-startos"
+  },
+  "github.com/start9-community/azerothcore-startos": {
+    "root": "github.com/kwsantiago/azerothcore-startos",
+    "self": "github.com/start9-community/azerothcore-startos"
+  },
+  "github.com/start9-community/bch-asicseer-startos": {
+    "root": "github.com/bitcoincash1/bch-asicseer-startos",
+    "self": "github.com/start9-community/bch-asicseer-startos"
+  },
+  "github.com/start9-community/bch-elopool-startos": {
+    "root": "github.com/bitcoincash1/bch-elopool-startos",
+    "self": "github.com/start9-community/bch-elopool-startos"
+  },
+  "github.com/start9-community/bch-explorer-startos": {
+    "root": "github.com/bitcoincash1/bch-explorer-startos",
+    "self": "github.com/start9-community/bch-explorer-startos"
+  },
+  "github.com/start9-community/beszel-startos": {
+    "root": "github.com/alextab93/beszel-startos",
+    "self": "github.com/start9-community/beszel-startos"
+  },
+  "github.com/start9-community/bisq2-startos": {
+    "root": "github.com/bisq-network/bisq2-startos",
+    "self": "github.com/start9-community/bisq2-startos"
+  },
+  "github.com/start9-community/bitblik-startos": {
+    "root": "github.com/bit-blik/bitblik-startos",
+    "self": "github.com/start9-community/bitblik-startos"
+  },
+  "github.com/start9-community/bitcoin-cash-daemon-startos": {
+    "root": "github.com/bitcoincash1/bitcoin-cash-daemon-startos",
+    "self": "github.com/start9-community/bitcoin-cash-daemon-startos"
+  },
+  "github.com/start9-community/bitcoin-family-dashboard-startos": {
+    "root": "github.com/wahidsaleemi/bitcoin-family-dashboard-startos",
+    "self": "github.com/start9-community/bitcoin-family-dashboard-startos"
+  },
+  "github.com/start9-community/bitcoin-knots-sha256-startos": {
+    "root": "github.com/paulscode/knots-sha256-startos",
+    "self": "github.com/start9-community/bitcoin-knots-sha256-startos"
+  },
+  "github.com/start9-community/bitcoinmonetaryview-startos": {
+    "root": "github.com/marksierra/bitcoinmonetaryview-startos",
+    "self": "github.com/start9-community/bitcoinmonetaryview-startos"
+  },
+  "github.com/start9-community/blisspoint-startos": {
+    "root": "github.com/heatpunk/blisspoint-startos",
+    "self": "github.com/start9-community/blisspoint-startos"
+  },
+  "github.com/start9-community/bolt12-pay-startos": {
+    "root": "github.com/alex71btc/bolt12-pay-startos",
+    "self": "github.com/start9-community/bolt12-pay-startos"
+  },
+  "github.com/start9-community/btctx-startos": {
+    "root": "github.com/digimonk73/btctx-startos",
+    "self": "github.com/start9-community/btctx-startos"
+  },
+  "github.com/start9-community/canary-startos": {
+    "root": "github.com/schjonhaug/canary-startos",
+    "self": "github.com/start9-community/canary-startos"
+  },
+  "github.com/start9-community/castopod-startos": {
+    "root": "github.com/the-cryptosquid/castopod-startos",
+    "self": "github.com/start9-community/castopod-startos"
+  },
+  "github.com/start9-community/charge-lnd-startos": {
+    "root": "github.com/salenjak/charge-lnd-startos",
+    "self": "github.com/start9-community/charge-lnd-startos"
+  },
+  "github.com/start9-community/cloud-print-bridge-startos": {
+    "root": "github.com/purely-reclining/cloud-print-bridge-startos",
+    "self": "github.com/start9-community/cloud-print-bridge-startos"
+  },
+  "github.com/start9-community/cloudflared-startos": {
+    "root": "github.com/remcoros/cloudflared-startos",
+    "self": "github.com/start9-community/cloudflared-startos"
+  },
+  "github.com/start9-community/crawl4ai-startos": {
+    "root": "github.com/sudo-bakar/crawl4ai-startos",
+    "self": "github.com/start9-community/crawl4ai-startos"
+  },
+  "github.com/start9-community/dojo-startos": {
+    "root": "github.com/ericpp/dojo-startos",
+    "self": "github.com/start9-community/dojo-startos"
+  },
+  "github.com/start9-community/ekko-studio-startos": {
+    "root": "github.com/ekkolearnai/ekko-studio-startos",
+    "self": "github.com/start9-community/ekko-studio-startos"
+  },
+  "github.com/start9-community/flowee-the-hub-startos": {
+    "root": "github.com/bitcoincash1/flowee-the-hub-startos",
+    "self": "github.com/start9-community/flowee-the-hub-startos"
+  },
+  "github.com/start9-community/frigate-startos": {
+    "root": "github.com/remcoros/frigate-startos",
+    "self": "github.com/start9-community/frigate-startos"
+  },
+  "github.com/start9-community/fulcrum-bch-startos": {
+    "root": "github.com/bitcoincash1/fulcrum-bch-startos",
+    "self": "github.com/start9-community/fulcrum-bch-startos"
+  },
+  "github.com/start9-community/go-quai-startos": {
+    "root": "github.com/awfulwafflemining/go-quai-startos",
+    "self": "github.com/start9-community/go-quai-startos"
+  },
+  "github.com/start9-community/gods-eye-view-startos": {
+    "root": "github.com/13homer13/gods-eye-view-startos",
+    "self": "github.com/start9-community/gods-eye-view-startos"
+  },
+  "github.com/start9-community/hashrate-autopilot-startos": {
+    "root": "github.com/start9-community/hashrate-autopilot-startos",
+    "self": "github.com/start9-community/hashrate-autopilot-startos"
+  },
+  "github.com/start9-community/hermes-agent-startos": {
+    "root": "github.com/start9-community/hermes-agent-startos",
+    "self": "github.com/start9-community/hermes-agent-startos"
+  },
+  "github.com/start9-community/hoseki-sentinel-startos": {
+    "root": "github.com/hoseki-inc/hoseki-sentinel-startos",
+    "self": "github.com/start9-community/hoseki-sentinel-startos"
+  },
+  "github.com/start9-community/inbucket-startos": {
+    "root": "github.com/alextab93/inbucket-startos",
+    "self": "github.com/start9-community/inbucket-startos"
+  },
+  "github.com/start9-community/isso-startos": {
+    "root": "github.com/kwsantiago/isso-startos",
+    "self": "github.com/start9-community/isso-startos"
+  },
+  "github.com/start9-community/kamadopool-startos": {
+    "root": "github.com/carbonatedberry/kamadopool-startos",
+    "self": "github.com/start9-community/kamadopool-startos"
+  },
+  "github.com/start9-community/keep-startos": {
+    "root": "github.com/privkeyio/keep-startos",
+    "self": "github.com/start9-community/keep-startos"
+  },
+  "github.com/start9-community/keila-startos": {
+    "root": "github.com/the-cryptosquid/keila-startos",
+    "self": "github.com/start9-community/keila-startos"
+  },
+  "github.com/start9-community/kimai-startos": {
+    "root": "github.com/privkeyio/kimai-startos",
+    "self": "github.com/start9-community/kimai-startos"
+  },
+  "github.com/start9-community/kindle-bitcoin-display-startos": {
+    "root": "github.com/dennisreimann/kindle-display-startos",
+    "self": "github.com/start9-community/kindle-bitcoin-display-startos"
+  },
+  "github.com/start9-community/lawallet-startos": {
+    "root": "github.com/lawalletio/lawallet-startos",
+    "self": "github.com/start9-community/lawallet-startos"
+  },
+  "github.com/start9-community/lightning-control-center-startos": {
+    "root": "github.com/lioranecho-cpu/lightning-control-center-startos",
+    "self": "github.com/start9-community/lightning-control-center-startos"
+  },
+  "github.com/start9-community/lndg-startos": {
+    "root": "github.com/bobodread876/lndg-startos",
+    "self": "github.com/start9-community/lndg-startos"
+  },
+  "github.com/start9-community/maloja-startos": {
+    "root": "github.com/jolls/maloja-startos",
+    "self": "github.com/start9-community/maloja-startos"
+  },
+  "github.com/start9-community/manifold-fedimint-guardian-startos": {
+    "root": "github.com/fedibtc/manifold-fedimint-guardian-startos",
+    "self": "github.com/start9-community/manifold-fedimint-guardian-startos"
+  },
+  "github.com/start9-community/maple-proxy-startos": {
+    "root": "github.com/bobodread876/maple-proxy-startos",
+    "self": "github.com/start9-community/maple-proxy-startos"
+  },
+  "github.com/start9-community/moneroblock-startos": {
+    "root": "github.com/koscheybessmertniy/moneroblock-startos",
+    "self": "github.com/start9-community/moneroblock-startos"
+  },
+  "github.com/start9-community/monerod-startos": {
+    "root": "github.com/kn0wmad/monerod-startos",
+    "self": "github.com/start9-community/monerod-startos"
+  },
+  "github.com/start9-community/mostro-startos": {
+    "root": "github.com/mostrop2p/mostro-startos",
+    "self": "github.com/start9-community/mostro-startos"
+  },
+  "github.com/start9-community/multi-scrobbler-startos": {
+    "root": "github.com/jolls/multi-scrobbler-startos",
+    "self": "github.com/start9-community/multi-scrobbler-startos"
+  },
+  "github.com/start9-community/namecoin-electrumx-startos": {
+    "root": "github.com/mstrofnone/namecoin-electrumx-startos-fix",
+    "self": "github.com/start9-community/namecoin-electrumx-startos"
+  },
+  "github.com/start9-community/nitter-startos": {
+    "root": "github.com/stupleb/nitter-startos",
+    "self": "github.com/start9-community/nitter-startos"
+  },
+  "github.com/start9-community/nomadnet-startos": {
+    "root": "github.com/the-cryptosquid/nomadnet-startos",
+    "self": "github.com/start9-community/nomadnet-startos"
+  },
+  "github.com/start9-community/nutcracker-startos": {
+    "root": "github.com/mdubore/nutshell-startos",
+    "self": "github.com/start9-community/nutcracker-startos"
+  },
+  "github.com/start9-community/opencode-startos": {
+    "root": "github.com/jonbotx/opencode-startos",
+    "self": "github.com/start9-community/opencode-startos"
+  },
+  "github.com/start9-community/openhamclock-startos": {
+    "root": "github.com/the-cryptosquid/openhamclock-startos",
+    "self": "github.com/start9-community/openhamclock-startos"
+  },
+  "github.com/start9-community/openserp-startos": {
+    "root": "github.com/sudo-bakar/openserp-startos",
+    "self": "github.com/start9-community/openserp-startos"
+  },
+  "github.com/start9-community/p2pool-startos": {
+    "root": "github.com/rpriven/p2pool-startos",
+    "self": "github.com/start9-community/p2pool-startos"
+  },
+  "github.com/start9-community/pact-startos": {
+    "root": "github.com/islandbitcoin/pact-startos",
+    "self": "github.com/start9-community/pact-startos"
+  },
+  "github.com/start9-community/payment-name-startos": {
+    "root": "github.com/bitsagarob/payment-name-startos",
+    "self": "github.com/start9-community/payment-name-startos"
+  },
+  "github.com/start9-community/pogolo-startos": {
+    "root": "github.com/wantclue/pogolo-startos",
+    "self": "github.com/start9-community/pogolo-startos"
+  },
+  "github.com/start9-community/ppq-private-mode-startos": {
+    "root": "github.com/payperq/ppq-private-mode-startos",
+    "self": "github.com/start9-community/ppq-private-mode-startos"
+  },
+  "github.com/start9-community/public-pool-web-startos": {
+    "root": "github.com/martinbarilik/public-pool-web-startos",
+    "self": "github.com/start9-community/public-pool-web-startos"
+  },
+  "github.com/start9-community/quai-dashboard-startos": {
+    "root": "github.com/awfulwafflemining/quai-dashboard-startos",
+    "self": "github.com/start9-community/quai-dashboard-startos"
+  },
+  "github.com/start9-community/readstr-startos": {
+    "root": "github.com/privkeyio/readstr-startos",
+    "self": "github.com/start9-community/readstr-startos"
+  },
+  "github.com/start9-community/reticulum-meshchat-startos": {
+    "root": "github.com/rpriven/reticulum-meshchat-startos",
+    "self": "github.com/start9-community/reticulum-meshchat-startos"
+  },
+  "github.com/start9-community/romm-startos": {
+    "root": "github.com/alextab93/romm-startos",
+    "self": "github.com/start9-community/romm-startos"
+  },
+  "github.com/start9-community/route96-startos": {
+    "root": "github.com/alru78/route96-startos",
+    "self": "github.com/start9-community/route96-startos"
+  },
+  "github.com/start9-community/seerr-startos": {
+    "root": "github.com/start9-community/seerr-startos",
+    "self": "github.com/start9-community/seerr-startos"
+  },
+  "github.com/start9-community/standardnotes-startos": {
+    "root": "github.com/privkeyio/standardnotes-startos",
+    "self": "github.com/start9-community/standardnotes-startos"
+  },
+  "github.com/start9-community/stash-startos": {
+    "root": "github.com/savewithstash/stash-startos",
+    "self": "github.com/start9-community/stash-startos"
+  },
+  "github.com/start9-community/tunnelsats-startos": {
+    "root": "github.com/tunnelsats/tunnelsats-startos",
+    "self": "github.com/start9-community/tunnelsats-startos"
+  },
+  "github.com/start9-community/umbrel-bitcoin-ui-startos": {
+    "root": "github.com/horizon-btc/umbrel-bitcoin-ui-startos",
+    "self": "github.com/start9-community/umbrel-bitcoin-ui-startos"
+  },
+  "github.com/start9-community/ups-watch-startos": {
+    "root": "github.com/jessemarkowitz/ups-watch-startos",
+    "self": "github.com/start9-community/ups-watch-startos"
+  },
+  "github.com/start9-community/wasabi-webtop-startos": {
+    "root": "github.com/remcoros/wasabi-webtop-startos",
+    "self": "github.com/start9-community/wasabi-webtop-startos"
+  },
+  "github.com/start9-community/wireguard-startos": {
+    "root": "github.com/remcoros/wireguard-startos",
+    "self": "github.com/start9-community/wireguard-startos"
+  },
+  "github.com/start9-community/wisp-startos": {
+    "root": "github.com/privkeyio/wisp-startos",
+    "self": "github.com/start9-community/wisp-startos"
+  },
+  "github.com/start9labs/actual-budget-startos": {
+    "root": "github.com/dr-bonez/actual-budget-startos",
+    "self": "github.com/start9labs/actual-budget-startos"
+  },
+  "github.com/start9labs/bitcoin-core-startos": {
+    "root": "github.com/start9labs/bitcoin-core-startos",
+    "self": "github.com/start9labs/bitcoin-core-startos"
+  },
+  "github.com/start9labs/buzz-relay-startos": {
+    "root": "github.com/start9labs/buzz-relay-startos",
+    "self": "github.com/start9labs/buzz-relay-startos"
+  },
+  "github.com/start9labs/cln-startos": {
+    "root": "github.com/start9labs/cln-startos",
+    "self": "github.com/start9labs/cln-startos"
+  },
+  "github.com/start9labs/cryptpad-startos": {
+    "root": "github.com/jessemarkowitz/cryptpad-startos",
+    "self": "github.com/start9labs/cryptpad-startos"
+  },
+  "github.com/start9labs/datum-gateway-startos": {
+    "root": "github.com/ocean-xyz/datum-gateway-startos",
+    "self": "github.com/start9labs/datum-gateway-startos"
+  },
+  "github.com/start9labs/documenso-startos": {
+    "root": "github.com/start9labs/documenso-startos",
+    "self": "github.com/start9labs/documenso-startos"
+  },
+  "github.com/start9labs/electrs-startos": {
+    "root": "github.com/chrisguida/electrs-wrapper",
+    "self": "github.com/start9labs/electrs-startos"
+  },
+  "github.com/start9labs/filebrowser-quantum-startos": {
+    "root": "github.com/start9labs/filebrowser-quantum-startos",
+    "self": "github.com/start9labs/filebrowser-quantum-startos"
+  },
+  "github.com/start9labs/filebrowser-startos": {
+    "root": "github.com/start9labs/filebrowser-startos",
+    "self": "github.com/start9labs/filebrowser-startos"
+  },
+  "github.com/start9labs/forgejo-startos": {
+    "root": "github.com/rpriven/forgejo-startos",
+    "self": "github.com/start9labs/forgejo-startos"
+  },
+  "github.com/start9labs/fulcrum-startos": {
+    "root": "github.com/chrisguida/fulcrum-wrapper",
+    "self": "github.com/start9labs/fulcrum-startos"
+  },
+  "github.com/start9labs/hello-world-startos": {
+    "root": "github.com/start9labs/hello-world-startos",
+    "self": "github.com/start9labs/hello-world-startos"
+  },
+  "github.com/start9labs/immich-startos": {
+    "root": "github.com/aldum/immich-startos",
+    "self": "github.com/start9labs/immich-startos"
+  },
+  "github.com/start9labs/karakeep-startos": {
+    "root": "github.com/jolls/karakeep-startos",
+    "self": "github.com/start9labs/karakeep-startos"
+  },
+  "github.com/start9labs/lidarr-startos": {
+    "root": "github.com/start9labs/lidarr-startos",
+    "self": "github.com/start9labs/lidarr-startos"
+  },
+  "github.com/start9labs/linkwarden-startos": {
+    "root": "github.com/sudo-bakar/linkwarden-startos",
+    "self": "github.com/start9labs/linkwarden-startos"
+  },
+  "github.com/start9labs/lnd-startos": {
+    "root": "github.com/start9labs/lnd-startos",
+    "self": "github.com/start9labs/lnd-startos"
+  },
+  "github.com/start9labs/memos-startos": {
+    "root": "github.com/sudo-bakar/memos-startos",
+    "self": "github.com/start9labs/memos-startos"
+  },
+  "github.com/start9labs/mempool-startos": {
+    "root": "github.com/start9labs/mempool-startos",
+    "self": "github.com/start9labs/mempool-startos"
+  },
+  "github.com/start9labs/minecraft-startos": {
+    "root": "github.com/scott-sanderson/minecraft-startos",
+    "self": "github.com/start9labs/minecraft-startos"
+  },
+  "github.com/start9labs/miniflux-startos": {
+    "root": "github.com/jolls/miniflux-startos",
+    "self": "github.com/start9labs/miniflux-startos"
+  },
+  "github.com/start9labs/n8n-startos": {
+    "root": "github.com/rueckwaerts/n8n-startos",
+    "self": "github.com/start9labs/n8n-startos"
+  },
+  "github.com/start9labs/navidrome-startos": {
+    "root": "github.com/jolls/navidrome-startos",
+    "self": "github.com/start9labs/navidrome-startos"
+  },
+  "github.com/start9labs/paperless-ngx-startos": {
+    "root": "github.com/ok/paperless-startos",
+    "self": "github.com/start9labs/paperless-ngx-startos"
+  },
+  "github.com/start9labs/public-pool-startos": {
+    "root": "github.com/remcoros/public-pool-startos",
+    "self": "github.com/start9labs/public-pool-startos"
+  },
+  "github.com/start9labs/rustdesk-server-startos": {
+    "root": "github.com/jessemarkowitz/rustdesk-server-startos",
+    "self": "github.com/start9labs/rustdesk-server-startos"
+  },
+  "github.com/start9labs/snowflake-startos": {
+    "root": "github.com/tfriberg/snowflake-startos-sideloader",
+    "self": "github.com/start9labs/snowflake-startos"
+  },
+  "github.com/start9labs/spliit-startos": {
+    "root": "github.com/dr-bonez/spliit-startos",
+    "self": "github.com/start9labs/spliit-startos"
+  },
+  "github.com/start9labs/stirling-pdf-startos": {
+    "root": "github.com/alextab93/stirling-pdf-startos",
+    "self": "github.com/start9labs/stirling-pdf-startos"
+  },
+  "github.com/start9labs/tor-relay-startos": {
+    "root": "github.com/alru78/tor-node-startos",
+    "self": "github.com/start9labs/tor-relay-startos"
+  },
+  "github.com/start9labs/vikunja-startos": {
+    "root": "github.com/jessemarkowitz/vikunja-startos",
+    "self": "github.com/start9labs/vikunja-startos"
+  },
+  "github.com/stupleb/nitter-startos": {
+    "root": "github.com/stupleb/nitter-startos",
+    "self": "github.com/stupleb/nitter-startos"
+  },
+  "github.com/stupleb/penpot-startos": {
+    "root": "github.com/stupleb/penpot-startos",
+    "self": "github.com/stupleb/penpot-startos"
+  },
+  "github.com/stupleb/seerr-startos": {
+    "root": "github.com/stupleb/seerr-startos",
+    "self": "github.com/stupleb/seerr-startos"
+  },
+  "github.com/sudo-bakar/crawl4ai-startos": {
+    "root": "github.com/sudo-bakar/crawl4ai-startos",
+    "self": "github.com/sudo-bakar/crawl4ai-startos"
+  },
+  "github.com/sudo-bakar/linkwarden-startos": {
+    "root": "github.com/sudo-bakar/linkwarden-startos",
+    "self": "github.com/sudo-bakar/linkwarden-startos"
+  },
+  "github.com/sudo-bakar/memos-startos": {
+    "root": "github.com/sudo-bakar/memos-startos",
+    "self": "github.com/sudo-bakar/memos-startos"
+  },
+  "github.com/sudo-bakar/openserp-startos": {
+    "root": "github.com/sudo-bakar/openserp-startos",
+    "self": "github.com/sudo-bakar/openserp-startos"
+  },
+  "github.com/syedasaadbilal-afk/hashrate-autopilot-startos": {
+    "root": "github.com/syedasaadbilal-afk/hashrate-autopilot-startos",
+    "self": "github.com/syedasaadbilal-afk/hashrate-autopilot-startos"
+  },
+  "github.com/tfriberg/snowflake-startos-sideloader": {
+    "root": "github.com/tfriberg/snowflake-startos-sideloader",
+    "self": "github.com/tfriberg/snowflake-startos-sideloader"
+  },
+  "github.com/the-cryptosquid/castopod-startos": {
+    "root": "github.com/the-cryptosquid/castopod-startos",
+    "self": "github.com/the-cryptosquid/castopod-startos"
+  },
+  "github.com/the-cryptosquid/keila-startos": {
+    "root": "github.com/the-cryptosquid/keila-startos",
+    "self": "github.com/the-cryptosquid/keila-startos"
+  },
+  "github.com/the-cryptosquid/nomadnet-startos": {
+    "root": "github.com/the-cryptosquid/nomadnet-startos",
+    "self": "github.com/the-cryptosquid/nomadnet-startos"
+  },
+  "github.com/the-cryptosquid/openhamclock-startos": {
+    "root": "github.com/the-cryptosquid/openhamclock-startos",
+    "self": "github.com/the-cryptosquid/openhamclock-startos"
+  },
+  "github.com/tronsington/twenty-startos": {
+    "root": "github.com/tronsington/twenty-startos",
+    "self": "github.com/tronsington/twenty-startos"
+  },
+  "github.com/tunnelsats/tunnelsats-startos": {
+    "root": "github.com/tunnelsats/tunnelsats-startos",
+    "self": "github.com/tunnelsats/tunnelsats-startos"
+  },
+  "github.com/twentyonelife/shulcrum-startos": {
+    "root": "github.com/twentyonelife/shulcrum-startos",
+    "self": "github.com/twentyonelife/shulcrum-startos"
+  },
+  "github.com/wahidsaleemi/bitcoin-family-dashboard-startos": {
+    "root": "github.com/wahidsaleemi/bitcoin-family-dashboard-startos",
+    "self": "github.com/wahidsaleemi/bitcoin-family-dashboard-startos"
+  },
+  "github.com/wantclue/pogolo-startos": {
+    "root": "github.com/wantclue/pogolo-startos",
+    "self": "github.com/wantclue/pogolo-startos"
+  },
+  "github.com/wtj-0527/ekko-studio-startos": {
+    "root": "github.com/wtj-0527/ekko-studio-startos",
+    "self": "github.com/wtj-0527/ekko-studio-startos"
+  },
+  "github.com/zapriteapp/spaces-startos": {
+    "root": "github.com/zapriteapp/spaces-startos",
+    "self": "github.com/zapriteapp/spaces-startos"
+  }
+}

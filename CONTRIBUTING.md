@@ -41,4 +41,9 @@ are reported as serving malicious packages, are removed.
   name, short description or repo description. Change the description and it goes at the next
   refresh. If the match is wrong, add `stage = ""` to the service in `curated.toml` (or
   `stage = "Alpha"` to set one by hand).
+- **Packages that share an ID:** each package repository is its own listing. When several use the
+  same package ID, the first keeps it and the others get `<id>~<owner>` (for example
+  `bitcoind~paulscode`); that is also their key in `curated.toml`. Without their own entry they borrow
+  the plain ID's `replaces`, `note` and `upstream`. Ids are recorded in `data/listing-ids.json` and never
+  move.
 - **Removal:** if you maintain a package or registry and want it off the list, open an issue.

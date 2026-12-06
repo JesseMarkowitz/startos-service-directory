@@ -468,9 +468,56 @@ def refresh_forges() -> tuple[dict, dict]:
 
 # ---------------------------------------------------------------- merge + render
 
-def build(registries: list[dict], status: dict, cache: dict, curated: dict, forge_status: dict) -> dict:
-    services: dict[str, dict] = {}
-    published: dict[str, dict[bool, list[str]]] = {}  # id -> {is pre-release: release dates}
+def repo_key(url: str | None) -> str:
+    return re.sub(r"^https?://", "", url or "").rstrip("/").lower().removesuffix(".git")
+
+
+class RepoIdentity:
+    """A repository's canonical name and the root of its fork family, cached in data/repo-roots.json.
+    Two package repos in one fork family are usually one package in two homes (an author's repo
+    and the Start9-Community fork a registry publishes)."""
+
+    def __init__(self, online: bool):
+        self.path = DATA / "repo-roots.json"
+        self.known = json.loads(self.path.read_text()) if self.path.exists() else {}
+        self.gh = None
+        if online:
+            try:
+                self.gh = GitHub()
+            except Exception:  # noqa: BLE001
+                pass
+
+    def __call__(self, url: str) -> tuple[str, str]:
+        k = repo_key(url)
+        if k in self.known:
+            return self.known[k]["self"], self.known[k]["root"]
+        m = re.match(r"github\.com/([^/]+/[^/]+)$", k)
+        if not (m and self.gh):
+            return k, k
+        try:
+            r = self.gh.get(f"https://api.github.com/repos/{m.group(1)}")
+        except Exception:  # noqa: BLE001
+            return k, k  # unknown for now; asked again next run
+        me = "github.com/" + r["full_name"].lower()
+        self.known[k] = {"self": me, "root": "github.com/" + (r.get("source") or r)["full_name"].lower()}
+        return self.known[k]["self"], self.known[k]["root"]
+
+    def save(self) -> None:
+        write_json(self.path, dict(sorted(self.known.items())))
+
+
+LISTING_IDS = DATA / "listing-ids.json"  # "<package id> <package repo>" -> listing id, so an id never moves
+
+
+def build(registries: list[dict], status: dict, cache: dict, curated: dict, forge_status: dict,
+          ident: RepoIdentity) -> dict:
+    """One listing per package: a package id carried by registries that name different package
+    repositories is that many listings. The listing that already had the id keeps it; the others
+    are <id>~<owner>. A code-host repo joins the registry listing of its fork family, otherwise
+    it is a listing of its own."""
+    order = {r["slug"]: i for i, r in enumerate(registries)}
+    cands: dict[str, list[dict]] = {}
+    reg_keys = set()
     for reg in registries:
         path = SNAP / f"{reg['slug']}.json"
         if not path.exists():
@@ -478,39 +525,11 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
         for pid, m in json.loads(path.read_text()).items():
             if pid == "__categories__":
                 continue
-            s = services.setdefault(pid, {"id": pid, "title": m["title"], "short": m["short"],
-                                          "license": m["license"], "categories": [],
-                                          "registries": {}, "packageRepos": [], "upstreamRepo": None,
-                                          "otherRepos": []})
-            s["registries"][reg["slug"]] = m["version"]
-            if m.get("published"):
-                published.setdefault(pid, {}).setdefault(is_prerelease(reg), []).append(m["published"])
-            for c in m["categories"]:
-                if c not in s["categories"]:
-                    s["categories"].append(c)
-            if m["packageRepo"] and m["packageRepo"] not in s["packageRepos"]:
-                s["packageRepos"].append(m["packageRepo"])
-            s["upstreamRepo"] = s["upstreamRepo"] or m["upstreamRepo"]
-            for k, src in (("website", "marketingUrl"), ("donation", "donationUrl"), ("long", "long")):
-                if m.get(src) and not s.get(k):
-                    s[k] = m[src].strip() if isinstance(m[src], str) else m[src]
-            if m.get("icon") and not s.get("iconSource"):
-                s["iconSource"] = {"registry": reg["slug"], "icon": m["icon"]}
-            s["short"] = s["short"] or m["short"]
-            s["license"] = s["license"] or m["license"]
-
-    # "Updated" is the newest release build; a beta or test build counts only for a service that has
-    # no release build anywhere.
-    for pid, by in published.items():
-        services[pid]["updated"] = max(by.get(False) or by[True])
-
-    def repo_key(url: str | None) -> str:
-        return re.sub(r"^https?://", "", url or "").rstrip("/").lower()
-
-    registered = {repo_key(u) for s in services.values() for u in s["packageRepos"]}
+            cands.setdefault(pid, []).append({"reg": reg, "m": m, "rk": repo_key(m["packageRepo"])})
+            reg_keys.add(repo_key(m["packageRepo"]))
     cutoff = (dt.date.today() - dt.timedelta(days=ACTIVE_DAYS)).isoformat()
     for key, info in sorted(cache.items()):
-        if info.get("kind") != "v04" or repo_key(info["url"]) in registered:
+        if info.get("kind") != "v04" or repo_key(info["url"]) in reg_keys:
             continue
         if (info.get("pushedAt") or "")[:10] < cutoff:
             continue  # carried over from a host that failed, but gone stale meanwhile
@@ -519,35 +538,116 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
         pid = man.get("id") or repo_id
         if pid == "hello-world" and repo_id != "hello-world":
             pid = repo_id  # template id never changed; the repo name is the better guess
-        if pid in services and services[pid]["registries"]:
-            services[pid]["otherRepos"].append(info["url"])
-            continue
-        s = services.setdefault(pid, {"id": pid, "title": man.get("title") or pid,
-                                      "short": info.get("description"), "license": man.get("license"),
-                                      "categories": [], "registries": {}, "packageRepos": [],
-                                      "upstreamRepo": None, "otherRepos": [], "lastPush": None,
-                                      "forges": []})
-        s["packageRepos"].append(info["url"])
-        if info["forge"] not in s["forges"]:
-            s["forges"].append(info["forge"])
-        s["short"] = s["short"] or info.get("description")
-        s["upstreamRepo"] = s["upstreamRepo"] or man.get("upstreamRepo")
-        s["lastPush"] = max(filter(None, [s.get("lastPush"), info["pushedAt"][:10]]))
-        s.setdefault("builds", []).append(info.get("build"))
-        s.setdefault("repoDescs", []).append(info.get("description"))
-        s["updated"] = s["lastPush"]
+        cands.setdefault(pid, []).append({"info": info, "rk": repo_key(info["url"])})
 
-    for pid, c in curated.items():
-        if pid not in services:
-            continue
-        s = services[pid]
-        for k in ("replaces", "note", "exclude", "stage"):
+    prev_path = DATA / "services.json"
+    prev = json.loads(prev_path.read_text())["services"] if prev_path.exists() else {}
+    ids = json.loads(LISTING_IDS.read_text()) if LISTING_IDS.exists() else {}
+    taken_by = {v: k for k, v in ids.items()}
+    services: dict[str, dict] = {}
+    published: dict[str, dict[bool, list[str]]] = {}  # id -> {is pre-release: release dates}
+
+    for pid, cs in cands.items():
+        # Group: registries naming the same repo share a group; a code-host repo joins the
+        # registry group of its fork family, or starts its own.
+        groups: list[dict] = []
+        many = len({c["rk"] for c in cs}) > 1
+        for c in sorted(cs, key=lambda c: (0, order[c["reg"]["slug"]]) if "reg" in c else (1, c["rk"])):
+            me, root = ident(c["info"]["url"] if "info" in c else c["m"]["packageRepo"]) if many and c["rk"] \
+                else (c["rk"], c["rk"])
+            c["me"], c["root"] = me, root
+            if "reg" in c:
+                g = next((g for g in groups if g["me"] == me and g["regs"]), None)
+            else:
+                g = next((g for g in groups if g["regs"] and (g["me"] == me or g["root"] == root)), None)
+            if g is None:
+                g = {"me": me, "root": root, "rk": c["rk"], "regs": [], "repos": [], "related": []}
+                groups.append(g)
+            if "reg" in c:
+                g["regs"].append(c)
+            elif g["regs"]:
+                g["related"].append(c)
+            else:
+                g["repos"].append(c)
+        # Ids: a repo that had one keeps it; otherwise the group that held the bare id before
+        # (or, failing that, the first by registry order) gets it, and the rest get <id>~<owner>.
+        was = {repo_key(u) for u in (prev.get(pid) or {}).get("packageRepos", [])}
+        groups.sort(key=lambda g: (g["rk"] not in was, g["regs"] == [],
+                                   min((order[c["reg"]["slug"]] for c in g["regs"]), default=0), g["rk"]))
+        for g in groups:
+            ik = f"{pid} {g['rk']}"  # one repo can publish several package ids
+            sid = ids.get(ik)
+            if not sid or (sid in services):
+                owner = g["rk"].split("/")[1] if g["rk"].count("/") >= 2 else "unknown"
+                name = g["rk"].split("/")[-1].removesuffix("-startos")
+                for cand_id in (pid, f"{pid}~{owner}", f"{pid}~{owner}~{name}"):
+                    if cand_id not in services and taken_by.get(cand_id, ik) == ik:
+                        sid = cand_id
+                        break
+            ids[ik] = sid
+            taken_by[sid] = ik
+            s = services[sid] = {"id": sid, "packageId": pid, "categories": [], "registries": {},
+                                 "packageRepos": [], "upstreamRepo": None, "otherRepos": [],
+                                 "title": None, "short": None, "license": None}
+            for c in g["regs"]:
+                m, reg = c["m"], c["reg"]
+                s["title"] = s["title"] or m["title"]
+                s["registries"][reg["slug"]] = m["version"]
+                if m.get("published"):
+                    published.setdefault(sid, {}).setdefault(is_prerelease(reg), []).append(m["published"])
+                for cat in m["categories"]:
+                    if cat not in s["categories"]:
+                        s["categories"].append(cat)
+                if m["packageRepo"] and m["packageRepo"] not in s["packageRepos"]:
+                    s["packageRepos"].append(m["packageRepo"])
+                s["upstreamRepo"] = s["upstreamRepo"] or m["upstreamRepo"]
+                for k, src in (("website", "marketingUrl"), ("donation", "donationUrl"), ("long", "long")):
+                    if m.get(src) and not s.get(k):
+                        s[k] = m[src].strip() if isinstance(m[src], str) else m[src]
+                if m.get("icon") and not s.get("iconSource"):
+                    s["iconSource"] = {"registry": reg["slug"], "icon": m["icon"]}
+                s["short"] = s["short"] or m["short"]
+                s["license"] = s["license"] or m["license"]
+            for c in g["related"]:
+                s["otherRepos"].append(c["info"]["url"])
+            for c in g["repos"]:
+                info = c["info"]
+                man = info.get("manifest") or {}
+                s["title"] = s["title"] or man.get("title") or pid
+                s["license"] = s["license"] or man.get("license")
+                s["packageRepos"].append(info["url"])
+                s.setdefault("forges", [])
+                if info["forge"] not in s["forges"]:
+                    s["forges"].append(info["forge"])
+                s["short"] = s["short"] or info.get("description")
+                s["upstreamRepo"] = s["upstreamRepo"] or man.get("upstreamRepo")
+                s["lastPush"] = max(filter(None, [s.get("lastPush"), info["pushedAt"][:10]]))
+                s.setdefault("builds", []).append(info.get("build"))
+                s.setdefault("repoDescs", []).append(info.get("description"))
+                s["updated"] = s["lastPush"]
+    ident.save()
+    write_json(LISTING_IDS, dict(sorted(ids.items())))
+
+    # "Updated" is the newest release build; a beta or test build counts only for a service that has
+    # no release build anywhere.
+    for sid, by in published.items():
+        services[sid]["updated"] = max(by.get(False) or by[True])
+
+    for sid, s in services.items():
+        # curated.toml is keyed by listing id. A split-off listing (<id>~<owner>) without its own
+        # entry borrows the package id's "replaces", note and upstream: same application.
+        c = curated.get(sid) or {}
+        base = curated.get(s["packageId"]) or {} if sid != s["packageId"] else {}
+        for k in ("replaces", "note"):
+            if k in c or k in base:
+                s[k] = c.get(k, base.get(k))
+        for k in ("exclude", "stage"):
             if k in c:
                 s[k] = c[k]
         if c.get("short") and not s["registries"]:
             s["short"] = c["short"]  # a registry's own description always wins
-        if c.get("upstream"):
-            s["upstreamRepo"] = c["upstream"]
+        if c.get("upstream") or base.get("upstream"):
+            s["upstreamRepo"] = c.get("upstream") or base.get("upstream")
     for s in services.values():
         # A manifest still titled "Hello World" was never finished; leave it off the list.
         if s["title"].strip().lower() == "hello world":
@@ -926,6 +1026,9 @@ def site_data(result: dict, registries: list[dict], as_of: str) -> dict:
             icon = None
         services.append({
             "id": s["id"], "title": s["title"], "short": s.get("short"), "onRegistry": on_reg,
+            "packageId": s.get("packageId", s["id"]), "otherRepos": s.get("otherRepos") or [],
+            # who packaged it: the package repo's owner, shown when several listings share an id
+            "by": next((u.split("/")[3] for u in s["packageRepos"] if u.count("/") >= 4), None),
             # release registries first, then beta and test ones
             "where": [names[r["slug"]] for r in sorted(registries, key=is_prerelease) if r["slug"] in s["registries"]]
                      if on_reg else (s.get("forges") or ["GitHub"]),
@@ -967,13 +1070,13 @@ def write_csv(data: dict) -> None:
     w = csv.writer(buf, lineterminator="\n")
     w.writerow(["id", "name", "description", "found_on", "on_registry", "package_repos", "upstream",
                 "alternative_to", "note", "categories", "license", "updated", "added", "prerelease_only",
-                "no_release_build", "self_described_stage"])
+                "no_release_build", "self_described_stage", "package_id"])
     for s in sorted(data["services"], key=lambda s: s["title"].lower()):
         w.writerow([safe(x) for x in [s["id"], s["title"], s["short"], "; ".join(s["where"]),
                     "yes" if s["onRegistry"] else "no", " ".join(s["packageRepos"]), s["upstream"],
                     s["replaces"], s["note"], "; ".join(s["categories"]), s["license"], s["updated"],
                     s["added"], s["preOnly"] or "", "yes" if s["noBuild"] else "",
-                    s["stage"] or ""]])
+                    s["stage"] or "", s["packageId"]]])
     (DATA / "services.csv").write_text(buf.getvalue())
 
 
@@ -989,7 +1092,7 @@ def main():
     else:
         status = refresh_registries(registries)
         cache, forge_status = refresh_forges()
-    result = build(registries, status, cache, curated, forge_status)
+    result = build(registries, status, cache, curated, forge_status, RepoIdentity(online=not offline))
     if not offline:
         refresh_icons(result, registries, cache)
     first_seen = json.loads(FIRST_SEEN.read_text()) if FIRST_SEEN.exists() else {}

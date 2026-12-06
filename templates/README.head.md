@@ -44,7 +44,10 @@ product it's an alternative to. Registries are listed below; services are on the
 
 **Listed:** every package on a registry below, plus public GitHub and GitLab repositories named
 `*-startos` that target StartOS 0.4 (a `startos/` folder), are not archived or forks, and were
-pushed to in the last 12 months.
+pushed to in the last 12 months. Each package repository is one listing (registries publishing the
+same repository share it), so packages that use the same ID but come from different repositories,
+such as Bitcoin Core and the Bitcoin Knots packages, are listed separately. An author's own
+repository joins the listing of the registry package that was forked from it.
 
 **Left out:** StartOS 0.3.x wrappers, archived repositories, forks, repositories idle for 12 months,
 manifests still titled "Hello World", and entries removed by hand (templates, test builds, personal

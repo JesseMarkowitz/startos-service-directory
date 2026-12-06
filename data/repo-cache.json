@@ -148,7 +148,7 @@
       "title": "Bitcoin Cash Node",
       "upstreamRepo": "https://github.com/bitcoin-cash-node/bitcoin-cash-node"
     },
-    "pushedAt": "2026-05-27T09:49:17Z",
+    "pushedAt": "2026-12-05T15:36:19Z",
     "url": "https://github.com/AwfulWaffleMining/bitcoin-cash-startos"
   },
   "github.com/AwfulWaffleMining/dogecoin-startos": {
@@ -1264,11 +1264,11 @@
     "pushedAt": "2026-03-23T13:45:03Z",
     "url": "https://github.com/Retropex/DeepSea-startos"
   },
-  "github.com/Scott-Sanderson/minecraft-startos-java-security": {
+  "github.com/Scott-Sanderson/minecraft-startos": {
     "build": true,
     "description": "minecraft server package for StartOS",
     "forge": "GitHub",
-    "fullName": "Scott-Sanderson/minecraft-startos-java-security",
+    "fullName": "Scott-Sanderson/minecraft-startos",
     "kind": "v04",
     "manifest": {
       "id": "minecraft",
@@ -1278,7 +1278,7 @@
       "upstreamRepo": "https://github.com/itzg/docker-minecraft-server"
     },
     "pushedAt": "2026-11-21T02:33:38Z",
-    "url": "https://github.com/Scott-Sanderson/minecraft-startos-java-security"
+    "url": "https://github.com/Scott-Sanderson/minecraft-startos"
   },
   "github.com/Scott-Sanderson/nethermind-startos": {
     "build": true,
@@ -1293,7 +1293,7 @@
       "title": "Nethermind",
       "upstreamRepo": "https://github.com/NethermindEth/nethermind"
     },
-    "pushedAt": "2026-12-03T04:37:16Z",
+    "pushedAt": "2026-12-05T02:43:38Z",
     "url": "https://github.com/Scott-Sanderson/nethermind-startos"
   },
   "github.com/Scott-Sanderson/nimbus-startos": {
@@ -1309,7 +1309,7 @@
       "title": "Nimbus",
       "upstreamRepo": "https://github.com/status-im/nimbus-eth2"
     },
-    "pushedAt": "2026-12-03T04:37:01Z",
+    "pushedAt": "2026-12-05T17:07:19Z",
     "url": "https://github.com/Scott-Sanderson/nimbus-startos"
   },
   "github.com/Spectre-Works/spectreworks-startos-registry": {
@@ -1861,7 +1861,7 @@
       "title": "Core Lightning",
       "upstreamRepo": "https://github.com/ElementsProject/lightning"
     },
-    "pushedAt": "2026-12-04T22:22:13Z",
+    "pushedAt": "2026-12-05T15:23:57Z",
     "url": "https://github.com/Start9Labs/cln-startos"
   },
   "github.com/Start9Labs/collabora-online-startos": {
@@ -1893,7 +1893,7 @@
       "title": "copyparty",
       "upstreamRepo": "https://github.com/9001/copyparty"
     },
-    "pushedAt": "2026-12-04T23:05:25Z",
+    "pushedAt": "2026-12-05T15:30:09Z",
     "url": "https://github.com/Start9Labs/copyparty-startos"
   },
   "github.com/Start9Labs/coturn-startos": {
@@ -2133,7 +2133,7 @@
       "title": "Ghost",
       "upstreamRepo": "https://github.com/TryGhost/ghost"
     },
-    "pushedAt": "2026-12-04T22:25:04Z",
+    "pushedAt": "2026-12-05T15:17:01Z",
     "url": "https://github.com/Start9Labs/ghost-startos"
   },
   "github.com/Start9Labs/gitea-runner-startos": {
@@ -2149,7 +2149,7 @@
       "title": "Gitea Runner",
       "upstreamRepo": "https://gitea.com/gitea/runner"
     },
-    "pushedAt": "2026-12-04T22:25:15Z",
+    "pushedAt": "2026-12-05T15:31:48Z",
     "url": "https://github.com/Start9Labs/gitea-runner-startos"
   },
   "github.com/Start9Labs/helix-home-startos": {
@@ -2661,7 +2661,7 @@
       "title": "Radicale",
       "upstreamRepo": "https://github.com/Kozea/Radicale"
     },
-    "pushedAt": "2026-12-04T22:30:37Z",
+    "pushedAt": "2026-12-05T15:20:31Z",
     "url": "https://github.com/Start9Labs/radicale-startos"
   },
   "github.com/Start9Labs/ride-the-lightning-startos": {
@@ -2725,7 +2725,7 @@
       "title": "Sonarr",
       "upstreamRepo": "https://github.com/Sonarr/Sonarr"
     },
-    "pushedAt": "2026-12-05T00:00:29Z",
+    "pushedAt": "2026-12-05T15:16:50Z",
     "url": "https://github.com/Start9Labs/sonarr-startos"
   },
   "github.com/Start9Labs/stalwart-startos": {
@@ -3494,7 +3494,7 @@
       "title": "HyperFrames",
       "upstreamRepo": "https://github.com/heygen-com/hyperframes"
     },
-    "pushedAt": "2026-11-27T05:57:10Z",
+    "pushedAt": "2026-12-05T17:38:10Z",
     "url": "https://github.com/bitcoinRph/hyperframes-startos"
   },
   "github.com/bitcoinRph/openwhispr-startos": {
@@ -4078,7 +4078,7 @@
       "title": "deadhop payments",
       "upstreamRepo": "https://github.com/deadhop/server"
     },
-    "pushedAt": "2026-12-04T15:01:52Z",
+    "pushedAt": "2026-12-05T15:46:44Z",
     "url": "https://github.com/deadhop/deadhop-payments-startos"
   },
   "github.com/dennisreimann/kindle-display-startos": {
@@ -4206,7 +4206,7 @@
       "title": "Fleet Manager",
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
-    "pushedAt": "2026-12-04T08:32:40Z",
+    "pushedAt": "2026-12-05T00:39:01Z",
     "url": "https://github.com/elsiribot/manifold-startos"
   },
   "github.com/epochbtc/satd-startos": {
@@ -5006,7 +5006,7 @@
       "title": "Ashigaru Desktop",
       "upstreamRepo": "https://github.com/linkinparkrulz/ashigaru-desktop"
     },
-    "pushedAt": "2026-11-09T02:41:45Z",
+    "pushedAt": "2026-12-05T18:41:48Z",
     "url": "https://github.com/linkinparkrulz/ashigaru-desktop-startos"
   },
   "github.com/linkinparkrulz/bitcoin-cash-node-startos": {
@@ -5502,7 +5502,7 @@
       "title": "Cesspool Pruned",
       "upstreamRepo": "https://github.com/jasonsopko/cesspool"
     },
-    "pushedAt": "2026-11-24T03:13:37Z",
+    "pushedAt": "2026-12-05T18:58:31Z",
     "url": "https://github.com/paulscode/cesspool-pruned-startos"
   },
   "github.com/paulscode/datum-blake2b-startos": {
@@ -5768,6 +5768,22 @@
     },
     "pushedAt": "2026-10-25T22:47:21Z",
     "url": "https://github.com/paulscode/serper-startos"
+  },
+  "github.com/paulscode/syncthing-startos": {
+    "build": true,
+    "description": "Syncthing for StartOS 0.4 — the upgrade path for the StartOS 0.3.5.1 Syncthing package",
+    "forge": "GitHub",
+    "fullName": "paulscode/syncthing-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "syncthing",
+      "license": "MPL-2.0",
+      "packageRepo": "https://github.com/paulscode/syncthing-startos",
+      "title": "Syncthing",
+      "upstreamRepo": "https://github.com/syncthing/syncthing"
+    },
+    "pushedAt": "2026-12-05T01:06:48Z",
+    "url": "https://github.com/paulscode/syncthing-startos"
   },
   "github.com/privkeyio/keep-startos": {
     "build": true,
@@ -6919,7 +6935,7 @@
       "title": "Umami",
       "upstreamRepo": "https://github.com/umami-software/umami"
     },
-    "pushedAt": "2026-12-03T21:13:53Z",
+    "pushedAt": "2026-12-05T14:49:47Z",
     "url": "https://github.com/stupleb/umami-startos"
   },
   "github.com/stupleb/ytptube-startos": {

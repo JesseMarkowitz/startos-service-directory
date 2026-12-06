@@ -149,6 +149,7 @@ kbd, .badge { display: inline-block; font: 600 0.7rem/1.5 ui-monospace, SFMono-R
   font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; }
 .badge.nobuild { font-family: inherit; background: transparent; border: 1px dashed var(--line-strong); color: var(--muted);
   font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.by { color: var(--muted); font-weight: 400; font-size: 0.9em; }
 .badge.stage { font-family: inherit; background: transparent; border: 1px solid var(--warn); color: var(--warn);
   font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; }
 .labels-body { background: var(--card); border: 1px solid var(--line); border-top: 0; padding: 16px 18px 18px;
@@ -437,6 +438,11 @@ footer ul { margin: 0; padding-left: 18px; }
       <li><b>Not on a registry:</b> a public GitHub or GitLab repository named <code>*-startos</code> that targets
       StartOS 0.4 (it has a <code>startos/</code> folder), is not archived or a fork, and was pushed to in the
       last 12 months.</li>
+      <li><b>One listing per package:</b> each package repository is its own listing, and registries that
+      publish the same repository share one. Packages that use the same ID but come from different
+      repositories, such as Bitcoin Core and the Bitcoin Knots packages, are listed separately, each with the
+      name of whoever packaged it. An author's own repository joins the listing of the registry package that
+      was forked from it.</li>
     </ul>
     <h3>What is left out</h3>
     <ul>
@@ -740,6 +746,12 @@ footer ul { margin: 0; padding-left: 18px; }
   function addFlags(node, s, spaced) {
     flags(s).forEach(function (b) { if (spaced) node.appendChild(document.createTextNode(' ')); node.appendChild(b); });
   }
+  // Several listings can share a package id (Bitcoin Core and three Bitcoin Knots packages are all
+  // "bitcoind"); each is a different package, so each names who packaged it.
+  var byPkg = {};
+  D.services.forEach(function (s) { (byPkg[s.packageId] = byPkg[s.packageId] || []).push(s); });
+  function shared(s) { return byPkg[s.packageId].length > 1; }
+  function byLine(s) { return shared(s) && s.by ? el('span', 'by', ' · ' + s.by) : null; }
   var svcRows = D.services.map(function (s) {
     var tr = el('tr');
     var cells = {};
@@ -749,6 +761,7 @@ footer ul { margin: 0; padding-left: 18px; }
     box.appendChild(avatar(s));
     var txt = el('div');
     txt.appendChild(el('span', 'title', s.title));
+    if (byLine(s)) txt.appendChild(byLine(s));
     if (isNew) { txt.appendChild(document.createTextNode(' ')); var nb = el('span', 'badge new', 'New'); nb.title = 'Added ' + s.added; txt.appendChild(nb); }
     addFlags(txt, s, true);
     if (s.short) { txt.appendChild(el('br')); txt.appendChild(el('span', 'desc', s.short)); }
@@ -782,7 +795,7 @@ footer ul { margin: 0; padding-left: 18px; }
     });
     tr.dataset.id = s.id; tr.tabIndex = 0;
     tr.setAttribute('aria-label', s.title + ': show details');
-    var hay = [s.title, s.short, s.where.join(' '), s.preOnly ? s.preOnly + ' only' : '', s.noBuild ? 'no published build' : '', s.stage || '', s.packageRepos.join(' '), s.upstream, s.replaces, s.note,
+    var hay = [s.title, s.short, s.where.join(' '), s.preOnly ? s.preOnly + ' only' : '', s.noBuild ? 'no published build' : '', s.stage || '', s.by || '', s.packageId, s.otherRepos.join(' '), s.packageRepos.join(' '), s.upstream, s.replaces, s.note,
       s.categories.join(' '), s.license, s.id].join(' ').toLowerCase();
     return { tr: tr, s: s, hay: hay, sortKeys: {
       name: s.title.toLowerCase(), where: s.where.join(', ').toLowerCase(),
@@ -895,7 +908,7 @@ footer ul { margin: 0; padding-left: 18px; }
     var c = el('button', 'ncard'); c.type = 'button';
     var top = el('div', 'top'); top.appendChild(avatar(s));
     var t = el('div'); t.style.minWidth = '0';
-    t.appendChild(el('div', 'title', s.title));
+    var tt = el('div', 'title', s.title); if (byLine(s)) tt.appendChild(byLine(s)); t.appendChild(tt);
     if (flags(s).length) { var fl = el('div', 'pills'); addFlags(fl, s, false); t.appendChild(fl); }
     top.appendChild(t); c.appendChild(top);
     c.appendChild(el('div', 'desc', s.short || 'No description.'));
@@ -920,6 +933,7 @@ footer ul { margin: 0; padding-left: 18px; }
   function fill(s) {
     var ic = document.getElementById('p-icon'); ic.textContent = ''; ic.appendChild(avatar(s, true));
     var h = document.getElementById('p-title'); h.textContent = s.title;
+    if (byLine(s)) h.appendChild(byLine(s));
     if ((s.added || '') >= D.newSince) { h.appendChild(document.createTextNode(' ')); h.appendChild(el('span', 'badge new', 'New')); }
     addFlags(h, s, true);
     document.getElementById('p-short').textContent = s.short || '';
@@ -946,7 +960,25 @@ footer ul { margin: 0; padding-left: 18px; }
     if (s.stage) kv(dl, 'Stage', 'Its own name or description calls it ' + s.stage.toLowerCase() + '. Expect bugs and breaking changes; keep it away from data you can\'t lose.');
     if (s.noBuild) kv(dl, 'Published build', 'None found: no release in its repo has a .s9pk file attached. It may still be in development; check the repo before relying on it.');
     kv(dl, s.packageRepos.length > 1 ? 'Package repos' : 'Package repo', frag(s.packageRepos.map(function (u) { return link(u); })));
+    if (s.otherRepos.length) {
+      var rel = frag(s.otherRepos.map(function (u) { return link(u); }));
+      rel.appendChild(el('span', 'note', 'Earlier or development homes of this package: the package repo is a fork of these.'));
+      kv(dl, s.otherRepos.length > 1 ? 'Related repos' : 'Related repo', rel);
+    }
     kv(dl, 'Upstream project', frag(s.upstream ? [link(s.upstream)] : []));
+    if (shared(s)) {
+      var sib = el('div');
+      byPkg[s.packageId].forEach(function (o) {
+        if (o === s) return;
+        if (sib.childNodes.length) sib.appendChild(el('br'));
+        var a = el('a', null, o.title + (o.by ? ' (' + o.by + ')' : '')); a.href = '#s/' + encodeURIComponent(o.id);
+        a.addEventListener('click', function (e) { e.preventDefault(); openPanel(o.id); });
+        sib.appendChild(a);
+        sib.appendChild(document.createTextNode(' · ' + (o.onRegistry ? o.where.join(', ') : 'not on a registry')));
+      });
+      sib.appendChild(el('span', 'note', 'These use the same package ID ("' + s.packageId + '") but are different packages. A server can have only one of them installed at a time.'));
+      kv(dl, 'Same package ID', sib);
+    }
     var alt = el('div', null, s.replaces && s.replaces !== '—' ? s.replaces : '—');
     if (s.note) alt.appendChild(el('span', 'note', s.note));
     kv(dl, 'Alternative to', alt);
@@ -1030,12 +1062,12 @@ footer ul { margin: 0; padding-left: 18px; }
       if (/^[=+\-@\t\r]/.test(v)) v = "'" + v;   // keep spreadsheets from running it as a formula
       return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
     }
-    var head = ['id', 'name', 'description', 'found_on', 'on_registry', 'package_repos', 'upstream', 'alternative_to', 'note', 'categories', 'license', 'updated', 'added', 'prerelease_only', 'no_release_build', 'self_described_stage'];
+    var head = ['id', 'name', 'description', 'found_on', 'on_registry', 'package_repos', 'upstream', 'alternative_to', 'note', 'categories', 'license', 'updated', 'added', 'prerelease_only', 'no_release_build', 'self_described_stage', 'package_id'];
     var out = [head.join(',')];
     visible.forEach(function (r) {
       var s = r.s;
       out.push([s.id, s.title, s.short, s.where.join('; '), s.onRegistry ? 'yes' : 'no', s.packageRepos.join(' '), s.upstream,
-        s.replaces, s.note, s.categories.join('; '), s.license, s.updated, s.added, s.preOnly || '', s.noBuild ? 'yes' : '', s.stage || ''].map(q2).join(','));
+        s.replaces, s.note, s.categories.join('; '), s.license, s.updated, s.added, s.preOnly || '', s.noBuild ? 'yes' : '', s.stage || '', s.packageId].map(q2).join(','));
     });
     var blob = new Blob(['﻿' + out.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });
     var a = el('a'); a.href = URL.createObjectURL(blob); a.download = 'startos-services-' + D.asOf + '.csv';

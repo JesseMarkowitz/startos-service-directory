@@ -53,11 +53,11 @@
     "long": "Cesspool Pruned is a self-hosted build of cesspool.lol. It runs every transaction of every block through the policy code of Bitcoin Knots and Plumb, grades each block for spam, names the pool that mined it and the filter that would have kept the spam out, and serves the result as a site on your server. It works with a pruned Bitcoin node, on either the SHA256 chain or the BLAKE2b chain, and makes no request to any machine but your own.",
     "marketingUrl": "https://cesspool.lol/",
     "packageRepo": "https://github.com/paulscode/cesspool-pruned-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-05",
     "short": "Bitcoin water quality, block by block: every block graded for spam, from your own node",
     "title": "Cesspool Pruned",
     "upstreamRepo": "https://github.com/jasonsopko/cesspool",
-    "version": "0.1.0:1"
+    "version": "0.2.0:0"
   },
   "datum": {
     "categories": [],
@@ -369,5 +369,22 @@
     "title": "Serper Clone",
     "upstreamRepo": "https://github.com/paulscode/searxng-serper-bridge",
     "version": "1.0.1:4"
+  },
+  "syncthing": {
+    "categories": [
+      "Data",
+      "Featured"
+    ],
+    "donationUrl": "https://syncthing.net/donations/",
+    "icon": "sha256:32a59ba5e16eea315c533d38358107984049d54c8130122cd0a63480fffa80dd.svg",
+    "license": "MPL-2.0",
+    "long": "Syncthing keeps folders in sync between your devices, directly and privately, with no cloud in between. On StartOS it stores what it syncs in File Browser, so every synced file is also available in File Browser or FileBrowser Quantum.",
+    "marketingUrl": "https://syncthing.net/",
+    "packageRepo": "https://github.com/paulscode/syncthing-startos",
+    "published": "2026-12-05",
+    "short": "Continuous file synchronization between your devices",
+    "title": "Syncthing",
+    "upstreamRepo": "https://github.com/syncthing/syncthing",
+    "version": "2.1.7:0"
   }
 }
