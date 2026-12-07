@@ -20,6 +20,20 @@
     "upstreamRepo": "https://github.com/lnflash/cashu-card",
     "version": "0.1.0-beta.6:2"
   },
+  "elabftw": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/dfhjglxykyadz766numadelvvukntjcnw4rxkdnhc6ehxduy4nvq.svg",
+    "license": "AGPL-3.0-or-later",
+    "long": "Record experiments, attach files and share research resources with your team. eLabFTW keeps your notebook and its database on your own server.",
+    "marketingUrl": "https://www.elabftw.net/",
+    "packageRepo": "https://github.com/bobodread876/elabftw-startos",
+    "published": "2026-12-06",
+    "short": "Electronic lab notebook and research inventory",
+    "title": "eLabFTW",
+    "upstreamRepo": "https://github.com/elabftw/elabftw",
+    "version": "6.1.1:1"
+  },
   "farmos": {
     "categories": [
       "Files and Productivity"

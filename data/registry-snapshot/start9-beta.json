@@ -162,11 +162,11 @@
     "long": "Core Lightning (CLN) (formerly c-lightning) is a lightweight, highly customizable, and standards compliant implementation of the Lightning Network protocol. It is optimized for performance and extensibility.",
     "marketingUrl": "https://blockstream.com/lightning",
     "packageRepo": "https://github.com/Start9Labs/cln-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-07",
     "short": "An implementation of the Lightning Network protocol by Blockstream.",
     "title": "Core Lightning",
     "upstreamRepo": "https://github.com/ElementsProject/lightning",
-    "version": "26.6.10:17"
+    "version": "26.6.10:18"
   },
   "cal-diy": {
     "categories": [],
@@ -190,11 +190,11 @@
     "long": "changedetection.io monitors web pages, JSON APIs, and documents for changes and can send notifications when watched content changes.",
     "marketingUrl": "https://changedetection.io/",
     "packageRepo": "https://github.com/Start9Labs/changedetection-startos",
-    "published": "2026-11-17",
+    "published": "2026-12-07",
     "short": "Website change monitoring and notifications",
     "title": "ChangeDetection.io",
     "upstreamRepo": "https://github.com/dgtlmoon/changedetection.io",
-    "version": "0.70.2:1"
+    "version": "0.71.1:0"
   },
   "collabora-online": {
     "categories": [],
@@ -218,11 +218,11 @@
     "long": "copyparty stores your files on your own server and gives you a browser interface to upload, organize, preview, and share them. Uploads resume after an interruption and have no size limit, so large media transfers survive a dropped connection. It indexes your files for instant search, generates thumbnails for images and video, and plays audio and video in the browser. You can also mount your storage as a network drive over WebDAV.",
     "marketingUrl": "https://github.com/9001/copyparty",
     "packageRepo": "https://github.com/Start9Labs/copyparty-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-07",
     "short": "File server with resumable uploads and WebDAV",
     "title": "copyparty",
     "upstreamRepo": "https://github.com/9001/copyparty",
-    "version": "1.20.28:0"
+    "version": "1.20.29:0"
   },
   "coturn": {
     "categories": [],
@@ -274,11 +274,11 @@
     "long": "Discourse is a forum built for long-form conversation: threaded topics, full-text search, trust levels that hand moderation to the community as it matures, and a reading experience that updates live. Run a public community, a private members-only space, or a support forum — with every post, account, and upload in a database on your own server.",
     "marketingUrl": "https://www.discourse.org/",
     "packageRepo": "https://github.com/Start9Labs/discourse-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-07",
     "short": "Forum and community discussion platform",
     "title": "Discourse",
     "upstreamRepo": "https://github.com/discourse/discourse",
-    "version": "2026.12.0-latest:0"
+    "version": "2026.12.0-latest:1"
   },
   "documenso": {
     "categories": [],
@@ -498,11 +498,11 @@
     "long": "Ghost is a free and open source blogging platform written in JavaScript and distributed under the MIT License, designed to simplify the process of online publishing for individual bloggers as well as online publications.",
     "marketingUrl": "https://ghost.org/",
     "packageRepo": "https://github.com/Start9Labs/ghost-startos",
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "short": "A self-hosted blogging platform",
     "title": "Ghost",
     "upstreamRepo": "https://github.com/TryGhost/ghost",
-    "version": "6.81.0:0"
+    "version": "6.81.2:0"
   },
   "gitea": {
     "categories": [],
@@ -526,11 +526,11 @@
     "long": "Gitea Runner executes Actions workflows for Gitea on this device or on another server. With accessible KVM, assignments use disposable VMs sharing a bounded guest-memory pool; no guests run while idle. Optional container mode shares the StartOS kernel and should run trusted workflows only. Supports configurable concurrency and emulated jobs for the other CPU architecture. Gitea Runner is published under the MIT license.",
     "marketingUrl": "https://gitea.com/",
     "packageRepo": "https://github.com/Start9Labs/gitea-runner-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-07",
     "short": "A CI/CD runner for Gitea Actions",
     "title": "Gitea Runner",
     "upstreamRepo": "https://gitea.com/gitea/runner",
-    "version": "6.1.0:0"
+    "version": "6.2.0:0"
   },
   "home-assistant": {
     "categories": [],
@@ -638,11 +638,11 @@
     "long": "Karakeep lets you save links, notes, and images, then automatically tags and full-text indexes them so you can find anything again. Includes a headless-browser crawler for page archival and AI-based auto-tagging.",
     "marketingUrl": "https://karakeep.com/",
     "packageRepo": "https://github.com/Start9Labs/karakeep-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-07",
     "short": "A self-hostable bookmark-everything app",
     "title": "Karakeep",
     "upstreamRepo": "https://github.com/karakeep-app/karakeep",
-    "version": "0.35.0:4"
+    "version": "0.36.0:0"
   },
   "lidarr": {
     "categories": [],
@@ -988,11 +988,11 @@
     "long": "Paperless-ngx scans, indexes, and archives your physical documents so you can find anything in seconds. It runs OCR, organizes by tags and correspondents, and exposes a fast searchable web interface.",
     "marketingUrl": "https://docs.paperless-ngx.com/",
     "packageRepo": "https://github.com/Start9Labs/paperless-ngx-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-07",
     "short": "Self-hosted document management system",
     "title": "Paperless-ngx",
     "upstreamRepo": "https://github.com/paperless-ngx/paperless-ngx",
-    "version": "3.5.1:3"
+    "version": "3.5.1:6"
   },
   "papra": {
     "categories": [],
@@ -1128,11 +1128,11 @@
     "long": "Sync calendars and address books across your devices, manage collections in a built-in web interface, and share them between Radicale users.",
     "marketingUrl": "https://radicale.org/",
     "packageRepo": "https://github.com/Start9Labs/radicale-startos",
-    "published": "2026-11-17",
+    "published": "2026-12-07",
     "short": "CalDAV and CardDAV server with browser-based sharing",
     "title": "Radicale",
     "upstreamRepo": "https://github.com/Kozea/Radicale",
-    "version": "3.9.2:0"
+    "version": "3.9.3:0"
   },
   "ride-the-lightning": {
     "categories": [],
@@ -1184,11 +1184,11 @@
     "long": "Shelfarr manages book requests, searches indexers and direct sources, and organizes completed downloads. This package adds managed admin credentials, shared storage in FileBrowser Quantum or NextExplorer, and optional connections to Prowlarr, qBittorrent, NZBGet and Audiobookshelf. Book discovery uses external metadata providers.",
     "marketingUrl": "https://shelfarr.org/",
     "packageRepo": "https://github.com/Start9Labs/shelfarr-startos",
-    "published": "2026-11-18",
+    "published": "2026-12-07",
     "short": "Request, download, and organize ebooks and audiobooks",
     "title": "Shelfarr",
     "upstreamRepo": "https://github.com/Pedro-Revez-Silva/shelfarr",
-    "version": "2026.11.16.1:2"
+    "version": "2026.11.16.1:3"
   },
   "simplex": {
     "categories": [],
@@ -1212,11 +1212,11 @@
     "long": "Snowflake is a Tor pluggable transport that gets people in censored networks onto Tor by relaying their traffic through volunteer-run proxies. This package runs one of those proxies: it needs no open ports, uses whatever bandwidth you have, and never sees what is being browsed — the traffic is encrypted end to end and exits through a Tor bridge, not your address. A dashboard shows the NAT type it detected and the bandwidth and connections it has relayed.",
     "marketingUrl": "https://snowflake.torproject.org/",
     "packageRepo": "https://github.com/Start9Labs/snowflake-startos",
-    "published": "2026-11-19",
+    "published": "2026-12-07",
     "short": "Help censored users reach Tor by running a Snowflake proxy",
     "title": "Snowflake",
     "upstreamRepo": "https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake",
-    "version": "2.15.4:0"
+    "version": "2.15.4:1"
   },
   "sonarr": {
     "categories": [],
@@ -1226,11 +1226,11 @@
     "long": "Sonarr monitors your favorite TV shows for new episodes, sends them to a download client such as qBittorrent, and files the finished episodes into your media library, renamed and sorted, ready for a media server such as Jellyfin.",
     "marketingUrl": "https://sonarr.tv/",
     "packageRepo": "https://github.com/Start9Labs/sonarr-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-07",
     "short": "Automatically find, download, and organize TV shows",
     "title": "Sonarr",
     "upstreamRepo": "https://github.com/Sonarr/Sonarr",
-    "version": "4.0.20.3014:12"
+    "version": "4.0.20.3014:13"
   },
   "spliit": {
     "categories": [],
@@ -1380,11 +1380,25 @@
     "long": "Contribute bandwidth to the Tor network as a non-exit relay, or help censored users connect as an obfs4 bridge. This package runs Tor only as a relay or bridge, never with onion services, and only on a public IPv4 you confirm, such as a VPS address routed to your server through StartTunnel. It keeps a separate identity for each mode and can import an existing relay identity. Run it only somewhere that shares no power, internet connection or location with a server hosting onion services, or the two can be linked.",
     "marketingUrl": "https://community.torproject.org/relay/",
     "packageRepo": "https://github.com/Start9Labs/tor-relay-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-07",
     "short": "Run a non-exit Tor relay or an obfs4 bridge",
     "title": "Tor Relay",
     "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor",
-    "version": "0.4.9.18:0"
+    "version": "0.4.9.18:1"
+  },
+  "umami": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/4h4fvgaaglw3tpthixvsrj5o5hi7djssp3qqs5k5zubjnwwr7lkq.png",
+    "license": "MIT",
+    "long": "Umami counts visits, pages, referrers, countries and devices on your websites without cookies or collecting personal data. Add one script tag to a site and its traffic appears in a dashboard you host yourself.",
+    "marketingUrl": "https://umami.is/",
+    "packageRepo": "https://github.com/Start9Labs/umami-startos",
+    "published": "2026-12-07",
+    "short": "Simple, privacy-focused web analytics",
+    "title": "Umami",
+    "upstreamRepo": "https://github.com/umami-software/umami",
+    "version": "3.5.1:1"
   },
   "unmanic": {
     "categories": [],
