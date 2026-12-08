@@ -92,11 +92,11 @@
     "long": "draw.io is a diagramming and whiteboarding editor for flowcharts, network diagrams, UML, org charts and more. Your server delivers the editor; diagrams are saved to your own device, or to Nextcloud through its draw.io app, never to the server.",
     "marketingUrl": "https://www.drawio.com/",
     "packageRepo": "https://github.com/stupleb/drawio-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-07",
     "short": "Diagram and whiteboard editor that runs in your browser",
     "title": "draw.io",
     "upstreamRepo": "https://github.com/jgraph/drawio",
-    "version": "32.8.0:0"
+    "version": "32.8.2:0"
   },
   "heyform": {
     "categories": [],
@@ -358,10 +358,10 @@
     "long": "YTPTube is a web interface for yt-dlp that lets you download video and audio from YouTube and many other sites, with support for queued and concurrent downloads, scheduling, presets, and notifications.",
     "marketingUrl": "https://github.com/arabcoders/ytptube",
     "packageRepo": "https://github.com/stupleb/ytptube-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-07",
     "short": "Self-hosted web GUI for yt-dlp",
     "title": "YTPTube",
     "upstreamRepo": "https://github.com/arabcoders/ytptube",
-    "version": "2.8.3:0"
+    "version": "2.8.4:0"
   }
 }

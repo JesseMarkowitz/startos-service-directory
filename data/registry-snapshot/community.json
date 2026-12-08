@@ -10,6 +10,22 @@
     "Nostr",
     "Social"
   ],
+  "adguard-home": {
+    "categories": [
+      "Networking"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/w2wbnoaqypbmqz6bk343pi533ckrdwpw3ve7g3yhubilearmkw5a.svg",
+    "license": "GPL-3.0",
+    "long": "AdGuard Home is a DNS server that blocks ads, trackers, and malicious domains for every device that uses it. Point your browsers, phones, or router at it to filter DNS queries, and manage blocklists, custom rules, and the query log from its web dashboard.",
+    "marketingUrl": "https://adguard.com/adguard-home/overview.html",
+    "packageRepo": "https://github.com/Start9-Community/adguard-home-startos",
+    "published": "2026-12-07",
+    "short": "Network-wide ad and tracker blocking DNS server",
+    "title": "AdGuard Home",
+    "upstreamRepo": "https://github.com/AdguardTeam/AdGuardHome",
+    "version": "1.0.2:0"
+  },
   "axeos-monitor-aio": {
     "categories": [
       "Bitcoin"
@@ -229,11 +245,11 @@
     "long": "Bitcoin Knots SHA256 is Bitcoin Knots' patch series maintained on top of Bitcoin Core for the SHA256 chain, the chain Bitcoin Core follows. Consensus is never modified: this node accepts exactly the blocks Bitcoin Core accepts. What it adds is what Knots always added, the larger set of relay and mining policy controls (OP_RETURN limits, parasite and token filters, replacement rules, bare multisig and dust settings) with Knots' defaults. It does not carry BIP-110 (RDTS) or the BLAKE2b proof-of-work change that Bitcoin Knots adopted after 29.3; if you want those, install Bitcoin Knots (RDTS), which follows a different chain. This is a flavor of the bitcoind package: switch to it from Bitcoin Core or Bitcoin Knots (pre-RDTS) and keep your synced chain, and services that accept Bitcoin Core accept it. Releases are built from the public source repository and signed by the maintainer; the package verifies that signature before it installs a binary. Like the other bitcoind flavors it runs an embedded I2P router beside the node and an RPC proxy in front of it that, when the node is pruned, fetches missing blocks from peers.",
     "marketingUrl": "https://github.com/paulscode/knots-sha256",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-knots-sha256-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-07",
     "short": "Bitcoin Knots for the SHA256 chain: a Bitcoin full node with Knots' policy controls, consensus-identical to Bitcoin Core",
     "title": "Bitcoin Knots (SHA256)",
     "upstreamRepo": "https://github.com/paulscode/knots-sha256",
-    "version": "#knotssha:32.1:5"
+    "version": "#knotssha:32.1:6"
   },
   "bitcoinmonetaryview": {
     "categories": [
@@ -293,11 +309,11 @@
     "long": "BitcoinTX is a Bitcoin tax tracker for your self-custody wallets, exchange accounts and banks, each wallet and exchange with its own cost basis. From 2025, cost basis is figured wallet by wallet and account by account; unless you identify the coins you sell, first in, first out within each, by the date first acquired (Treas. Reg. §1.1012-1(j)). It keeps double-entry books with per-wallet FIFO cost basis (in a self-custody wallet you can choose which coins leave, if you chose them when they left) and fills IRS Form 8949 and Schedule D, including the Form 1099-DA boxes for each exchange. It imports any exchange's CSV export, ready-made for River, Coinbase, Kraken, Strike, Swan and Cash App or by matching another's columns, and leaves out rows already in your ledger. A change to the figures of an earlier tax year, one you may already have filed, shows what changes and asks first; BitcoinTX copies your ledger before saving it. Optional AI entry, off until you turn it on: connect an AI assistant over MCP to enter transactions from pasted exchange emails, wallet history or plain English, with a preview before anything is saved. BitcoinTX sends your ledger nowhere, and a local model keeps AI entry on your own hardware too (a cloud AI sends what it reads to its provider). Prices can come from your own mempool server, and nothing is contacted until you choose. The app is in English and produces US (IRS) tax forms. BitcoinTX is software, not tax, legal or financial advice. It works from the records you enter: check its figures with a tax professional before you file.",
     "marketingUrl": "https://digimonk73.github.io/btctx-site/",
     "packageRepo": "https://github.com/Start9-Community/BTCTX-StartOS",
-    "published": "2026-11-30",
+    "published": "2026-12-07",
     "short": "Bitcoin tax tracker for multiple wallets and exchanges, with optional AI entry",
     "title": "BitcoinTX",
     "upstreamRepo": "https://github.com/DigiMonk73/BTCTX-MCP",
-    "version": "2.0.3:0"
+    "version": "2.0.4:0"
   },
   "bunker46": {
     "categories": [
@@ -598,11 +614,11 @@
     "long": "God's Eye View renders live public data on a photorealistic 3D globe: aircraft transponders, ship beacons, satellite orbits, earthquakes, wildfires, traffic and public webcams. Most layers work with no API key at all; you can add your own keys for Google 3D tiles, voice control and the metered feeds. Note that this service is a client for third-party APIs — it makes outbound requests to Google and others from your server, so it is not a private service.",
     "marketingUrl": "https://www.spatialintelligence.ai/p/i-open-sourced-gods-eye-view",
     "packageRepo": "https://github.com/Start9-Community/gods-eye-view-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-07",
     "short": "Live 3D globe of public sensor data",
     "title": "God's Eye View",
     "upstreamRepo": "https://github.com/bilawalsidhu/gods-eye-view",
-    "version": "0.3.0:1"
+    "version": "0.4.0:0"
   },
   "hashrate-autopilot": {
     "categories": [
@@ -743,11 +759,11 @@
     "long": "Keep is an always-on FROST threshold signer. It holds one share of a multi-device key and coordinates with your other devices over Nostr relays to produce signatures, so no single device ever holds the whole key. Running it on your StartOS server gives your quorum a reliable, always-online member: signing from your other devices works on demand instead of needing two devices awake at once. It exposes a NIP-46 bunker so any Nostr client can request signatures, plus a web admin UI for importing your share and watching signing activity.",
     "marketingUrl": "https://privkey.io/",
     "packageRepo": "https://github.com/Start9-Community/keep-startos",
-    "published": "2026-11-22",
+    "published": "2026-12-07",
     "short": "Always-on FROST threshold co-signer for Nostr and Bitcoin",
     "title": "Keep",
     "upstreamRepo": "https://github.com/privkeyio/keep",
-    "version": "0.14.1:0"
+    "version": "0.15.0:0"
   },
   "keila": {
     "categories": [
@@ -812,6 +828,22 @@
     "title": "LaWallet NWC",
     "upstreamRepo": "https://github.com/lawalletio/lawallet-nwc",
     "version": "2.11.0:0"
+  },
+  "lightning-identity": {
+    "categories": [
+      "bitcoind"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/7ejftq4yiige5fpz54ohoqflqrpzwrde5ce6qn3l5mt2j7sdaada.svg",
+    "license": "MIT",
+    "long": "Lightning Identity gives an LND node any number of Lightning Addresses (name@yourdomain), serves NIP-05 verification, and connects your Nostr apps via Nostr Wallet Connect, on one or more public domains, with a relay built in. Each identity is a wallet of its own, with its own balance and history.\n\nRequires LND.",
+    "marketingUrl": "https://github.com/Start9-Community/lightning-identity-startos",
+    "packageRepo": "https://github.com/Start9-Community/lightning-identity-startos",
+    "published": "2026-12-07",
+    "short": "Lightning Addresses, NIP-05 names, and Nostr Wallet Connect for your LND node.",
+    "title": "Lightning Identity",
+    "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos",
+    "version": "0.1.4:0"
   },
   "lightning-jet": {
     "categories": [
@@ -1029,11 +1061,11 @@
     "long": "Nomad Network is a communicator for the Reticulum mesh: end-to-end encrypted messages, a browser for pages hosted on other nodes, and live group chat, with no accounts and no central servers. On StartOS it runs around the clock as your own node. It hosts your pages and files, holds messages for your devices while they are offline, and routes traffic for your phone or laptop. Use it from a terminal in your browser.",
     "marketingUrl": "https://reticulum.network/",
     "packageRepo": "https://github.com/Start9-Community/nomadnet-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-07",
     "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
     "title": "Nomad Network",
     "upstreamRepo": "https://github.com/markqvist/NomadNet",
-    "version": "1.5.1:0"
+    "version": "1.5.2:0"
   },
   "nostr-vpn": {
     "categories": [

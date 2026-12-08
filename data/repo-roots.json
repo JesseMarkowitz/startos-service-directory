@@ -955,6 +955,10 @@
     "root": "github.com/alru78/tor-node-startos",
     "self": "github.com/start9labs/tor-relay-startos"
   },
+  "github.com/start9labs/umami-startos": {
+    "root": "github.com/stupleb/umami-startos",
+    "self": "github.com/start9labs/umami-startos"
+  },
   "github.com/start9labs/vikunja-startos": {
     "root": "github.com/jessemarkowitz/vikunja-startos",
     "self": "github.com/start9labs/vikunja-startos"
@@ -971,6 +975,10 @@
     "root": "github.com/stupleb/seerr-startos",
     "self": "github.com/stupleb/seerr-startos"
   },
+  "github.com/stupleb/umami-startos": {
+    "root": "github.com/stupleb/umami-startos",
+    "self": "github.com/stupleb/umami-startos"
+  },
   "github.com/sudo-bakar/crawl4ai-startos": {
     "root": "github.com/sudo-bakar/crawl4ai-startos",
     "self": "github.com/sudo-bakar/crawl4ai-startos"
@@ -986,6 +994,10 @@
   "github.com/sudo-bakar/openserp-startos": {
     "root": "github.com/sudo-bakar/openserp-startos",
     "self": "github.com/sudo-bakar/openserp-startos"
+  },
+  "github.com/swapsha-com/swapsha-startos": {
+    "root": "github.com/swapsha-com/swapsha-startos",
+    "self": "github.com/swapsha-com/swapsha-startos"
   },
   "github.com/syedasaadbilal-afk/hashrate-autopilot-startos": {
     "root": "github.com/syedasaadbilal-afk/hashrate-autopilot-startos",

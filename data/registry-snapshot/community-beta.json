@@ -8,11 +8,11 @@
     "long": "AdGuard Home is a DNS server that blocks ads, trackers, and malicious domains for every device that uses it. Point your browsers, phones, or router at it to filter DNS queries, and manage blocklists, custom rules, and the query log from its web dashboard.",
     "marketingUrl": "https://adguard.com/adguard-home/overview.html",
     "packageRepo": "https://github.com/Start9-Community/adguard-home-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-07",
     "short": "Network-wide ad and tracker blocking DNS server",
     "title": "AdGuard Home",
     "upstreamRepo": "https://github.com/AdguardTeam/AdGuardHome",
-    "version": "1.0.0:0"
+    "version": "1.0.2:0"
   },
   "ashigaru-desktop": {
     "categories": [],
@@ -22,7 +22,7 @@
     "long": "Ashigaru Desktop is a Bitcoin wallet and the graphical companion to Ashigaru Terminal and Ashigaru Mobile, providing a full Whirlpool coinjoin experience with built-in Tor. This package runs the desktop application on your server and streams it to your browser, so your wallet can keep mixing while your own computer is off.",
     "marketingUrl": "https://github.com/linkinparkrulz/ashigaru-desktop",
     "packageRepo": "https://github.com/Start9-Community/ashigaru-desktop-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-07",
     "short": "Bitcoin wallet with Whirlpool coinjoin, in your browser",
     "title": "Ashigaru Desktop",
     "upstreamRepo": "https://github.com/linkinparkrulz/ashigaru-desktop",
@@ -176,7 +176,7 @@
     "long": "BitBlik is a peer-to-peer client for exchanging Bitcoin over Lightning for BLIK payment codes. It discovers offers and coordinators over Nostr, while your Neko identity stays in your browser. Export an identity backup before trading.",
     "marketingUrl": "https://bitblik.app/",
     "packageRepo": "https://github.com/Start9-Community/bitblik-startos",
-    "published": "2026-11-26",
+    "published": "2026-12-07",
     "short": "Trade BLIK codes for Bitcoin over Lightning",
     "title": "BitBlik",
     "upstreamRepo": "https://github.com/bit-blik/bitblik",
@@ -232,11 +232,11 @@
     "long": "Bitcoin Knots SHA256 is Bitcoin Knots' patch series maintained on top of Bitcoin Core for the SHA256 chain, the chain Bitcoin Core follows. Consensus is never modified: this node accepts exactly the blocks Bitcoin Core accepts. What it adds is what Knots always added, the larger set of relay and mining policy controls (OP_RETURN limits, parasite and token filters, replacement rules, bare multisig and dust settings) with Knots' defaults. It does not carry BIP-110 (RDTS) or the BLAKE2b proof-of-work change that Bitcoin Knots adopted after 29.3; if you want those, install Bitcoin Knots (RDTS), which follows a different chain. This is a flavor of the bitcoind package: switch to it from Bitcoin Core or Bitcoin Knots (pre-RDTS) and keep your synced chain, and services that accept Bitcoin Core accept it. Releases are built from the public source repository and signed by the maintainer; the package verifies that signature before it installs a binary. Like the other bitcoind flavors it runs an embedded I2P router beside the node and an RPC proxy in front of it that, when the node is pruned, fetches missing blocks from peers.",
     "marketingUrl": "https://github.com/paulscode/knots-sha256",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-knots-sha256-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-07",
     "short": "Bitcoin Knots for the SHA256 chain: a Bitcoin full node with Knots' policy controls, consensus-identical to Bitcoin Core",
     "title": "Bitcoin Knots (SHA256)",
     "upstreamRepo": "https://github.com/paulscode/knots-sha256",
-    "version": "#knotssha:32.1:5"
+    "version": "#knotssha:32.1:6"
   },
   "bitcoinmonetaryview": {
     "categories": [],
@@ -442,11 +442,11 @@
     "long": "DeepSeek Harness runs DeepSeek’s own agent harness (dsh) on your StartOS server and exposes its browser interface, so you can chat with the agent and let it read, write and run code in a workspace that lives on your own hardware. Model requests go straight from your server to the official DeepSeek API — no intermediary — using an API key you supply and that never leaves the server. A funded DeepSeek API account is required; there is no free tier. The agent can execute shell commands in its workspace, so treat access to its interface as access to that workspace.",
     "marketingUrl": "https://paufont.cat/",
     "packageRepo": "https://github.com/Start9-Community/DeepseekHarnessStart9",
-    "published": "2026-11-23",
+    "published": "2026-12-07",
     "short": "Self-hosted DeepSeek Harness coding agent with a browser interface",
     "title": "DeepSeek Harness",
     "upstreamRepo": "https://github.com/deepseek-ai/deepseek-harness",
-    "version": "0.2.2-rc.1:0"
+    "version": "0.2.2-rc.5:1"
   },
   "dojo": {
     "categories": [],
@@ -764,7 +764,7 @@
     "long": "Lightning Control Center (LCC) is a browser dashboard for managing an LND node. Monitor your channels, wallet and routing income, rebalance liquidity, and set fee policies by hand or with per-channel automation. The Community Edition is free and open source.",
     "marketingUrl": "https://satslist.shop/",
     "packageRepo": "https://github.com/Start9-Community/lightning-control-center-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-07",
     "short": "Dashboard for your LND node — channels, fees, routing and rebalancing in one place",
     "title": "Lightning Control Center",
     "upstreamRepo": "https://github.com/lioranecho-cpu/lightning-control-center",
@@ -778,11 +778,11 @@
     "long": "Lightning Identity gives an LND node any number of Lightning Addresses (name@yourdomain), serves NIP-05 verification, and connects your Nostr apps via Nostr Wallet Connect, on one or more public domains, with a relay built in. Each identity is a wallet of its own, with its own balance and history.\n\nRequires LND.",
     "marketingUrl": "https://github.com/Start9-Community/lightning-identity-startos",
     "packageRepo": "https://github.com/Start9-Community/lightning-identity-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-07",
     "short": "Lightning Addresses, NIP-05 names, and Nostr Wallet Connect for your LND node.",
     "title": "Lightning Identity",
     "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos",
-    "version": "0.1.3:0"
+    "version": "0.1.4:0"
   },
   "lightning-jet": {
     "categories": [],
@@ -890,7 +890,7 @@
     "long": "Browse blocks and transactions through your installed Monero node’s restricted RPC. No second node, blockchain copy, wallet, or private keys are needed. RPC credentials are read from the node’s configuration volume mounted read-only.",
     "marketingUrl": "https://github.com/duggavo/MoneroBlock",
     "packageRepo": "https://github.com/Start9-Community/moneroblock-startos",
-    "published": "2026-11-08",
+    "published": "2026-12-07",
     "short": "Local Monero blockchain explorer",
     "title": "MoneroBlock",
     "upstreamRepo": "https://github.com/duggavo/MoneroBlock",
@@ -932,11 +932,11 @@
     "long": "Multi-Scrobbler tracks what you play from sources like Spotify, Jellyfin, Plex, and Subsonic, and scrobbles it to one or more destinations such as Last.fm, ListenBrainz, or Maloja.",
     "marketingUrl": "https://docs.multi-scrobbler.app/",
     "packageRepo": "https://github.com/Start9-Community/multi-scrobbler-startos",
-    "published": "2026-11-30",
+    "published": "2026-12-07",
     "short": "Scrobble your music plays to Last.fm, ListenBrainz, Maloja, and more.",
     "title": "Multi-Scrobbler",
     "upstreamRepo": "https://github.com/FoxxMD/multi-scrobbler",
-    "version": "0.21.4:0"
+    "version": "0.21.6:0"
   },
   "namecoin-electrumx": {
     "categories": [],
@@ -1058,11 +1058,11 @@
     "long": "OpenCode is an open-source AI coding agent. This package runs the OpenCode server and its browser interface on your StartOS server, so you can drive coding sessions in a repository from any device on your network.",
     "marketingUrl": "https://opencode.ai/",
     "packageRepo": "https://github.com/Start9-Community/opencode-startos",
-    "published": "2026-11-29",
+    "published": "2026-12-07",
     "short": "Self-hosted AI coding agent with a web interface",
     "title": "OpenCode",
     "upstreamRepo": "https://github.com/anomalyco/opencode",
-    "version": "2.4.1:2"
+    "version": "2.4.1:3"
   },
   "openhamclock": {
     "categories": [],
@@ -1072,7 +1072,7 @@
     "long": "OpenHamClock is a real-time dashboard for amateur radio operators, built in the spirit of HamClock. It shows solar and geomagnetic conditions, HF band predictions, DX cluster and Reverse Beacon spots, POTA and SOTA activations, satellites and weather on a world map, set up for your callsign and grid square. Open it on any screen on your network, and feed it from WSJT-X or N1MM on your LAN.",
     "marketingUrl": "https://openhamclock.com/",
     "packageRepo": "https://github.com/Start9-Community/openhamclock-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-07",
     "short": "Ham radio dashboard: space weather, band conditions and DX spots",
     "title": "OpenHamClock",
     "upstreamRepo": "https://github.com/accius/openhamclock",
@@ -1189,6 +1189,20 @@
     "title": "PPQ Private Mode",
     "upstreamRepo": "https://github.com/PayPerQ/ppq-private-mode-proxy",
     "version": "0.8.0:0"
+  },
+  "project-nomad": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/ncx5636wbpbkjomkinxxwvuvbpma6mdfvjkpblr4n737hrxrztna.svg",
+    "license": "Apache-2.0",
+    "long": "Project NOMAD is a self-contained, offline-first knowledge and education server: offline Wikipedia and maps, Khan Academy courses, notes, data tools, and a local AI assistant. Downloaded content (ZIM libraries and map regions) grows to many gigabytes — make sure the server has plenty of disk. Settings, notes, knowledge base and the databases are backed up; downloaded content is not.",
+    "marketingUrl": "https://www.projectnomad.us/",
+    "packageRepo": "https://github.com/13Homer13/project-nomad-startos",
+    "published": "2026-12-07",
+    "short": "Offline knowledge, education and AI server",
+    "title": "Project NOMAD",
+    "upstreamRepo": "https://github.com/Crosstalk-Solutions/project-nomad",
+    "version": "1.35.2:0"
   },
   "public-pool-web": {
     "categories": [],
@@ -1310,11 +1324,11 @@
     "long": "Scriptwerk is a studio for Bitcoin miniscript wallets. Build a spending policy in stages, inspect the descriptor and its checksum, assign keys, print a recovery sheet, and register the policy on a Ledger or BitBox. With Bitcoin on this server it checks descriptors against your own node, and with Fulcrum or Electrs it can list the coins a watch-only version of the policy holds. From those coins you can build a transaction, sign it on the device, and send it. No seed is stored.",
     "marketingUrl": "https://github.com/kwadde-cmyk/scriptwerk-startos",
     "packageRepo": "https://github.com/Start9-Community/scriptwerk-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-07",
     "short": "Design Bitcoin miniscript policies, then build and send",
     "title": "Scriptwerk",
     "upstreamRepo": "https://github.com/kwadde-cmyk/scriptwerk-startos",
-    "version": "0.1.74:0"
+    "version": "0.1.75:0"
   },
   "seerr": {
     "categories": [],
@@ -1408,11 +1422,11 @@
     "long": "Strata is an inference engine that runs the 125-billion-parameter Qwen3.8-Flash-Next model on a single consumer graphics card by sharing the work across the GPU, RAM and disk. It serves OpenAI- and Anthropic-compatible APIs for chat apps, Open WebUI and coding agents, plus its own chat and monitor page. Requires an NVIDIA GPU, at least 32 GB of RAM and about 80 GB of free disk.",
     "marketingUrl": "https://github.com/Niko1221/Strata",
     "packageRepo": "https://github.com/Start9-Community/strata-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-07",
     "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
     "title": "Strata",
     "upstreamRepo": "https://github.com/Niko1221/Strata",
-    "version": "0.2.23:0"
+    "version": "0.2.27:0"
   },
   "tailscale": {
     "categories": [],
@@ -1492,7 +1506,7 @@
     "long": "Host your own Vintage Story multiplayer world. Choose the server name, password, player limit and world seed, and manage the whitelist and admins from StartOS. Players need their own Vintage Story account.",
     "marketingUrl": "https://www.vintagestory.at/",
     "packageRepo": "https://github.com/Start9-Community/vintage-story-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-07",
     "short": "Dedicated server for the survival sandbox game Vintage Story",
     "title": "Vintage Story",
     "upstreamRepo": "https://www.vintagestory.at",
