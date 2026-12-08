@@ -1,0 +1,18 @@
+# Category names as the site's filter shows them.
+#
+# Each registry names its own categories, and a service takes the categories of every registry
+# that lists it. This table maps a registry's name to the name the site uses, so the same kind of
+# service lands under one name. "" drops a name that isn't a kind of service.
+# Each registry's own panel (under Registries) still shows that registry's names as it gives them.
+
+[rename]
+"Lighting"  = "Lightning"               # misspelling (Atoll)
+"bitcoind"  = "Bitcoin"                 # a package id used as a category (Start9, Start9 Community)
+"Testnet 4" = "Bitcoin"                 # registry.testnet4.info
+"XBT Nodes" = "Bitcoin"                 # Spectreworks
+"Explorers" = "Bitcoin"                 # Spectreworks
+"Indexers"  = "Bitcoin"                 # Spectreworks
+"Wallets"   = "Bitcoin"                 # Spectreworks, registry.testnet4.info
+"Mining"    = "Bitcoin"                 # Spectreworks, registry.testnet4.info
+"Data"      = "Files and Productivity"  # PaulsCode
+"Featured"  = ""                        # PaulsCode's front-page picks, not a kind of service

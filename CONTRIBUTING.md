@@ -48,4 +48,7 @@ are reported as serving malicious packages, are removed.
   move. When two repositories hold the same package (a fork kept in step with the original, an author's
   own copy), list the other repository under `same_package` in the entry of the listing that keeps the
   ID; they become one listing, and the old listing's link opens it.
+- **Categories:** a service takes its categories from the registries that list it. When registries
+  name the same kind of service differently, or misspell one, map the name in
+  [`categories.toml`](categories.toml) (`""` drops a name that isn't a kind of service).
 - **Removal:** if you maintain a package or registry and want it off the list, open an issue.

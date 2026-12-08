@@ -33,7 +33,9 @@ product it's an alternative to. Registries are listed below; services are on the
 
 - **Registries.** Each registry in [`registries.toml`](registries.toml) is asked for its package
   index. Name, description, package repo and upstream repo come from what each package declares
-  about itself in its manifest. They are not checked against anything else.
+  about itself in its manifest. They are not checked against anything else. Categories come from
+  the registries too; [`categories.toml`](categories.toml) maps each registry's names onto one set,
+  so the same kind of service is filed under one name.
 - **Code hosts.** [GitHub](https://github.com) and [GitLab](https://gitlab.com) are searched for public repositories named `*-startos`. That
   adds packages that aren't on any registry, as long as they target StartOS 0.4 and were pushed to
   in the last 12 months. They are kept for reference, to show who else has packaged a service: the

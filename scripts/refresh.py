@@ -509,7 +509,7 @@ class RepoIdentity:
 LISTING_IDS = DATA / "listing-ids.json"  # "<package id> <package repo>" -> listing id, so an id never moves
 
 
-def build(registries: list[dict], status: dict, cache: dict, curated: dict, forge_status: dict,
+def build(registries: list[dict], status: dict, cache: dict, curated: dict, cat_names: dict, forge_status: dict,
           ident: RepoIdentity) -> dict:
     """One listing per package: a package id carried by registries that name different package
     repositories is that many listings. The listing that already had the id keeps it; the others
@@ -619,7 +619,8 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
                 if m.get("published"):
                     published.setdefault(sid, {}).setdefault(is_prerelease(reg), []).append(m["published"])
                 for cat in m["categories"]:
-                    if cat not in s["categories"]:
+                    cat = cat_names.get(cat, cat)  # categories.toml
+                    if cat and cat not in s["categories"]:
                         s["categories"].append(cat)
                 if m["packageRepo"] and m["packageRepo"] not in s["packageRepos"]:
                     s["packageRepos"].append(m["packageRepo"])
@@ -1113,6 +1114,8 @@ def main():
     registries = tomllib.loads((ROOT / "registries.toml").read_text())["registry"]
     curated_path = ROOT / "curated.toml"
     curated = tomllib.loads(curated_path.read_text()) if curated_path.exists() else {}
+    cat_path = ROOT / "categories.toml"
+    cat_names = tomllib.loads(cat_path.read_text()).get("rename", {}) if cat_path.exists() else {}
     offline = "--offline" in sys.argv  # re-render from existing data only
     if offline:
         prev = json.loads((DATA / "services.json").read_text())
@@ -1121,7 +1124,7 @@ def main():
     else:
         status = refresh_registries(registries)
         cache, forge_status = refresh_forges()
-    result = build(registries, status, cache, curated, forge_status, RepoIdentity(online=not offline))
+    result = build(registries, status, cache, curated, cat_names, forge_status, RepoIdentity(online=not offline))
     if not offline:
         refresh_icons(result, registries, cache)
     first_seen = json.loads(FIRST_SEEN.read_text()) if FIRST_SEEN.exists() else {}

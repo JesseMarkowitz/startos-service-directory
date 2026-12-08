@@ -1,10 +1,12 @@
 <!doctype html>
 <!-- Source of docs/og.png, the 1200x630 link-preview image. It is not built by refresh.py: after
-     editing, open this file at 1200x630 in a browser (it reads icons from docs/icons/) and save a
-     screenshot over docs/og.png. favicon-32.png and apple-touch-icon.png are docs/favicon.svg at
+     editing, serve the repo root over HTTP (python3 -m http.server), open
+     /templates/og-card.html at 1200x630 (it reads icons and the font from docs/; a file:// page
+     can't load the font) and save a screenshot over docs/og.png. favicon-32.png and apple-touch-icon.png are docs/favicon.svg at
      32 and 180 px. -->
 <html><head><meta charset="utf-8"><base href="../docs/">
 <style>
+@font-face { font-family: Inter; font-weight: 100 900; src: url("fonts/InterVariable-latin.woff2") format("woff2"); }
 html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
 body { font-family: Inter, "Segoe UI", system-ui, sans-serif; color: #fff;
   background: radial-gradient(900px 420px at 92% -5%, rgba(14,116,144,.85), transparent 60%),
@@ -25,7 +27,7 @@ p { font-size: 30px; line-height: 1.35; margin: 0; color: rgba(255,255,255,.82);
 <div class="wrap">
   <div class="brand"><img src="favicon.svg" alt="">StartOS Service Directory</div>
   <h1>Every StartOS service,<br>in one searchable list</h1>
-  <p>Which registry carries it, where its packaging code lives, the open-source project it wraps, and what it replaces.</p>
+  <p>Which registry carries it, where its packaging code lives, the <span style="white-space: nowrap">open-source</span> project it wraps, and what it replaces.</p>
 </div>
 <div class="note">Independent · not approved by Start9</div>
 <div class="icons">
