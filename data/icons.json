@@ -1767,10 +1767,6 @@
     "file": "strfry.svg",
     "source": "stupleb:blake3/kjynjtc3jqmpm7x4fqjbeudmahj3v65exloek7wuwi4aelse2x3a.svg"
   },
-  "swapsha~swapsha-com": {
-    "file": "swapsha~swapsha-com.svg",
-    "source": "https://gitlab.com/swapsha-com/swapsha-startos@2026-12-07T04:41:06.939Z"
-  },
   "synapse": {
     "file": "synapse.svg",
     "source": "start9:blake3/42awudypiwgidvzzf54ei4yhw7uxtxlbt4gqje6bogauo3qiyxsq.svg"
@@ -1843,10 +1839,6 @@
     "file": "umami.png",
     "source": "stupleb:blake3/4h4fvgaaglw3tpthixvsrj5o5hi7djssp3qqs5k5zubjnwwr7lkq.png"
   },
-  "umami~start9labs": {
-    "file": "umami~start9labs.png",
-    "source": "start9-beta:blake3/4h4fvgaaglw3tpthixvsrj5o5hi7djssp3qqs5k5zubjnwwr7lkq.png"
-  },
   "umbrel-bitcoin-ui": {
     "file": "umbrel-bitcoin-ui.png",
     "source": "community:blake3/65xtgaxokrr6g5kxatoalkd53tvfcfdl4ff4gnch2z7ah6ovocwa.png"
@@ -1866,10 +1858,6 @@
   "ups-watch": {
     "file": "ups-watch.svg",
     "source": "community:blake3/l24y7ouk5kl7jnfwj2a5yvb5djwjuvg7vmcbfyh5ektgl36ay7wa.svg"
-  },
-  "ups-watch~jessemarkowitz": {
-    "file": "ups-watch~jessemarkowitz.svg",
-    "source": "jessemarkowitz:blake3/l24y7ouk5kl7jnfwj2a5yvb5djwjuvg7vmcbfyh5ektgl36ay7wa.svg"
   },
   "uptime-kuma": {
     "file": "uptime-kuma.svg",

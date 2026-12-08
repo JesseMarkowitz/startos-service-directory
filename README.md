@@ -1,6 +1,6 @@
 # StartOS Service Directory
 
-**Browse the 302 services on registries:** [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/) (search, filter, sort, choose columns) · **Download:** [CSV](data/services.csv) · [JSON](data/services.json)
+**Browse the 300 services on registries:** [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/) (search, filter, sort, choose columns) · **Download:** [CSV](data/services.csv) · [JSON](data/services.json)
 
 > [!TIP]
 > Looking for something? Open the [service list](https://jessemarkowitz.github.io/startos-service-directory/) and type a service name, a registry name, a category, or a word like *bitcoin* or *photos* into its filter box.
@@ -59,7 +59,9 @@ such as Bitcoin Core and the Bitcoin Knots packages, are listed separately. Each
 it after its name ("Syncthing · paulscode"), and its details list every other package with that ID,
 on a registry or not. The package that first held the ID keeps it; the others get `<id>~<owner>`,
 which never changes once given. An author's own repository joins the listing of the registry
-package that was forked from it, shown as a related repo.
+package that was forked from it, shown as a related repo. Two repositories that hold the same
+package, such as a fork kept in step with the original, can be joined into one listing by hand
+(`same_package` in `curated.toml`).
 
 **Shown:** the site's counts, newest services and table cover services on a registry. Services that
 are not on a registry are hidden until you ask for them (*Include services not on a registry*, or a
@@ -134,9 +136,9 @@ These carry pre-release builds for people testing them. Don't add them to a serv
 
 ## Services
 
-The services are on the site: [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/). 302 are on at least one registry above (11 of them only on a beta or test registry), and those are what the site shows. It also keeps 184 public `*-startos` repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any registry, so you can see who else has packaged a service. They are hidden until you tick *Include services not on a registry* (you would have to download or build them and sideload them yourself; older 0.3.x wrappers are left out). 81 of those have no release with a `.s9pk` file attached, which often means the package is still being built; the site labels them *No published build*. Across the whole list, 8 services call themselves alpha, beta, experimental or similar, and are labelled with that word. The same data is in [`data/services.csv`](data/services.csv) and [`data/services.json`](data/services.json).
+The services are on the site: [jessemarkowitz.github.io/startos-service-directory](https://jessemarkowitz.github.io/startos-service-directory/). 300 are on at least one registry above (10 of them only on a beta or test registry), and those are what the site shows. It also keeps 183 public `*-startos` repositories that target StartOS 0.4, were pushed to in the last 12 months, and are not on any registry, so you can see who else has packaged a service. They are hidden until you tick *Include services not on a registry* (you would have to download or build them and sideload them yourself; older 0.3.x wrappers are left out). 80 of those have no release with a `.s9pk` file attached, which often means the package is still being built; the site labels them *No published build*. Across the whole list, 8 services call themselves alpha, beta, experimental or similar, and are labelled with that word. The same data is in [`data/services.csv`](data/services.csv) and [`data/services.json`](data/services.json).
 
-**21 added to the list in the past 7 days** (since 2026-12-01; 8 on a registry). On the site, tick *Added in the past week* or sort by the **Added** column. Added is the date a service first appeared here, not its release date.
+**19 added to the list in the past 7 days** (since 2026-12-01; 7 on a registry). On the site, tick *Added in the past week* or sort by the **Added** column. Added is the date a service first appeared here, not its release date.
 
 Code hosts searched:
 

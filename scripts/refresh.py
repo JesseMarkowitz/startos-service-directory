@@ -544,6 +544,14 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
     prev = json.loads(prev_path.read_text())["services"] if prev_path.exists() else {}
     ids = json.loads(LISTING_IDS.read_text()) if LISTING_IDS.exists() else {}
     taken_by = {v: k for k, v in ids.items()}
+    # curated `same_package = [<repo url>, …]` on a listing: those repos are copies of that listing's
+    # package (a fork kept in step, the author's own copy), so they join it instead of standing alone.
+    merge_into: dict[tuple[str, str], str] = {}
+    for lid, c in curated.items():
+        held = taken_by.get(lid)
+        for url in c.get("same_package", []) if held else []:
+            pid0, rk0 = held.split(" ", 1)
+            merge_into[(pid0, repo_key(url))] = rk0
     services: dict[str, dict] = {}
     published: dict[str, dict[bool, list[str]]] = {}  # id -> {is pre-release: release dates}
 
@@ -569,6 +577,17 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
                 g["related"].append(c)
             else:
                 g["repos"].append(c)
+        for g in list(groups):
+            tg = next((x for x in groups if x["rk"] == merge_into.get((pid, g["rk"]))), None)
+            if tg is None or tg is g:
+                continue
+            groups.remove(g)
+            tg["regs"] += g["regs"]
+            tg["regs"].sort(key=lambda c: order[c["reg"]["slug"]])
+            # code-host copies of a registry package are its related repos, as with fork families
+            (tg["related"] if tg["regs"] else tg["repos"]).extend(g["repos"])
+            tg["related"] += g["related"]
+            tg.setdefault("merged", []).append(g["rk"])
         # Ids: a repo that had one keeps it; otherwise the group that held the bare id before
         # (or, failing that, the first by registry order) gets it, and the rest get <id>~<owner>.
         was = {repo_key(u) for u in (prev.get(pid) or {}).get("packageRepos", [])}
@@ -589,6 +608,10 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, forg
             s = services[sid] = {"id": sid, "packageId": pid, "categories": [], "registries": {},
                                  "packageRepos": [], "upstreamRepo": None, "otherRepos": [],
                                  "title": None, "short": None, "license": None}
+            # a merged-in repo's old listing id keeps working as a link to this one
+            old = sorted(ids[f"{pid} {rk}"] for rk in g.get("merged", []) if f"{pid} {rk}" in ids)
+            if old:
+                s["aliases"] = old
             for c in g["regs"]:
                 m, reg = c["m"], c["reg"]
                 s["title"] = s["title"] or m["title"]
@@ -1031,6 +1054,7 @@ def site_data(result: dict, registries: list[dict], as_of: str) -> dict:
         services.append({
             "id": s["id"], "title": s["title"], "short": s.get("short"), "onRegistry": on_reg,
             "packageId": s.get("packageId", s["id"]), "otherRepos": s.get("otherRepos") or [],
+            "aliases": s.get("aliases") or [],
             # who packaged it: the package repo's owner, shown when several listings share an id
             "by": next((u.split("/")[3] for u in s["packageRepos"] if u.count("/") >= 4), None),
             # release registries first, then beta and test ones

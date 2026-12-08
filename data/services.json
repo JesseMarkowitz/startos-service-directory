@@ -3688,6 +3688,7 @@
       "registries": {
         "atoll": "6.1.1:1"
       },
+      "replaces": "LabArchives, Benchling",
       "short": "Electronic lab notebook and research inventory",
       "title": "eLabFTW",
       "updated": "2026-12-06",
@@ -11860,10 +11861,14 @@
     },
     "swapsha": {
       "added": "2026-11-20",
+      "aliases": [
+        "swapsha~swapsha-com"
+      ],
       "categories": [],
       "exclude": "self-described test software, not live, not audited",
       "forges": [
-        "GitHub"
+        "GitHub",
+        "GitLab"
       ],
       "id": "swapsha",
       "lastPush": "2026-12-07",
@@ -11871,33 +11876,12 @@
       "otherRepos": [],
       "packageId": "swapsha",
       "packageRepos": [
-        "https://github.com/SwapSha-com/swapsha-startos"
-      ],
-      "registries": {},
-      "replaces": "—",
-      "short": "StartOS package for SwapSha. Test software, not live, not audited.",
-      "title": "SwapSha",
-      "updated": "2026-12-07",
-      "upstreamRepo": "https://github.com/SwapSha-com/swapsha-backend"
-    },
-    "swapsha~swapsha-com": {
-      "added": "2026-12-07",
-      "categories": [],
-      "forges": [
-        "GitLab"
-      ],
-      "id": "swapsha~swapsha-com",
-      "lastPush": "2026-12-07",
-      "license": "AGPL-3.0",
-      "noBuild": true,
-      "otherRepos": [],
-      "packageId": "swapsha",
-      "packageRepos": [
+        "https://github.com/SwapSha-com/swapsha-startos",
         "https://gitlab.com/swapsha-com/swapsha-startos"
       ],
       "registries": {},
       "replaces": "—",
-      "short": null,
+      "short": "StartOS package for SwapSha. Test software, not live, not audited.",
       "title": "SwapSha",
       "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/SwapSha-com/swapsha-backend"
@@ -12404,10 +12388,13 @@
     },
     "umami": {
       "added": "2026-11-20",
+      "aliases": [
+        "umami~start9labs"
+      ],
       "categories": [],
       "iconSource": {
         "icon": "blake3/4h4fvgaaglw3tpthixvsrj5o5hi7djssp3qqs5k5zubjnwwr7lkq.png",
-        "registry": "stupleb"
+        "registry": "start9-beta"
       },
       "id": "umami",
       "license": "MIT",
@@ -12415,40 +12402,17 @@
       "otherRepos": [],
       "packageId": "umami",
       "packageRepos": [
+        "https://github.com/Start9Labs/umami-startos",
         "https://github.com/stupleb/umami-startos"
       ],
       "registries": {
+        "start9-beta": "3.5.1:1",
         "stupleb": "3.5.1:1"
       },
       "replaces": "Google Analytics",
       "short": "Simple, privacy-focused web analytics",
       "title": "Umami",
       "updated": "2026-12-03",
-      "upstreamRepo": "https://github.com/umami-software/umami",
-      "website": "https://umami.is/"
-    },
-    "umami~start9labs": {
-      "added": "2026-12-07",
-      "categories": [],
-      "iconSource": {
-        "icon": "blake3/4h4fvgaaglw3tpthixvsrj5o5hi7djssp3qqs5k5zubjnwwr7lkq.png",
-        "registry": "start9-beta"
-      },
-      "id": "umami~start9labs",
-      "license": "MIT",
-      "long": "Umami counts visits, pages, referrers, countries and devices on your websites without cookies or collecting personal data. Add one script tag to a site and its traffic appears in a dashboard you host yourself.",
-      "otherRepos": [],
-      "packageId": "umami",
-      "packageRepos": [
-        "https://github.com/Start9Labs/umami-startos"
-      ],
-      "registries": {
-        "start9-beta": "3.5.1:1"
-      },
-      "replaces": "Google Analytics",
-      "short": "Simple, privacy-focused web analytics",
-      "title": "Umami",
-      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/umami-software/umami",
       "website": "https://umami.is/"
     },
@@ -12559,6 +12523,9 @@
     },
     "ups-watch": {
       "added": "2026-11-23",
+      "aliases": [
+        "ups-watch~jessemarkowitz"
+      ],
       "categories": [
         "Files and Productivity"
       ],
@@ -12572,42 +12539,19 @@
       "otherRepos": [],
       "packageId": "ups-watch",
       "packageRepos": [
+        "https://github.com/JesseMarkowitz/ups-watch-startos",
         "https://github.com/Start9-Community/ups-watch-startos"
       ],
       "registries": {
         "community": "13.3.2:0",
-        "community-beta": "13.3.2:0"
-      },
-      "replaces": "—",
-      "short": "History charts and power alerts for the UPS your server monitors",
-      "title": "UPS Watch",
-      "updated": "2026-12-03",
-      "upstreamRepo": "https://github.com/grafana/grafana",
-      "website": "https://networkupstools.org/"
-    },
-    "ups-watch~jessemarkowitz": {
-      "added": "2026-11-23",
-      "categories": [],
-      "iconSource": {
-        "icon": "blake3/l24y7ouk5kl7jnfwj2a5yvb5djwjuvg7vmcbfyh5ektgl36ay7wa.svg",
-        "registry": "jessemarkowitz"
-      },
-      "id": "ups-watch~jessemarkowitz",
-      "license": "AGPL-3.0",
-      "long": "UPS Watch adds history and alerts to the UPS Monitor built into StartOS. It reads the uninterruptible power supply (UPS) your server already monitors and records battery charge, runtime, load and input voltage, so you can look back over days and weeks and see every power outage on a timeline. It sends a StartOS notification when the UPS switches to battery, when wall power returns, when the charge drops below a level you choose, and when the UPS stops answering. Alerts can also go to an ntfy topic or a webhook. Charts are shown in Grafana, with Prometheus storing the history. StartOS's own UPS Monitor still handles the safe shutdown; UPS Watch only reads.",
-      "otherRepos": [],
-      "packageId": "ups-watch",
-      "packageRepos": [
-        "https://github.com/JesseMarkowitz/ups-watch-startos"
-      ],
-      "registries": {
+        "community-beta": "13.3.2:0",
         "jessemarkowitz": "13.3.2:0",
         "jessemarkowitz-test": "13.3.2:0"
       },
       "replaces": "—",
       "short": "History charts and power alerts for the UPS your server monitors",
       "title": "UPS Watch",
-      "updated": "2026-11-29",
+      "updated": "2026-12-03",
       "upstreamRepo": "https://github.com/grafana/grafana",
       "website": "https://networkupstools.org/"
     },

@@ -462,7 +462,9 @@ footer ul { margin: 0; padding-left: 18px; }
       package with that ID under <b>Same package ID</b>, on a registry or not, so one service's details show
       every package found for it. The package that first held the ID keeps it; the others get
       <code>&lt;id&gt;~&lt;owner&gt;</code>, which never changes once given. An author's own repository joins
-      the listing of the registry package that was forked from it, shown as a related repo.</li>
+      the listing of the registry package that was forked from it, shown as a related repo. Two
+      repositories that hold the same package, such as a fork kept in step with the original, can be
+      joined into one listing by hand.</li>
     </ul>
     <h3>What is left out</h3>
     <ul>
@@ -958,6 +960,8 @@ footer ul { margin: 0; padding-left: 18px; }
   // ---- newest services: as many cards as fit in one row (a swipeable row on phones)
   var byId = {};
   D.services.forEach(function (s) { byId[s.id] = s; });
+  // a listing merged into another (curated same_package) keeps its old link working
+  D.services.forEach(function (s) { s.aliases.forEach(function (a) { if (!byId[a]) byId[a] = s; }); });
   var regByName = {};
   D.registries.forEach(function (r) { regByName[r.name] = r; });
   function fmtDate(d) {

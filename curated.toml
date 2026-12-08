@@ -1,9 +1,13 @@
-# Hand-written fields merged into the generated list. Keys are package ids.
+# Hand-written fields merged into the generated list. Keys are listing ids: the package id, or
+# <id>~<owner> for another package that uses the same id (see data/listing-ids.json).
 #   replaces = "..."   open-source alternative to (use "—" when nothing fits)
 #   short    = "..."   description for a service on no registry (a registry's own always wins)
 #   note     = "..."   shown under it in the README
 #   upstream = "..."   overrides a missing or wrong upstream repo
 #   exclude  = "why"   hides the entry
+#   same_package = ["https://…"]   package repos that are copies of this listing's package (a fork
+#                      kept in step, the author's own copy); they join this listing instead of
+#                      getting their own, and the old listing's link opens this one
 
 [2fiat-commander]
 short = "Dashboard and balance reconciliation for 2fiat crypto-funded prepaid cards"
@@ -348,6 +352,9 @@ replaces = "—"
 
 [ekko-studio]
 replaces = "ChatGPT"
+
+[elabftw]
+replaces = "LabArchives, Benchling"
 
 [electrs]
 replaces = "—"
@@ -1151,6 +1158,8 @@ replaces = "—"
 [swapsha]
 exclude = "self-described test software, not live, not audited"
 replaces = "—"
+# the same package, also published on GitLab
+same_package = ["https://gitlab.com/swapsha-com/swapsha-startos"]
 
 [synapse]
 replaces = "Slack, Discord"
@@ -1202,6 +1211,8 @@ replaces = "Salesforce, HubSpot"
 
 [umami]
 replaces = "Google Analytics"
+# Start9 forked this package (2026-12-06) and publishes it on its beta registry
+same_package = ["https://github.com/Start9Labs/umami-startos"]
 
 [umbrel-bitcoin-ui]
 replaces = "—"
@@ -1284,6 +1295,8 @@ replaces = "—"
 
 [ups-watch]
 replaces = "—"
+# the Start9-Community package is a fork of this one, kept in step with it
+same_package = ["https://github.com/JesseMarkowitz/ups-watch-startos"]
 
 [3x-ui]
 replaces = "—"

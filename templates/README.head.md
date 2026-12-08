@@ -54,7 +54,9 @@ such as Bitcoin Core and the Bitcoin Knots packages, are listed separately. Each
 it after its name ("Syncthing · paulscode"), and its details list every other package with that ID,
 on a registry or not. The package that first held the ID keeps it; the others get `<id>~<owner>`,
 which never changes once given. An author's own repository joins the listing of the registry
-package that was forked from it, shown as a related repo.
+package that was forked from it, shown as a related repo. Two repositories that hold the same
+package, such as a fork kept in step with the original, can be joined into one listing by hand
+(`same_package` in `curated.toml`).
 
 **Shown:** the site's counts, newest services and table cover services on a registry. Services that
 are not on a registry are hidden until you ask for them (*Include services not on a registry*, or a
