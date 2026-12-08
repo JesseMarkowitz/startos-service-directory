@@ -486,11 +486,11 @@
     "long": "DeepSeek Harness runs DeepSeek’s own agent harness (dsh) on your StartOS server and exposes its browser interface, so you can chat with the agent and let it read, write and run code in a workspace that lives on your own hardware. Model requests go straight from your server to the official DeepSeek API — no intermediary — using an API key you supply and that never leaves the server. A funded DeepSeek API account is required; there is no free tier. The agent can execute shell commands in its workspace, so treat access to its interface as access to that workspace.",
     "marketingUrl": "https://paufont.cat/",
     "packageRepo": "https://github.com/Start9-Community/DeepseekHarnessStart9",
-    "published": "2026-11-23",
+    "published": "2026-12-07",
     "short": "Self-hosted DeepSeek Harness coding agent with a browser interface",
     "title": "DeepSeek Harness",
     "upstreamRepo": "https://github.com/deepseek-ai/deepseek-harness",
-    "version": "0.2.2-rc.1:0"
+    "version": "0.2.2-rc.5:1"
   },
   "dojo": {
     "categories": [
@@ -763,7 +763,7 @@
     "short": "Always-on FROST threshold co-signer for Nostr and Bitcoin",
     "title": "Keep",
     "upstreamRepo": "https://github.com/privkeyio/keep",
-    "version": "0.15.0:0"
+    "version": "0.15.1:0"
   },
   "keila": {
     "categories": [
@@ -919,11 +919,11 @@
     "long": "Manifold Fedimint Guardian lets you run guardian seats across multiple Fedimint federations from a single machine. Advertise your available capacity, get selected for federations, and provision guardian seats you operate. Each seat runs as a distinct guardian with its own fedimintd instance and key, so you can serve multiple communities and earn fees.\n\nAs part of a federation, you participate in setup and consensus with other guardians. No guardian controls a federation’s funds alone or sees users’ holdings.\n\nManifold Fedimint Guardian is part of Manifold, the protocol for accelerating the deployment and decentralisation of Fedimint federations.",
     "marketingUrl": "https://manifold.fedi.xyz/",
     "packageRepo": "https://github.com/Start9-Community/manifold-fedimint-guardian-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-07",
     "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
     "title": "Manifold Fedimint Guardian",
     "upstreamRepo": "https://github.com/fedibtc/manifold",
-    "version": "0.1.22:0"
+    "version": "0.1.23:0"
   },
   "maple-proxy": {
     "categories": [
@@ -999,11 +999,11 @@
     "long": "Multi-Scrobbler tracks what you play from sources like Spotify, Jellyfin, Plex, and Subsonic, and scrobbles it to one or more destinations such as Last.fm, ListenBrainz, or Maloja.",
     "marketingUrl": "https://docs.multi-scrobbler.app/",
     "packageRepo": "https://github.com/Start9-Community/multi-scrobbler-startos",
-    "published": "2026-11-30",
+    "published": "2026-12-07",
     "short": "Scrobble your music plays to Last.fm, ListenBrainz, Maloja, and more.",
     "title": "Multi-Scrobbler",
     "upstreamRepo": "https://github.com/FoxxMD/multi-scrobbler",
-    "version": "0.21.4:0"
+    "version": "0.21.6:0"
   },
   "namecoin-electrumx": {
     "categories": [
@@ -1401,11 +1401,11 @@
     "long": "Scriptwerk is a studio for Bitcoin miniscript wallets. Build a spending policy in stages, inspect the descriptor and its checksum, assign keys, print a recovery sheet, and register the policy on a Ledger or BitBox. With Bitcoin on this server it checks descriptors against your own node, and with Fulcrum or Electrs it can list the coins a watch-only version of the policy holds. From those coins you can build a transaction, sign it on the device, and send it. No seed is stored.",
     "marketingUrl": "https://github.com/kwadde-cmyk/scriptwerk-startos",
     "packageRepo": "https://github.com/Start9-Community/scriptwerk-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-07",
     "short": "Design Bitcoin miniscript policies, then build and send",
     "title": "Scriptwerk",
     "upstreamRepo": "https://github.com/kwadde-cmyk/scriptwerk-startos",
-    "version": "0.1.74:0"
+    "version": "0.1.75:0"
   },
   "seerr": {
     "categories": [
@@ -1514,11 +1514,11 @@
     "long": "Strata is an inference engine that runs the 125-billion-parameter Qwen3.8-Flash-Next model on a single consumer graphics card by sharing the work across the GPU, RAM and disk. It serves OpenAI- and Anthropic-compatible APIs for chat apps, Open WebUI and coding agents, plus its own chat and monitor page. Requires an NVIDIA GPU, at least 32 GB of RAM and about 80 GB of free disk.",
     "marketingUrl": "https://github.com/Niko1221/Strata",
     "packageRepo": "https://github.com/Start9-Community/strata-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-07",
     "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
     "title": "Strata",
     "upstreamRepo": "https://github.com/Niko1221/Strata",
-    "version": "0.2.23:0"
+    "version": "0.2.27:0"
   },
   "tailscale": {
     "categories": [
