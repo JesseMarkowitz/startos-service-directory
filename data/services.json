@@ -1,9 +1,9 @@
 {
   "forges": {
     "GitHub": {
-      "active": 494,
+      "active": 495,
       "ok": true,
-      "repos": 616
+      "repos": 617
     },
     "GitLab": {
       "active": 5,
@@ -345,13 +345,13 @@
         "https://github.com/Start9Labs/am-i-exposed-startos"
       ],
       "registries": {
-        "start9": "0.43.3:0",
-        "start9-beta": "0.43.3:0"
+        "start9": "0.44.0:0",
+        "start9-beta": "0.44.0:0"
       },
       "replaces": "—",
       "short": "Bitcoin privacy scanner - find out what the blockchain reveals about you",
       "title": "Am I Exposed?",
-      "updated": "2026-11-20",
+      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/Copexit/am-i-exposed",
       "website": "https://am-i.exposed/"
     },
@@ -683,7 +683,7 @@
         "GitHub"
       ],
       "id": "basicswap",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-08",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "basicswap",
@@ -693,7 +693,7 @@
       "registries": {},
       "short": "BasicSwap for StartOS with Bitcoin Blake2b (XBT) atomic swaps",
       "title": "BasicSwap",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/basicswap/basicswap"
     },
     "bazarr": {
@@ -703,7 +703,7 @@
         "GitHub"
       ],
       "id": "bazarr",
-      "lastPush": "2026-12-06",
+      "lastPush": "2026-12-08",
       "license": "GPL-3.0",
       "otherRepos": [],
       "packageId": "bazarr",
@@ -714,7 +714,7 @@
       "replaces": "—",
       "short": "Bazarr for StartOS",
       "title": "Bazarr",
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/morpheus65535/bazarr"
     },
     "bch-asicseer": {
@@ -3260,13 +3260,13 @@
         "https://github.com/Start9-Community/DeepseekHarnessStart9"
       ],
       "registries": {
-        "community": "0.2.2-rc.1:0",
+        "community": "0.2.2-rc.5:1",
         "community-beta": "0.2.2-rc.5:1"
       },
       "replaces": "Claude Code, Cursor",
       "short": "Self-hosted DeepSeek Harness coding agent with a browser interface",
       "title": "DeepSeek Harness",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/deepseek-ai/deepseek-harness",
       "website": "https://paufont.cat/"
     },
@@ -3433,13 +3433,13 @@
         "https://github.com/Start9Labs/docuseal-startos"
       ],
       "registries": {
-        "start9": "3.4.1:1",
-        "start9-beta": "3.4.1:1"
+        "start9": "3.4.2:0",
+        "start9-beta": "3.4.2:0"
       },
       "replaces": "DocuSign",
       "short": "Open-source document signing platform",
       "title": "DocuSeal",
-      "updated": "2026-12-02",
+      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/docusealco/docuseal",
       "website": "https://www.docuseal.com/"
     },
@@ -4138,7 +4138,7 @@
         "GitHub"
       ],
       "id": "filebrowser~start9labs",
-      "lastPush": "2026-12-05",
+      "lastPush": "2026-12-08",
       "license": "Apache-2.0",
       "otherRepos": [],
       "packageId": "filebrowser",
@@ -4149,7 +4149,7 @@
       "replaces": "Google Drive, Dropbox",
       "short": "FileBrowser Quantum packaged for StartOS (#quantum flavor of the filebrowser package)",
       "title": "FileBrowser Quantum",
-      "updated": "2026-12-05",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/gtsteffaniak/filebrowser"
     },
     "findme": {
@@ -4213,7 +4213,7 @@
         "GitHub"
       ],
       "id": "fleet-manager",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-08",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "fleet-manager",
@@ -4224,7 +4224,7 @@
       "replaces": "—",
       "short": "StartOS package for Manifold Fleet Manager (FMan)",
       "title": "Fleet Manager",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
     "flowee": {
@@ -5551,7 +5551,7 @@
       ],
       "registries": {
         "community": "1.4.6:0",
-        "community-beta": "1.4.6:0"
+        "community-beta": "1.5.0:0"
       },
       "replaces": "Koinly, CoinTracker",
       "short": "Privacy-first Bitcoin accounting for your stack",
@@ -5750,7 +5750,7 @@
         "GitHub"
       ],
       "id": "inventree",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-08",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "inventree",
@@ -5761,7 +5761,7 @@
       "replaces": "Sortly, inFlow Inventory",
       "short": "Inventory and parts management with stock tracking, bills of materials and purchasing",
       "title": "InvenTree",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/inventree/InvenTree"
     },
     "invidious": {
@@ -6161,7 +6161,7 @@
         "GitHub"
       ],
       "id": "kavita",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-08",
       "license": "GPL-3.0",
       "otherRepos": [],
       "packageId": "kavita",
@@ -6172,7 +6172,7 @@
       "replaces": "Kindle, ComiXology",
       "short": "Reading server for manga, comics and ebooks",
       "title": "Kavita",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/Kareadita/Kavita"
     },
     "kdbox-dashboard": {
@@ -6216,8 +6216,8 @@
         "https://github.com/Start9-Community/keep-startos"
       ],
       "registries": {
-        "community": "0.15.0:0",
-        "community-beta": "0.15.0:0"
+        "community": "0.15.1:0",
+        "community-beta": "0.15.1:0"
       },
       "replaces": "—",
       "short": "Always-on FROST threshold co-signer for Nostr and Bitcoin",
@@ -7208,13 +7208,13 @@
         "https://github.com/Start9-Community/manifold-fedimint-guardian-startos"
       ],
       "registries": {
-        "community": "0.1.22:0",
-        "community-beta": "0.1.22:0"
+        "community": "0.1.23:0",
+        "community-beta": "0.1.23:0"
       },
       "replaces": "—",
       "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
       "title": "Manifold Fedimint Guardian",
-      "updated": "2026-12-02",
+      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/fedibtc/manifold",
       "website": "https://manifold.fedi.xyz/"
     },
@@ -7892,13 +7892,13 @@
         "https://github.com/Start9-Community/multi-scrobbler-startos"
       ],
       "registries": {
-        "community": "0.21.4:0",
+        "community": "0.21.6:0",
         "community-beta": "0.21.6:0"
       },
       "replaces": "—",
       "short": "Scrobble your music plays to Last.fm, ListenBrainz, Maloja, and more.",
       "title": "Multi-Scrobbler",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/FoxxMD/multi-scrobbler",
       "website": "https://docs.multi-scrobbler.app/"
     },
@@ -7945,13 +7945,13 @@
         "https://github.com/Start9Labs/n8n-startos"
       ],
       "registries": {
-        "start9": "3.4.4:0",
-        "start9-beta": "3.4.4:0"
+        "start9": "3.4.5:0",
+        "start9-beta": "3.4.5:0"
       },
       "replaces": "Zapier, Make",
       "short": "Self-hosted workflow automation with AI",
       "title": "n8n",
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/n8n-io/n8n",
       "website": "https://n8n.io/"
     },
@@ -8761,7 +8761,7 @@
       ],
       "registries": {
         "community": "2026.11.10:0",
-        "community-beta": "2026.11.10:0"
+        "community-beta": "2026.12.4:0"
       },
       "replaces": "ChatGPT",
       "short": "Personal AI assistant that runs on your own server",
@@ -8915,12 +8915,12 @@
         "https://github.com/paulscode/outcrop"
       ],
       "registries": {
-        "paulscode": "0.2.1:0"
+        "paulscode": "0.2.2:0"
       },
       "replaces": "ChatGPT",
       "short": "A capable LLM on budget, upgradable hardware",
       "title": "Outcrop",
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/paulscode/outcrop",
       "website": "https://github.com/paulscode/outcrop"
     },
@@ -9165,7 +9165,7 @@
         "GitHub"
       ],
       "id": "paperclip-wallet",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-08",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "paperclip-wallet",
@@ -9177,7 +9177,7 @@
       "short": "Paperclip XBT wallet beta package for StartOS 0.4 with bundled pruned-node adapter",
       "stage": "Beta",
       "title": "Paperclip Wallet Beta",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/connorslab/paperclip-wallet-app"
     },
     "paperless-ngx": {
@@ -10086,13 +10086,13 @@
         "https://github.com/remcoros/rbitcoin-startos"
       ],
       "registries": {
-        "testnet4": "0.10.1:0"
+        "testnet4": "0.10.2:0"
       },
       "replaces": "—",
       "short": "Experimental Bitcoin full node",
       "stage": "Experimental",
       "title": "rbitcoin",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
       "website": "https://github.com/rbitcoin-org/rbitcoin"
     },
@@ -10164,13 +10164,13 @@
         "https://github.com/remcoros/rbitcoin-startos"
       ],
       "registries": {
-        "testnet4": "0.10.1:0"
+        "testnet4": "0.10.2:0"
       },
       "replaces": "—",
       "short": "Experimental Bitcoin Testnet5 full node",
       "stage": "Experimental",
       "title": "rbitcoin Testnet5",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
       "website": "https://github.com/rbitcoin-org/rbitcoin"
     },
@@ -10670,13 +10670,13 @@
         "https://github.com/Start9-Community/scriptwerk-startos"
       ],
       "registries": {
-        "community": "0.1.74:0",
+        "community": "0.1.75:0",
         "community-beta": "0.1.75:0"
       },
       "replaces": "—",
       "short": "Design Bitcoin miniscript policies, then build and send",
       "title": "Scriptwerk",
-      "updated": "2026-11-25",
+      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/kwadde-cmyk/scriptwerk-startos",
       "website": "https://github.com/kwadde-cmyk/scriptwerk-startos"
     },
@@ -10687,7 +10687,7 @@
         "GitHub"
       ],
       "id": "scruple",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-08",
       "license": "MIT",
       "noBuild": true,
       "otherRepos": [],
@@ -10698,7 +10698,7 @@
       "registries": {},
       "short": "StartOS service package for Scruple (XSL) - node, wallet, GUI, and LAN mining pool",
       "title": "Scruple",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/scruple-money/scruple"
     },
     "searxng": {
@@ -10929,7 +10929,7 @@
       ],
       "registries": {
         "community": "0.101:2",
-        "community-beta": "0.101:2"
+        "community-beta": "0.102:0"
       },
       "replaces": "—",
       "short": "Drive Signal Messenger from your own software over a token-authenticated API.",
@@ -11583,6 +11583,27 @@
       "upstreamRepo": "https://github.com/standardnotes/server",
       "website": "https://standardnotes.com/"
     },
+    "start-equity": {
+      "added": "2026-12-08",
+      "categories": [],
+      "forges": [
+        "GitHub"
+      ],
+      "id": "start-equity",
+      "lastPush": "2026-12-07",
+      "license": "MIT",
+      "noBuild": true,
+      "otherRepos": [],
+      "packageId": "start-equity",
+      "packageRepos": [
+        "https://github.com/Start9Labs/start-equity-startos"
+      ],
+      "registries": {},
+      "short": "StartEquity for StartOS",
+      "title": "StartEquity",
+      "updated": "2026-12-07",
+      "upstreamRepo": "https://github.com/Start9Labs/start-equity"
+    },
     "start9-pages": {
       "added": "2026-11-20",
       "categories": [
@@ -11721,13 +11742,13 @@
         "https://github.com/Start9-Community/strata-startos"
       ],
       "registries": {
-        "community": "0.2.23:0",
+        "community": "0.2.27:0",
         "community-beta": "0.2.27:0"
       },
       "replaces": "ChatGPT",
       "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
       "title": "Strata",
-      "updated": "2026-12-02",
+      "updated": "2026-12-07",
       "upstreamRepo": "https://github.com/Niko1221/Strata",
       "website": "https://github.com/Niko1221/Strata"
     },

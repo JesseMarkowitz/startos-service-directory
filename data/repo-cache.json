@@ -284,7 +284,7 @@
       "title": "ASICSeer",
       "upstreamRepo": "https://github.com/cculianu/asicseer-pool"
     },
-    "pushedAt": "2026-10-03T22:13:54Z",
+    "pushedAt": "2026-12-07T23:36:32Z",
     "url": "https://github.com/BitcoinCash1/bch-asicseer-startos"
   },
   "github.com/BitcoinCash1/bch-elopool-startos": {
@@ -298,9 +298,9 @@
       "license": "GPL-3.0",
       "packageRepo": "https://github.com/Start9-Community/bch-elopool-startos",
       "title": "EloPool",
-      "upstreamRepo": "https://github.com/skaisser/ckpool"
+      "upstreamRepo": "https://github.com/cashstratum/cashstratum"
     },
-    "pushedAt": "2026-10-03T22:11:04Z",
+    "pushedAt": "2026-12-07T23:31:35Z",
     "url": "https://github.com/BitcoinCash1/bch-elopool-startos"
   },
   "github.com/BitcoinCash1/bch-explorer-startos": {
@@ -316,7 +316,7 @@
       "title": "BCH Explorer",
       "upstreamRepo": "https://gitlab.melroy.org/bitcoincash/bitcoin-cash-explorer"
     },
-    "pushedAt": "2026-11-22T17:52:09Z",
+    "pushedAt": "2026-12-07T23:34:52Z",
     "url": "https://github.com/BitcoinCash1/bch-explorer-startos"
   },
   "github.com/BitcoinCash1/bitcoin-cash-daemon-startos": {
@@ -332,7 +332,7 @@
       "title": "Bitcoin Cash Daemon",
       "upstreamRepo": "https://github.com/gcash/bchd"
     },
-    "pushedAt": "2026-11-15T14:24:11Z",
+    "pushedAt": "2026-12-07T23:39:52Z",
     "url": "https://github.com/BitcoinCash1/bitcoin-cash-daemon-startos"
   },
   "github.com/BitcoinCash1/flowee-the-hub-startos": {
@@ -348,7 +348,7 @@
       "title": "Flowee the Hub",
       "upstreamRepo": "https://codeberg.org/Flowee/thehub"
     },
-    "pushedAt": "2026-10-03T22:13:06Z",
+    "pushedAt": "2026-12-07T23:35:42Z",
     "url": "https://github.com/BitcoinCash1/flowee-the-hub-startos"
   },
   "github.com/BitcoinCash1/fulcrum-bch-startos": {
@@ -364,7 +364,7 @@
       "title": "Fulcrum BCH",
       "upstreamRepo": "https://github.com/cculianu/Fulcrum"
     },
-    "pushedAt": "2026-11-05T12:38:11Z",
+    "pushedAt": "2026-12-07T23:37:15Z",
     "url": "https://github.com/BitcoinCash1/fulcrum-bch-startos"
   },
   "github.com/BitcoinCash1/knuth-bch-startos": {
@@ -989,7 +989,7 @@
       "title": "Kilowallet",
       "upstreamRepo": "https://github.com/Kilombino/kilowallet-server"
     },
-    "pushedAt": "2026-12-07T18:21:36Z",
+    "pushedAt": "2026-12-07T20:43:09Z",
     "url": "https://github.com/Kilombino/kilowallet-startos"
   },
   "github.com/Kilombino/laguz-startos": {
@@ -1317,7 +1317,7 @@
       "title": "Minecraft Server",
       "upstreamRepo": "https://github.com/itzg/docker-minecraft-server"
     },
-    "pushedAt": "2026-12-07T19:31:55Z",
+    "pushedAt": "2026-12-08T03:35:26Z",
     "url": "https://github.com/Scott-Sanderson/minecraft-startos"
   },
   "github.com/Scott-Sanderson/nethermind-startos": {
@@ -1613,7 +1613,7 @@
       "title": "OpenClaw",
       "upstreamRepo": "https://github.com/openclaw/openclaw"
     },
-    "pushedAt": "2026-12-07T18:06:39Z",
+    "pushedAt": "2026-12-08T04:21:44Z",
     "url": "https://github.com/Start9-Community/openclaw-startos"
   },
   "github.com/Start9-Community/phoenixd-startos": {
@@ -1661,7 +1661,7 @@
       "title": "Signal Messenger Bridge",
       "upstreamRepo": "https://github.com/bbernhard/signal-cli-rest-api"
     },
-    "pushedAt": "2026-12-07T18:13:34Z",
+    "pushedAt": "2026-12-08T02:09:39Z",
     "url": "https://github.com/Start9-Community/signal-messenger-bridge-startos"
   },
   "github.com/Start9-Community/simplex-websocket-bridge-startos": {
@@ -1741,7 +1741,7 @@
       "title": "Audiobookshelf",
       "upstreamRepo": "https://github.com/advplyr/audiobookshelf"
     },
-    "pushedAt": "2026-12-05T23:59:58Z",
+    "pushedAt": "2026-12-08T02:53:16Z",
     "url": "https://github.com/Start9Labs/audiobookshelf-startos"
   },
   "github.com/Start9Labs/bark-web-startos": {
@@ -1773,7 +1773,7 @@
       "title": "Bazarr",
       "upstreamRepo": "https://github.com/morpheus65535/bazarr"
     },
-    "pushedAt": "2026-12-06T00:10:46Z",
+    "pushedAt": "2026-12-08T04:01:22Z",
     "url": "https://github.com/Start9Labs/bazarr-startos"
   },
   "github.com/Start9Labs/bitcoin-core-startos": {
@@ -1789,7 +1789,7 @@
       "title": "Bitcoin Core",
       "upstreamRepo": "https://github.com/bitcoin/bitcoin"
     },
-    "pushedAt": "2026-12-07T15:29:45Z",
+    "pushedAt": "2026-12-08T02:37:45Z",
     "url": "https://github.com/Start9Labs/bitcoin-core-startos"
   },
   "github.com/Start9Labs/blockstream-blind-oracle-startos": {
@@ -1917,7 +1917,7 @@
       "title": "Core Lightning",
       "upstreamRepo": "https://github.com/ElementsProject/lightning"
     },
-    "pushedAt": "2026-12-07T19:21:32Z",
+    "pushedAt": "2026-12-08T02:43:49Z",
     "url": "https://github.com/Start9Labs/cln-startos"
   },
   "github.com/Start9Labs/collabora-online-startos": {
@@ -1949,7 +1949,7 @@
       "title": "copyparty",
       "upstreamRepo": "https://github.com/9001/copyparty"
     },
-    "pushedAt": "2026-12-06T00:00:02Z",
+    "pushedAt": "2026-12-08T03:07:04Z",
     "url": "https://github.com/Start9Labs/copyparty-startos"
   },
   "github.com/Start9Labs/coturn-startos": {
@@ -1973,7 +1973,7 @@
     "forge": "GitHub",
     "fullName": "Start9Labs/cross-seed-startos",
     "kind": "other",
-    "pushedAt": "2026-12-05T20:38:56Z",
+    "pushedAt": "2026-12-08T01:33:49Z",
     "url": "https://github.com/Start9Labs/cross-seed-startos"
   },
   "github.com/Start9Labs/discourse-startos": {
@@ -2053,7 +2053,7 @@
       "title": "Eclair",
       "upstreamRepo": "https://github.com/ACINQ/eclair"
     },
-    "pushedAt": "2026-12-07T19:21:08Z",
+    "pushedAt": "2026-12-08T02:41:38Z",
     "url": "https://github.com/Start9Labs/eclair-startos"
   },
   "github.com/Start9Labs/element-web-startos": {
@@ -2101,7 +2101,7 @@
       "title": "FileBrowser Quantum",
       "upstreamRepo": "https://github.com/gtsteffaniak/filebrowser"
     },
-    "pushedAt": "2026-12-05T23:47:56Z",
+    "pushedAt": "2026-12-08T04:05:39Z",
     "url": "https://github.com/Start9Labs/filebrowser-quantum-startos"
   },
   "github.com/Start9Labs/filebrowser-startos": {
@@ -2293,7 +2293,7 @@
       "title": "Jellyfin",
       "upstreamRepo": "https://github.com/jellyfin/jellyfin"
     },
-    "pushedAt": "2026-12-05T23:59:52Z",
+    "pushedAt": "2026-12-08T04:16:01Z",
     "url": "https://github.com/Start9Labs/jellyfin-startos"
   },
   "github.com/Start9Labs/jitsi-startos": {
@@ -2325,7 +2325,7 @@
       "title": "Lidarr",
       "upstreamRepo": "https://github.com/Lidarr/Lidarr"
     },
-    "pushedAt": "2026-12-06T00:10:52Z",
+    "pushedAt": "2026-12-08T02:53:12Z",
     "url": "https://github.com/Start9Labs/lidarr-startos"
   },
   "github.com/Start9Labs/lightning-terminal-startos": {
@@ -2389,7 +2389,7 @@
       "title": "LND",
       "upstreamRepo": "https://github.com/lightningnetwork/lnd"
     },
-    "pushedAt": "2026-12-07T19:21:04Z",
+    "pushedAt": "2026-12-08T02:49:49Z",
     "url": "https://github.com/Start9Labs/lnd-startos"
   },
   "github.com/Start9Labs/mattermost-startos": {
@@ -2437,7 +2437,7 @@
       "title": "Nextcloud",
       "upstreamRepo": "https://github.com/nextcloud/docker"
     },
-    "pushedAt": "2026-12-07T19:03:05Z",
+    "pushedAt": "2026-12-08T02:53:00Z",
     "url": "https://github.com/Start9Labs/nextcloud-startos"
   },
   "github.com/Start9Labs/nextcloud-talk-hpb-startos": {
@@ -2469,7 +2469,7 @@
       "title": "NextExplorer",
       "upstreamRepo": "https://github.com/nxzai/NextExplorer"
     },
-    "pushedAt": "2026-12-05T19:52:21Z",
+    "pushedAt": "2026-12-08T02:53:05Z",
     "url": "https://github.com/Start9Labs/nextexplorer-startos"
   },
   "github.com/Start9Labs/node-red-startos": {
@@ -2517,7 +2517,7 @@
       "title": "NZBGet",
       "upstreamRepo": "https://github.com/nzbgetcom/nzbget"
     },
-    "pushedAt": "2026-12-05T23:48:08Z",
+    "pushedAt": "2026-12-08T02:53:04Z",
     "url": "https://github.com/Start9Labs/nzbget-startos"
   },
   "github.com/Start9Labs/ollama-startos": {
@@ -2677,7 +2677,7 @@
       "title": "Prowlarr",
       "upstreamRepo": "https://github.com/Prowlarr/Prowlarr"
     },
-    "pushedAt": "2026-12-05T19:54:52Z",
+    "pushedAt": "2026-12-08T04:16:02Z",
     "url": "https://github.com/Start9Labs/prowlarr-startos"
   },
   "github.com/Start9Labs/qbittorrent-startos": {
@@ -2693,7 +2693,7 @@
       "title": "qBittorrent",
       "upstreamRepo": "https://github.com/qbittorrent/qBittorrent"
     },
-    "pushedAt": "2026-12-05T23:48:13Z",
+    "pushedAt": "2026-12-08T04:17:44Z",
     "url": "https://github.com/Start9Labs/qbittorrent-startos"
   },
   "github.com/Start9Labs/radarr-startos": {
@@ -2709,7 +2709,7 @@
       "title": "Radarr",
       "upstreamRepo": "https://github.com/Radarr/Radarr"
     },
-    "pushedAt": "2026-12-05T23:59:39Z",
+    "pushedAt": "2026-12-08T04:16:05Z",
     "url": "https://github.com/Start9Labs/radarr-startos"
   },
   "github.com/Start9Labs/radicale-startos": {
@@ -2773,7 +2773,7 @@
       "title": "Shelfarr",
       "upstreamRepo": "https://github.com/Pedro-Revez-Silva/shelfarr"
     },
-    "pushedAt": "2026-12-06T00:10:59Z",
+    "pushedAt": "2026-12-08T02:53:13Z",
     "url": "https://github.com/Start9Labs/shelfarr-startos"
   },
   "github.com/Start9Labs/sonarr-startos": {
@@ -2789,7 +2789,7 @@
       "title": "Sonarr",
       "upstreamRepo": "https://github.com/Sonarr/Sonarr"
     },
-    "pushedAt": "2026-12-06T16:03:22Z",
+    "pushedAt": "2026-12-08T04:53:17Z",
     "url": "https://github.com/Start9Labs/sonarr-startos"
   },
   "github.com/Start9Labs/stalwart-startos": {
@@ -2808,6 +2808,22 @@
     "pushedAt": "2026-12-04T22:31:30Z",
     "url": "https://github.com/Start9Labs/stalwart-startos"
   },
+  "github.com/Start9Labs/start-equity-startos": {
+    "build": false,
+    "description": "StartEquity for StartOS",
+    "forge": "GitHub",
+    "fullName": "Start9Labs/start-equity-startos",
+    "kind": "v04",
+    "manifest": {
+      "id": "start-equity",
+      "license": "MIT",
+      "packageRepo": "https://github.com/Start9Labs/start-equity-startos",
+      "title": "StartEquity",
+      "upstreamRepo": "https://github.com/Start9Labs/start-equity"
+    },
+    "pushedAt": "2026-12-07T22:58:16Z",
+    "url": "https://github.com/Start9Labs/start-equity-startos"
+  },
   "github.com/Start9Labs/start9-pages-startos": {
     "build": true,
     "description": "Static website hosting on StartOS",
@@ -2821,7 +2837,7 @@
       "title": "Start9 Pages",
       "upstreamRepo": "https://github.com/Start9Labs/start9-pages-startos"
     },
-    "pushedAt": "2026-12-05T22:17:44Z",
+    "pushedAt": "2026-12-08T02:53:17Z",
     "url": "https://github.com/Start9Labs/start9-pages-startos"
   },
   "github.com/Start9Labs/startos-registry-startos": {
@@ -2853,7 +2869,7 @@
       "title": "Stratum V2 Pool",
       "upstreamRepo": "https://github.com/stratum-mining/sv2-apps"
     },
-    "pushedAt": "2026-12-07T15:16:51Z",
+    "pushedAt": "2026-12-08T02:40:02Z",
     "url": "https://github.com/Start9Labs/stratum-v2-pool-startos"
   },
   "github.com/Start9Labs/stratum-v2-startos": {
@@ -2869,7 +2885,7 @@
       "title": "Stratum V2",
       "upstreamRepo": "https://github.com/stratum-mining/sv2-apps"
     },
-    "pushedAt": "2026-12-07T15:16:48Z",
+    "pushedAt": "2026-12-08T02:43:16Z",
     "url": "https://github.com/Start9Labs/stratum-v2-startos"
   },
   "github.com/Start9Labs/synapse-startos": {
@@ -2885,7 +2901,7 @@
       "title": "Synapse",
       "upstreamRepo": "https://github.com/element-hq/synapse"
     },
-    "pushedAt": "2026-12-04T22:32:19Z",
+    "pushedAt": "2026-12-08T04:44:25Z",
     "url": "https://github.com/Start9Labs/synapse-startos"
   },
   "github.com/Start9Labs/thunderhub-startos": {
@@ -2917,7 +2933,7 @@
       "title": "Tor",
       "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor"
     },
-    "pushedAt": "2026-12-05T19:52:11Z",
+    "pushedAt": "2026-12-08T02:52:51Z",
     "url": "https://github.com/Start9Labs/tor-startos"
   },
   "github.com/Start9Labs/unmanic-startos": {
@@ -2933,7 +2949,7 @@
       "title": "Unmanic",
       "upstreamRepo": "https://github.com/Unmanic/unmanic"
     },
-    "pushedAt": "2026-12-06T00:11:02Z",
+    "pushedAt": "2026-12-08T02:52:57Z",
     "url": "https://github.com/Start9Labs/unmanic-startos"
   },
   "github.com/Start9Labs/vaultwarden-startos": {
@@ -2997,7 +3013,7 @@
       "title": "SwapSha",
       "upstreamRepo": "https://github.com/SwapSha-com/swapsha-backend"
     },
-    "pushedAt": "2026-12-07T15:23:46Z",
+    "pushedAt": "2026-12-07T23:06:14Z",
     "url": "https://github.com/SwapSha-com/swapsha-startos"
   },
   "github.com/The-Cryptosquid/castopod-startos": {
@@ -3109,7 +3125,7 @@
       "title": "Scruple",
       "upstreamRepo": "https://github.com/scruple-money/scruple"
     },
-    "pushedAt": "2026-12-07T00:47:49Z",
+    "pushedAt": "2026-12-08T02:56:07Z",
     "url": "https://github.com/TurkeyNostr/scruple-startos"
   },
   "github.com/TwentyOneLife/shulcrum-startos": {
@@ -4062,7 +4078,7 @@
       "title": "BasicSwap",
       "upstreamRepo": "https://github.com/basicswap/basicswap"
     },
-    "pushedAt": "2026-12-07T18:43:07Z",
+    "pushedAt": "2026-12-08T04:59:18Z",
     "url": "https://github.com/connorslab/basicswap-startos"
   },
   "github.com/connorslab/paperclip-asp-startos": {
@@ -4094,7 +4110,7 @@
       "title": "Paperclip Wallet Beta",
       "upstreamRepo": "https://github.com/connorslab/paperclip-wallet-app"
     },
-    "pushedAt": "2026-12-07T18:43:33Z",
+    "pushedAt": "2026-12-08T04:59:17Z",
     "url": "https://github.com/connorslab/paperclip-wallet-startos"
   },
   "github.com/crissuper20/mcserver-startos": {
@@ -4334,7 +4350,7 @@
       "title": "Fleet Manager",
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
-    "pushedAt": "2026-12-07T16:04:48Z",
+    "pushedAt": "2026-12-08T05:16:37Z",
     "url": "https://github.com/elsiribot/manifold-startos"
   },
   "github.com/epochbtc/satd-startos": {
@@ -4798,7 +4814,7 @@
       "title": "Bitcoin Control Center",
       "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center"
     },
-    "pushedAt": "2026-12-04T19:37:45Z",
+    "pushedAt": "2026-12-07T23:14:36Z",
     "url": "https://github.com/hoseki-inc/hoseki-sentinel-startos"
   },
   "github.com/iFadi/tang-startos": {
@@ -5974,7 +5990,7 @@
       "title": "Keep",
       "upstreamRepo": "https://github.com/privkeyio/keep"
     },
-    "pushedAt": "2026-12-07T19:14:17Z",
+    "pushedAt": "2026-12-08T12:26:19Z",
     "url": "https://github.com/privkeyio/keep-startos"
   },
   "github.com/privkeyio/kimai-startos": {
@@ -6094,7 +6110,7 @@
       "title": "AxeOS Monitor",
       "upstreamRepo": "https://github.com/bitaxeorg/ESP-Miner"
     },
-    "pushedAt": "2026-12-01T07:06:27Z",
+    "pushedAt": "2026-12-08T05:14:55Z",
     "url": "https://github.com/remcoros/axeos-monitor-aio-startos"
   },
   "github.com/remcoros/buzz-startos": {
@@ -6142,7 +6158,7 @@
       "title": "Cloudflare Tunnel",
       "upstreamRepo": "https://github.com/cloudflare/cloudflared"
     },
-    "pushedAt": "2026-11-29T07:44:55Z",
+    "pushedAt": "2026-12-08T05:14:58Z",
     "url": "https://github.com/remcoros/cloudflared-startos"
   },
   "github.com/remcoros/frigate-startos": {
@@ -6158,7 +6174,7 @@
       "title": "Frigate Electrum Server",
       "upstreamRepo": "https://github.com/sparrowwallet/frigate"
     },
-    "pushedAt": "2026-12-04T08:57:40Z",
+    "pushedAt": "2026-12-08T05:15:03Z",
     "url": "https://github.com/remcoros/frigate-startos"
   },
   "github.com/remcoros/public-pool-startos": {
@@ -6222,7 +6238,7 @@
       "title": "rbitcoin",
       "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin"
     },
-    "pushedAt": "2026-12-07T19:35:35Z",
+    "pushedAt": "2026-12-07T20:17:01Z",
     "url": "https://github.com/remcoros/rbitcoin-startos"
   },
   "github.com/remcoros/sparrow-webtop-startos": {
@@ -6278,7 +6294,7 @@
       "title": "Wasabi Wallet",
       "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi"
     },
-    "pushedAt": "2026-11-27T18:19:17Z",
+    "pushedAt": "2026-12-08T05:15:06Z",
     "url": "https://github.com/remcoros/wasabi-webtop-startos"
   },
   "github.com/remcoros/wireguard-startos": {
@@ -6294,7 +6310,7 @@
       "title": "WireGuard VPN",
       "upstreamRepo": "https://git.zx2c4.com/wireguard-tools"
     },
-    "pushedAt": "2026-11-08T15:02:47Z",
+    "pushedAt": "2026-12-08T05:15:11Z",
     "url": "https://github.com/remcoros/wireguard-startos"
   },
   "github.com/rocket-morgan/kindle-md-reader-startos": {
@@ -6599,7 +6615,7 @@
       "title": "InvenTree",
       "upstreamRepo": "https://github.com/inventree/InvenTree"
     },
-    "pushedAt": "2026-12-07T19:14:29Z",
+    "pushedAt": "2026-12-08T11:32:52Z",
     "url": "https://github.com/sovsender/inventree-startos"
   },
   "github.com/sovsender/kavita-startos": {
@@ -6615,7 +6631,7 @@
       "title": "Kavita",
       "upstreamRepo": "https://github.com/Kareadita/Kavita"
     },
-    "pushedAt": "2026-12-07T13:55:43Z",
+    "pushedAt": "2026-12-08T12:39:00Z",
     "url": "https://github.com/sovsender/kavita-startos"
   },
   "github.com/sovsender/lidarr-startos": {
@@ -7575,7 +7591,7 @@
       "title": "SwapSha",
       "upstreamRepo": "https://github.com/SwapSha-com/swapsha-backend"
     },
-    "pushedAt": "2026-12-07T04:41:06.939Z",
+    "pushedAt": "2026-12-07T20:17:49.162Z",
     "url": "https://gitlab.com/swapsha-com/swapsha-startos"
   }
 }

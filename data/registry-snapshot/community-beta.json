@@ -638,11 +638,11 @@
     "long": "Bitcoin Control Center is privacy-first accounting for your stack. Connect hardware wallets, watch-only accounts, exchanges, and ETFs to track Bitcoin balances over time. Be your own bank with cryptographically verified proof-of-ownership statements. Self-custody balances come from your own Electrum server, and your data stays local.",
     "marketingUrl": "https://www.bitcoincontrolcenter.com/",
     "packageRepo": "https://github.com/Start9-Community/hoseki-sentinel-startos",
-    "published": "2026-12-05",
+    "published": "2026-12-07",
     "short": "Privacy-first Bitcoin accounting for your stack",
     "title": "Bitcoin Control Center",
     "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
-    "version": "1.4.6:0"
+    "version": "1.5.0:0"
   },
   "inbucket": {
     "categories": [],
@@ -694,11 +694,11 @@
     "long": "Keep is an always-on FROST threshold signer. It holds one share of a multi-device key and coordinates with your other devices over Nostr relays to produce signatures, so no single device ever holds the whole key. Running it on your StartOS server gives your quorum a reliable, always-online member: signing from your other devices works on demand instead of needing two devices awake at once. It exposes a NIP-46 bunker so any Nostr client can request signatures, plus a web admin UI for importing your share and watching signing activity.",
     "marketingUrl": "https://privkey.io/",
     "packageRepo": "https://github.com/Start9-Community/keep-startos",
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "short": "Always-on FROST threshold co-signer for Nostr and Bitcoin",
     "title": "Keep",
     "upstreamRepo": "https://github.com/privkeyio/keep",
-    "version": "0.15.0:0"
+    "version": "0.15.1:0"
   },
   "keila": {
     "categories": [],
@@ -848,11 +848,11 @@
     "long": "Manifold Fedimint Guardian lets you run guardian seats across multiple Fedimint federations from a single machine. Advertise your available capacity, get selected for federations, and provision guardian seats you operate. Each seat runs as a distinct guardian with its own fedimintd instance and key, so you can serve multiple communities and earn fees.\n\nAs part of a federation, you participate in setup and consensus with other guardians. No guardian controls a federation’s funds alone or sees users’ holdings.\n\nManifold Fedimint Guardian is part of Manifold, the protocol for accelerating the deployment and decentralisation of Fedimint federations.",
     "marketingUrl": "https://manifold.fedi.xyz/",
     "packageRepo": "https://github.com/Start9-Community/manifold-fedimint-guardian-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-07",
     "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
     "title": "Manifold Fedimint Guardian",
     "upstreamRepo": "https://github.com/fedibtc/manifold",
-    "version": "0.1.22:0"
+    "version": "0.1.23:0"
   },
   "maple-proxy": {
     "categories": [],
@@ -1044,11 +1044,11 @@
     "long": "OpenClaw is a personal AI assistant framework that feels local, fast, and always-on. It provides a unified control plane (Gateway) with a web-based chat interface, connects to multiple messaging channels (Telegram and WhatsApp on StartOS; Slack, Discord, Signal and more via configuration), and works with a wide range of AI providers — Anthropic Claude, OpenAI GPT, Google Gemini, xAI Grok, and others. On StartOS it can also manage your server through the bundled start-cli.",
     "marketingUrl": "https://github.com/openclaw/openclaw",
     "packageRepo": "https://github.com/Start9-Community/openclaw-startos",
-    "published": "2026-11-29",
+    "published": "2026-12-08",
     "short": "Personal AI assistant that runs on your own server",
     "title": "OpenClaw",
     "upstreamRepo": "https://github.com/openclaw/openclaw",
-    "version": "2026.11.10:0"
+    "version": "2026.12.4:0"
   },
   "opencode": {
     "categories": [],
@@ -1352,11 +1352,11 @@
     "long": "Signal Messenger Bridge runs the Signal client headless and exposes the Signal network over a token-authenticated REST and WebSocket API, so bots, AI agents, scripts, and other StartOS services can send and receive Signal messages programmatically.\n\nIt is not a human chat app. There is no inbox to read or compose in — it is the machine-to-Signal on-ramp that your own software drives. For chatting by hand, use the Signal mobile or desktop apps.\n\nThis service joins Signal by linking to an existing account as a secondary device, the same way Signal Desktop does: scan a QR code from the Signal app on your phone and it is connected. Link your personal account and your software acts as you; create a separate Signal account on a spare number and link that instead if you would rather it have its own identity.\n\nOpenClaw is an example consumer, using this service as an AI agent's Signal channel.",
     "marketingUrl": "https://github.com/bbernhard/signal-cli-rest-api",
     "packageRepo": "https://github.com/Start9-Community/signal-messenger-bridge-startos",
-    "published": "2026-11-18",
+    "published": "2026-12-08",
     "short": "Drive Signal Messenger from your own software over a token-authenticated API.",
     "title": "Signal Messenger Bridge",
     "upstreamRepo": "https://github.com/bbernhard/signal-cli-rest-api",
-    "version": "0.101:2"
+    "version": "0.102:0"
   },
   "simplex-websocket-bridge": {
     "categories": [],
