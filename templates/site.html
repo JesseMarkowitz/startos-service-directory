@@ -192,6 +192,15 @@ button:hover { border-color: var(--faint); }
   border: 1px solid var(--line-strong); cursor: pointer; font-size: 0.92em; white-space: nowrap; user-select: none; }
 .toggle input { height: auto; margin: 0; accent-color: var(--accent); }
 .toggle:has(input:checked) { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-fg); }
+.quickcats { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+.quickcats button { height: 30px; padding: 0 12px; border-radius: 999px; background: transparent; font-size: 0.85em; }
+.quickcats button .n { color: var(--faint); margin-left: 4px; font-weight: 400; }
+.quickcats button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-fg); }
+.quickcats button[aria-pressed="true"] .n { color: inherit; }
+@media (max-width: 640px) {
+  .quickcats { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -14px; padding: 0 14px; }
+  .quickcats button { flex: none; }
+}
 .subbar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; width: 100%; font-size: 0.85em; }
 details.cols { position: relative; }
 details.cols summary { cursor: pointer; color: var(--muted); }
@@ -422,6 +431,7 @@ footer ul { margin: 0; padding-left: 18px; }
     <select id="cat" aria-label="Category"></select>
     <label class="toggle" id="new-toggle"><input type="checkbox" id="new"> Added in the past week</label>
     <label class="toggle" id="off-toggle"><input type="checkbox" id="off"> Include services not on a registry</label>
+    <div class="quickcats" id="quickcats" role="group" aria-label="Popular categories"></div>
     <div class="subbar">
       <span id="count"></span>
       <details class="cols"><summary>Columns</summary><div id="colpick"></div></details>
@@ -864,6 +874,28 @@ footer ul { margin: 0; padding-left: 18px; }
   var cats = {};
   D.services.forEach(function (s) { s.categories.forEach(function (c) { cats[c] = 1; }); });
   Object.keys(cats).sort().forEach(function (c) { opt(cat, c, c); });
+  // Quick buttons for the categories that hold at least 10 services on registries, largest first.
+  // "Featured" is a registry's front-page pick, not a kind of service, so it stays in the menu only.
+  var quick = document.getElementById('quickcats'), regCats = {};
+  onReg.forEach(function (s) { s.categories.forEach(function (c) { regCats[c] = (regCats[c] || 0) + 1; }); });
+  var quickBtns = [['', 'All', onReg.length]].concat(Object.keys(regCats)
+    .filter(function (c) { return regCats[c] >= 10 && c !== 'Featured'; })
+    .sort(function (a, b) { return regCats[b] - regCats[a] || (a < b ? -1 : 1); })
+    .map(function (c) { return [c, c, regCats[c]]; }))
+    .map(function (x) {
+      var b = el('button', null, x[1]); b.type = 'button'; b.dataset.cat = x[0];
+      b.appendChild(el('span', 'n', String(x[2])));
+      b.addEventListener('click', function () {
+        cat.value = (cat.value === x[0]) ? '' : x[0];
+        syncQuick(); renderSvc(); applyCols();
+      });
+      quick.appendChild(b);
+      return b;
+    });
+  function syncQuick() {
+    quickBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.cat === cat.value)); });
+  }
+  syncQuick();
 
   var svcBody = document.querySelector('#svc-table tbody');
   var countEl = document.getElementById('count');
@@ -940,6 +972,7 @@ footer ul { margin: 0; padding-left: 18px; }
   function showAll() { newCb.checked = false; sortTo('name', 1); }
   [src, cat, offCb].forEach(function (e) { e.addEventListener('change', function () {
     if (e === src && srcIsOff()) offCb.checked = true;
+    if (e === cat) syncQuick();
     renderSvc(); applyCols();
   }); });
   // Turning on the past-week filter shows the newest first.
