@@ -886,12 +886,21 @@ footer ul { margin: 0; padding-left: 18px; }
       var b = el('button', null, x[1]); b.type = 'button'; b.dataset.cat = x[0];
       b.appendChild(el('span', 'n', String(x[2])));
       b.addEventListener('click', function () {
-        cat.value = (cat.value === x[0]) ? '' : x[0];
-        syncQuick(); renderSvc(); applyCols();
+        pickCat(cat.value === x[0] ? '' : x[0]); renderSvc(); applyCols();
       });
       quick.appendChild(b);
       return b;
     });
+  // Categories come from registries, so no service off a registry has one. Picking a category
+  // therefore unticks "Include services not on a registry" (and drops a code-host source, which
+  // holds only such services), and ticking it clears the category,
+  // so the toolbar never claims to show services the list cannot hold.
+  function pickCat(v) {
+    cat.value = v;
+    if (v) { offCb.checked = false; if (srcIsOff()) src.value = ''; }
+    syncQuick();
+  }
+  function setOff() { offCb.checked = true; pickCat(''); }
   function syncQuick() {
     quickBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.cat === cat.value)); });
   }
@@ -903,7 +912,7 @@ footer ul { margin: 0; padding-left: 18px; }
   var visible = [];
   var divider = el('tr', 'divider'), divTd = el('td');
   divTd.colSpan = COLS.length; divider.appendChild(divTd);
-  function showOff() { offCb.checked = true; renderSvc(); applyCols(); }
+  function showOff() { setOff(); renderSvc(); applyCols(); }
   function showOffBtn(label) {
     var b = el('button', 'linkbtn', label); b.type = 'button';
     b.addEventListener('click', showOff);
@@ -971,8 +980,9 @@ footer ul { margin: 0; padding-left: 18px; }
   function showNew() { newCb.checked = true; sortTo('added', -1); }
   function showAll() { newCb.checked = false; sortTo('name', 1); }
   [src, cat, offCb].forEach(function (e) { e.addEventListener('change', function () {
-    if (e === src && srcIsOff()) offCb.checked = true;
-    if (e === cat) syncQuick();
+    if (e === src && srcIsOff()) setOff();
+    if (e === offCb && offCb.checked) setOff();
+    if (e === cat) pickCat(cat.value);
     renderSvc(); applyCols();
   }); });
   // Turning on the past-week filter shows the newest first.
