@@ -56,6 +56,20 @@
     "upstreamRepo": "https://github.com/hzrd149/blossom-server",
     "version": "6.5.0:0"
   },
+  "coincounter": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/gzgbhymh7fpu56cnwk32c5qubdxyvzwrbianu427zr7oj6lzeijq.svg",
+    "license": "MIT",
+    "long": "CoinCounter records how much bitcoin sits in each of your wallets and adds it up: balances by date, moves between wallets with their fees, every wallet’s history, its value in the fiat currencies you track, charts, CSV export and import, and watch-only wallets synced from your own Electrum server, such as Fulcrum or Electrs on this server.",
+    "marketingUrl": "https://github.com/stupleb/coincounter",
+    "packageRepo": "https://github.com/stupleb/coincounter-startos",
+    "published": "2026-12-08",
+    "short": "The bitcoin across your wallets, added up and valued in fiat",
+    "title": "CoinCounter",
+    "upstreamRepo": "https://github.com/stupleb/coincounter",
+    "version": "0.1.0:0"
+  },
   "cooktrace": {
     "categories": [],
     "donationUrl": "https://ko-fi.com/traceapps",

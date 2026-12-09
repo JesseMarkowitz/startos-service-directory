@@ -694,11 +694,11 @@
     "long": "Bitcoin Control Center is privacy-first accounting for your stack. Connect hardware wallets, watch-only accounts, exchanges, and ETFs to track Bitcoin balances over time. Be your own bank with cryptographically verified proof-of-ownership statements. Self-custody balances come from your own Electrum server, and your data stays local.",
     "marketingUrl": "https://www.bitcoincontrolcenter.com/",
     "packageRepo": "https://github.com/Start9-Community/hoseki-sentinel-startos",
-    "published": "2026-12-05",
+    "published": "2026-12-08",
     "short": "Privacy-first Bitcoin accounting for your stack",
     "title": "Bitcoin Control Center",
     "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
-    "version": "1.4.6:0"
+    "version": "1.5.0:0"
   },
   "inbucket": {
     "categories": [
@@ -1126,11 +1126,11 @@
     "long": "OpenClaw is a personal AI assistant framework that feels local, fast, and always-on. It provides a unified control plane (Gateway) with a web-based chat interface, connects to multiple messaging channels (Telegram and WhatsApp on StartOS; Slack, Discord, Signal and more via configuration), and works with a wide range of AI providers — Anthropic Claude, OpenAI GPT, Google Gemini, xAI Grok, and others. On StartOS it can also manage your server through the bundled start-cli.",
     "marketingUrl": "https://github.com/openclaw/openclaw",
     "packageRepo": "https://github.com/Start9-Community/openclaw-startos",
-    "published": "2026-11-29",
+    "published": "2026-12-08",
     "short": "Personal AI assistant that runs on your own server",
     "title": "OpenClaw",
     "upstreamRepo": "https://github.com/openclaw/openclaw",
-    "version": "2026.11.10:0"
+    "version": "2026.12.4:0"
   },
   "openserp": {
     "categories": [
@@ -1433,11 +1433,11 @@
     "long": "Signal Messenger Bridge runs the Signal client headless and exposes the Signal network over a token-authenticated REST and WebSocket API, so bots, AI agents, scripts, and other StartOS services can send and receive Signal messages programmatically.\n\nIt is not a human chat app. There is no inbox to read or compose in — it is the machine-to-Signal on-ramp that your own software drives. For chatting by hand, use the Signal mobile or desktop apps.\n\nThis service joins Signal by linking to an existing account as a secondary device, the same way Signal Desktop does: scan a QR code from the Signal app on your phone and it is connected. Link your personal account and your software acts as you; create a separate Signal account on a spare number and link that instead if you would rather it have its own identity.\n\nOpenClaw is an example consumer, using this service as an AI agent's Signal channel.",
     "marketingUrl": "https://github.com/bbernhard/signal-cli-rest-api",
     "packageRepo": "https://github.com/Start9-Community/signal-messenger-bridge-startos",
-    "published": "2026-11-18",
+    "published": "2026-12-08",
     "short": "Drive Signal Messenger from your own software over a token-authenticated API.",
     "title": "Signal Messenger Bridge",
     "upstreamRepo": "https://github.com/bbernhard/signal-cli-rest-api",
-    "version": "0.101:2"
+    "version": "0.102:0"
   },
   "simplex-websocket-bridge": {
     "categories": [
