@@ -257,6 +257,9 @@ replaces = "—"
 [cloudflared]
 replaces = "—"
 
+[coincounter]
+replaces = "CoinTracker, CoinStats"
+
 [collabora-online]
 replaces = "Microsoft 365, Google Docs"
 
@@ -1213,6 +1216,9 @@ replaces = "Salesforce, HubSpot"
 replaces = "Google Analytics"
 # Start9 forked this package (2026-12-06) and publishes it on its beta registry
 same_package = ["https://github.com/Start9Labs/umami-startos"]
+
+[umap]
+replaces = "Google My Maps"
 
 [umbrel-bitcoin-ui]
 replaces = "—"
