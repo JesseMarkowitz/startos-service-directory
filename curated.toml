@@ -1287,6 +1287,9 @@ replaces = "Paprika"
 [openhamclock]
 replaces = "—"
 
+[wavelog]
+replaces = "Ham Radio Deluxe, QRZ Logbook"
+
 [outcrop]
 replaces = "ChatGPT"
 
