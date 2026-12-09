@@ -26,11 +26,11 @@
     "long": "Core Lightning (CLN) (formerly c-lightning) is a lightweight, highly customizable, and standards compliant implementation of the Lightning Network protocol. It is optimized for performance and extensibility.",
     "marketingUrl": "https://github.com/privkeyio/lightning",
     "packageRepo": "https://github.com/privkeyio/cln-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-09",
     "short": "An implementation of the Lightning Network protocol that follows Bitcoin's BLAKE2b proof of work.",
     "title": "Core Lightning",
     "upstreamRepo": "https://github.com/privkeyio/lightning",
-    "version": "#blake:26.6.10:4"
+    "version": "#blake:26.6.10:5"
   },
   "canary": {
     "categories": [],

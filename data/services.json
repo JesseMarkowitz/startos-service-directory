@@ -1,9 +1,9 @@
 {
   "forges": {
     "GitHub": {
-      "active": 495,
+      "active": 500,
       "ok": true,
-      "repos": 617
+      "repos": 622
     },
     "GitLab": {
       "active": 5,
@@ -14,7 +14,7 @@
   "registries": {
     "atoll": {
       "ok": true,
-      "packages": 12
+      "packages": 13
     },
     "community": {
       "ok": true,
@@ -23,6 +23,10 @@
     "community-beta": {
       "ok": true,
       "packages": 111
+    },
+    "cryptosquid": {
+      "ok": true,
+      "packages": 6
     },
     "jessemarkowitz": {
       "ok": true,
@@ -62,7 +66,7 @@
     },
     "stupleb": {
       "ok": true,
-      "packages": 26
+      "packages": 27
     },
     "testnet4": {
       "ok": true,
@@ -440,7 +444,7 @@
         "GitLab"
       ],
       "id": "arkpool-gateway",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-09",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "arkpool-gateway",
@@ -451,7 +455,7 @@
       "replaces": "—",
       "short": "",
       "title": "ArkPool Gateway",
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "upstreamRepo": "https://gitlab.com/arkpool/arkpool-gateway"
     },
     "ashigaru-desktop": {
@@ -701,7 +705,7 @@
         "GitHub"
       ],
       "id": "bazarr",
-      "lastPush": "2026-12-08",
+      "lastPush": "2026-12-09",
       "license": "GPL-3.0",
       "otherRepos": [],
       "packageId": "bazarr",
@@ -712,7 +716,7 @@
       "replaces": "—",
       "short": "Bazarr for StartOS",
       "title": "Bazarr",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "upstreamRepo": "https://github.com/morpheus65535/bazarr"
     },
     "bch-asicseer": {
@@ -834,6 +838,26 @@
       "updated": "2026-11-24",
       "upstreamRepo": "https://github.com/gcash/bchd",
       "website": "https://bchd.cash/"
+    },
+    "bed": {
+      "added": "2026-12-09",
+      "categories": [],
+      "forges": [
+        "GitHub"
+      ],
+      "id": "bed",
+      "lastPush": "2026-05-14",
+      "license": "MIT",
+      "otherRepos": [],
+      "packageId": "bed",
+      "packageRepos": [
+        "https://github.com/semillabitcoin/bed-startos"
+      ],
+      "registries": {},
+      "short": "StartOS 0.4.0 s9pk wrapper for BED — Bitcoin Encrypted Backup. Image source: ghcr.io/semillabitcoin/descriptor-cifrado.",
+      "title": "BED",
+      "updated": "2026-05-14",
+      "upstreamRepo": "https://github.com/semillabitcoin/descriptor-cifrado"
     },
     "beets-flask": {
       "added": "2026-11-20",
@@ -1617,7 +1641,7 @@
         "GitHub"
       ],
       "id": "bookshelfng",
-      "lastPush": "2026-11-21",
+      "lastPush": "2026-12-08",
       "license": "GPL-3.0-only",
       "noBuild": true,
       "otherRepos": [],
@@ -1629,7 +1653,7 @@
       "replaces": "—",
       "short": "Book collection manager",
       "title": "BookshelfNG",
-      "updated": "2026-11-21",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/snapetech/bookshelfng"
     },
     "braiins-manager-agent": {
@@ -1653,6 +1677,26 @@
       "updated": "2026-08-07",
       "upstreamRepo": "https://braiins.com/manager"
     },
+    "broadcast-pool": {
+      "added": "2026-12-09",
+      "categories": [],
+      "forges": [
+        "GitHub"
+      ],
+      "id": "broadcast-pool",
+      "lastPush": "2026-05-15",
+      "license": "MIT",
+      "otherRepos": [],
+      "packageId": "broadcast-pool",
+      "packageRepos": [
+        "https://github.com/semillabitcoin/broadcast-pool-startos"
+      ],
+      "registries": {},
+      "short": "StartOS (Start9) wrapper for Broadcast Pool — Electrum proxy with scheduled transaction broadcast",
+      "title": "Broadcast Pool",
+      "updated": "2026-05-15",
+      "upstreamRepo": "https://github.com/semillabitcoin/broadcast-pool"
+    },
     "brokerbane": {
       "added": "2026-12-06",
       "categories": [],
@@ -1660,7 +1704,7 @@
         "GitHub"
       ],
       "id": "brokerbane",
-      "lastPush": "2026-12-06",
+      "lastPush": "2026-12-08",
       "license": "MIT",
       "noBuild": true,
       "otherRepos": [],
@@ -1671,7 +1715,7 @@
       "registries": {},
       "short": "StartOS package for brokerbane, self-hosted data broker removal",
       "title": "brokerbane",
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/fljlk/brokerbane"
     },
     "browser-arcade": {
@@ -2036,12 +2080,12 @@
         "https://github.com/privkeyio/cln-startos"
       ],
       "registries": {
-        "mempool-guide": "#blake:26.6.10:4"
+        "mempool-guide": "#blake:26.6.10:5"
       },
       "replaces": "—",
       "short": "An implementation of the Lightning Network protocol that follows Bitcoin's BLAKE2b proof of work.",
       "title": "Core Lightning",
-      "updated": "2026-12-03",
+      "updated": "2026-12-09",
       "upstreamRepo": "https://github.com/privkeyio/lightning",
       "website": "https://github.com/privkeyio/lightning"
     },
@@ -2080,7 +2124,7 @@
         "GitHub"
       ],
       "id": "calibre-web",
-      "lastPush": "2026-10-13",
+      "lastPush": "2026-12-08",
       "license": "GPL-3.0",
       "noBuild": true,
       "otherRepos": [],
@@ -2092,7 +2136,7 @@
       "replaces": "Kindle, Google Play Books",
       "short": "Calibre-Web StartOS package",
       "title": "Calibre-Web",
-      "updated": "2026-10-13",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/janeczku/calibre-web"
     },
     "camofox-browser": {
@@ -2242,12 +2286,13 @@
       ],
       "registries": {
         "community": "1.15.7:0",
-        "community-beta": "1.15.7:0"
+        "community-beta": "1.15.7:0",
+        "cryptosquid": "1.15.7:0"
       },
       "replaces": "Buzzsprout, Libsyn",
       "short": "Self-hosted podcast hosting, built for the fediverse",
       "title": "Castopod",
-      "updated": "2026-12-02",
+      "updated": "2026-12-06",
       "upstreamRepo": "https://code.castopod.org/adaures/castopod",
       "website": "https://castopod.org/"
     },
@@ -2627,6 +2672,31 @@
       "title": "cloudflared",
       "updated": "2026-04-28",
       "upstreamRepo": null
+    },
+    "coincounter": {
+      "added": "2026-12-09",
+      "categories": [],
+      "iconSource": {
+        "icon": "blake3/gzgbhymh7fpu56cnwk32c5qubdxyvzwrbianu427zr7oj6lzeijq.svg",
+        "registry": "stupleb"
+      },
+      "id": "coincounter",
+      "license": "MIT",
+      "long": "CoinCounter records how much bitcoin sits in each of your wallets and adds it up: balances by date, moves between wallets with their fees, every wallet’s history, its value in the fiat currencies you track, charts, CSV export and import, and watch-only wallets synced from your own Electrum server, such as Fulcrum or Electrs on this server.",
+      "otherRepos": [],
+      "packageId": "coincounter",
+      "packageRepos": [
+        "https://github.com/stupleb/coincounter-startos"
+      ],
+      "registries": {
+        "stupleb": "0.1.0:0"
+      },
+      "replaces": "CoinTracker, CoinStats",
+      "short": "The bitcoin across your wallets, added up and valued in fiat",
+      "title": "CoinCounter",
+      "updated": "2026-12-08",
+      "upstreamRepo": "https://github.com/stupleb/coincounter",
+      "website": "https://github.com/stupleb/coincounter"
     },
     "collabora-online": {
       "added": "2026-11-20",
@@ -4130,7 +4200,7 @@
         "GitHub"
       ],
       "id": "filebrowser~start9labs",
-      "lastPush": "2026-12-08",
+      "lastPush": "2026-12-09",
       "license": "Apache-2.0",
       "otherRepos": [],
       "packageId": "filebrowser",
@@ -4141,7 +4211,7 @@
       "replaces": "Google Drive, Dropbox",
       "short": "FileBrowser Quantum packaged for StartOS (#quantum flavor of the filebrowser package)",
       "title": "FileBrowser Quantum",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "upstreamRepo": "https://github.com/gtsteffaniak/filebrowser"
     },
     "findme": {
@@ -4205,7 +4275,7 @@
         "GitHub"
       ],
       "id": "fleet-manager",
-      "lastPush": "2026-12-08",
+      "lastPush": "2026-12-09",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "fleet-manager",
@@ -4216,7 +4286,7 @@
       "replaces": "—",
       "short": "StartOS package for Manifold Fleet Manager (FMan)",
       "title": "Fleet Manager",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
     "flowee": {
@@ -5209,7 +5279,7 @@
         "GitHub"
       ],
       "id": "headscale~fljlk",
-      "lastPush": "2026-12-06",
+      "lastPush": "2026-12-08",
       "license": "BSD-3-Clause",
       "noBuild": true,
       "otherRepos": [],
@@ -5221,7 +5291,7 @@
       "replaces": "Tailscale",
       "short": "StartOS service package for Headscale, a self-hosted Tailscale control server",
       "title": "Headscale",
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/juanfont/headscale"
     },
     "helipad": {
@@ -5538,13 +5608,13 @@
         "https://github.com/Start9-Community/hoseki-sentinel-startos"
       ],
       "registries": {
-        "community": "1.4.6:0",
+        "community": "1.5.0:0",
         "community-beta": "1.5.0:0"
       },
       "replaces": "Koinly, CoinTracker",
       "short": "Privacy-first Bitcoin accounting for your stack",
       "title": "Bitcoin Control Center",
-      "updated": "2026-12-05",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
       "website": "https://www.bitcoincontrolcenter.com/"
     },
@@ -6236,12 +6306,13 @@
       ],
       "registries": {
         "community": "0.40.2:0",
-        "community-beta": "0.40.2:0"
+        "community-beta": "0.40.2:0",
+        "cryptosquid": "0.40.2:0"
       },
       "replaces": "Mailchimp, Substack",
       "short": "Open-source newsletter tool: write and send email campaigns",
       "title": "Keila",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "upstreamRepo": "https://github.com/pentacent/keila",
       "website": "https://www.keila.io/"
     },
@@ -7084,7 +7155,7 @@
         "GitHub"
       ],
       "id": "lnd~dav1dpgit",
-      "lastPush": "2026-11-30",
+      "lastPush": "2026-12-09",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "lnd",
@@ -7095,7 +7166,7 @@
       "replaces": "—",
       "short": null,
       "title": "LND (Terminus)",
-      "updated": "2026-11-30",
+      "updated": "2026-12-09",
       "upstreamRepo": "https://github.com/lightningnetwork/lnd"
     },
     "magicwormholerelay": {
@@ -7841,7 +7912,7 @@
         "GitHub"
       ],
       "id": "mrr-command-center",
-      "lastPush": "2026-11-30",
+      "lastPush": "2026-12-08",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "mrr-command-center",
@@ -7852,7 +7923,7 @@
       "replaces": "—",
       "short": "StartOS package of MRR Command Center: rent BLAKE2b hashrate on MiningRigRentals by hand and audit it against your DATUM gateway",
       "title": "MRR Command Center",
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/Kilombino/mrr-command-center"
     },
     "multi-scrobbler": {
@@ -8323,7 +8394,8 @@
       ],
       "registries": {
         "community": "1.5.2:0",
-        "community-beta": "1.5.2:0"
+        "community-beta": "1.5.2:0",
+        "cryptosquid": "1.5.2:0"
       },
       "replaces": "—",
       "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
@@ -8743,13 +8815,13 @@
         "https://github.com/Start9-Community/openclaw-startos"
       ],
       "registries": {
-        "community": "2026.11.10:0",
+        "community": "2026.12.4:0",
         "community-beta": "2026.12.4:0"
       },
       "replaces": "ChatGPT",
       "short": "Personal AI assistant that runs on your own server",
       "title": "OpenClaw",
-      "updated": "2026-11-29",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/openclaw/openclaw",
       "website": "https://github.com/openclaw/openclaw"
     },
@@ -8819,12 +8891,13 @@
         "https://github.com/Start9-Community/openhamclock-startos"
       ],
       "registries": {
-        "community-beta": "26.11.2:0"
+        "community-beta": "26.11.2:0",
+        "cryptosquid": "26.11.2:0"
       },
       "replaces": "—",
       "short": "Ham radio dashboard: space weather, band conditions and DX spots",
       "title": "OpenHamClock",
-      "updated": "2026-12-07",
+      "updated": "2026-12-06",
       "upstreamRepo": "https://github.com/accius/openhamclock",
       "website": "https://openhamclock.com/"
     },
@@ -10271,7 +10344,7 @@
         "GitHub"
       ],
       "id": "roblosats-coordinator",
-      "lastPush": "2026-12-03",
+      "lastPush": "2026-12-08",
       "license": "AGPL-3.0",
       "otherRepos": [],
       "packageId": "roblosats-coordinator",
@@ -10282,7 +10355,7 @@
       "replaces": "—",
       "short": "Roblosats Coordinator for StartOS 0.4: run a coordinator of Roblosats (RoboSats for Bitcoin BLAKE2b) on a Start9 server",
       "title": "Roblosats Coordinator",
-      "updated": "2026-12-03",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/Kilombino/roblosats"
     },
     "robosats": {
@@ -10446,23 +10519,27 @@
     "rrc-hub": {
       "added": "2026-11-20",
       "categories": [],
-      "forges": [
-        "GitHub"
-      ],
+      "iconSource": {
+        "icon": "blake3/f42krkidwyf73xrowjt5exntuqqnm7nj7whxyl6qmgrnjj6tevnq.png",
+        "registry": "cryptosquid"
+      },
       "id": "rrc-hub",
-      "lastPush": "2026-12-06",
       "license": "MIT",
+      "long": "Host always-on community channels on the Reticulum mesh network. People join your rooms from Ratspeak, Nomad Network and other Reticulum Relay Chat (RRC) clients, over the internet or off-grid links. Create rooms with topics and passwords, and choose who can moderate, talk or is banned, all from StartOS actions.",
       "otherRepos": [],
       "packageId": "rrc-hub",
       "packageRepos": [
         "https://github.com/The-Cryptosquid/rrc-hub-startos"
       ],
-      "registries": {},
+      "registries": {
+        "cryptosquid": "0.3.2:0"
+      },
       "replaces": "—",
-      "short": "RRC Hub: Reticulum Community Channels (rrcd) packaged for StartOS",
+      "short": "Group chat rooms for the Reticulum network",
       "title": "RRC Hub: Reticulum Community Channels",
       "updated": "2026-12-06",
-      "upstreamRepo": "https://github.com/kc1awv/rrcd"
+      "upstreamRepo": "https://github.com/kc1awv/rrcd",
+      "website": "https://rrc.kc1awv.net/"
     },
     "rustdesk-server": {
       "added": "2026-11-20",
@@ -10668,7 +10745,6 @@
       "id": "scruple",
       "lastPush": "2026-12-08",
       "license": "MIT",
-      "noBuild": true,
       "otherRepos": [],
       "packageId": "scruple",
       "packageRepos": [
@@ -10745,7 +10821,7 @@
         "GitHub"
       ],
       "id": "seerrng",
-      "lastPush": "2026-11-21",
+      "lastPush": "2026-12-08",
       "license": "MIT",
       "noBuild": true,
       "otherRepos": [],
@@ -10757,7 +10833,7 @@
       "replaces": "—",
       "short": "StartOS wrapper for SeerrNG",
       "title": "SeerrNG",
-      "updated": "2026-11-21",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/snapetech/seerrng"
     },
     "seerr~stupleb": {
@@ -10906,13 +10982,13 @@
         "https://github.com/Start9-Community/signal-messenger-bridge-startos"
       ],
       "registries": {
-        "community": "0.101:2",
+        "community": "0.102:0",
         "community-beta": "0.102:0"
       },
       "replaces": "—",
       "short": "Drive Signal Messenger from your own software over a token-authenticated API.",
       "title": "Signal Messenger Bridge",
-      "updated": "2026-11-18",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/bbernhard/signal-cli-rest-api",
       "website": "https://github.com/bbernhard/signal-cli-rest-api"
     },
@@ -11067,7 +11143,7 @@
         "GitHub"
       ],
       "id": "slskdn",
-      "lastPush": "2026-11-21",
+      "lastPush": "2026-12-08",
       "license": "AGPL-3.0",
       "noBuild": true,
       "otherRepos": [],
@@ -11079,7 +11155,7 @@
       "replaces": "—",
       "short": "StartOS wrapper for slskdN",
       "title": "slskdN",
-      "updated": "2026-11-21",
+      "updated": "2026-12-08",
       "upstreamRepo": "https://github.com/snapetech/slskdn"
     },
     "snikket": {
@@ -12413,6 +12489,31 @@
       "upstreamRepo": "https://github.com/umami-software/umami",
       "website": "https://umami.is/"
     },
+    "umap": {
+      "added": "2026-12-09",
+      "categories": [],
+      "iconSource": {
+        "icon": "blake3/6ncqqgv3uq6biofrdwwfooiozxdaimd4vwhqcc6iyds2a5nobmyq.svg",
+        "registry": "atoll"
+      },
+      "id": "umap",
+      "license": "AGPL-3.0-or-later",
+      "long": "Create interactive maps with markers and layers, import GeoJSON and share or embed your maps. Your maps and uploaded files live on your own server.",
+      "otherRepos": [],
+      "packageId": "umap",
+      "packageRepos": [
+        "https://github.com/bobodread876/umap-startos"
+      ],
+      "registries": {
+        "atoll": "3.8.1:0"
+      },
+      "replaces": "Google My Maps",
+      "short": "Create and share custom OpenStreetMap maps",
+      "title": "uMap",
+      "updated": "2026-12-08",
+      "upstreamRepo": "https://github.com/umap-project/umap",
+      "website": "https://umap-project.org/"
+    },
     "umbrel-bitcoin-ui": {
       "added": "2026-11-20",
       "categories": [
@@ -12865,6 +12966,31 @@
       "updated": "2026-11-21",
       "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi",
       "website": "https://wasabiwallet.io/"
+    },
+    "wavelog": {
+      "added": "2026-12-09",
+      "categories": [],
+      "iconSource": {
+        "icon": "blake3/t6cdw446qi7ueapdcco3hu2r4puldk76shrjvjibbqkc4jbxb4za.png",
+        "registry": "cryptosquid"
+      },
+      "id": "wavelog",
+      "license": "MIT",
+      "long": "Wavelog is a web-based logbook for radio amateurs. Log contacts from any browser or straight from WSJT-X and rig control software, upload them to LoTW, QRZ.com, eQSL, Club Log and HRDLog, and track DXCC, WAS, POTA, SOTA and other awards. Your log stays on your server.",
+      "otherRepos": [],
+      "packageId": "wavelog",
+      "packageRepos": [
+        "https://github.com/The-Cryptosquid/wavelog-startos"
+      ],
+      "registries": {
+        "cryptosquid": "3.2.6:0"
+      },
+      "replaces": "Ham Radio Deluxe, QRZ Logbook",
+      "short": "Self-hosted logbook for amateur radio contacts",
+      "title": "Wavelog",
+      "updated": "2026-12-09",
+      "upstreamRepo": "https://github.com/wavelog/wavelog",
+      "website": "https://www.wavelog.org/"
     },
     "wireguard": {
       "added": "2026-11-20",

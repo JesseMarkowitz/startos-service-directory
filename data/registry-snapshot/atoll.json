@@ -189,5 +189,19 @@
     "title": "Syncthing",
     "upstreamRepo": "https://github.com/syncthing/syncthing",
     "version": "2.1.7:2"
+  },
+  "umap": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/6ncqqgv3uq6biofrdwwfooiozxdaimd4vwhqcc6iyds2a5nobmyq.svg",
+    "license": "AGPL-3.0-or-later",
+    "long": "Create interactive maps with markers and layers, import GeoJSON and share or embed your maps. Your maps and uploaded files live on your own server.",
+    "marketingUrl": "https://umap-project.org/",
+    "packageRepo": "https://github.com/bobodread876/umap-startos",
+    "published": "2026-12-08",
+    "short": "Create and share custom OpenStreetMap maps",
+    "title": "uMap",
+    "upstreamRepo": "https://github.com/umap-project/umap",
+    "version": "3.8.1:0"
   }
 }

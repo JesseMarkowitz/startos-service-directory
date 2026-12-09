@@ -11,7 +11,7 @@
       "XBT Nodes"
     ],
     "donationUrl": null,
-    "icon": "sha256:e847cdfe473b35e492775b0a9ce1700c97ef9a2358d9e6ce680bcfa4989b934a.png",
+    "icon": "blake3/3ybxnhd3qwcdscs6pfvs2v4kfnutkbarox3nrnmlufkuhmktn4xq.png",
     "license": "MIT",
     "long": "Bitcoin is an innovative payment network and a new kind of money. Bitcoin uses peer-to-peer technology to operate with no central authority or banks; managing transactions and the issuing of bitcoins is carried out collectively by the network. Bitcoin is open-source; its design is public, nobody owns or controls Bitcoin and everyone can take part. Through many of its unique properties, Bitcoin allows exciting uses that could not be covered by any previous payment system.",
     "marketingUrl": "https://bitcoinknots.org/",
@@ -27,7 +27,7 @@
       "Wallets"
     ],
     "donationUrl": "https://canarybitcoin.com/donations",
-    "icon": "sha256:fde6f57d87a2777db4dbbf01999a4619e9033ccd8344f785ec1a813f75710cce.svg",
+    "icon": "blake3/nrl64wsykntquw7bepyedh7kyzx7inrx4cjvhkmkwgkfmo7ba6jq.svg",
     "license": "Elastic-2.0",
     "long": "Canary Wallet is a self-hosted Bitcoin wallet monitoring service that provides:\n- Watch-only wallet management using BDK (Bitcoin Development Kit)\n- Real-time transaction notifications via ntfy.sh push notifications\n- Support for multipath descriptors (P2WPKH, P2SH, P2TR, P2PKH)\n- Deep scanning to detect funds at high address indexes\n- Transaction analysis including RBF/CPFP detection\n- Multi-language support (English and Norwegian)\n- Balance alerts with configurable thresholds\n\nPerfect for monitoring your cold storage wallets or watching family members' wallets.",
     "marketingUrl": "https://canarybitcoin.com/",
@@ -43,7 +43,7 @@
       "Mining"
     ],
     "donationUrl": null,
-    "icon": "sha256:4f839b29cfbfd012b31edc8ea9033e63ab7cc5af4fd7ee2b956c2d47d5c4435b.svg",
+    "icon": "blake3/wdpiemncj5mtobnotbkfa4mhb4g4gfzedzt2hh32igmsntq74vlq.svg",
     "license": "mit",
     "long": "Datum Gateway allows miners to use their Bitcoin node to generate their own templates and issue work to their miners while still sharing rewards on a pool or solo mining.",
     "marketingUrl": "https://convoy.xyz/",
@@ -59,7 +59,7 @@
       "Indexers"
     ],
     "donationUrl": "https://github.com/cculianu/Fulcrum",
-    "icon": "sha256:467c1be342b915ceafaa43e2cc9deed0fd359f7cba46f8e90b457d65040de45e.png",
+    "icon": "blake3/v42u4blnpymst665jhip2jyuqh327jdx6yott7y77vcufmjpzkha.png",
     "license": "MIT",
     "long": "Fulcrum is a high-performance Electrum server that indexes the Bitcoin blockchain from your own Bitcoin node. This allows you to connect hardware and software wallets to your own node, ensuring privacy and security. By acting as a bridge between your wallet and your node, Fulcrum provides a fast, reliable, and private way to manage your Bitcoin.",
     "marketingUrl": "https://github.com/cculianu/Fulcrum",
@@ -75,7 +75,7 @@
       "Explorers"
     ],
     "donationUrl": null,
-    "icon": "sha256:637874daed9fa5c6d2c45e62f82527f66d937a7ab884fed1f6990e7a021af777.png",
+    "icon": "blake3/jyaeukvvpbry5ivwc24sqyxrbpo5jcnu2dsb5nscrrcyfjttfpcq.png",
     "license": "AGPL",
     "long": "Mempool is a fully featured visualizer, explorer, and API service that runs locally on your server, an open source project developed and operated for the benefit of the Bitcoin community, with a focus on the emerging transaction fee market to help our transition into a multi-layer ecosystem.",
     "marketingUrl": "https://mempool.guide/",
