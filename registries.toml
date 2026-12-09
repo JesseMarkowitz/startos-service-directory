@@ -97,3 +97,9 @@ slug = "stupleb"
 name = "StuPleb Registry"
 url = "https://startos.stupleb.xyz/"
 operator = "3rdParty"
+
+[[registry]]
+slug = "cryptosquid"
+name = "Cryptosquid Registry"
+url = "https://registry.thecryptosquid.com/"
+operator = "3rdParty"
