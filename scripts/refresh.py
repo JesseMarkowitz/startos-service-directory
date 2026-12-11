@@ -333,6 +333,9 @@ class GitLab(Forge):
             for it in r:
                 if it.get("visibility", "public") != "public":
                     continue
+                # GitLab renames a project it will delete to <path>-deletion_scheduled-<id>
+                if it.get("marked_for_deletion_on") or "-deletion_scheduled-" in it["path"]:
+                    continue
                 out.append({"fullName": it["path_with_namespace"], "name": it["path"],
                             "pushedAt": it["last_activity_at"], "archived": bool(it.get("archived")),
                             "fork": bool(it.get("forked_from_project")), "id": it["id"],

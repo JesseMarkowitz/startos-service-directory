@@ -110,6 +110,8 @@ replaces = "—"
 
 [bitcart]
 replaces = "Stripe, BitPay"
+# the author's own copy on GitLab (imported from GitHub, 2026-12)
+same_package = ["https://gitlab.com/CyberAshven/gh-bitcart-startos"]
 
 [bitcoin-cash]
 exclude = "package repo has no README"
