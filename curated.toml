@@ -581,6 +581,9 @@ replaces = "—"
 [jellyfin]
 replaces = "Plex Pass, Netflix"
 
+[jibri]
+replaces = "Zoom cloud recording"
+
 [jitsi]
 replaces = "Zoom, Google Meet"
 
@@ -1027,6 +1030,9 @@ replaces = "TeamViewer, AnyDesk"
 replaces = "—"
 
 [sabi9]
+replaces = "—"
+
+[samba]
 replaces = "—"
 
 [satd]
