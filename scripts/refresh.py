@@ -596,6 +596,15 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, cat_
         for g in groups:
             ik = f"{pid} {g['rk']}"  # one repo can publish several package ids
             sid = ids.get(ik)
+            # Repos that had a listing of their own and now join this one as related repos (a fork
+            # family whose fork went onto a registry). One that held the bare id hands it over, so
+            # the listing keeps its name and its links; any other id they held becomes an alias.
+            held = {k: ids[k] for k in (f"{pid} {c['rk']}" for c in g["related"]) if k in ids}
+            if not sid:
+                k = next((k for k, v in held.items() if v == pid and pid not in services), None)
+                if k:
+                    sid = pid
+                    del ids[k], held[k]
             if not sid or (sid in services):
                 owner = g["rk"].split("/")[1] if g["rk"].count("/") >= 2 else "unknown"
                 name = g["rk"].split("/")[-1].removesuffix("-startos")
@@ -609,7 +618,8 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, cat_
                                  "packageRepos": [], "upstreamRepo": None, "otherRepos": [],
                                  "title": None, "short": None, "license": None}
             # a merged-in repo's old listing id keeps working as a link to this one
-            old = sorted(ids[f"{pid} {rk}"] for rk in g.get("merged", []) if f"{pid} {rk}" in ids)
+            old = sorted({ids[f"{pid} {rk}"] for rk in g.get("merged", []) if f"{pid} {rk}" in ids}
+                         | {v for v in held.values() if v != sid})
             if old:
                 s["aliases"] = old
             for c in g["regs"]:
