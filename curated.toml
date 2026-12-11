@@ -1176,6 +1176,9 @@ replaces = "Jira, Trello"
 [tailscale]
 replaces = "—"
 
+[takserver]
+replaces = "—"
+
 [teapot]
 replaces = "—"
 
@@ -1268,6 +1271,9 @@ replaces = "—"
 
 [wordpress]
 replaces = "Squarespace, Wix"
+
+[yggdrasil]
+replaces = "Tailscale, ZeroTier"
 
 [ytptube]
 replaces = "—"
