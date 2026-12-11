@@ -48,11 +48,11 @@
     "long": "Bitcoin Core running on testnet4 — the latest Bitcoin test network. Testnet4 is a public blockchain for developers and enthusiasts to test software without risking real funds. This package runs a full Bitcoin Core node on testnet4, providing RPC access and peer connectivity for development and testing purposes.",
     "marketingUrl": "https://bitcoincore.org/",
     "packageRepo": "https://github.com/remcoros/bitcoind-testnet4-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-10",
     "short": "A Bitcoin testnet4 Full Node by Bitcoin Core",
     "title": "Bitcoin Core (testnet4)",
     "upstreamRepo": "https://github.com/bitcoin/bitcoin",
-    "version": "32.1:2"
+    "version": "32.1:3"
   },
   "chaingraph": {
     "categories": [

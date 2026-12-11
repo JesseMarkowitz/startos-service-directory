@@ -28,11 +28,11 @@
     "long": "Record experiments, attach files and share research resources with your team. eLabFTW keeps your notebook and its database on your own server.",
     "marketingUrl": "https://www.elabftw.net/",
     "packageRepo": "https://github.com/bobodread876/elabftw-startos",
-    "published": "2026-12-06",
+    "published": "2026-12-11",
     "short": "Electronic lab notebook and research inventory",
     "title": "eLabFTW",
     "upstreamRepo": "https://github.com/elabftw/elabftw",
-    "version": "6.1.1:1"
+    "version": "6.1.2:0"
   },
   "farmos": {
     "categories": [
@@ -136,11 +136,11 @@
     "long": "Paseo is the agentic development environment: run many coding agents at once on your StartOS server and drive them from the web, desktop, or your phone. This package runs the official Paseo daemon with its bundled web UI, plus the Claude Code, Codex, and OpenCode CLIs preinstalled.",
     "marketingUrl": "https://paseo.sh/",
     "packageRepo": "https://github.com/bobodread876/paseo-startos",
-    "published": "2026-12-06",
+    "published": "2026-12-11",
     "short": "Run coding agents on your server, from anywhere",
     "title": "Paseo",
     "upstreamRepo": "https://github.com/getpaseo/paseo",
-    "version": "0.19.2:0"
+    "version": "0.21.1:0"
   },
   "pretix": {
     "categories": [
@@ -152,11 +152,11 @@
     "long": "Create an event shop, issue tickets, and manage admission with pretix Community Edition.",
     "marketingUrl": "https://pretix.eu/",
     "packageRepo": "https://github.com/bobodread876/pretix-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-11",
     "short": "Event tickets and door check-in",
     "title": "pretix",
     "upstreamRepo": "https://github.com/pretix/pretix",
-    "version": "2026.10.0:0"
+    "version": "2026.10.1:0"
   },
   "snipe-it": {
     "categories": [
@@ -168,11 +168,11 @@
     "long": "Manage asset tags, photos, checkouts, returns, and maintenance history for your organization.",
     "marketingUrl": "https://snipeitapp.com/",
     "packageRepo": "https://github.com/bobodread876/snipe-it-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-09",
     "short": "Track equipment and who has it.",
     "title": "Snipe-IT",
     "upstreamRepo": "https://github.com/grokability/snipe-it",
-    "version": "8.8.4:0"
+    "version": "8.8.6:0"
   },
   "syncthing": {
     "categories": [
@@ -184,11 +184,11 @@
     "long": "Keep selected folders in sync with paired devices, including over a local network. Include this service in a StartOS backup for a separate recovery copy.",
     "marketingUrl": "https://syncthing.net/",
     "packageRepo": "https://github.com/bobodread876/syncthing-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-09",
     "short": "Sync folders between devices",
     "title": "Syncthing",
     "upstreamRepo": "https://github.com/syncthing/syncthing",
-    "version": "2.1.7:2"
+    "version": "2.2.0:0"
   },
   "umap": {
     "categories": [],

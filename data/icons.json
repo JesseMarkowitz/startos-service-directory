@@ -1,7 +1,7 @@
 {
   "2fiat-commander": {
     "file": "2fiat-commander.png",
-    "source": "https://github.com/nzjess/2fiat-commander-startos@2026-11-02T16:26:18Z"
+    "source": "https://github.com/nzjess/2fiat-commander-startos@2026-12-09T10:27:48Z"
   },
   "3x-ui": {
     "file": "3x-ui.png",
@@ -25,7 +25,7 @@
   },
   "agent-wallet": {
     "file": "agent-wallet.svg",
-    "source": "paulscode:sha256:3159b652849b753f82a72966af15159b22c84041e2395a944f8caa257298f246.svg"
+    "source": "paulscode:blake3/bwpugmuuh5cuqaujnhfjzlsxfgndb2zj5d55tlzk3xzr3fk6gyzq.svg"
   },
   "airtrail": {
     "file": "airtrail.svg",
@@ -93,11 +93,7 @@
   },
   "basicswap": {
     "file": "basicswap.svg",
-    "source": "https://github.com/connorslab/basicswap-startos@2026-12-08T19:32:27Z"
-  },
-  "bazarr": {
-    "file": "bazarr.png",
-    "source": "https://github.com/Start9Labs/bazarr-startos@2026-12-09T06:52:23Z"
+    "source": "https://github.com/connorslab/basicswap-startos@2026-12-10T20:52:39Z"
   },
   "bch-asicseer": {
     "file": "bch-asicseer.svg",
@@ -193,7 +189,7 @@
   },
   "bitcoind~paulscode": {
     "file": "bitcoind~paulscode.png",
-    "source": "paulscode:sha256:e847cdfe473b35e492775b0a9ce1700c97ef9a2358d9e6ce680bcfa4989b934a.png"
+    "source": "paulscode:blake3/3ybxnhd3qwcdscs6pfvs2v4kfnutkbarox3nrnmlufkuhmktn4xq.png"
   },
   "bitcoind~start9-community": {
     "file": "bitcoind~start9-community.png",
@@ -250,6 +246,10 @@
   "browser-arcade": {
     "file": "browser-arcade.svg",
     "source": "https://github.com/alextab93/browser-arcade-startos@2026-08-14T06:19:30Z"
+  },
+  "browserbox": {
+    "file": "browserbox.svg",
+    "source": "https://github.com/BrowserBox/browserbox-startos@2026-12-11T07:55:51Z"
   },
   "browserless": {
     "file": "browserless.svg",
@@ -341,7 +341,7 @@
   },
   "castor": {
     "file": "castor.svg",
-    "source": "https://github.com/GPTechinno/castor-startos@2026-12-07T18:58:05Z"
+    "source": "https://github.com/GPTechinno/castor-startos@2026-12-09T16:36:22Z"
   },
   "catapult": {
     "file": "catapult.svg",
@@ -353,11 +353,11 @@
   },
   "cert-warden": {
     "file": "cert-warden.png",
-    "source": "https://github.com/Start9Labs/cert-warden-startos@2026-12-04T22:21:55Z"
+    "source": "https://github.com/Start9Labs/cert-warden-startos@2026-12-11T07:38:21Z"
   },
   "cesspool-pruned": {
     "file": "cesspool-pruned.png",
-    "source": "paulscode:sha256:d5f215d9eb1aae4bdbbfc348a9f36dd021721c87207092e20159350533d34f17.png"
+    "source": "paulscode:blake3/t4j3rtnu7hmduh6brmbcgfwy6xrzxeqzw7faq5lazjomhhgssa5q.png"
   },
   "chaingraph": {
     "file": "chaingraph.svg",
@@ -432,10 +432,6 @@
     "file": "crawl4ai~kendilemma.svg",
     "source": "https://github.com/kenDilemma/crawl4ai-startos@2026-08-18T23:04:59Z"
   },
-  "cronicle": {
-    "file": "cronicle.png",
-    "source": "community:blake3/4p3z4wyavpgxxedmalip25m2cchv6x5jgqh3csuammfbe3vhkuaa.png"
-  },
   "crossbill": {
     "file": "crossbill.png",
     "source": "https://github.com/crossbill-wallet/crossbill-startos@2026-12-07T04:44:45Z"
@@ -458,11 +454,11 @@
   },
   "datum-blake2b": {
     "file": "datum-blake2b.png",
-    "source": "paulscode:sha256:df9be03acc1b154cd2d3a6542bead3ccdfb8b827197b11b5c4874298d4052acb.png"
+    "source": "paulscode:blake3/b36faqlokjyxkkuxww5jdfsk24gyus6jzet5pry2ruohifyxxecq.png"
   },
   "datum-sha256": {
     "file": "datum-sha256.png",
-    "source": "paulscode:sha256:b71e042c60fd980603e4ec9bd51df532e506abfb3cb00af62444f6ae5db94a91.png"
+    "source": "paulscode:blake3/6fa4kcr3o4qyqzkaqq5atbfpnohv7bhadkrqj2bgn6imjvrui2la.png"
   },
   "datum~horizon-btc": {
     "file": "datum~horizon-btc.svg",
@@ -474,7 +470,7 @@
   },
   "datum~paulscode": {
     "file": "datum~paulscode.svg",
-    "source": "paulscode:sha256:4f839b29cfbfd012b31edc8ea9033e63ab7cc5af4fd7ee2b956c2d47d5c4435b.svg"
+    "source": "paulscode:blake3/wdpiemncj5mtobnotbkfa4mhb4g4gfzedzt2hh32igmsntq74vlq.svg"
   },
   "datum~paulscode~datum-gateway-blake2b": {
     "file": "datum~paulscode~datum-gateway-blake2b.svg",
@@ -536,13 +532,17 @@
     "file": "drawio.svg",
     "source": "stupleb:blake3/sfmcmm7hprop62cejrbe4nnvisazlq627gv6oly7dhlez3h5iata.svg"
   },
+  "dvinyl": {
+    "file": "dvinyl.png",
+    "source": "https://github.com/sovsender/dvinyl-startos@2026-12-10T18:39:20Z"
+  },
   "easyappointments": {
     "file": "easyappointments.png",
     "source": "start9:blake3/or6yuwgwicoax5w5l4hjlof226lqjlfeefdgb2qfaqgiu5zevxja.png"
   },
   "echoip": {
     "file": "echoip.svg",
-    "source": "https://github.com/gStart9/echoip-startos@2026-11-24T19:48:39Z"
+    "source": "https://github.com/gStart9/echoip-startos@2026-12-10T04:20:48Z"
   },
   "eclair": {
     "file": "eclair.png",
@@ -566,7 +566,7 @@
   },
   "electrs-pruned": {
     "file": "electrs-pruned.png",
-    "source": "paulscode:sha256:943b6cbf9c308904dd4bed8f3d459c2892a648b01adf4f1df9a79446f57c60fe.png"
+    "source": "paulscode:blake3/ms3yu7r7ejkrgreos7z2zwhmkfmdeyymdm76fks4x2n5n2ehqwua.png"
   },
   "electrs~rueckwaerts": {
     "file": "electrs~rueckwaerts.svg",
@@ -634,7 +634,7 @@
   },
   "filebrowser~start9labs": {
     "file": "filebrowser~start9labs.svg",
-    "source": "https://github.com/Start9Labs/filebrowser-quantum-startos@2026-12-09T04:33:31Z"
+    "source": "https://github.com/Start9Labs/filebrowser-quantum-startos@2026-12-11T06:30:08Z"
   },
   "findme": {
     "file": "findme.svg",
@@ -646,7 +646,7 @@
   },
   "fleet-manager": {
     "file": "fleet-manager.svg",
-    "source": "https://github.com/elsiribot/manifold-startos@2026-12-09T03:26:04Z"
+    "source": "https://github.com/elsiribot/manifold-startos@2026-12-11T15:39:33Z"
   },
   "flowee": {
     "file": "flowee.png",
@@ -690,11 +690,11 @@
   },
   "frigate-blake2b-companion": {
     "file": "frigate-blake2b-companion.png",
-    "source": "paulscode:sha256:bff7cf29ce3059cebcf1133dd083078455dfdd51c588e5503216f479f4fdb852.png"
+    "source": "paulscode:blake3/q3gyic6wq7niu2nvnwhuc4xte4lkbe5yqia7fau62p7j2dueedwa.png"
   },
   "frigate-sha256-companion": {
     "file": "frigate-sha256-companion.png",
-    "source": "paulscode:sha256:99d50665a849aaabf44c8efb685875349c949ccb7ec4c8652234b80e260a26fe.png"
+    "source": "paulscode:blake3/7idzorlskdgfyki522ki7hdekj55moceyxtkp43pzthh2wqrmewa.png"
   },
   "fulcrum": {
     "file": "fulcrum.png",
@@ -706,7 +706,7 @@
   },
   "fulcrum-pruned": {
     "file": "fulcrum-pruned.png",
-    "source": "paulscode:sha256:9eb10695416a5963a0f1003f424cca89508806604cec0d6a0a2b66a3317aed49.png"
+    "source": "paulscode:blake3/svgu3wruiocrsgv6xhedlj346r3efe4ma3gh5l5vkwibtkwdm43q.png"
   },
   "fulcrum-testnet": {
     "file": "fulcrum-testnet.png",
@@ -738,11 +738,11 @@
   },
   "gitlab": {
     "file": "gitlab.svg",
-    "source": "paulscode:sha256:be5738dd3754f74acc5eaa9edf7ecf798687096f7c9519fd48829508aefdad5b.svg"
+    "source": "paulscode:blake3/g3tpnhzytdwdcgo4fovuesn34omb54ixy5i7ogqh2324qqxav4ia.svg"
   },
   "gitlab-runner": {
     "file": "gitlab-runner.svg",
-    "source": "paulscode:sha256:07b1d7a2c65e651e54955acfc086db3bc38d3abb685894bebd0a372f19129c80.svg"
+    "source": "paulscode:blake3/64p2jdphmtq4sd6jkqx3kzwwjwm5iztrs4ajn6gw2wb2gid3x4ra.svg"
   },
   "go-quai": {
     "file": "go-quai.svg",
@@ -770,11 +770,11 @@
   },
   "hashgg": {
     "file": "hashgg.png",
-    "source": "paulscode:sha256:51bf5cdf1e07d853a019760c819741e2657184bf7321380cc2e05cf9aceee452.png"
+    "source": "paulscode:blake3/2psej2mpaitpupotm6zsu7x2hji7odu43teande7hp62s3hxn5kq.png"
   },
   "hashgg-companion": {
     "file": "hashgg-companion.png",
-    "source": "paulscode:sha256:b13b3406d8632664c435efcc94d48b0084c6e39fdc7bdf523d5382758a2d1d0b.png"
+    "source": "paulscode:blake3/lg2n24eptcaqywvec2wit3e5d5j24ujawv5wwyocsj2ke3dfpc2q.png"
   },
   "hashrate-autopilot": {
     "file": "hashrate-autopilot.png",
@@ -798,7 +798,7 @@
   },
   "headscale~fljlk": {
     "file": "headscale~fljlk.svg",
-    "source": "https://github.com/fljlk/headscale-startos@2026-12-08T20:48:21Z"
+    "source": "https://github.com/fljlk/headscale-startos@2026-12-11T23:30:40Z"
   },
   "helipad": {
     "file": "helipad.svg",
@@ -838,7 +838,7 @@
   },
   "hyperframes": {
     "file": "hyperframes.svg",
-    "source": "https://github.com/bitcoinRph/hyperframes-startos@2026-12-05T22:02:44Z"
+    "source": "https://github.com/bitcoinRph/hyperframes-startos@2026-12-10T12:46:25Z"
   },
   "hypermind": {
     "file": "hypermind.svg",
@@ -892,13 +892,17 @@
     "file": "jellyfin.svg",
     "source": "start9:blake3/qadiibbv5kqm62ixjmrjwyq6qed2a3egihesuukff5fd4x3kc5mq.svg"
   },
+  "jibri": {
+    "file": "jibri.png",
+    "source": "start9:blake3/ckapifwsacsnmufdbq6yqmp3ksugmai6v5zwws5rxyxvky5mggca.png"
+  },
   "jitsi": {
-    "file": "jitsi.svg",
-    "source": "start9:blake3/zcamlscn5jybubnffbo6y647bia53uon7spepdkpl7tvvxhblona.svg"
+    "file": "jitsi.png",
+    "source": "start9:blake3/4ow5wy3cxh4pfcha4lju36zv6fvfrz6uqju65vcipkttfnu7knja.png"
   },
   "joinmarket-ng": {
     "file": "joinmarket-ng.svg",
-    "source": "https://github.com/sudocarlos/jam-startos@2026-12-07T08:59:55Z"
+    "source": "https://github.com/sudocarlos/jam-startos@2026-12-11T07:51:53Z"
   },
   "joplin-server": {
     "file": "joplin-server.svg",
@@ -934,7 +938,7 @@
   },
   "kdbox-dashboard": {
     "file": "kdbox-dashboard.png",
-    "source": "https://github.com/crossbill-wallet/kdbox-dashboard-startos@2026-12-07T04:53:32Z"
+    "source": "https://github.com/crossbill-wallet/kdbox-dashboard-startos@2026-12-11T01:57:50Z"
   },
   "keep": {
     "file": "keep.png",
@@ -946,7 +950,7 @@
   },
   "key-value-copy": {
     "file": "key-value-copy.png",
-    "source": "paulscode:sha256:4790782dff507e7a1402481bf5d801c655b6fa16e6f2b87d8a52055edd3d152e.png"
+    "source": "paulscode:blake3/wbjew443d44iclwdx7rvsbd37rcjrwmzbqxzmfmn262443ny7tbq.png"
   },
   "keycloak": {
     "file": "keycloak.png",
@@ -970,15 +974,15 @@
   },
   "knots-blake2b": {
     "file": "knots-blake2b.png",
-    "source": "paulscode:sha256:ad209397f4a809b0c340b59472c517091dd5e0852bfa62c4f5c58e14ed133ccc.png"
+    "source": "paulscode:blake3/hmhy4zuveyg3ikx35dcufhlj74i3omjgjjawwgviyhwyhlybaghq.png"
   },
   "knots-prerdts": {
     "file": "knots-prerdts.png",
-    "source": "paulscode:sha256:90f1dc9e2b755f8899e34e2bcd98f306dac7becdeeae13e1188999727fbf4b60.png"
+    "source": "paulscode:blake3/y64zsmqpwpijmgi5jxfesr6n4wlc5k4ohjyfvafeog3p75zjnxzq.png"
   },
   "knuth-bch": {
     "file": "knuth-bch.svg",
-    "source": "https://github.com/BitcoinCash1/knuth-bch-startos@2026-12-04T20:42:08Z"
+    "source": "https://github.com/BitcoinCash1/knuth-bch-startos@2026-12-11T00:16:38Z"
   },
   "kolibri": {
     "file": "kolibri.svg",
@@ -1000,10 +1004,6 @@
     "file": "lidarr.png",
     "source": "start9:blake3/mkaakphojvdspd5xa7zhwn46krac5kztmwhmxffs7rqj6be246mq.png"
   },
-  "lidarr~sovsender": {
-    "file": "lidarr~sovsender.png",
-    "source": "https://github.com/sovsender/lidarr-startos@2026-11-09T18:42:37Z"
-  },
   "lifttrace": {
     "file": "lifttrace.png",
     "source": "stupleb:blake3/o3e2nm4zoszywy4vrrhlmcqwqs2uzc7uipmc46qpqp33pifqnz6q.webp"
@@ -1014,7 +1014,7 @@
   },
   "lightning-fork": {
     "file": "lightning-fork.png",
-    "source": "paulscode:sha256:44c56cfa7ef4c35d6489d6f09ad59ba441108acedbb058aa4a1e5407f423896f.png"
+    "source": "paulscode:blake3/4blqas44jc57nyiy6dhmptsc2i3d4wnz3vnxg6fpgzwktrtb7g5q.png"
   },
   "lightning-identity": {
     "file": "lightning-identity.svg",
@@ -1034,7 +1034,7 @@
   },
   "lijox-adapter": {
     "file": "lijox-adapter.svg",
-    "source": "https://github.com/dav1dpgit/lijox-adapter-startos@2026-11-30T01:01:57Z"
+    "source": "https://github.com/dav1dpgit/lijox-adapter-startos@2026-12-11T15:09:57Z"
   },
   "linkding": {
     "file": "linkding.svg",
@@ -1066,7 +1066,7 @@
   },
   "lnd~dav1dpgit": {
     "file": "lnd~dav1dpgit.svg",
-    "source": "https://github.com/dav1dpgit/lnd-startos-terminus@2026-12-09T08:15:50Z"
+    "source": "https://github.com/dav1dpgit/lnd-startos-terminus@2026-12-11T09:56:44Z"
   },
   "magicwormholerelay": {
     "file": "magicwormholerelay.png",
@@ -1130,7 +1130,7 @@
   },
   "mempool-pruned": {
     "file": "mempool-pruned.png",
-    "source": "paulscode:sha256:e5e11e27b90e0e05dbad309ca2f0a4b907e68c89377369bf4daaed954e7af9c2.png"
+    "source": "paulscode:blake3/pbwjz6zormvr5c5sqilyal24ya3hihvjml47qi3tjmsngxyixscq.png"
   },
   "mempool~retropex": {
     "file": "mempool~retropex.png",
@@ -1185,6 +1185,10 @@
     "file": "mostro.svg",
     "source": "community:blake3/k7urkixkzmktlfdu7qlvgbiehznk45oo3wn4f4unday5tbignrgq.svg"
   },
+  "mousehole": {
+    "file": "mousehole.svg",
+    "source": "https://github.com/sovsender/mousehole-startos@2026-12-10T17:55:33Z"
+  },
   "mrr-command-center": {
     "file": "mrr-command-center.png",
     "source": "https://github.com/Kilombino/mrr-command-center-startos@2026-12-08T13:42:00Z"
@@ -1192,10 +1196,6 @@
   "multi-scrobbler": {
     "file": "multi-scrobbler.svg",
     "source": "community:blake3/g7kid6c4ooa34c2gze7xuvw4b7hwd4w7h4xclibnxed2pcjxb6ja.svg"
-  },
-  "my-speed": {
-    "file": "my-speed.svg",
-    "source": "https://github.com/Start9-Community/myspeed-startos@2026-12-07T18:16:06Z"
   },
   "n8n": {
     "file": "n8n.svg",
@@ -1215,7 +1215,7 @@
   },
   "nethermind": {
     "file": "nethermind.png",
-    "source": "https://github.com/Scott-Sanderson/nethermind-startos@2026-12-05T02:43:38Z"
+    "source": "community-beta:blake3/jz6crjetg5yz6u7egp2pub2tvw6wubufwvll3awvmugpfihrn4ua.png"
   },
   "newt": {
     "file": "newt.svg",
@@ -1239,7 +1239,7 @@
   },
   "nimbus": {
     "file": "nimbus.png",
-    "source": "https://github.com/Scott-Sanderson/nimbus-startos@2026-12-05T17:07:19Z"
+    "source": "community-beta:blake3/qg77iij56ze6ax2yhmugjistgcel63atq5u2h2hlg3qh4kacfvpa.jfif"
   },
   "nip46-relay": {
     "file": "nip46-relay.png",
@@ -1328,7 +1328,7 @@
   },
   "openhamclock": {
     "file": "openhamclock.png",
-    "source": "community-beta:blake3/q3vpubkbnfsglbhrw3dqnoooozp73in6fh5gaenoxkij62rmzzia.png"
+    "source": "community:blake3/q3vpubkbnfsglbhrw3dqnoooozp73in6fh5gaenoxkij62rmzzia.png"
   },
   "openserp": {
     "file": "openserp.svg",
@@ -1336,11 +1336,15 @@
   },
   "openwhispr": {
     "file": "openwhispr.svg",
-    "source": "https://github.com/bitcoinRph/openwhispr-startos@2026-09-19T23:08:40Z"
+    "source": "https://github.com/bitcoinRph/openwhispr-startos@2026-12-11T02:56:27Z"
+  },
+  "orange-dots": {
+    "file": "orange-dots.svg",
+    "source": "https://github.com/JorgeBTCX21/orange-dots-startos@2026-12-10T12:25:26Z"
   },
   "outcrop": {
     "file": "outcrop.png",
-    "source": "paulscode:sha256:6eef83abd9cdaeab63b1f75cd790cc6c6fb664a5d96ae1b54c4232258e4d1ba9.png"
+    "source": "paulscode:blake3/sljomi43pkynde3vgv67qapox56mtkvo6ib6xcnpbr4sh75wlwuq.png"
   },
   "outline": {
     "file": "outline.svg",
@@ -1376,7 +1380,7 @@
   },
   "paperclip-wallet": {
     "file": "paperclip-wallet.svg",
-    "source": "https://github.com/connorslab/paperclip-wallet-startos@2026-12-08T19:30:57Z"
+    "source": "https://github.com/connorslab/paperclip-wallet-startos@2026-12-10T20:52:46Z"
   },
   "paperless-ngx": {
     "file": "paperless-ngx.svg",
@@ -1420,11 +1424,11 @@
   },
   "pia": {
     "file": "pia.svg",
-    "source": "https://github.com/sovsender/pia-startos@2026-11-11T04:57:52Z"
+    "source": "https://github.com/sovsender/pia-startos@2026-12-10T20:11:27Z"
   },
   "pickhash": {
     "file": "pickhash.png",
-    "source": "paulscode:sha256:4bbfdcc2dd49dcafc6bc2aaa097f9ec01702d1ab11fcc73461879b174b095583.png"
+    "source": "paulscode:blake3/owi2vu54kowqqm55lfd6bwbswl5kvis6fx4u6dwugudes2gdh6ya.png"
   },
   "pocket-id": {
     "file": "pocket-id.svg",
@@ -1583,6 +1587,10 @@
     "file": "sabi9.svg",
     "source": "https://github.com/kravens/sabi9-startos@2026-07-28T22:15:15Z"
   },
+  "samba": {
+    "file": "samba.svg",
+    "source": "start9-beta:blake3/yyand5trzc5ls7ts6y2tp7dng6yu74tpopfq6o3l2gv5lbsj67nq.svg"
+  },
   "satd": {
     "file": "satd.png",
     "source": "https://github.com/epochbtc/satd-startos@2026-10-16T21:00:42Z"
@@ -1597,7 +1605,7 @@
   },
   "scoredrop": {
     "file": "scoredrop.svg",
-    "source": "https://github.com/martinbarilik/scoredrop-startos@2026-10-31T08:56:51Z"
+    "source": "https://github.com/martinbarilik/scoredrop-startos@2026-12-10T07:34:29Z"
   },
   "scriptwerk": {
     "file": "scriptwerk.png",
@@ -1605,7 +1613,7 @@
   },
   "scruple": {
     "file": "scruple.svg",
-    "source": "https://github.com/TurkeyNostr/scruple-startos@2026-12-08T23:46:15Z"
+    "source": "https://github.com/TurkeyNostr/scruple-startos@2026-12-11T09:00:49Z"
   },
   "searxng": {
     "file": "searxng.svg",
@@ -1625,7 +1633,7 @@
   },
   "serper": {
     "file": "serper.png",
-    "source": "paulscode:sha256:142b50c2cbe798ca2e2d2aaba345dc0f81def9c273fd44eab939912224008e9f.png"
+    "source": "paulscode:blake3/zrsgbaqacqnetpjxvppqowh45o4j2ntgxctldrruo6q3uahyrfpa.png"
   },
   "shelfarr": {
     "file": "shelfarr.png",
@@ -1649,7 +1657,7 @@
   },
   "silentsuite": {
     "file": "silentsuite.svg",
-    "source": "https://github.com/silent-suite/silentsuite-startos@2026-11-27T17:04:54Z"
+    "source": "https://github.com/silent-suite/silentsuite-startos@2026-12-09T21:24:26Z"
   },
   "simplex": {
     "file": "simplex.svg",
@@ -1665,7 +1673,7 @@
   },
   "slskd": {
     "file": "slskd.svg",
-    "source": "https://github.com/sovsender/slskd-startos@2026-11-10T13:54:18Z"
+    "source": "https://github.com/sovsender/slskd-startos@2026-12-11T20:49:46Z"
   },
   "slskdn": {
     "file": "slskdn.svg",
@@ -1693,11 +1701,11 @@
   },
   "sovereign-swap-client": {
     "file": "sovereign-swap-client.png",
-    "source": "https://github.com/TwentyOneLife/sovereign-swap-client-startos@2026-12-07T18:00:08Z"
+    "source": "https://github.com/TwentyOneLife/sovereign-swap-client-startos@2026-12-11T14:54:15Z"
   },
   "sovereign-swap-relay": {
     "file": "sovereign-swap-relay.png",
-    "source": "https://github.com/TwentyOneLife/sovereign-swap-relay-startos@2026-12-06T15:35:27Z"
+    "source": "https://github.com/TwentyOneLife/sovereign-swap-relay-startos@2026-12-10T18:44:12Z"
   },
   "spaces": {
     "file": "spaces.png",
@@ -1729,7 +1737,7 @@
   },
   "splash-monitor-agent": {
     "file": "splash-monitor-agent.svg",
-    "source": "https://github.com/SplashPool-US/splash-monitor-agent-startos@2026-12-07T16:49:42Z"
+    "source": "community-beta:blake3/elb4kbw42i2fbm7qqrj7sye7wbndate3s6xrncxt3nolc26t5xhq.svg"
   },
   "splayed": {
     "file": "splayed.svg",
@@ -1749,7 +1757,7 @@
   },
   "start-equity": {
     "file": "start-equity.svg",
-    "source": "https://github.com/Start9Labs/start-equity-startos@2026-12-07T22:58:16Z"
+    "source": "https://github.com/Start9Labs/start-equity-startos@2026-12-11T22:59:22Z"
   },
   "start9-pages": {
     "file": "start9-pages.svg",
@@ -1793,7 +1801,7 @@
   },
   "syncthing~paulscode": {
     "file": "syncthing~paulscode.svg",
-    "source": "paulscode:sha256:32a59ba5e16eea315c533d38358107984049d54c8130122cd0a63480fffa80dd.svg"
+    "source": "paulscode:blake3/cdmjbl2ygk4e66zhohpniksmrmzxhhit2yt63cs763m7y7pq33xa.svg"
   },
   "syslog-collector": {
     "file": "syslog-collector.svg",
@@ -1806,6 +1814,10 @@
   "tailscale": {
     "file": "tailscale.svg",
     "source": "community:blake3/c2lff526ivm5iuzdjc7dp2y5wswsn44ftmine76xp6mho6vkxr7q.svg"
+  },
+  "takserver": {
+    "file": "takserver.png",
+    "source": "cryptosquid:blake3/6heyqcisdi2grq6jnypff4etor3dtjdxowdpczpeoi7qfefmnhqa.webp"
   },
   "tang": {
     "file": "tang.svg",
@@ -1851,9 +1863,9 @@
     "file": "twenty~tronsington.svg",
     "source": "https://github.com/tronsington/twenty-startos@2026-10-17T21:05:43Z"
   },
-  "umami": {
-    "file": "umami.png",
-    "source": "start9-beta:blake3/4h4fvgaaglw3tpthixvsrj5o5hi7djssp3qqs5k5zubjnwwr7lkq.png"
+  "umami~start9labs": {
+    "file": "umami~start9labs.png",
+    "source": "start9:blake3/4h4fvgaaglw3tpthixvsrj5o5hi7djssp3qqs5k5zubjnwwr7lkq.png"
   },
   "umap": {
     "file": "umap.svg",
@@ -1939,9 +1951,9 @@
     "file": "wisp.png",
     "source": "community:blake3/yrk3573qgrc55brw2ifu5qvsi4yefriudkqjebrnxjdehlcbm3ia.png"
   },
-  "wordpress": {
-    "file": "wordpress.svg",
-    "source": "https://github.com/Start9Labs/wordpress-startos@2026-12-04T22:33:17Z"
+  "yggdrasil": {
+    "file": "yggdrasil.svg",
+    "source": "cryptosquid:blake3/i2ehghxfunrn4oce2xa7jhpd6s4ngjoceftkgcijgm7m4hirv4wa.svg"
   },
   "ytptube": {
     "file": "ytptube.png",

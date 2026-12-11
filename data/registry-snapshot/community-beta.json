@@ -148,11 +148,11 @@
     "long": "Bisq is a decentralized peer-to-peer Bitcoin exchange. Trade Bitcoin for fiat currencies and other cryptocurrencies without the need for intermediaries. Running Bisq on a server ensures your trades complete even when your laptop is closed.",
     "marketingUrl": "https://bisq.network/",
     "packageRepo": "https://github.com/Start9-Community/bisq-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-11",
     "short": "Decentralized Bitcoin exchange",
     "title": "Bisq",
     "upstreamRepo": "https://github.com/bisq-network/bisq",
-    "version": "1.10.12:0"
+    "version": "1.10.13:1"
   },
   "bisq2-node": {
     "categories": [],
@@ -232,25 +232,25 @@
     "long": "Bitcoin Knots SHA256 is Bitcoin Knots' patch series maintained on top of Bitcoin Core for the SHA256 chain, the chain Bitcoin Core follows. Consensus is never modified: this node accepts exactly the blocks Bitcoin Core accepts. What it adds is what Knots always added, the larger set of relay and mining policy controls (OP_RETURN limits, parasite and token filters, replacement rules, bare multisig and dust settings) with Knots' defaults. It does not carry BIP-110 (RDTS) or the BLAKE2b proof-of-work change that Bitcoin Knots adopted after 29.3; if you want those, install Bitcoin Knots (RDTS), which follows a different chain. This is a flavor of the bitcoind package: switch to it from Bitcoin Core or Bitcoin Knots (pre-RDTS) and keep your synced chain, and services that accept Bitcoin Core accept it. Releases are built from the public source repository and signed by the maintainer; the package verifies that signature before it installs a binary. Like the other bitcoind flavors it runs an embedded I2P router beside the node and an RPC proxy in front of it that, when the node is pruned, fetches missing blocks from peers.",
     "marketingUrl": "https://github.com/paulscode/knots-sha256",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-knots-sha256-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-11",
     "short": "Bitcoin Knots for the SHA256 chain: a Bitcoin full node with Knots' policy controls, consensus-identical to Bitcoin Core",
     "title": "Bitcoin Knots (SHA256)",
     "upstreamRepo": "https://github.com/paulscode/knots-sha256",
-    "version": "#knotssha:32.1:6"
+    "version": "#knotssha:32.1:8"
   },
   "bitcoinmonetaryview": {
     "categories": [],
     "donationUrl": null,
     "icon": "blake3/dr3wx5bqlhku5yxf7xnnzgqqilljfadsrc2cy4kwlkmnjxksvlna.svg",
     "license": "AGPL-3.0-or-later",
-    "long": "Monetary View analyses every block of your Bitcoin Core or Knots node with the rules of the Monetary Node project. It shows how much of your block storage is spam (inscriptions, oversized OP_RETURN, Stamps, oversized scriptSig), how much a Monetary Node would save, and how many spam entries sit in your UTXO set right now. It is an independent project, not affiliated with or endorsed by the Monetary Node project, and uses its published rules unchanged. It is strictly read-only: it uses a fixed whitelist of read-only RPC calls and never changes anything on your node. Once a week it asks your node for the size of its UTXO set; to answer, Bitcoin Core writes the part of the UTXO set it holds in memory to disk. The dashboard is available in English, German, Spanish, French and Polish.",
+    "long": "Monetary View analyses every block of your Bitcoin Core, Knots or Roots node with the rules of the Monetary Node project. It shows how much of your block storage is spam (inscriptions, oversized OP_RETURN, Stamps, oversized scriptSig), how much a Monetary Node would save, and how many spam entries sit in your UTXO set right now. It is an independent project, not affiliated with or endorsed by the Monetary Node project, and uses its published rules unchanged. It is strictly read-only: it uses a fixed whitelist of read-only RPC calls and never changes anything on your node. Once a week it asks your node for the size of its UTXO set; to answer, Bitcoin Core writes the part of the UTXO set it holds in memory to disk. The dashboard is available in English, German, Spanish, French and Polish.",
     "marketingUrl": "https://github.com/MarkSierra/BitcoinMonetaryView",
     "packageRepo": "https://github.com/Start9-Community/bitcoinmonetaryview-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-10",
     "short": "See how much spam your Bitcoin node stores — read-only",
     "title": "Monetary View",
     "upstreamRepo": "https://github.com/MarkSierra/BitcoinMonetaryView",
-    "version": "0.3.14:2"
+    "version": "0.3.15:0"
   },
   "blisspoint": {
     "categories": [],
@@ -271,14 +271,14 @@
     "donationUrl": "https://geyser.fund/project/bolt12pay",
     "icon": "blake3/m2wlnmfpp4ise24b2jfwqjfoidxxbrdirqrnxiom36z4zcnzr3ga.png",
     "license": "mit",
-    "long": "BOLT12 Pay is a self-hosted Bitcoin and Lightning payment and identity platform supporting independent LND and Phoenixd backends. Choose LND + LNDK, Phoenixd only, or both. Send and receive payments using BOLT11, BOLT12, BIP353, LNURL and BIP21. Manage your existing node's on-chain wallet with transaction fees, UTXO selection and fee acceleration, depending on backend capabilities. Includes transaction history, fiat valuations, CSV exports, Nostr identities, Zaps, Nostr Wallet Connect and an Android Companion with encrypted payment notifications. StartOS grants LND access only when requested.",
+    "long": "Self-hosted Lightning addresses with BOLT12 & LNURL, powerful browser wallet with Lightning & on-chain payments, contacts and transaction history, NIP-05, Zaps, NWC, LND & Phoenixd backends and Cloudflare automation.\n\nSelf-host everything.\nYour Lightning addresses.\nYour Nostr identity.\nYour wallets.\nYour server.\nYour level of privacy.\nYour choice.\n\nBOLT12 Pay is a self-hosted Bitcoin and Lightning payment and identity platform supporting independent LND and Phoenixd backends. Choose LND + LNDK, Phoenixd only, or both. Send and receive payments using BOLT11, BOLT12, BIP353, LNURL and BIP21. Manage your existing node's on-chain wallet with transaction fees, UTXO selection and fee acceleration, depending on backend capabilities. Includes transaction history, fiat valuations, CSV exports, Nostr identities, Zaps, Nostr Wallet Connect and an Android Companion with encrypted payment notifications. StartOS grants LND access only when requested.",
     "marketingUrl": "https://github.com/Alex71btc/lndk-pay",
     "packageRepo": "https://github.com/Start9-Community/bolt12-pay-startos",
-    "published": "2026-12-03",
-    "short": "Self-hosted Lightning payments, on-chain management and Nostr identity",
+    "published": "2026-12-11",
+    "short": "Self-hosted Lightning addresses (BOLT12/LNURL), powerful browser wallet, NIP-05, Zaps, NWC",
     "title": "BOLT12 Pay",
     "upstreamRepo": "https://github.com/Alex71btc/lndk-pay",
-    "version": "0.4.2:0"
+    "version": "0.4.4:2"
   },
   "btctx": {
     "categories": [],
@@ -316,11 +316,11 @@
     "long": "Canary Wallet is a self-hosted Bitcoin wallet monitoring service that provides:\n- Watch-only wallet management using BDK (Bitcoin Development Kit)\n- Real-time transaction notifications via ntfy.sh push notifications\n- Support for multipath descriptors (P2WPKH, P2SH, P2TR, P2PKH)\n- Deep scanning to detect funds at high address indexes\n- Transaction analysis including RBF/CPFP detection\n- Multi-language support (English and Norwegian)\n- Balance alerts with configurable thresholds\n\nPerfect for monitoring your cold storage wallets or watching family members' wallets.",
     "marketingUrl": "https://canarybitcoin.com/",
     "packageRepo": "https://github.com/Start9-Community/canary-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-11",
     "short": "Bitcoin wallet monitoring service with transaction notifications",
     "title": "Canary Wallet",
     "upstreamRepo": "https://github.com/schjonhaug/canary",
-    "version": "1.7.3:0"
+    "version": "1.7.4:0"
   },
   "castopod": {
     "categories": [],
@@ -330,11 +330,11 @@
     "long": "Castopod hosts your podcasts: upload episodes and it publishes the RSS feed that Apple Podcasts, Spotify and every other podcast app subscribes to, along with a website, embeddable players, listener analytics and video clips. Each podcast is also a fediverse account, so listeners on Mastodon and similar apps can follow, comment and share.",
     "marketingUrl": "https://castopod.org/",
     "packageRepo": "https://github.com/Start9-Community/castopod-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-11",
     "short": "Self-hosted podcast hosting, built for the fediverse",
     "title": "Castopod",
     "upstreamRepo": "https://code.castopod.org/adaures/castopod",
-    "version": "1.15.7:0"
+    "version": "1.15.7:2"
   },
   "chama": {
     "categories": [],
@@ -420,20 +420,6 @@
     "upstreamRepo": "https://github.com/unclecode/crawl4ai",
     "version": "0.9.4:3"
   },
-  "cronicle": {
-    "categories": [],
-    "donationUrl": null,
-    "icon": "blake3/4p3z4wyavpgxxedmalip25m2cchv6x5jgqh3csuammfbe3vhkuaa.png",
-    "license": "MIT",
-    "long": "Cronicle is a multi-server task scheduler and runner with a web-based UI. It replaces cron with a feature-rich interface for scheduling and running jobs, complete with real-time stats, log viewer, and custom plugins. After install, run the \"Set Admin Password\" action to get your login details.",
-    "marketingUrl": "https://cronicle.net/",
-    "packageRepo": "https://github.com/Start9-Community/cronicle-startos",
-    "published": "2026-11-24",
-    "short": "A self-hosted task scheduler and runner with a web UI",
-    "title": "Cronicle",
-    "upstreamRepo": "https://github.com/jhuckaby/Cronicle",
-    "version": "0.9.135:7"
-  },
   "deepseek-harness": {
     "categories": [],
     "donationUrl": "https://www.paypal.com/paypalme/pfont?locale.x=ca_ES&email=paufont%40gmail.com",
@@ -484,11 +470,11 @@
     "long": "The Fedimint Gateway enables Lightning Network payments for Fedimint federations.",
     "marketingUrl": "https://fedimint.org/",
     "packageRepo": "https://github.com/Start9-Community/fedimint-gateway-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-09",
     "short": "Fedimint Lightning Gateway",
     "title": "Fedimint Gateway",
     "upstreamRepo": "https://github.com/fedimint/fedimint",
-    "version": "0.12.2:3"
+    "version": "0.13.1:0"
   },
   "fedimint-guardian": {
     "categories": [],
@@ -498,11 +484,11 @@
     "long": "Fedimint is a federated Chaumian E-Cash Mint to custody and transact bitcoin in a community.",
     "marketingUrl": "https://fedimint.org/",
     "packageRepo": "https://github.com/Start9-Community/fedimint-guardian-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-09",
     "short": "Federated Chaumian E-Cash Mint",
     "title": "Fedimint Guardian",
     "upstreamRepo": "https://github.com/fedimint/fedimint",
-    "version": "0.12.2:2"
+    "version": "0.13.1:0"
   },
   "flowee": {
     "categories": [],
@@ -554,11 +540,11 @@
     "long": "Run a full go-quai node on your StartOS server and solo mine to it with the node's built-in stratum server. SHA-256 ASICs, Scrypt ASICs and KawPoW GPUs each get their own port, and every reward your hardware earns is paid in full to the address your miner authorizes with. No pool, no fees, no third party.",
     "marketingUrl": "https://qu.ai/",
     "packageRepo": "https://github.com/Start9-Community/go-quai-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-09",
     "short": "Quai Network node with built-in solo mining stratum (SHA-256, Scrypt, KawPoW)",
     "title": "Quai Network",
     "upstreamRepo": "https://github.com/dominant-strategies/go-quai",
-    "version": "0.56.1:2"
+    "version": "0.57.1:3"
   },
   "gods-eye-view": {
     "categories": [],
@@ -708,11 +694,11 @@
     "long": "Keila is an open-source alternative to Mailchimp. Manage contacts, build signup forms, write campaigns in a visual or Markdown editor, and send them through your own SMTP server or a provider such as Amazon SES, Mailgun, Postmark or Sendgrid. Subscribers open the links in your emails over the internet, so Keila needs a public domain, set up with StartTunnel or port forwarding.",
     "marketingUrl": "https://www.keila.io/",
     "packageRepo": "https://github.com/Start9-Community/keila-startos",
-    "published": "2026-11-30",
+    "published": "2026-12-11",
     "short": "Open-source newsletter tool: write and send email campaigns",
     "title": "Keila",
     "upstreamRepo": "https://github.com/pentacent/keila",
-    "version": "0.40.2:0"
+    "version": "0.40.2:3"
   },
   "kimai": {
     "categories": [],
@@ -722,11 +708,11 @@
     "long": "Kimai is a free and open source time-tracking application for freelancers, agencies, and companies. Track working hours against customers, projects, and activities; manage teams, roles, and hourly rates; and turn recorded time into invoices, exports, and reports in a range of formats. It includes a REST API, two-factor authentication, and support for more than 30 languages.",
     "marketingUrl": "https://www.kimai.org/",
     "packageRepo": "https://github.com/Start9-Community/kimai-startos",
-    "published": "2026-10-22",
+    "published": "2026-12-11",
     "short": "Self-hosted time tracking",
     "title": "Kimai",
     "upstreamRepo": "https://github.com/kimai/kimai",
-    "version": "2.70.1:1"
+    "version": "2.70.1:2"
   },
   "kindle-bitcoin-display": {
     "categories": [],
@@ -778,11 +764,11 @@
     "long": "Lightning Identity gives an LND node any number of Lightning Addresses (name@yourdomain), serves NIP-05 verification, and connects your Nostr apps via Nostr Wallet Connect, on one or more public domains, with a relay built in. Each identity is a wallet of its own, with its own balance and history.\n\nRequires LND.",
     "marketingUrl": "https://github.com/Start9-Community/lightning-identity-startos",
     "packageRepo": "https://github.com/Start9-Community/lightning-identity-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-11",
     "short": "Lightning Addresses, NIP-05 names, and Nostr Wallet Connect for your LND node.",
     "title": "Lightning Identity",
     "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos",
-    "version": "0.1.4:0"
+    "version": "0.1.5:0"
   },
   "lightning-jet": {
     "categories": [],
@@ -834,11 +820,11 @@
     "long": "Maloja tracks what you listen to and turns it into personal charts and statistics, without syncing your library to any public or official music database.",
     "marketingUrl": "https://maloja.krateng.ch/",
     "packageRepo": "https://github.com/Start9-Community/maloja-startos",
-    "published": "2026-11-17",
+    "published": "2026-12-10",
     "short": "Self-hosted music scrobble database and listening statistics.",
     "title": "Maloja",
     "upstreamRepo": "https://github.com/krateng/maloja",
-    "version": "3.2.10:2"
+    "version": "3.2.10:3"
   },
   "manifold-fedimint-guardian": {
     "categories": [],
@@ -848,11 +834,11 @@
     "long": "Manifold Fedimint Guardian lets you run guardian seats across multiple Fedimint federations from a single machine. Advertise your available capacity, get selected for federations, and provision guardian seats you operate. Each seat runs as a distinct guardian with its own fedimintd instance and key, so you can serve multiple communities and earn fees.\n\nAs part of a federation, you participate in setup and consensus with other guardians. No guardian controls a federation’s funds alone or sees users’ holdings.\n\nManifold Fedimint Guardian is part of Manifold, the protocol for accelerating the deployment and decentralisation of Fedimint federations.",
     "marketingUrl": "https://manifold.fedi.xyz/",
     "packageRepo": "https://github.com/Start9-Community/manifold-fedimint-guardian-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-11",
     "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
     "title": "Manifold Fedimint Guardian",
     "upstreamRepo": "https://github.com/fedibtc/manifold",
-    "version": "0.1.23:0"
+    "version": "0.1.25:0"
   },
   "maple-proxy": {
     "categories": [],
@@ -876,11 +862,11 @@
     "long": "MeTube is a self-hosted web application that lets you download videos and audio from YouTube, Vimeo, SoundCloud, and hundreds of other sites powered by yt-dlp. Paste a URL, choose a format, and your media is saved directly on your server.",
     "marketingUrl": "https://github.com/alexta69/metube",
     "packageRepo": "https://github.com/Start9-Community/metube-startos",
-    "published": "2026-11-26",
+    "published": "2026-12-11",
     "short": "Web-based YouTube and more video downloader",
     "title": "MeTube",
     "upstreamRepo": "https://github.com/alexta69/metube",
-    "version": "2026.11.24:0"
+    "version": "2026.12.8:1"
   },
   "moneroblock": {
     "categories": [],
@@ -904,11 +890,11 @@
     "long": "Monero is a private, secure, untraceable, decentralised digital currency. You are your bank, you control your funds, and nobody can trace your transfers unless you allow them to do so. This is a headless (no GUI) server, used via an external Monero wallet of your choice over LAN or Tor.",
     "marketingUrl": "https://getmonero.org/",
     "packageRepo": "https://github.com/Start9-Community/monerod-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-10",
     "short": "A Monero Full Node",
     "title": "Monero",
     "upstreamRepo": "https://github.com/monero-project/monero",
-    "version": "0.18.5.4:7"
+    "version": "0.18.5.4:8"
   },
   "mostro": {
     "categories": [],
@@ -932,11 +918,11 @@
     "long": "Multi-Scrobbler tracks what you play from sources like Spotify, Jellyfin, Plex, and Subsonic, and scrobbles it to one or more destinations such as Last.fm, ListenBrainz, or Maloja.",
     "marketingUrl": "https://docs.multi-scrobbler.app/",
     "packageRepo": "https://github.com/Start9-Community/multi-scrobbler-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-10",
     "short": "Scrobble your music plays to Last.fm, ListenBrainz, Maloja, and more.",
     "title": "Multi-Scrobbler",
     "upstreamRepo": "https://github.com/FoxxMD/multi-scrobbler",
-    "version": "0.21.6:0"
+    "version": "0.21.6:1"
   },
   "namecoin-electrumx": {
     "categories": [],
@@ -966,6 +952,34 @@
     "upstreamRepo": "https://github.com/namecoin/namecoin-core",
     "version": "32.1:4"
   },
+  "nethermind": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/jz6crjetg5yz6u7egp2pub2tvw6wubufwvll3awvmugpfihrn4ua.png",
+    "license": "LGPL-3.0-only",
+    "long": "High-resource Ethereum Mainnet execution client. 32 GB RAM is the recommended minimum (64 GB when running alongside Bitcoin, Mempool, or other services); it also needs a fast 2 TB+ SSD and a separate consensus client (such as Nimbus, which adds ~5 GiB RAM). Includes selectable memory profiles, shared-volume storage, and built-in Explorer dashboards.",
+    "marketingUrl": "https://nethermind.io/",
+    "packageRepo": "https://github.com/Start9-Community/nethermind-startos",
+    "published": "2026-12-11",
+    "short": "Ethereum Mainnet execution client (32 GB+ RAM, 2 TB+ SSD).",
+    "title": "Nethermind",
+    "upstreamRepo": "https://github.com/NethermindEth/nethermind",
+    "version": "2.3.0:0"
+  },
+  "nimbus": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/qg77iij56ze6ax2yhmugjistgcel63atq5u2h2hlg3qh4kacfvpa.jfif",
+    "license": "MIT OR Apache-2.0",
+    "long": "High-resource Ethereum Mainnet consensus (beacon chain) client. Runs alongside Nethermind (required) and uses about 5 GiB of RAM on its own; 32 GB of RAM is the recommended minimum (64 GB when also running Bitcoin, Mempool, or other heavy services), with a fast 2 TB+ SSD for the full Ethereum stack (150 GiB+ for Nimbus alone). Includes Checkpoint Sync, shared-volume storage, and built-in Explorer actions.",
+    "marketingUrl": "https://nimbus.team/",
+    "packageRepo": "https://github.com/Start9-Community/nimbus-startos",
+    "published": "2026-12-10",
+    "short": "Ethereum Mainnet consensus client (32 GB+ RAM, 2 TB+ SSD).",
+    "title": "Nimbus",
+    "upstreamRepo": "https://github.com/status-im/nimbus-eth2",
+    "version": "26.11.2:0"
+  },
   "nitter": {
     "categories": [],
     "donationUrl": "https://liberapay.com/zedeus",
@@ -988,11 +1002,11 @@
     "long": "Nomad Network is a communicator for the Reticulum mesh: end-to-end encrypted messages, a browser for pages hosted on other nodes, and live group chat, with no accounts and no central servers. On StartOS it runs around the clock as your own node. It hosts your pages and files, holds messages for your devices while they are offline, and routes traffic for your phone or laptop. Use it from a terminal in your browser.",
     "marketingUrl": "https://reticulum.network/",
     "packageRepo": "https://github.com/Start9-Community/nomadnet-startos",
-    "published": "2026-12-04",
+    "published": "2026-12-11",
     "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
     "title": "Nomad Network",
     "upstreamRepo": "https://github.com/markqvist/NomadNet",
-    "version": "1.5.2:0"
+    "version": "1.5.2:2"
   },
   "nostr-vpn": {
     "categories": [],
@@ -1072,11 +1086,11 @@
     "long": "OpenHamClock is a real-time dashboard for amateur radio operators, built in the spirit of HamClock. It shows solar and geomagnetic conditions, HF band predictions, DX cluster and Reverse Beacon spots, POTA and SOTA activations, satellites and weather on a world map, set up for your callsign and grid square. Open it on any screen on your network, and feed it from WSJT-X or N1MM on your LAN.",
     "marketingUrl": "https://openhamclock.com/",
     "packageRepo": "https://github.com/Start9-Community/openhamclock-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-11",
     "short": "Ham radio dashboard: space weather, band conditions and DX spots",
     "title": "OpenHamClock",
     "upstreamRepo": "https://github.com/accius/openhamclock",
-    "version": "26.11.2:0"
+    "version": "26.11.2:2"
   },
   "openserp": {
     "categories": [],
@@ -1142,11 +1156,11 @@
     "long": "Publish a payment name like alice@example.com that anyone can pay from their wallet, and that resolves to your silent payment address.\n\nA normal bitcoin address is a public account statement. Put one on your website or your invoices and every person who pays you can see every other payment you ever received to it, and your balance, forever. That is why almost nobody publishes one.\n\nA silent payment address fixes that: each payer's wallet derives a fresh, unlinkable address from it, so it is safe to publish the same one for life. This package gives that address a human-readable name, published in DNS the way BIP 353 specifies, so people can pay you by typing something they can actually read.\n\nIt works with any wallet or scanning setup. It never sees your keys, and it does not need a Bitcoin node.\n\nTwo ways to publish. On a domain you control, it hands you the exact DNS record to add, and nobody but you can ever change where your name points. Or use a hosted domain, which is easier and means trusting whoever runs it.\n\nEither way it keeps watching. If your published name ever stops pointing at your address, this tells you. That matters more than it sounds: a silent payment address never changes, so nobody re-checks it, and a name quietly repointed somewhere else would capture every payment you receive from then on without you noticing.",
     "marketingUrl": "https://github.com/bitcoin/bips/blob/master/bip-0353.mediawiki",
     "packageRepo": "https://github.com/Start9-Community/payment-name-startos",
-    "published": "2026-11-26",
+    "published": "2026-12-11",
     "short": "Get paid by name instead of by a long random address.",
     "title": "Payment Name",
     "upstreamRepo": "https://github.com/bitsagarob/payment-name-startos",
-    "version": "0.2.0:5"
+    "version": "0.2.0:6"
   },
   "phoenixd": {
     "categories": [],
@@ -1156,11 +1170,11 @@
     "long": "phoenixd is a minimal, specialized Lightning node designed for sending and receiving Lightning payments. phoenixd makes it very easy to develop any application that needs to interact with Lightning, by abstracting away all the complexity, without compromising on self-custody",
     "marketingUrl": "https://phoenix.acinq.co/server/",
     "packageRepo": "https://github.com/Start9-Community/phoenixd-startos",
-    "published": "2026-11-09",
+    "published": "2026-12-10",
     "short": "Lightning backend for Phoenix Wallet",
     "title": "phoenixd",
     "upstreamRepo": "https://github.com/ACINQ/phoenixd",
-    "version": "0.9.2:4"
+    "version": "0.9.2:5"
   },
   "pogolo": {
     "categories": [],
@@ -1197,8 +1211,8 @@
     "license": "Apache-2.0",
     "long": "Project NOMAD is a self-contained, offline-first knowledge and education server: offline Wikipedia and maps, Khan Academy courses, notes, data tools, and a local AI assistant. Downloaded content (ZIM libraries and map regions) grows to many gigabytes — make sure the server has plenty of disk. Settings, notes, knowledge base and the databases are backed up; downloaded content is not.",
     "marketingUrl": "https://www.projectnomad.us/",
-    "packageRepo": "https://github.com/13Homer13/project-nomad-startos",
-    "published": "2026-12-07",
+    "packageRepo": "https://github.com/Start9-Community/project-nomad-startos",
+    "published": "2026-12-10",
     "short": "Offline knowledge, education and AI server",
     "title": "Project NOMAD",
     "upstreamRepo": "https://github.com/Crosstalk-Solutions/project-nomad",
@@ -1240,11 +1254,11 @@
     "long": "Readstr is a self-hosted feed aggregator that brings RSS/Atom feeds together with Nostr long-form content (NIP-23) and video feeds from YouTube and Rumble in a clean, three-panel reading interface. You sign in with your own Nostr key over NIP-07 or a NIP-46 remote signer, organize subscriptions with tags or categories, and sync them across devices over Nostr. Running it on your StartOS server gives you a private, always-on reader with its own bundled database, so your feeds and reading state stay on hardware you control.",
     "marketingUrl": "https://github.com/privkeyio/readstr",
     "packageRepo": "https://github.com/Start9-Community/readstr-startos",
-    "published": "2026-11-29",
+    "published": "2026-12-11",
     "short": "Google Reader-style feed aggregator for RSS and Nostr",
     "title": "Readstr",
     "upstreamRepo": "https://github.com/privkeyio/readstr",
-    "version": "0.1.0:14"
+    "version": "0.1.0:15"
   },
   "reticulum-meshchat": {
     "categories": [],
@@ -1386,6 +1400,20 @@
     "upstreamRepo": "https://github.com/cryptoadvance/specter-desktop",
     "version": "2.4.0:0"
   },
+  "splash-monitor-agent": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/elb4kbw42i2fbm7qqrj7sye7wbndate3s6xrncxt3nolc26t5xhq.svg",
+    "license": "MIT",
+    "long": "The local agent for Splash Monitor. It finds the miners on the networks you choose, reads them once a minute and sends the readings to your Monitor account, whichever pool they mine on. It is read-only: it never logs in to a miner, never asks for miner passwords and never changes a setting. It opens no ports; it only connects out to monitor.splashpool.us.",
+    "marketingUrl": "https://monitor.splashpool.us/",
+    "packageRepo": "https://github.com/SplashPool-US/splash-monitor-agent-startos",
+    "published": "2026-12-11",
+    "short": "Reads the miners on your home network and reports them to Splash Monitor",
+    "title": "Splash Monitor Agent",
+    "upstreamRepo": "https://github.com/splashpool-us/splash-monitor-agent",
+    "version": "1.12.0:3"
+  },
   "standardnotes-server": {
     "categories": [],
     "donationUrl": null,
@@ -1394,11 +1422,11 @@
     "long": "Standard Notes Server is the self-hosted backend for the Standard Notes end-to-end encrypted notes apps. This package runs the all-in-one home server: a single Node process bundling sync, auth, files, and revisions, backed by an embedded SQLite database and on-disk file storage. No external MySQL, Redis, or object storage is required. Point your Standard Notes desktop, mobile, or web app at this server to keep your encrypted notes, tags, and revision history syncing across devices on hardware you control. All data lives in the service volume and is captured by StartOS backups. The package also serves the Standard Notes web app, already connected to this server, so you can use your notes from any browser.",
     "marketingUrl": "https://standardnotes.com/",
     "packageRepo": "https://github.com/Start9-Community/standardnotes-startos",
-    "published": "2026-11-18",
+    "published": "2026-12-11",
     "short": "Self-hosted sync server and web app for Standard Notes",
     "title": "Standard Notes Server",
     "upstreamRepo": "https://github.com/standardnotes/server",
-    "version": "1.23.8:2"
+    "version": "1.23.9:1"
   },
   "stash": {
     "categories": [],
@@ -1422,11 +1450,11 @@
     "long": "Strata is an inference engine that runs the 125-billion-parameter Qwen3.8-Flash-Next model on a single consumer graphics card by sharing the work across the GPU, RAM and disk. It serves OpenAI- and Anthropic-compatible APIs for chat apps, Open WebUI and coding agents, plus its own chat and monitor page. Requires an NVIDIA GPU, at least 32 GB of RAM and about 80 GB of free disk.",
     "marketingUrl": "https://github.com/Niko1221/Strata",
     "packageRepo": "https://github.com/Start9-Community/strata-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-10",
     "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
     "title": "Strata",
     "upstreamRepo": "https://github.com/Niko1221/Strata",
-    "version": "0.2.27:0"
+    "version": "0.2.28:0"
   },
   "tailscale": {
     "categories": [],
