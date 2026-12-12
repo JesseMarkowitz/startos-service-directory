@@ -3,6 +3,10 @@
     "root": "github.com/13homer13/gods-eye-view-startos",
     "self": "github.com/13homer13/gods-eye-view-startos"
   },
+  "github.com/13homer13/project-nomad-startos": {
+    "root": "github.com/13homer13/project-nomad-startos",
+    "self": "github.com/13homer13/project-nomad-startos"
+  },
   "github.com/aldum/headscale-startos": {
     "root": "github.com/aldum/headscale-startos",
     "self": "github.com/aldum/headscale-startos"
@@ -138,6 +142,10 @@
   "github.com/carbonatedberry/kamadopool-startos": {
     "root": "github.com/carbonatedberry/kamadopool-startos",
     "self": "github.com/carbonatedberry/kamadopool-startos"
+  },
+  "github.com/cyberashven/bitcart-startos": {
+    "root": "github.com/cyberashven/bitcart-startos",
+    "self": "github.com/cyberashven/bitcart-startos"
   },
   "github.com/dav1dpgit/lnd-startos-terminus": {
     "root": "github.com/dav1dpgit/lnd-startos-terminus",
@@ -363,6 +371,10 @@
     "root": "github.com/mstrofnone/namecoin-electrumx-startos-fix",
     "self": "github.com/mstrofnone/namecoin-electrumx-startos-fix"
   },
+  "github.com/ocean-xyz/datum-gateway-startos": {
+    "root": "github.com/ocean-xyz/datum-gateway-startos",
+    "self": "github.com/ocean-xyz/datum-gateway-startos"
+  },
   "github.com/ok/paperless-startos": {
     "root": "github.com/ok/paperless-startos",
     "self": "github.com/ok/paperless-startos"
@@ -506,6 +518,14 @@
   "github.com/scott-sanderson/minecraft-startos": {
     "root": "github.com/scott-sanderson/minecraft-startos",
     "self": "github.com/scott-sanderson/minecraft-startos"
+  },
+  "github.com/scott-sanderson/nethermind-startos": {
+    "root": "github.com/scott-sanderson/nethermind-startos",
+    "self": "github.com/scott-sanderson/nethermind-startos"
+  },
+  "github.com/scott-sanderson/nimbus-startos": {
+    "root": "github.com/scott-sanderson/nimbus-startos",
+    "self": "github.com/scott-sanderson/nimbus-startos"
   },
   "github.com/sovsender/adguard-home-startos": {
     "root": "github.com/sovsender/adguard-home-startos",
@@ -727,6 +747,14 @@
     "root": "github.com/mstrofnone/namecoin-electrumx-startos-fix",
     "self": "github.com/start9-community/namecoin-electrumx-startos"
   },
+  "github.com/start9-community/nethermind-startos": {
+    "root": "github.com/scott-sanderson/nethermind-startos",
+    "self": "github.com/start9-community/nethermind-startos"
+  },
+  "github.com/start9-community/nimbus-startos": {
+    "root": "github.com/scott-sanderson/nimbus-startos",
+    "self": "github.com/start9-community/nimbus-startos"
+  },
   "github.com/start9-community/nitter-startos": {
     "root": "github.com/stupleb/nitter-startos",
     "self": "github.com/start9-community/nitter-startos"
@@ -770,6 +798,10 @@
   "github.com/start9-community/ppq-private-mode-startos": {
     "root": "github.com/payperq/ppq-private-mode-startos",
     "self": "github.com/start9-community/ppq-private-mode-startos"
+  },
+  "github.com/start9-community/project-nomad-startos": {
+    "root": "github.com/13homer13/project-nomad-startos",
+    "self": "github.com/start9-community/project-nomad-startos"
   },
   "github.com/start9-community/public-pool-web-startos": {
     "root": "github.com/martinbarilik/public-pool-web-startos",

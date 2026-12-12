@@ -22,11 +22,11 @@
     "long": "Runs your own any-sync network so the Anytype desktop and mobile apps sync through your server instead of through Anytype’s. Channels (formerly Spaces) are end-to-end encrypted either way, so this is not about hiding your notes from anyone — it removes the account, the storage quota, and the dependency on infrastructure you do not control. Your channels keep syncing whatever happens to the company.\n\nThere is no web interface to log in to. This service generates a network configuration file, which you download from it and load into the Anytype app when choosing your network at sign-in. Desktop, iOS and Android all support this.\n\nClients reach the server over your local network, a VPN, or a forwarded port. Tor is not an option: the Anytype apps have no proxy support and cannot dial an onion address. A self-hosted network is a separate identity from an anytype.io account, so existing channels must be exported and re-imported.",
     "marketingUrl": "https://anytype.io/",
     "packageRepo": "https://github.com/stupleb/anytype-sync-startos",
-    "published": "2026-11-23",
+    "published": "2026-12-10",
     "short": "Sync backend for the Anytype apps, keeping channels current across your devices.",
     "title": "Anytype Sync Server",
     "upstreamRepo": "https://github.com/anyproto/any-sync",
-    "version": "0.13.4:2"
+    "version": "0.13.6:0"
   },
   "bentopdf": {
     "categories": [],
@@ -61,14 +61,14 @@
     "donationUrl": null,
     "icon": "blake3/gzgbhymh7fpu56cnwk32c5qubdxyvzwrbianu427zr7oj6lzeijq.svg",
     "license": "MIT",
-    "long": "CoinCounter records how much bitcoin sits in each of your wallets and adds it up: balances by date, moves between wallets with their fees, every wallet’s history, its value in the fiat currencies you track, charts, CSV export and import, and watch-only wallets synced from your own Electrum server, such as Fulcrum or Electrs on this server.",
+    "long": "CoinCounter records how much bitcoin sits in each of your wallets and adds it up: balances by date, moves between wallets with their fees, every wallet’s history, its value in the fiat currencies you track, charts, CSV export and import, watch-only wallets synced from your own Electrum server, such as Fulcrum or Electrs on this server, a wallet that follows the on-chain and Lightning balances of an LND node, such as LND on this server, and notifications by email, ntfy or Telegram.",
     "marketingUrl": "https://github.com/stupleb/coincounter",
     "packageRepo": "https://github.com/stupleb/coincounter-startos",
-    "published": "2026-12-08",
+    "published": "2026-12-11",
     "short": "The bitcoin across your wallets, added up and valued in fiat",
     "title": "CoinCounter",
     "upstreamRepo": "https://github.com/stupleb/coincounter",
-    "version": "0.1.0:0"
+    "version": "0.4.1:0"
   },
   "cooktrace": {
     "categories": [],
@@ -92,11 +92,11 @@
     "long": "Dawarich is a self-hosted alternative to Google Timeline. Phone apps such as Dawarich for iOS and Android, OwnTracks, Overland and GPSLogger send it your position, and it imports existing history from Google Takeout, GPX, GeoJSON, OwnTracks and more. Explore where you have been as a map, a timeline, visits, trips and statistics, share your location with family members, and see where your Immich photos were taken. It can also import and follow the users of OwnTracks Recorder on this server.",
     "marketingUrl": "https://dawarich.app/",
     "packageRepo": "https://github.com/stupleb/dawarich-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-11",
     "short": "Your location history on your own server",
     "title": "Dawarich",
     "upstreamRepo": "https://github.com/Freika/dawarich",
-    "version": "1.24.0:0"
+    "version": "1.25.0:0"
   },
   "drawio": {
     "categories": [],
@@ -106,11 +106,11 @@
     "long": "draw.io is a diagramming and whiteboarding editor for flowcharts, network diagrams, UML, org charts and more. Your server delivers the editor; diagrams are saved to your own device, or to Nextcloud through its draw.io app, never to the server.",
     "marketingUrl": "https://www.drawio.com/",
     "packageRepo": "https://github.com/stupleb/drawio-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-10",
     "short": "Diagram and whiteboard editor that runs in your browser",
     "title": "draw.io",
     "upstreamRepo": "https://github.com/jgraph/drawio",
-    "version": "32.8.2:0"
+    "version": "32.8.3:0"
   },
   "heyform": {
     "categories": [],
@@ -232,11 +232,11 @@
     "long": "OwnTracks Recorder stores the location data published by the OwnTracks mobile apps. This package runs a private MQTT broker (Mosquitto) with per-user accounts for the apps to publish to, the Recorder to archive your location history, and an admin-only web map (behind its own admin password) that shows every device on the server — a private, self-hosted alternative to commercial location-sharing services.",
     "marketingUrl": "https://owntracks.org/",
     "packageRepo": "https://github.com/Start9Labs/owntracks-recorder-startos",
-    "published": "2026-11-21",
+    "published": "2026-12-11",
     "short": "Self-hosted location tracking for the OwnTracks apps",
     "title": "OwnTracks Recorder",
     "upstreamRepo": "https://github.com/owntracks/recorder",
-    "version": "1.0.7:1"
+    "version": "1.0.7:2"
   },
   "penpot": {
     "categories": [],
@@ -246,11 +246,11 @@
     "long": "Penpot is a browser-based design and prototyping tool. Lay out screens, link them into clickable prototypes, and share view links where collaborators leave comments on the design. Files, comments and uploads stay on your server.",
     "marketingUrl": "https://penpot.app/",
     "packageRepo": "https://github.com/stupleb/penpot-startos",
-    "published": "2026-11-26",
+    "published": "2026-12-10",
     "short": "Open-source design and prototyping for teams",
     "title": "Penpot",
     "upstreamRepo": "https://github.com/penpot/penpot",
-    "version": "2.19.5:0"
+    "version": "2.20.0:0"
   },
   "photon": {
     "categories": [],
@@ -288,11 +288,11 @@
     "long": "Seerr is a request catalogue for your Jellyfin server. Family and friends browse every movie and TV show on TMDB, ask for the ones they want, and you are notified to approve them. Approved requests can go to Radarr and Sonarr on this server to be downloaded. A request is marked available once the title appears in your Jellyfin library.",
     "marketingUrl": "https://seerr.dev/",
     "packageRepo": "https://github.com/stupleb/seerr-startos",
-    "published": "2026-11-13",
+    "published": "2026-12-11",
     "short": "Browse every movie and show, and request what to add to Jellyfin",
     "title": "Seerr",
     "upstreamRepo": "https://github.com/seerr-team/seerr",
-    "version": "3.5.2:0"
+    "version": "3.5.2:1"
   },
   "solidtime": {
     "categories": [],
@@ -302,11 +302,11 @@
     "long": "solidtime is an open-source time tracker for freelancers and teams: projects, clients, tasks, billable rates, reports and exports, with desktop and browser apps that sync to your own server.",
     "marketingUrl": "https://www.solidtime.io/",
     "packageRepo": "https://github.com/stupleb/solidtime-startos",
-    "published": "2026-11-23",
+    "published": "2026-12-10",
     "short": "Track time across projects, clients and teams",
     "title": "solidtime",
     "upstreamRepo": "https://github.com/solidtime-io/solidtime",
-    "version": "0.23.0:0"
+    "version": "0.24.0:0"
   },
   "strfry": {
     "categories": [],
@@ -344,11 +344,11 @@
     "long": "TREK is a collaborative trip planner: day-by-day plans with places on a map, flights, hotels and other bookings, budgets and shared costs, packing lists, to-dos and travel journals, edited together in real time. It exports to PDF, GPX and calendars, works offline as a phone web app, and lets AI apps read and edit trips over MCP.",
     "marketingUrl": "https://liketrek.com/",
     "packageRepo": "https://github.com/stupleb/trek-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-11",
     "short": "Plan trips together, from bookings to packing lists",
     "title": "TREK",
     "upstreamRepo": "https://github.com/liketrek/TREK",
-    "version": "5.2.2:0"
+    "version": "5.3.0:0"
   },
   "umami": {
     "categories": [],
@@ -357,12 +357,12 @@
     "license": "MIT",
     "long": "Umami counts visits, pages, referrers, countries and devices on your websites without cookies or collecting personal data. Add one script tag to a site and its traffic appears in a dashboard you host yourself.",
     "marketingUrl": "https://umami.is/",
-    "packageRepo": "https://github.com/stupleb/umami-startos",
-    "published": "2026-12-03",
+    "packageRepo": "https://github.com/Start9Labs/umami-startos",
+    "published": "2026-12-11",
     "short": "Simple, privacy-focused web analytics",
     "title": "Umami",
     "upstreamRepo": "https://github.com/umami-software/umami",
-    "version": "3.5.1:1"
+    "version": "3.5.1:2"
   },
   "ytptube": {
     "categories": [],
@@ -372,10 +372,10 @@
     "long": "YTPTube is a web interface for yt-dlp that lets you download video and audio from YouTube and many other sites, with support for queued and concurrent downloads, scheduling, presets, and notifications.",
     "marketingUrl": "https://github.com/arabcoders/ytptube",
     "packageRepo": "https://github.com/stupleb/ytptube-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-11",
     "short": "Self-hosted web GUI for yt-dlp",
     "title": "YTPTube",
     "upstreamRepo": "https://github.com/arabcoders/ytptube",
-    "version": "2.8.4:0"
+    "version": "2.8.5:0"
   }
 }
