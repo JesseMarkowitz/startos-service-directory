@@ -55,7 +55,8 @@ same repository share it), so packages that use the same ID but come from differ
 such as Bitcoin Core and the Bitcoin Knots packages, are listed separately. Each shows who packaged
 it after its name ("Syncthing · paulscode"), and its details list every other package with that ID,
 on a registry or not. The package that first held the ID keeps it; the others get `<id>~<owner>`,
-which never changes once given. An author's own repository joins the listing of the registry
+which never changes once given (if the first package's repository moves to a new owner or is
+deleted, the next one takes the plain ID over, and its old link still opens it). An author's own repository joins the listing of the registry
 package that was forked from it, shown as a related repo. Two repositories that hold the same
 package, such as a fork kept in step with the original, can be joined into one listing by hand
 (`same_package` in `curated.toml`).

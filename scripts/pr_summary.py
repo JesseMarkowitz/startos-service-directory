@@ -64,8 +64,11 @@ def main() -> None:
             out.append(s["stage"])
         return ", ".join(out) or "—"
 
-    added = sorted(set(ns) - set(os_), key=lambda k: (not ns[k].get("registries"), ns[k]["title"].lower()))
-    removed = sorted(set(os_) - set(ns))
+    # an old id that is now an alias of a listing: the listing was renamed, not removed and re-added
+    renamed = {a: k for k in ns for a in ns[k].get("aliases") or [] if a in os_ and a not in ns}
+    added = sorted(set(ns) - set(os_) - set(renamed.values()),
+                   key=lambda k: (not ns[k].get("registries"), ns[k]["title"].lower()))
+    removed = sorted(set(os_) - set(ns) - set(renamed))
     on_reg = [k for k in added if ns[k].get("registries")]
     out = [f"### New services ({len(added)})", ""]
     if added:
@@ -83,6 +86,12 @@ def main() -> None:
         if len(added) > MAX_ROWS:
             out.append(f"\n…and {len(added) - MAX_ROWS} more.")
     out.append("")
+
+    if renamed:
+        out += [f"### Renamed ({len(renamed)})", ""]
+        out += [f"- **{cell(ns[k]['title'])}** `{a}` → `{k}` (the old id still links to it)"
+                for a, k in sorted(renamed.items())]
+        out.append("")
 
     out += [f"### Removed ({len(removed)})", ""]
     for k in removed:

@@ -45,8 +45,10 @@ are reported as serving malicious packages, are removed.
   same package ID, the first keeps it and the others get `<id>~<owner>` (for example
   `bitcoind~paulscode`); that is also their key in `curated.toml`. Without their own entry they borrow
   the plain ID's `replaces`, `note` and `upstream`. Ids are recorded in `data/listing-ids.json` and never
-  move, with one exception: when a repository that had a listing of its own is forked and the fork
-  goes onto a registry, the registry listing takes over its ID, so its links keep working. When two
+  move, with two exceptions, both so that links keep working: when a repository that had a listing
+  of its own is forked and the fork goes onto a registry, the registry listing takes over its ID; and
+  when the repository holding the plain ID is gone (moved to a new owner, or deleted), the first
+  other listing of that package takes the plain ID over, and its own ID becomes an alias. When two
   repositories hold the same package (a fork kept in step with the original, an author's
   own copy), list the other repository under `same_package` in the entry of the listing that keeps the
   ID; they become one listing, and the old listing's link opens it.

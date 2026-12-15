@@ -596,6 +596,7 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, cat_
         was = {repo_key(u) for u in (prev.get(pid) or {}).get("packageRepos", [])}
         groups.sort(key=lambda g: (g["rk"] not in was, g["regs"] == [],
                                    min((order[c["reg"]["slug"]] for c in g["regs"]), default=0), g["rk"]))
+        present = {f"{pid} {c['rk']}" for c in cs}
         for g in groups:
             ik = f"{pid} {g['rk']}"  # one repo can publish several package ids
             sid = ids.get(ik)
@@ -608,6 +609,14 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, cat_
                 if k:
                     sid = pid
                     del ids[k], held[k]
+            # The repo that held the bare id is gone from every registry and code host (moved to a
+            # new owner, or deleted): the first group takes the name over, so links to it keep
+            # working, and an id it had of its own becomes an alias. Decided afresh each run, so
+            # listing-ids.json keeps both ids and nothing is lost if the old repo comes back.
+            holder, kept = taken_by.get(pid), None
+            if sid != pid and pid not in services and holder and holder not in present \
+                    and holder.split(" ", 1)[0] == pid:
+                kept, sid = sid, pid
             if not sid or (sid in services):
                 owner = g["rk"].split("/")[1] if g["rk"].count("/") >= 2 else "unknown"
                 name = g["rk"].split("/")[-1].removesuffix("-startos")
@@ -615,14 +624,14 @@ def build(registries: list[dict], status: dict, cache: dict, curated: dict, cat_
                     if cand_id not in services and taken_by.get(cand_id, ik) == ik:
                         sid = cand_id
                         break
-            ids[ik] = sid
+            ids[ik] = kept or sid
             taken_by[sid] = ik
             s = services[sid] = {"id": sid, "packageId": pid, "categories": [], "registries": {},
                                  "packageRepos": [], "upstreamRepo": None, "otherRepos": [],
                                  "title": None, "short": None, "license": None}
             # a merged-in repo's old listing id keeps working as a link to this one
             old = sorted({ids[f"{pid} {rk}"] for rk in g.get("merged", []) if f"{pid} {rk}" in ids}
-                         | {v for v in held.values() if v != sid})
+                         | {v for v in held.values() if v != sid} | ({kept} if kept else set()))
             if old:
                 s["aliases"] = old
             for c in g["regs"]:
