@@ -20,11 +20,11 @@
     "long": "Agent Wallet is a self-custodial Bitcoin and Lightning wallet that connects to your own LND node and exposes a dashboard plus a programmatic API designed for AI agents to initiate payments within configured limits. It integrates with an installed Electrum indexer (Electrs or Fulcrum) and a Mempool explorer for on-chain data, and offers an optional, experimental Anonymize feature. Anyone or anything holding the dashboard password or an issued API key can spend from the connected node up to its limits — treat those credentials like a hot wallet.",
     "marketingUrl": "https://github.com/paulscode/agent-wallet",
     "packageRepo": "https://github.com/paulscode/agent-wallet-startos",
-    "published": "2026-10-17",
+    "published": "2026-12-13",
     "short": "A self-custodial Bitcoin & Lightning wallet with an automation API",
     "title": "Agent Wallet",
     "upstreamRepo": "https://github.com/paulscode/agent-wallet",
-    "version": "0.4.18:4"
+    "version": "0.5.0:0"
   },
   "bitcoind": {
     "categories": [
@@ -251,6 +251,23 @@
     "upstreamRepo": "https://github.com/paulscode/key-value-copy",
     "version": "1.1.1:3"
   },
+  "kiln": {
+    "categories": [
+      "Developer Tools",
+      "Featured"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/4xz5dzryfcua7ojtpjhrgahqljb63lgmde7a7ylfcwztorre5rrq.svg",
+    "license": "MIT",
+    "long": "Kiln turns this server into a build node for its own CPU architecture. Multi-architecture container builds, StartOS packages included, normally compile the foreign architecture under emulation, which is many times slower than native. Add this server to a docker buildx builder on your workstation and those builds run here on real hardware instead, with the build cache kept warm between builds. Nothing changes in your projects: docker buildx build and start-cli s9pk pack work as before. Workstations connect over mutual TLS, each with its own certificate that you issue and revoke in the dashboard. The dashboard shows running builds with their logs, build history and how much disk the cache uses, and lets you cap the CPU and memory builds may take, or pause them, so they never starve the other services on this server. Install Kiln on one server of each architecture (x86_64, aarch64, riscv64) to build every StartOS architecture natively. riscv64 support has not been tested on real hardware yet; reports are welcome.",
+    "marketingUrl": "https://github.com/paulscode/kiln",
+    "packageRepo": "https://github.com/paulscode/kiln",
+    "published": "2026-12-13",
+    "short": "A native build node for docker buildx and StartOS packaging",
+    "title": "Kiln",
+    "upstreamRepo": "https://github.com/paulscode/kiln",
+    "version": "0.1.0:0"
+  },
   "knots-blake2b": {
     "categories": [
       "Bitcoin",
@@ -262,11 +279,11 @@
     "long": "A Bitcoin Knots node built from the BLAKE2b proof-of-work change, following the BLAKE2b chain on mainnet. Bitcoin's mainnet split on 30 August 2026: the two chains part at block 961632, and from block 961640 one of them uses BLAKE2b for proof of work instead of SHA256d. BLAKE2b is the algorithm Sia mines, so ASICs built for Sia can mine this chain. This is a real chain with real block rewards, and both sides of the split claim to be Bitcoin. Which one you follow is your decision, and installing this makes it. It installs alongside the official Bitcoin Knots package without touching it, and it is pruned by default, keeping about 5 GB of blocks, so both chains fit on one server. A dependent that needs an older block still gets one: the package puts an RPC proxy in front of the node that fetches dropped blocks from peers and checks them against it. Pair it with Datum Gateway (BLAKE2b) Companion to mine.",
     "marketingUrl": "https://bitcoinknots.org/",
     "packageRepo": "https://github.com/paulscode/knots-blake2b-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-12",
     "short": "A Bitcoin Knots node on the BLAKE2b chain, pruned so it fits alongside another",
     "title": "Bitcoin Knots (BLAKE2b) Companion",
     "upstreamRepo": "https://github.com/bitcoinknots/bitcoin",
-    "version": "29.5.1:1"
+    "version": "29.5.1:2"
   },
   "knots-prerdts": {
     "categories": [
@@ -297,7 +314,7 @@
     "long": "Lightning Fork is a fork of LND (Lightning Network Daemon) that follows the Bitcoin BLAKE2b chain: the Bitcoin Knots hard fork that replaced SHA256d proof of work with BLAKE2b at block 961640 on 30 August 2026. It creates and closes channels, routes payments, sends and receives over the Lightning Network on that chain, and keeps a fully validated channel graph, exactly as LND does on the SHA256 chain.\n\nThe BLAKE2b chain shares its history, addresses and keys with the SHA256 chain, so a Lightning node cannot tell the two apart by any ordinary check. Lightning Fork therefore refuses to start against a node on the SHA256d chain, and marks its peer handshakes, invoices and offers with a required feature bit that a Lightning node or wallet on the SHA256 chain following the specification refuses, and refuses any invoice or offer without it. Nothing here can connect to, pay, or be paid from the SHA256 chain's Lightning network by accident.\n\nIt runs against a Bitcoin Knots node (29.4.1 or later) or the Bitcoin Knots (BLAKE2b) Companion, chosen under Select Node. The Chain Identity health check shows which chain the node is on.",
     "marketingUrl": "https://github.com/paulscode/lightning-fork",
     "packageRepo": "https://github.com/paulscode/lightning-fork-startos",
-    "published": "2026-12-06",
+    "published": "2026-12-13",
     "short": "A Lightning Network node for the Bitcoin BLAKE2b chain, forked from LND",
     "title": "Lightning Fork",
     "upstreamRepo": "https://github.com/paulscode/lightning-fork",
@@ -327,14 +344,14 @@
     "donationUrl": null,
     "icon": "blake3/sljomi43pkynde3vgv67qapox56mtkvo6ib6xcnpbr4sh75wlwuq.png",
     "license": "MIT",
-    "long": "Outcrop runs Qwen3.8-Flash-Next (125B parameters) through the Strata engine, on a Quadro M6000 24 GB or Tesla M40 24 GB (x86-64), or on an NVIDIA GB10 with 128 GB of unified memory (DGX Spark, ASUS Ascent GX10 and similar). It serves it to your apps on your home network with the OpenAI, Anthropic and Ollama APIs, each app with its own access token. A web console shows what it is doing, lets you chat with it, and manages it all. The first start downloads about 110 to 170 GB of model files (about 85 GB on a GB10). An M6000 or M40 needs the NVIDIA driver from startos-nvidia-legacy; a GB10 uses the driver StartOS includes.",
+    "long": "Outcrop runs Qwen3.8-Flash-Next (125B parameters) through the Strata engine, on a Quadro M6000 24 GB or Tesla M40 24 GB (x86-64), or on an NVIDIA GB10 with 128 GB of unified memory (DGX Spark, ASUS Ascent GX10 and similar); on an M6000 or M40 also Qwen4-35B-A3B, through llama.cpp, and on a GB10 also DeepSeek-V4.1-Flash. It serves them to your apps on your home network with the OpenAI, Anthropic and Ollama APIs, each app with its own access token. A web console shows what it is doing, lets you chat with them, and manages it all. The first start downloads the first preset’s model, about 75 to 92 GB, and each other preset’s when it is first chosen. An M6000 or M40 needs the NVIDIA driver from startos-nvidia-legacy; a GB10 uses the driver StartOS includes.",
     "marketingUrl": "https://github.com/paulscode/outcrop",
     "packageRepo": "https://github.com/paulscode/outcrop",
-    "published": "2026-12-08",
+    "published": "2026-12-13",
     "short": "A capable LLM on budget, upgradable hardware",
     "title": "Outcrop",
     "upstreamRepo": "https://github.com/paulscode/outcrop",
-    "version": "0.2.2:0"
+    "version": "0.3.0:1"
   },
   "pickhash": {
     "categories": [

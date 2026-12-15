@@ -8,11 +8,11 @@
     "long": "FindMe resolves Spaces handles such as andrew@lunde to the records their owners published — social accounts, payment addresses, websites — using the certrelay mesh, and adds on-chain data when your own Spaces node is installed. Run an independent instance so you and your followers can check a handle without trusting anyone else’s host.",
     "marketingUrl": "https://github.com/spacesops/atfindme",
     "packageRepo": "https://github.com/spacesops/findme-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-15",
     "short": "Look up Spaces protocol handles from your own server",
     "title": "FindMe",
     "upstreamRepo": "https://github.com/spacesops/atfindme",
-    "version": "0.1.2:0"
+    "version": "0.1.2:1"
   },
   "spaces": {
     "categories": [],
@@ -22,10 +22,10 @@
     "long": "Spaces is a permissionless protocol for sovereign Bitcoin-anchored identities. This package runs the spaced daemon against Bitcoin mainnet and exposes space-cli through a browser-based terminal.",
     "marketingUrl": "https://spacesprotocol.org/",
     "packageRepo": "https://github.com/horologger/spaces-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-15",
     "short": "Sovereign Bitcoin identities.",
     "title": "Spaces",
     "upstreamRepo": "https://github.com/spacesops/spaced",
-    "version": "0.5.0:4"
+    "version": "0.5.0:5"
   }
 }

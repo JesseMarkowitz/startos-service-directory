@@ -543,6 +543,10 @@
     "root": "github.com/spacesops/spaces-hex-tool-startos",
     "self": "github.com/spacesops/spaces-hex-tool-startos"
   },
+  "github.com/splashpool-us/splash-monitor-agent-startos": {
+    "root": "github.com/splashpool-us/splash-monitor-agent-startos",
+    "self": "github.com/splashpool-us/splash-monitor-agent-startos"
+  },
   "github.com/start9-community/adguard-home-startos": {
     "root": "github.com/sovsender/adguard-home-startos",
     "self": "github.com/start9-community/adguard-home-startos"
@@ -827,9 +831,17 @@
     "root": "github.com/alru78/route96-startos",
     "self": "github.com/start9-community/route96-startos"
   },
+  "github.com/start9-community/rrc-hub-startos": {
+    "root": "github.com/the-cryptosquid/rrc-hub-startos",
+    "self": "github.com/start9-community/rrc-hub-startos"
+  },
   "github.com/start9-community/seerr-startos": {
     "root": "github.com/start9-community/seerr-startos",
     "self": "github.com/start9-community/seerr-startos"
+  },
+  "github.com/start9-community/splash-monitor-agent-startos": {
+    "root": "github.com/splashpool-us/splash-monitor-agent-startos",
+    "self": "github.com/start9-community/splash-monitor-agent-startos"
   },
   "github.com/start9-community/standardnotes-startos": {
     "root": "github.com/privkeyio/standardnotes-startos",
@@ -1054,6 +1066,10 @@
   "github.com/the-cryptosquid/openhamclock-startos": {
     "root": "github.com/the-cryptosquid/openhamclock-startos",
     "self": "github.com/the-cryptosquid/openhamclock-startos"
+  },
+  "github.com/the-cryptosquid/rrc-hub-startos": {
+    "root": "github.com/the-cryptosquid/rrc-hub-startos",
+    "self": "github.com/the-cryptosquid/rrc-hub-startos"
   },
   "github.com/tronsington/twenty-startos": {
     "root": "github.com/tronsington/twenty-startos",

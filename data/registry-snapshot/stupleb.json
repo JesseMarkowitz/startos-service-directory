@@ -8,11 +8,11 @@
     "long": "AirTrail keeps your flight history: every flight on an interactive world map, with statistics, visited countries and imports from other flight trackers. Each person gets their own account, and flights can be shared between them.",
     "marketingUrl": "https://airtrail.johan.ohly.dk/",
     "packageRepo": "https://github.com/stupleb/airtrail-startos",
-    "published": "2026-11-23",
+    "published": "2026-12-14",
     "short": "Personal flight tracker with a world map and statistics",
     "title": "AirTrail",
     "upstreamRepo": "https://github.com/johanohly/AirTrail",
-    "version": "3.14.0:1"
+    "version": "3.15.0:0"
   },
   "anytype-sync": {
     "categories": [],
