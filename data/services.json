@@ -1,9 +1,9 @@
 {
   "forges": {
     "GitHub": {
-      "active": 502,
+      "active": 508,
       "ok": true,
-      "repos": 630
+      "repos": 638
     },
     "GitLab": {
       "active": 6,
@@ -14,11 +14,11 @@
   "registries": {
     "atoll": {
       "ok": true,
-      "packages": 13
+      "packages": 15
     },
     "community": {
       "ok": true,
-      "packages": 102
+      "packages": 101
     },
     "community-beta": {
       "ok": true,
@@ -26,7 +26,7 @@
     },
     "cryptosquid": {
       "ok": true,
-      "packages": 8
+      "packages": 9
     },
     "jessemarkowitz": {
       "ok": true,
@@ -42,7 +42,7 @@
     },
     "paulscode": {
       "ok": true,
-      "packages": 23
+      "packages": 24
     },
     "sdbitcoiners": {
       "ok": true,
@@ -246,12 +246,12 @@
         "https://github.com/paulscode/agent-wallet-startos"
       ],
       "registries": {
-        "paulscode": "0.4.18:4"
+        "paulscode": "0.5.0:0"
       },
       "replaces": "—",
       "short": "A self-custodial Bitcoin & Lightning wallet with an automation API",
       "title": "Agent Wallet",
-      "updated": "2026-10-17",
+      "updated": "2026-12-13",
       "upstreamRepo": "https://github.com/paulscode/agent-wallet",
       "website": "https://github.com/paulscode/agent-wallet"
     },
@@ -271,12 +271,12 @@
         "https://github.com/stupleb/airtrail-startos"
       ],
       "registries": {
-        "stupleb": "3.14.0:1"
+        "stupleb": "3.15.0:0"
       },
       "replaces": "Flighty, TripIt",
       "short": "Personal flight tracker with a world map and statistics",
       "title": "AirTrail",
-      "updated": "2026-11-23",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/johanohly/AirTrail",
       "website": "https://airtrail.johan.ohly.dk/"
     },
@@ -316,7 +316,7 @@
         "GitHub"
       ],
       "id": "allod",
-      "lastPush": "2026-11-26",
+      "lastPush": "2026-12-14",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "allod",
@@ -327,7 +327,7 @@
       "replaces": "—",
       "short": null,
       "title": "Allod",
-      "updated": "2026-11-26",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/frnandu/allod"
     },
     "am-i-exposed": {
@@ -348,13 +348,13 @@
         "https://github.com/Start9Labs/am-i-exposed-startos"
       ],
       "registries": {
-        "start9": "0.46.1:0",
-        "start9-beta": "0.46.1:0"
+        "start9": "0.47.0:0",
+        "start9-beta": "0.47.0:0"
       },
       "replaces": "—",
       "short": "Bitcoin privacy scanner - find out what the blockchain reveals about you",
       "title": "Am I Exposed?",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/Copexit/am-i-exposed",
       "website": "https://am-i.exposed/"
     },
@@ -444,7 +444,7 @@
         "GitLab"
       ],
       "id": "arkpool-gateway",
-      "lastPush": "2026-12-09",
+      "lastPush": "2026-12-14",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "arkpool-gateway",
@@ -455,7 +455,7 @@
       "replaces": "—",
       "short": "",
       "title": "ArkPool Gateway",
-      "updated": "2026-12-09",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://gitlab.com/arkpool/arkpool-gateway"
     },
     "ashigaru-desktop": {
@@ -528,13 +528,13 @@
         "https://github.com/Start9Labs/audiobookshelf-startos"
       ],
       "registries": {
-        "start9": "2.38.0:2",
-        "start9-beta": "2.38.0:2"
+        "start9": "2.39.0:0",
+        "start9-beta": "2.39.0:0"
       },
       "replaces": "Audible",
       "short": "Self-hosted audiobook and podcast server",
       "title": "Audiobookshelf",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/advplyr/audiobookshelf",
       "website": "https://www.audiobookshelf.org/"
     },
@@ -668,13 +668,13 @@
         "https://github.com/Start9Labs/bark-web-startos"
       ],
       "registries": {
-        "start9": "0.13.0:0",
-        "start9-beta": "0.13.0:0"
+        "start9": "0.13.0:1",
+        "start9-beta": "0.13.0:1"
       },
       "replaces": "—",
       "short": "Self-custodial Ark wallet for fast Bitcoin payments",
       "title": "Bark Wallet",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://gitlab.com/ark-bitcoin/bark-web",
       "website": "https://second.tech/"
     },
@@ -685,7 +685,7 @@
         "GitHub"
       ],
       "id": "basicswap",
-      "lastPush": "2026-12-10",
+      "lastPush": "2026-12-14",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "basicswap",
@@ -695,7 +695,7 @@
       "registries": {},
       "short": "BasicSwap for StartOS with Bitcoin Blake2b (XBT) atomic swaps",
       "title": "BasicSwap",
-      "updated": "2026-12-10",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/basicswap/basicswap"
     },
     "bch-asicseer": {
@@ -1275,13 +1275,13 @@
         "https://github.com/horizon-btc/knots-startos"
       ],
       "registries": {
-        "mempool-guide": "#knots:29.5.1:3",
-        "spectreworks": "#knots:29.5.1:3"
+        "mempool-guide": "#knots:29.5.1:4",
+        "spectreworks": "#knots:29.5.1:4"
       },
       "replaces": "—",
       "short": "A Bitcoin Full Node by Bitcoin Knots",
       "title": "Bitcoin Knots",
-      "updated": "2026-12-04",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/bitcoinknots/bitcoin",
       "website": "https://bitcoinknots.org/"
     },
@@ -1442,7 +1442,7 @@
         "GitHub"
       ],
       "id": "blake-swap",
-      "lastPush": "2026-12-01",
+      "lastPush": "2026-12-12",
       "license": null,
       "noBuild": true,
       "otherRepos": [],
@@ -1454,7 +1454,7 @@
       "replaces": "—",
       "short": null,
       "title": "XBT/BTC Atomic Swap",
-      "updated": "2026-12-01",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/gjbrr/blake-swap"
     },
     "blisspoint": {
@@ -1662,7 +1662,7 @@
         "GitHub"
       ],
       "id": "brokerbane",
-      "lastPush": "2026-12-08",
+      "lastPush": "2026-12-13",
       "license": "MIT",
       "noBuild": true,
       "otherRepos": [],
@@ -1673,7 +1673,7 @@
       "registries": {},
       "short": "StartOS package for brokerbane, self-hosted data broker removal",
       "title": "brokerbane",
-      "updated": "2026-12-08",
+      "updated": "2026-12-13",
       "upstreamRepo": "https://github.com/fljlk/brokerbane"
     },
     "browser-arcade": {
@@ -1704,9 +1704,8 @@
         "GitHub"
       ],
       "id": "browserbox",
-      "lastPush": "2026-12-11",
+      "lastPush": "2026-12-12",
       "license": "LicenseRef-Proprietary",
-      "noBuild": true,
       "otherRepos": [],
       "packageId": "browserbox",
       "packageRepos": [
@@ -1715,7 +1714,7 @@
       "registries": {},
       "short": "StartOS package for BrowserBox (BYOL). MIT wrapper; image is commercial.",
       "title": "BrowserBox (BYOL)",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/BrowserBox/BrowserBox"
     },
     "browserless": {
@@ -2012,13 +2011,13 @@
         "https://github.com/Start9Labs/cln-startos"
       ],
       "registries": {
-        "start9": "26.6.10:20",
-        "start9-beta": "26.6.10:20"
+        "start9": "26.6.10:22",
+        "start9-beta": "26.6.10:22"
       },
       "replaces": "—",
       "short": "An implementation of the Lightning Network protocol by Blockstream.",
       "title": "Core Lightning",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/ElementsProject/lightning",
       "website": "https://blockstream.com/lightning"
     },
@@ -2059,42 +2058,14 @@
         "https://github.com/privkeyio/cln-startos"
       ],
       "registries": {
-        "mempool-guide": "#blake:26.6.10:5"
+        "mempool-guide": "#blake:26.6.10:6"
       },
       "replaces": "—",
       "short": "An implementation of the Lightning Network protocol that follows Bitcoin's BLAKE2b proof of work.",
       "title": "Core Lightning",
-      "updated": "2026-12-09",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/privkeyio/lightning",
       "website": "https://github.com/privkeyio/lightning"
-    },
-    "cal-diy": {
-      "added": "2026-11-20",
-      "categories": [
-        "Files and Productivity"
-      ],
-      "iconSource": {
-        "icon": "blake3/3jwj46cqbwrbqvj7jyqyfaxkeog5mn7xk3jkibrnnbmshac7uwla.svg",
-        "registry": "start9"
-      },
-      "id": "cal-diy",
-      "license": "MIT",
-      "long": "Cal.diy is the community-driven, fully open-source edition of Cal.com — a scheduling platform for booking meetings, managing availability, and connecting calendars. Self-host your own appointment booking system without relying on a third-party service.",
-      "otherRepos": [],
-      "packageId": "cal-diy",
-      "packageRepos": [
-        "https://github.com/Start9Labs/cal-diy-startos"
-      ],
-      "registries": {
-        "start9": "6.2.0:15",
-        "start9-beta": "6.2.0:15"
-      },
-      "replaces": "Calendly",
-      "short": "Open source scheduling infrastructure",
-      "title": "Cal.diy",
-      "updated": "2026-12-11",
-      "upstreamRepo": "https://github.com/calcom/cal.diy",
-      "website": "https://cal.diy/"
     },
     "calibre-web": {
       "added": "2026-11-20",
@@ -2264,14 +2235,14 @@
         "https://github.com/Start9-Community/castopod-startos"
       ],
       "registries": {
-        "community": "1.15.7:2",
-        "community-beta": "1.15.7:2",
-        "cryptosquid": "1.15.7:3"
+        "community": "1.15.7:5",
+        "community-beta": "1.15.7:5",
+        "cryptosquid": "1.15.7:5"
       },
       "replaces": "Buzzsprout, Libsyn",
       "short": "Self-hosted podcast hosting, built for the fediverse",
       "title": "Castopod",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://code.castopod.org/adaures/castopod",
       "website": "https://castopod.org/"
     },
@@ -2347,7 +2318,7 @@
         "GitHub"
       ],
       "id": "cert-warden",
-      "lastPush": "2026-12-11",
+      "lastPush": "2026-12-12",
       "license": "custom",
       "otherRepos": [],
       "packageId": "cert-warden",
@@ -2358,7 +2329,7 @@
       "replaces": "—",
       "short": null,
       "title": "Cert Warden",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/gregtwallace/certwarden"
     },
     "cesspool-pruned": {
@@ -2485,13 +2456,13 @@
         "https://github.com/Start9Labs/changedetection-startos"
       ],
       "registries": {
-        "start9": "0.71.2:0",
-        "start9-beta": "0.71.2:0"
+        "start9": "0.71.3:0",
+        "start9-beta": "0.71.3:0"
       },
       "replaces": "Visualping, Distill.io",
       "short": "Website change monitoring and notifications",
       "title": "ChangeDetection.io",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/dgtlmoon/changedetection.io",
       "website": "https://changedetection.io/"
     },
@@ -2899,7 +2870,7 @@
         "GitHub"
       ],
       "id": "crossbill",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-13",
       "license": "Apache-2.0",
       "otherRepos": [],
       "packageId": "crossbill",
@@ -2910,7 +2881,7 @@
       "replaces": "—",
       "short": "Crossbill Wallet (Bitcoin Blake2B) for StartOS",
       "title": "Crossbill",
-      "updated": "2026-12-07",
+      "updated": "2026-12-13",
       "upstreamRepo": "https://github.com/crossbill-wallet/crossbill"
     },
     "cryptpad": {
@@ -2934,13 +2905,13 @@
         "https://github.com/Start9Labs/cryptpad-startos"
       ],
       "registries": {
-        "start9": "2026.10.2:1",
-        "start9-beta": "2026.10.2:1"
+        "start9": "2026.10.2:2",
+        "start9-beta": "2026.10.2:2"
       },
       "replaces": "Google Docs, Microsoft 365",
       "short": "End-to-end encrypted collaborative office suite",
       "title": "CryptPad",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/cryptpad/cryptpad",
       "website": "https://cryptpad.org/"
     },
@@ -3213,6 +3184,26 @@
       "upstreamRepo": "https://github.com/Freika/dawarich",
       "website": "https://dawarich.app/"
     },
+    "deadhop-lnaddr": {
+      "added": "2026-12-15",
+      "categories": [],
+      "forges": [
+        "GitHub"
+      ],
+      "id": "deadhop-lnaddr",
+      "lastPush": "2026-12-14",
+      "license": "MIT",
+      "otherRepos": [],
+      "packageId": "deadhop-lnaddr",
+      "packageRepos": [
+        "https://github.com/deadhop/deadhop-lnaddr-startos"
+      ],
+      "registries": {},
+      "short": "deadhop lnaddr for StartOS",
+      "title": "deadhop lnaddr",
+      "updated": "2026-12-14",
+      "upstreamRepo": "https://github.com/deadhop/lnaddr"
+    },
     "deadhop-payments": {
       "added": "2026-11-30",
       "categories": [],
@@ -3220,7 +3211,7 @@
         "GitHub"
       ],
       "id": "deadhop-payments",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-14",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "deadhop-payments",
@@ -3231,7 +3222,7 @@
       "replaces": "Stripe, BitPay",
       "short": "deadhop payments for StartOS",
       "title": "deadhop payments",
-      "updated": "2026-12-07",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/deadhop/server"
     },
     "deckshare": {
@@ -3449,13 +3440,13 @@
         "https://github.com/Start9Labs/docuseal-startos"
       ],
       "registries": {
-        "start9": "3.4.2:1",
-        "start9-beta": "3.4.2:1"
+        "start9": "3.4.3:0",
+        "start9-beta": "3.4.3:0"
       },
       "replaces": "DocuSign",
       "short": "Open-source document signing platform",
       "title": "DocuSeal",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/docusealco/docuseal",
       "website": "https://www.docuseal.com/"
     },
@@ -3558,6 +3549,27 @@
       "updated": "2026-12-10",
       "upstreamRepo": "https://github.com/jgraph/drawio",
       "website": "https://www.drawio.com/"
+    },
+    "dvb-warppool": {
+      "added": "2026-12-15",
+      "categories": [],
+      "forges": [
+        "GitHub"
+      ],
+      "id": "dvb-warppool",
+      "lastPush": "2026-12-12",
+      "license": "AGPL-3.0",
+      "noBuild": true,
+      "otherRepos": [],
+      "packageId": "dvb-warppool",
+      "packageRepos": [
+        "https://github.com/dvb-projekt/warppool-startos"
+      ],
+      "registries": {},
+      "short": "StartOS package for dvb-WarpPool, an open-source solo Bitcoin mining pool. Developed at git.warppool.org/dvb-projekt/dvb-WarpPool (packaging/startos).",
+      "title": "dvb-WarpPool",
+      "updated": "2026-12-12",
+      "upstreamRepo": "https://git.warppool.org/dvb-projekt/dvb-WarpPool"
     },
     "dvinyl": {
       "added": "2026-12-11",
@@ -4006,6 +4018,33 @@
       "updated": "2026-10-08",
       "upstreamRepo": "https://github.com/DigiMonk73/Empires"
     },
+    "endurain": {
+      "added": "2026-12-15",
+      "categories": [
+        "Files and Productivity"
+      ],
+      "iconSource": {
+        "icon": "blake3/jld26truds47oowsc6rqswh4mtm2ih2xliuvsnwbeb3hw42gollq.svg",
+        "registry": "atoll"
+      },
+      "id": "endurain",
+      "license": "AGPL-3.0",
+      "long": "Import workouts, keep your photos and follow your progress. External maps and place names are optional.",
+      "otherRepos": [],
+      "packageId": "endurain",
+      "packageRepos": [
+        "https://github.com/bobodread876/endurain-startos"
+      ],
+      "registries": {
+        "atoll": "0.21.2:0"
+      },
+      "replaces": "Strava, Garmin Connect",
+      "short": "Personal fitness and activity archive",
+      "title": "Endurain",
+      "updated": "2026-12-14",
+      "upstreamRepo": "https://github.com/endurain-project/endurain",
+      "website": "https://endurain.com/"
+    },
     "erpnext": {
       "added": "2026-11-20",
       "categories": [
@@ -4204,12 +4243,12 @@
         "https://github.com/spacesops/findme-startos"
       ],
       "registries": {
-        "spacesops": "0.1.2:0"
+        "spacesops": "0.1.2:1"
       },
       "replaces": "—",
       "short": "Look up Spaces protocol handles from your own server",
       "title": "FindMe",
-      "updated": "2026-11-25",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/spacesops/atfindme",
       "website": "https://github.com/spacesops/atfindme"
     },
@@ -4232,13 +4271,13 @@
         "https://github.com/Start9Labs/firefly-iii-startos"
       ],
       "registries": {
-        "start9": "6.7.17:1",
-        "start9-beta": "6.7.17:1"
+        "start9": "6.7.18:0",
+        "start9-beta": "6.7.18:0"
       },
       "replaces": "YNAB, Quicken",
       "short": "Double-entry personal finance manager",
       "title": "Firefly III",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/firefly-iii/firefly-iii",
       "website": "https://firefly-iii.org/"
     },
@@ -4249,7 +4288,7 @@
         "GitHub"
       ],
       "id": "fleet-manager",
-      "lastPush": "2026-12-11",
+      "lastPush": "2026-12-12",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "fleet-manager",
@@ -4260,7 +4299,7 @@
       "replaces": "—",
       "short": "StartOS package for Manifold Fleet Manager (FMan)",
       "title": "Fleet Manager",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/fedibtc/manifold"
     },
     "flowee": {
@@ -4442,13 +4481,13 @@
         "https://github.com/Start9Labs/frappe-helpdesk-startos"
       ],
       "registries": {
-        "start9": "16.3.0:1",
-        "start9-beta": "16.3.0:1"
+        "start9": "16.3.0:2",
+        "start9-beta": "16.3.0:2"
       },
       "replaces": "Zendesk, Freshdesk",
       "short": "Customer support ticketing with an email inbox and knowledge base",
       "title": "Frappe Helpdesk",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/frappe/helpdesk",
       "website": "https://frappe.io/helpdesk"
     },
@@ -4559,6 +4598,33 @@
       "updated": "2026-11-24",
       "upstreamRepo": "https://github.com/sparrowwallet/frigate",
       "website": "https://github.com/sparrowwallet/frigate"
+    },
+    "frigate-nvr": {
+      "added": "2026-12-15",
+      "categories": [
+        "Media"
+      ],
+      "iconSource": {
+        "icon": "blake3/gjtpiutpqg2uu2zbichstlfwovencr5syihqelwbg3tim7ef4gxq.svg",
+        "registry": "atoll"
+      },
+      "id": "frigate-nvr",
+      "license": "MIT",
+      "long": "Watch live streams and review recordings on your server. Choose service storage or a shared volume for video.",
+      "otherRepos": [],
+      "packageId": "frigate-nvr",
+      "packageRepos": [
+        "https://github.com/bobodread876/frigate-nvr-startos"
+      ],
+      "registries": {
+        "atoll": "0.18.4:1"
+      },
+      "replaces": "Ring Protect, Nest Aware",
+      "short": "Local video recorder for IP cameras",
+      "title": "Frigate NVR",
+      "updated": "2026-12-14",
+      "upstreamRepo": "https://github.com/blakeblackshear/frigate",
+      "website": "https://frigate.video/"
     },
     "frigate-sha256-companion": {
       "added": "2026-11-20",
@@ -4740,7 +4806,7 @@
         "GitHub"
       ],
       "id": "fulcrum~twentyonelife",
-      "lastPush": "2026-12-06",
+      "lastPush": "2026-12-12",
       "license": "GPL-3.0-only",
       "otherRepos": [],
       "packageId": "fulcrum",
@@ -4751,7 +4817,7 @@
       "replaces": "—",
       "short": "StartOS .s9pk for Shulcrum, a BLAKE2b-PoW Electrum server for Bitcoin Blake2b (BitcoinB2B)",
       "title": "Shulcrum",
-      "updated": "2026-12-06",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/TwentyOneLife/Shulcrum"
     },
     "garage": {
@@ -5251,7 +5317,7 @@
         "GitHub"
       ],
       "id": "headscale~fljlk",
-      "lastPush": "2026-12-11",
+      "lastPush": "2026-12-13",
       "license": "BSD-3-Clause",
       "noBuild": true,
       "otherRepos": [],
@@ -5263,7 +5329,7 @@
       "replaces": "Tailscale",
       "short": "StartOS service package for Headscale, a self-hosted Tailscale control server",
       "title": "Headscale",
-      "updated": "2026-12-11",
+      "updated": "2026-12-13",
       "upstreamRepo": "https://github.com/juanfont/headscale"
     },
     "helipad": {
@@ -5580,13 +5646,13 @@
         "https://github.com/Start9-Community/hoseki-sentinel-startos"
       ],
       "registries": {
-        "community": "1.5.0:0",
-        "community-beta": "1.5.0:0"
+        "community": "1.5.1:0",
+        "community-beta": "1.5.1:0"
       },
       "replaces": "Koinly, CoinTracker",
       "short": "Privacy-first Bitcoin accounting for your stack",
       "title": "Bitcoin Control Center",
-      "updated": "2026-12-08",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
       "website": "https://www.bitcoincontrolcenter.com/"
     },
@@ -5597,7 +5663,7 @@
         "GitHub"
       ],
       "id": "hyperframes",
-      "lastPush": "2026-12-10",
+      "lastPush": "2026-12-14",
       "license": "Apache-2.0",
       "otherRepos": [],
       "packageId": "hyperframes",
@@ -5608,7 +5674,7 @@
       "replaces": "—",
       "short": "Turns HTML, CSS and animations into MP4 video, from a CLI or an AI agent",
       "title": "HyperFrames",
-      "updated": "2026-12-10",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/heygen-com/hyperframes"
     },
     "hypermind": {
@@ -5708,13 +5774,13 @@
         "https://github.com/Start9Labs/immich-startos"
       ],
       "registries": {
-        "start9": "3.4.1:3",
-        "start9-beta": "3.4.1:3"
+        "start9": "3.4.1:4",
+        "start9-beta": "3.4.1:4"
       },
       "replaces": "Google Photos, iCloud Photos",
       "short": "High-performance self-hosted photo and video management",
       "title": "Immich",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/immich-app/immich",
       "website": "https://immich.app/"
     },
@@ -5894,12 +5960,12 @@
         "https://github.com/Start9Labs/jam-v2-startos"
       ],
       "registries": {
-        "start9-beta": "2.0.0-beta.4:2"
+        "start9-beta": "2.0.0-beta.4:3"
       },
       "replaces": "—",
       "short": "CoinJoin wallet powered by JoinMarket",
       "title": "Jam V2",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/joinmarket-webui/jam",
       "website": "https://jamapp.org/"
     },
@@ -5910,7 +5976,7 @@
         "GitHub"
       ],
       "id": "jam-xbt",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-12",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "jam-xbt",
@@ -5921,7 +5987,7 @@
       "replaces": "—",
       "short": "JoinMarket XBT (Jam) for StartOS: CoinJoin on the Bitcoin BLAKE2b chain",
       "title": "JoinBlaket",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/Kilombino/joinblaket"
     },
     "jellyfin": {
@@ -6365,6 +6431,33 @@
       "updated": "2026-01-09",
       "upstreamRepo": "https://github.com/keycloak/keycloak"
     },
+    "kiln": {
+      "added": "2026-12-15",
+      "categories": [
+        "Developer Tools"
+      ],
+      "iconSource": {
+        "icon": "blake3/4xz5dzryfcua7ojtpjhrgahqljb63lgmde7a7ylfcwztorre5rrq.svg",
+        "registry": "paulscode"
+      },
+      "id": "kiln",
+      "license": "MIT",
+      "long": "Kiln turns this server into a build node for its own CPU architecture. Multi-architecture container builds, StartOS packages included, normally compile the foreign architecture under emulation, which is many times slower than native. Add this server to a docker buildx builder on your workstation and those builds run here on real hardware instead, with the build cache kept warm between builds. Nothing changes in your projects: docker buildx build and start-cli s9pk pack work as before. Workstations connect over mutual TLS, each with its own certificate that you issue and revoke in the dashboard. The dashboard shows running builds with their logs, build history and how much disk the cache uses, and lets you cap the CPU and memory builds may take, or pause them, so they never starve the other services on this server. Install Kiln on one server of each architecture (x86_64, aarch64, riscv64) to build every StartOS architecture natively. riscv64 support has not been tested on real hardware yet; reports are welcome.",
+      "otherRepos": [],
+      "packageId": "kiln",
+      "packageRepos": [
+        "https://github.com/paulscode/kiln"
+      ],
+      "registries": {
+        "paulscode": "0.1.0:0"
+      },
+      "replaces": "Docker Build Cloud",
+      "short": "A native build node for docker buildx and StartOS packaging",
+      "title": "Kiln",
+      "updated": "2026-12-13",
+      "upstreamRepo": "https://github.com/paulscode/kiln",
+      "website": "https://github.com/paulscode/kiln"
+    },
     "kilojoin": {
       "added": "2026-11-20",
       "categories": [],
@@ -6428,13 +6521,13 @@
         "https://github.com/Start9-Community/kimai-startos"
       ],
       "registries": {
-        "community": "2.70.1:2",
-        "community-beta": "2.70.1:2"
+        "community": "2.74.0:0",
+        "community-beta": "2.74.0:0"
       },
       "replaces": "Toggl Track, Harvest",
       "short": "Self-hosted time tracking",
       "title": "Kimai",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/kimai/kimai",
       "website": "https://www.kimai.org/"
     },
@@ -6458,13 +6551,13 @@
         "https://github.com/Start9-Community/kindle-bitcoin-display-startos"
       ],
       "registries": {
-        "community": "1.3.0:1",
-        "community-beta": "1.3.0:1"
+        "community": "1.5.0:0",
+        "community-beta": "1.5.0:0"
       },
       "replaces": "—",
       "short": "Bitcoin status display for jailbroken Kindle e-readers",
       "title": "Kindle Bitcoin Display",
-      "updated": "2026-11-27",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/dennisreimann/kindle-display",
       "website": "https://d11n.net/kindle-status-display.html"
     },
@@ -6532,12 +6625,12 @@
         "https://github.com/paulscode/knots-blake2b-startos"
       ],
       "registries": {
-        "paulscode": "29.5.1:1"
+        "paulscode": "29.5.1:2"
       },
       "replaces": "—",
       "short": "A Bitcoin Knots node on the BLAKE2b chain, pruned so it fits alongside another",
       "title": "Bitcoin Knots (BLAKE2b) Companion",
-      "updated": "2026-12-01",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/bitcoinknots/bitcoin",
       "website": "https://bitcoinknots.org/"
     },
@@ -6679,13 +6772,13 @@
         "https://github.com/Start9-Community/lawallet-startos"
       ],
       "registries": {
-        "community": "2.11.0:0",
-        "community-beta": "2.11.0:0"
+        "community": "2.12.0:0",
+        "community-beta": "2.12.0:0"
       },
       "replaces": "Strike, Wallet of Satoshi",
       "short": "Lightning Address platform with Nostr Wallet Connect",
       "title": "LaWallet NWC",
-      "updated": "2026-12-01",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/lawalletio/lawallet-nwc",
       "website": "https://lawallet.io/"
     },
@@ -6795,7 +6888,7 @@
       "replaces": "—",
       "short": "A Lightning Network node for the Bitcoin BLAKE2b chain, forked from LND",
       "title": "Lightning Fork",
-      "updated": "2026-12-06",
+      "updated": "2026-12-13",
       "upstreamRepo": "https://github.com/paulscode/lightning-fork",
       "website": "https://github.com/paulscode/lightning-fork"
     },
@@ -6817,13 +6910,13 @@
         "https://github.com/Start9-Community/lightning-identity-startos"
       ],
       "registries": {
-        "community": "0.1.5:0",
-        "community-beta": "0.1.5:0"
+        "community": "0.2.0:0",
+        "community-beta": "0.2.0:0"
       },
       "replaces": "—",
       "short": "Lightning Addresses, NIP-05 names, and Nostr Wallet Connect for your LND node.",
       "title": "Lightning Identity",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos",
       "website": "https://github.com/Start9-Community/lightning-identity-startos"
     },
@@ -6917,7 +7010,7 @@
         "GitHub"
       ],
       "id": "lijox-adapter",
-      "lastPush": "2026-12-11",
+      "lastPush": "2026-12-12",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "lijox-adapter",
@@ -6928,7 +7021,7 @@
       "replaces": "—",
       "short": "Turns an LND node into a LIJOX Lightning service provider (pre-release)",
       "title": "LIJOX Adapter",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/dav1dpgit/lijox-lnd-adapter"
     },
     "linkding": {
@@ -6979,13 +7072,13 @@
         "https://github.com/Start9Labs/linkwarden-startos"
       ],
       "registries": {
-        "start9": "2.17.0:1",
-        "start9-beta": "2.17.0:1"
+        "start9": "2.17.0:2",
+        "start9-beta": "2.17.0:2"
       },
       "replaces": "Raindrop.io, Pocket",
       "short": "Self-hosted, collaborative bookmark manager with link archiving (screenshots, PDFs, readability) and full-text search.",
       "title": "Linkwarden",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/linkwarden/linkwarden",
       "website": "https://linkwarden.app/"
     },
@@ -7133,7 +7226,7 @@
         "GitHub"
       ],
       "id": "lnd~dav1dpgit",
-      "lastPush": "2026-12-11",
+      "lastPush": "2026-12-12",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "lnd",
@@ -7144,7 +7237,7 @@
       "replaces": "—",
       "short": null,
       "title": "LND (Terminus)",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/lightningnetwork/lnd"
     },
     "magicwormholerelay": {
@@ -7241,13 +7334,13 @@
         "https://github.com/Start9-Community/manifold-fedimint-guardian-startos"
       ],
       "registries": {
-        "community": "0.1.24:0",
+        "community": "0.1.25:0",
         "community-beta": "0.1.25:0"
       },
       "replaces": "—",
       "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
       "title": "Manifold Fedimint Guardian",
-      "updated": "2026-12-09",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/fedibtc/manifold",
       "website": "https://manifold.fedi.xyz/"
     },
@@ -7343,13 +7436,13 @@
         "https://github.com/Start9Labs/mattermost-startos"
       ],
       "registries": {
-        "start9": "12.1.1:2",
-        "start9-beta": "12.1.1:2"
+        "start9": "12.1.1:3",
+        "start9-beta": "12.1.1:3"
       },
       "replaces": "Slack, Microsoft Teams",
       "short": "Open source team collaboration and messaging platform",
       "title": "Mattermost",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/mattermost/mattermost",
       "website": "https://mattermost.com/"
     },
@@ -7404,7 +7497,7 @@
         "GitHub"
       ],
       "id": "mealie",
-      "lastPush": "2026-12-03",
+      "lastPush": "2026-12-13",
       "license": "AGPL-3.0",
       "otherRepos": [],
       "packageId": "mealie",
@@ -7415,7 +7508,7 @@
       "replaces": "Paprika",
       "short": "Mealie on StartOS 0.4 — self-hosted recipe manager, meal planner, and shopping list with an optional built-in OAuth MCP connector",
       "title": "Mealie",
-      "updated": "2026-12-03",
+      "updated": "2026-12-13",
       "upstreamRepo": "https://github.com/mealie-recipes/mealie"
     },
     "memos": {
@@ -7505,7 +7598,7 @@
         "GitHub"
       ],
       "id": "mempool-kilombino",
-      "lastPush": "2026-12-04",
+      "lastPush": "2026-12-13",
       "license": "AGPL",
       "otherRepos": [],
       "packageId": "mempool-kilombino",
@@ -7516,7 +7609,7 @@
       "replaces": "—",
       "short": "StartOS package of Mempool Kilombino: the mempool.kilombino.com explorer for the Bitcoin BLAKE2b chain, with the nodes world map",
       "title": "Mempool Kilombino",
-      "updated": "2026-12-04",
+      "updated": "2026-12-13",
       "upstreamRepo": "https://github.com/Kilombino/mempool-bip110"
     },
     "mempool-pruned": {
@@ -7594,7 +7687,7 @@
       ],
       "registries": {
         "community": "2026.12.8:1",
-        "community-beta": "2026.12.8:1"
+        "community-beta": "2026.12.14:0"
       },
       "replaces": "4K Video Downloader",
       "short": "Web-based YouTube and more video downloader",
@@ -7623,13 +7716,13 @@
         "https://github.com/Start9Labs/minecraft-startos"
       ],
       "registries": {
-        "start9": "26.4:2",
-        "start9-beta": "26.4:2"
+        "start9": "26.4:3",
+        "start9-beta": "26.4:3"
       },
       "replaces": "Minecraft Realms",
       "short": "Java Edition Minecraft server with web-based management",
       "title": "Minecraft Server",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/itzg/docker-minecraft-server",
       "website": "https://www.minecraft.net/"
     },
@@ -7911,7 +8004,7 @@
         "GitHub"
       ],
       "id": "mrr-command-center",
-      "lastPush": "2026-12-08",
+      "lastPush": "2026-12-14",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "mrr-command-center",
@@ -7922,7 +8015,7 @@
       "replaces": "—",
       "short": "StartOS package of MRR Command Center: rent BLAKE2b hashrate on MiningRigRentals by hand and audit it against your DATUM gateway",
       "title": "MRR Command Center",
-      "updated": "2026-12-08",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/Kilombino/mrr-command-center"
     },
     "multi-scrobbler": {
@@ -7976,13 +8069,13 @@
         "https://github.com/Start9Labs/n8n-startos"
       ],
       "registries": {
-        "start9": "3.5.6:1",
-        "start9-beta": "3.5.6:1"
+        "start9": "3.5.8:0",
+        "start9-beta": "3.5.8:0"
       },
       "replaces": "Zapier, Make",
       "short": "Self-hosted workflow automation with AI",
       "title": "n8n",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/n8n-io/n8n",
       "website": "https://n8n.io/"
     },
@@ -8221,13 +8314,13 @@
         "https://github.com/Start9Labs/nextexplorer-startos"
       ],
       "registries": {
-        "start9": "4.0.1:4",
-        "start9-beta": "4.0.1:4"
+        "start9": "4.0.1:5",
+        "start9-beta": "4.0.1:5"
       },
       "replaces": "Google Drive, Dropbox",
       "short": "Browse, preview, and share your files from a browser",
       "title": "NextExplorer",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/nxzai/NextExplorer",
       "website": "https://explorer.nxz.ai/"
     },
@@ -8332,6 +8425,27 @@
       "updated": "2026-07-02",
       "upstreamRepo": "https://github.com/Start9Labs/hello-world"
     },
+    "nod": {
+      "added": "2026-12-15",
+      "categories": [],
+      "forges": [
+        "GitHub"
+      ],
+      "id": "nod",
+      "lastPush": "2026-12-14",
+      "license": "Apache-2.0",
+      "noBuild": true,
+      "otherRepos": [],
+      "packageId": "nod",
+      "packageRepos": [
+        "https://github.com/13Homer13/nod-startos"
+      ],
+      "registries": {},
+      "short": null,
+      "title": "Nod",
+      "updated": "2026-12-14",
+      "upstreamRepo": "https://github.com/n8n-io/nod"
+    },
     "node-red": {
       "added": "2026-11-20",
       "categories": [
@@ -8382,14 +8496,14 @@
         "https://github.com/Start9-Community/nomadnet-startos"
       ],
       "registries": {
-        "community": "1.5.2:2",
-        "community-beta": "1.5.2:2",
-        "cryptosquid": "1.5.2:3"
+        "community": "1.5.2:3",
+        "community-beta": "1.5.2:3",
+        "cryptosquid": "1.5.2:5"
       },
       "replaces": "—",
       "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
       "title": "Nomad Network",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/markqvist/NomadNet",
       "website": "https://reticulum.network/"
     },
@@ -8521,13 +8635,13 @@
         "https://github.com/Start9-Community/nutcracker-startos"
       ],
       "registries": {
-        "community": "0.22.1:7",
-        "community-beta": "0.22.1:7"
+        "community": "0.22.1:8",
+        "community-beta": "0.22.1:8"
       },
       "replaces": "—",
       "short": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",
       "title": "Nutcracker",
-      "updated": "2026-12-02",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/cashubtc/nutshell",
       "website": "https://cashu.space/"
     },
@@ -8547,12 +8661,12 @@
         "https://github.com/bobodread876/nutcracker-startos"
       ],
       "registries": {
-        "atoll": "0.22.1:10"
+        "atoll": "0.22.1:11"
       },
       "replaces": "—",
       "short": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",
       "title": "Nutcracker",
-      "updated": "2026-12-02",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/cashubtc/nutshell",
       "website": "https://cashu.space/"
     },
@@ -8804,13 +8918,13 @@
         "https://github.com/Start9-Community/openclaw-startos"
       ],
       "registries": {
-        "community": "2026.12.4:0",
-        "community-beta": "2026.12.4:0"
+        "community": "2026.12.10:0",
+        "community-beta": "2026.12.10:0"
       },
       "replaces": "ChatGPT",
       "short": "Personal AI assistant that runs on your own server",
       "title": "OpenClaw",
-      "updated": "2026-12-08",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/openclaw/openclaw",
       "website": "https://github.com/openclaw/openclaw"
     },
@@ -8976,19 +9090,19 @@
       },
       "id": "outcrop",
       "license": "MIT",
-      "long": "Outcrop runs Qwen3.8-Flash-Next (125B parameters) through the Strata engine, on a Quadro M6000 24 GB or Tesla M40 24 GB (x86-64), or on an NVIDIA GB10 with 128 GB of unified memory (DGX Spark, ASUS Ascent GX10 and similar). It serves it to your apps on your home network with the OpenAI, Anthropic and Ollama APIs, each app with its own access token. A web console shows what it is doing, lets you chat with it, and manages it all. The first start downloads about 110 to 170 GB of model files (about 85 GB on a GB10). An M6000 or M40 needs the NVIDIA driver from startos-nvidia-legacy; a GB10 uses the driver StartOS includes.",
+      "long": "Outcrop runs Qwen3.8-Flash-Next (125B parameters) through the Strata engine, on a Quadro M6000 24 GB or Tesla M40 24 GB (x86-64), or on an NVIDIA GB10 with 128 GB of unified memory (DGX Spark, ASUS Ascent GX10 and similar); on an M6000 or M40 also Qwen4-35B-A3B, through llama.cpp, and on a GB10 also DeepSeek-V4.1-Flash. It serves them to your apps on your home network with the OpenAI, Anthropic and Ollama APIs, each app with its own access token. A web console shows what it is doing, lets you chat with them, and manages it all. The first start downloads the first preset’s model, about 75 to 92 GB, and each other preset’s when it is first chosen. An M6000 or M40 needs the NVIDIA driver from startos-nvidia-legacy; a GB10 uses the driver StartOS includes.",
       "otherRepos": [],
       "packageId": "outcrop",
       "packageRepos": [
         "https://github.com/paulscode/outcrop"
       ],
       "registries": {
-        "paulscode": "0.2.2:0"
+        "paulscode": "0.3.0:1"
       },
       "replaces": "ChatGPT",
       "short": "A capable LLM on budget, upgradable hardware",
       "title": "Outcrop",
-      "updated": "2026-12-08",
+      "updated": "2026-12-13",
       "upstreamRepo": "https://github.com/paulscode/outcrop",
       "website": "https://github.com/paulscode/outcrop"
     },
@@ -9233,7 +9347,7 @@
         "GitHub"
       ],
       "id": "paperclip-wallet",
-      "lastPush": "2026-12-10",
+      "lastPush": "2026-12-14",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "paperclip-wallet",
@@ -9245,7 +9359,7 @@
       "short": "Paperclip XBT wallet beta package for StartOS 0.4 with bundled pruned-node adapter",
       "stage": "Beta",
       "title": "Paperclip Wallet Beta",
-      "updated": "2026-12-10",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/connorslab/paperclip-wallet-app"
     },
     "paperless-ngx": {
@@ -9325,12 +9439,12 @@
         "https://github.com/bobodread876/paseo-startos"
       ],
       "registries": {
-        "atoll": "0.21.1:0"
+        "atoll": "0.21.3:0"
       },
       "replaces": "—",
       "short": "Run coding agents on your server, from anywhere",
       "title": "Paseo",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/getpaseo/paseo",
       "website": "https://paseo.sh/"
     },
@@ -9469,7 +9583,7 @@
       ],
       "iconSource": {
         "icon": "blake3/tubcpx4o4egou5a5xok32pfm3tydcqksqlwjnut3v62imi64ygoa.svg",
-        "registry": "community"
+        "registry": "start9"
       },
       "id": "phoenixd",
       "license": "MIT",
@@ -9477,16 +9591,16 @@
       "otherRepos": [],
       "packageId": "phoenixd",
       "packageRepos": [
-        "https://github.com/Start9-Community/phoenixd-startos"
+        "https://github.com/Start9Labs/phoenixd-startos"
       ],
       "registries": {
-        "community": "0.9.2:5",
-        "community-beta": "0.9.2:5"
+        "start9": "0.9.3:0",
+        "start9-beta": "0.9.3:0"
       },
       "replaces": "—",
       "short": "Lightning backend for Phoenix Wallet",
       "title": "phoenixd",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/ACINQ/phoenixd",
       "website": "https://phoenix.acinq.co/server/"
     },
@@ -9581,13 +9695,13 @@
         "https://github.com/Start9Labs/pocket-id-startos"
       ],
       "registries": {
-        "start9": "3.0.0:0",
-        "start9-beta": "3.0.0:0"
+        "start9": "3.1.0:0",
+        "start9-beta": "3.1.0:0"
       },
       "replaces": "Okta, Auth0",
       "short": "A simple OIDC provider that lets users sign in with passkeys",
       "title": "Pocket ID",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/pocket-id/pocket-id",
       "website": "https://pocket-id.org/"
     },
@@ -9611,13 +9725,13 @@
         "https://github.com/Start9-Community/pogolo-startos"
       ],
       "registries": {
-        "community": "1.1.7:0",
-        "community-beta": "1.1.7:0"
+        "community": "1.8.0:0",
+        "community-beta": "1.8.0:0"
       },
       "replaces": "—",
       "short": "Solo, db-less Bitcoin mining pool for your LAN",
       "title": "pogolo",
-      "updated": "2026-11-23",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/0xf0xx0/pogolo",
       "website": "https://github.com/0xf0xx0/pogolo"
     },
@@ -9698,13 +9812,13 @@
         "https://github.com/Start9Labs/primal-web-startos"
       ],
       "registries": {
-        "start9": "3.0.133:1",
-        "start9-beta": "3.0.133:1"
+        "start9": "3.0.134:0",
+        "start9-beta": "3.0.134:0"
       },
       "replaces": "—",
       "short": "Fast, polished web client for the Nostr protocol",
       "title": "Primal",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/PrimalHQ/primal-web-app",
       "website": "https://primal.net/"
     },
@@ -9751,12 +9865,12 @@
         "https://github.com/Start9-Community/project-nomad-startos"
       ],
       "registries": {
-        "community-beta": "1.35.2:0"
+        "community-beta": "1.35.2:1"
       },
       "replaces": "Prepper Disk, Doom Box",
       "short": "Offline knowledge, education and AI server",
       "title": "Project NOMAD",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/Crosstalk-Solutions/project-nomad",
       "website": "https://www.projectnomad.us/"
     },
@@ -9828,13 +9942,13 @@
         "https://github.com/Start9Labs/prowlarr-startos"
       ],
       "registries": {
-        "start9": "3.1.0.5799:2",
-        "start9-beta": "3.1.0.5799:2"
+        "start9": "3.1.0.5799:3",
+        "start9-beta": "3.1.0.5799:3"
       },
       "replaces": "—",
       "short": "Indexer manager for Sonarr, Radarr and other media apps",
       "title": "Prowlarr",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/Prowlarr/Prowlarr",
       "website": "https://prowlarr.com/"
     },
@@ -10190,6 +10304,27 @@
       "upstreamRepo": "https://github.com/smolcars/rbitcoin-space",
       "website": "https://rbitcoin.space/"
     },
+    "rbitcoin-space-testnet-faucet": {
+      "added": "2026-12-15",
+      "categories": [],
+      "forges": [
+        "GitHub"
+      ],
+      "id": "rbitcoin-space-testnet-faucet",
+      "lastPush": "2026-12-13",
+      "license": "MIT",
+      "noBuild": true,
+      "otherRepos": [],
+      "packageId": "rbitcoin-space-testnet-faucet",
+      "packageRepos": [
+        "https://github.com/remcoros/rbitcoin-space-testnet-faucet-startos"
+      ],
+      "registries": {},
+      "short": "StartOS wrapper for the rbitcoin.space Testnet5 explorer and faucet with an isolated Rust signer.",
+      "title": "rbitcoin.space Testnet5 Faucet",
+      "updated": "2026-12-13",
+      "upstreamRepo": "https://github.com/remcoros/rbitcoin-space"
+    },
     "rbitcoin-space-testnet5": {
       "added": "2026-12-01",
       "categories": [],
@@ -10231,13 +10366,13 @@
         "https://github.com/remcoros/rbitcoin-startos"
       ],
       "registries": {
-        "testnet4": "0.10.2:0"
+        "testnet4": "0.10.2:1"
       },
       "replaces": "—",
       "short": "Experimental Bitcoin Testnet5 full node",
       "stage": "Experimental",
       "title": "rbitcoin Testnet5",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
       "website": "https://github.com/rbitcoin-org/rbitcoin"
     },
@@ -10270,6 +10405,31 @@
       "updated": "2026-12-11",
       "upstreamRepo": "https://github.com/privkeyio/readstr",
       "website": "https://github.com/privkeyio/readstr"
+    },
+    "reticulum": {
+      "added": "2026-12-15",
+      "categories": [],
+      "iconSource": {
+        "icon": "blake3/tbsqc3tkpdycbvtpgmt4mydfcqty2gfqilumpatrc2kmx3muwhoq.png",
+        "registry": "cryptosquid"
+      },
+      "id": "reticulum",
+      "license": "Reticulum License",
+      "long": "Reticulum is the cryptography-based networking stack for building local and wide-area networks with readily available hardware, working even over very high latency and extremely low bandwidth links. It is self-configuring, encrypted and resilient. Reticulum Network runs it as your server’s hub: it connects to the peers you choose or discovers them, carries the traffic of Reticulum apps such as RRC Hub and Nomad Network, and gives any service on your server a Reticulum address so your other servers can reach it over Reticulum alone.",
+      "otherRepos": [],
+      "packageId": "reticulum",
+      "packageRepos": [
+        "https://github.com/The-Cryptosquid/reticulum-startos"
+      ],
+      "registries": {
+        "cryptosquid": "1.6.2:4"
+      },
+      "replaces": "—",
+      "short": "Encrypted mesh networking hub: link your servers and their services over Reticulum",
+      "title": "Reticulum Network",
+      "updated": "2026-12-14",
+      "upstreamRepo": "https://github.com/markqvist/Reticulum",
+      "website": "https://reticulum.network/"
     },
     "reticulum-meshchat": {
       "added": "2026-11-20",
@@ -10477,13 +10637,13 @@
         "https://github.com/Start9-Community/route96-startos"
       ],
       "registries": {
-        "community": "0.8.1:0",
-        "community-beta": "0.8.1:0"
+        "community": "0.8.1:1",
+        "community-beta": "0.8.1:1"
       },
       "replaces": "—",
       "short": "Blossom media server for Nostr",
       "title": "route96 (Blossom)",
-      "updated": "2026-11-27",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/v0l/route96",
       "website": "https://github.com/v0l/route96"
     },
@@ -10536,23 +10696,26 @@
       "categories": [],
       "iconSource": {
         "icon": "blake3/f42krkidwyf73xrowjt5exntuqqnm7nj7whxyl6qmgrnjj6tevnq.png",
-        "registry": "cryptosquid"
+        "registry": "community-beta"
       },
       "id": "rrc-hub",
       "license": "MIT",
-      "long": "Host always-on community channels on the Reticulum mesh network. People join your rooms from Ratspeak, Nomad Network and other Reticulum Relay Chat (RRC) clients, over the internet or off-grid links. Create rooms with topics and passwords, and choose who can moderate, talk or is banned, all from StartOS actions.",
-      "otherRepos": [],
-      "packageId": "rrc-hub",
-      "packageRepos": [
+      "long": "Host always-on community channels on the Reticulum mesh network. People join your rooms from Ratspeak, Nomad Network and other Reticulum Relay Chat (RRC) clients. Create rooms with topics and passwords, and choose who can moderate, talk or is banned, all from StartOS actions.",
+      "otherRepos": [
         "https://github.com/The-Cryptosquid/rrc-hub-startos"
       ],
+      "packageId": "rrc-hub",
+      "packageRepos": [
+        "https://github.com/Start9-Community/rrc-hub-startos"
+      ],
       "registries": {
-        "cryptosquid": "0.3.2:2"
+        "community-beta": "0.3.2:3",
+        "cryptosquid": "0.3.2:4"
       },
       "replaces": "—",
       "short": "Group chat rooms for the Reticulum network",
       "title": "RRC Hub: Reticulum Community Channels",
-      "updated": "2026-12-10",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/kc1awv/rrcd",
       "website": "https://rrc.kc1awv.net/"
     },
@@ -10784,7 +10947,7 @@
         "GitHub"
       ],
       "id": "scruple",
-      "lastPush": "2026-12-11",
+      "lastPush": "2026-12-15",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "scruple",
@@ -10794,7 +10957,7 @@
       "registries": {},
       "short": "StartOS service package for Scruple (XSL) - node, wallet, GUI, and LAN mining pool",
       "title": "Scruple",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/scruple-money/scruple"
     },
     "searxng": {
@@ -10816,13 +10979,13 @@
         "https://github.com/Start9Labs/searxng-startos"
       ],
       "registries": {
-        "start9": "2026.11.14:1",
-        "start9-beta": "2026.11.14:1"
+        "start9": "2026.12.1:0",
+        "start9-beta": "2026.12.1:0"
       },
       "replaces": "Google Search",
       "short": "Privacy-preserving internet metasearch engine.",
       "title": "SearXNG",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/searxng/searxng",
       "website": "https://docs.searxng.org/"
     },
@@ -11124,13 +11287,13 @@
         "https://github.com/Start9-Community/simplex-websocket-bridge-startos"
       ],
       "registries": {
-        "community": "7.1.5:0",
-        "community-beta": "7.1.5:0"
+        "community": "7.1.7:0",
+        "community-beta": "7.1.7:0"
       },
       "replaces": "—",
       "short": "A Websocket bridge to the SimpleX messaging network",
       "title": "SimpleX Websocket Bridge",
-      "updated": "2026-12-02",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/simplex-chat/simplex-chat",
       "website": "https://simplex.chat/"
     },
@@ -11163,7 +11326,7 @@
         "GitHub"
       ],
       "id": "slskd",
-      "lastPush": "2026-12-11",
+      "lastPush": "2026-12-14",
       "license": "AGPL-3.0",
       "otherRepos": [],
       "packageId": "slskd",
@@ -11174,7 +11337,7 @@
       "replaces": "—",
       "short": null,
       "title": "slskd",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/slskd/slskd"
     },
     "slskdn": {
@@ -11324,13 +11487,13 @@
         "https://github.com/Start9Labs/sonarr-startos"
       ],
       "registries": {
-        "start9": "4.0.20.3014:15",
-        "start9-beta": "4.0.20.3014:15"
+        "start9": "4.0.20.3014:16",
+        "start9-beta": "4.0.20.3014:16"
       },
       "replaces": "—",
       "short": "Automatically find, download, and organize TV shows",
       "title": "Sonarr",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/Sonarr/Sonarr",
       "website": "https://sonarr.tv/"
     },
@@ -11392,12 +11555,12 @@
         "https://github.com/horologger/spaces-startos"
       ],
       "registries": {
-        "spacesops": "0.5.0:4"
+        "spacesops": "0.5.0:5"
       },
       "replaces": "—",
       "short": "Sovereign Bitcoin identities.",
       "title": "Spaces",
-      "updated": "2026-11-25",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/spacesops/spaced",
       "website": "https://spacesprotocol.org/"
     },
@@ -11534,13 +11697,13 @@
         "https://github.com/Start9-Community/specter-startos"
       ],
       "registries": {
-        "community": "2.4.0:0",
-        "community-beta": "2.4.0:0"
+        "community": "2.5.0:0",
+        "community-beta": "2.5.0:0"
       },
       "replaces": "—",
       "short": "A Bitcoin wallet UI focused on multisig and hardware wallet workflows.",
       "title": "Specter",
-      "updated": "2026-12-01",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/cryptoadvance/specter-desktop",
       "website": "https://specter.solutions/"
     },
@@ -11553,18 +11716,20 @@
       },
       "id": "splash-monitor-agent",
       "license": "MIT",
-      "long": "The local agent for Splash Monitor. It finds the miners on the networks you choose, reads them once a minute and sends the readings to your Monitor account, whichever pool they mine on. It is read-only: it never logs in to a miner, never asks for miner passwords and never changes a setting. It opens no ports; it only connects out to monitor.splashpool.us.",
-      "otherRepos": [],
+      "long": "The local agent for Splash Monitor, a hosted dashboard run by Splash Pool; it needs a Splash Monitor account. It scans the networks you choose for miners, reads them about once a minute and sends the readings to your account at monitor.splashpool.us, whichever pool they mine on: each miner's local IP address, hostname, model, hashrate, temperatures and pool settings, including the pool username, which on solo pools is usually your payout address. It reports the scanned network ranges and can send the local IP address and web page title of a device it cannot identify as a miner. Fallback pool checks can contact hosts on the internet. The agent is read-only toward miners: it never logs in, asks for miner passwords or changes settings. It opens no ports.",
+      "otherRepos": [
+        "https://github.com/SplashPool-US/splash-monitor-agent-startos"
+      ],
       "packageId": "splash-monitor-agent",
       "packageRepos": [
-        "https://github.com/SplashPool-US/splash-monitor-agent-startos"
+        "https://github.com/Start9-Community/splash-monitor-agent-startos"
       ],
       "registries": {
         "community-beta": "1.12.0:3"
       },
       "short": "Reads the miners on your home network and reports them to Splash Monitor",
       "title": "Splash Monitor Agent",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/splashpool-us/splash-monitor-agent",
       "website": "https://monitor.splashpool.us/"
     },
@@ -11640,13 +11805,13 @@
         "https://github.com/Start9Labs/stalwart-startos"
       ],
       "registries": {
-        "start9": "1.2.4:1",
-        "start9-beta": "1.2.4:1"
+        "start9": "1.3.0:0",
+        "start9-beta": "1.3.0:0"
       },
       "replaces": "Google Workspace, Microsoft 365",
       "short": "All-in-one mail and collaboration server",
       "title": "Stalwart",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/stalwartlabs/stalwart",
       "website": "https://stalw.art/"
     },
@@ -11687,7 +11852,7 @@
         "GitHub"
       ],
       "id": "start-equity",
-      "lastPush": "2026-12-11",
+      "lastPush": "2026-12-14",
       "license": "MIT",
       "noBuild": true,
       "otherRepos": [],
@@ -11698,7 +11863,7 @@
       "registries": {},
       "short": "StartEquity for StartOS",
       "title": "StartEquity",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/Start9Labs/start-equity"
     },
     "start9-pages": {
@@ -11771,7 +11936,7 @@
       },
       "id": "stash",
       "license": "AGPL-3.0",
-      "long": "Stash is a private \"save anything\" inbox with a brain. Paste links, screenshots, code, quotes, or reminders and each is automatically classified, titled, summarized, tagged, and indexed for semantic search. Switch to Ask mode and get answers drawn from your own saved items, each source cited. All inference runs on-device via QVAC — no accounts, no API keys, no cloud. The first run downloads ~1.3 GB of model weights; saving and browsing work immediately and AI features switch on once the models are ready.",
+      "long": "Stash is a private \"save anything\" inbox with a brain. Paste links, screenshots, code, quotes, or reminders and each is automatically classified, titled, summarized, tagged, and indexed for semantic search. Switch to Ask mode and get answers drawn from your own saved items, each source cited. All inference runs on-device via QVAC — no accounts, no API keys, no cloud. The first run downloads ~1.7 GB of model weights; saving and browsing work immediately and AI features switch on once the models are ready.",
       "otherRepos": [
         "https://github.com/savewithstash/stash-startos"
       ],
@@ -11780,13 +11945,13 @@
         "https://github.com/Start9-Community/stash-startos"
       ],
       "registries": {
-        "community": "1.0.1:6",
-        "community-beta": "1.0.1:6"
+        "community": "1.1.0:0",
+        "community-beta": "1.1.0:0"
       },
       "replaces": "mymind",
       "short": "Your private on-device AI inbox — hoard everything, find anything",
       "title": "Stash",
-      "updated": "2026-10-24",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/savewithstash/stash",
       "website": "https://github.com/savewithstash/stash"
     },
@@ -11810,13 +11975,13 @@
         "https://github.com/Start9Labs/stirling-pdf-startos"
       ],
       "registries": {
-        "start9": "3.5.0:1",
-        "start9-beta": "3.5.0:1"
+        "start9": "3.6.1:0",
+        "start9-beta": "3.6.1:0"
       },
       "replaces": "Adobe Acrobat",
       "short": "Self-hosted tools to edit, convert, and OCR your PDFs",
       "title": "Stirling PDF",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/Stirling-Tools/Stirling-PDF",
       "website": "https://stirlingpdf.com/"
     },
@@ -11839,13 +12004,13 @@
         "https://github.com/Start9-Community/strata-startos"
       ],
       "registries": {
-        "community": "0.2.28:0",
-        "community-beta": "0.2.28:0"
+        "community": "0.2.29:0",
+        "community-beta": "0.2.29:0"
       },
       "replaces": "ChatGPT",
       "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
       "title": "Strata",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/Niko1221/Strata",
       "website": "https://github.com/Niko1221/Strata"
     },
@@ -11985,23 +12150,22 @@
       "categories": [],
       "exclude": "self-described test software, not live, not audited",
       "forges": [
-        "GitHub",
         "GitLab"
       ],
       "id": "swapsha",
-      "lastPush": "2026-12-07",
+      "lastPush": "2026-12-12",
       "license": "AGPL-3.0",
+      "noBuild": true,
       "otherRepos": [],
       "packageId": "swapsha",
       "packageRepos": [
-        "https://github.com/SwapSha-com/swapsha-startos",
         "https://gitlab.com/swapsha-com/swapsha-startos"
       ],
       "registries": {},
       "replaces": "—",
-      "short": "StartOS package for SwapSha. Test software, not live, not audited.",
+      "short": null,
       "title": "SwapSha",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "upstreamRepo": "https://github.com/SwapSha-com/swapsha-backend"
     },
     "synapse": {
@@ -12149,13 +12313,13 @@
         "https://github.com/Start9-Community/tailscale-startos"
       ],
       "registries": {
-        "community": "1.106.3:0",
-        "community-beta": "1.106.3:0"
+        "community": "1.106.5:0",
+        "community-beta": "1.106.5:0"
       },
       "replaces": "—",
       "short": "Tailscale Serve and Funnel for your StartOS service interfaces",
       "title": "Tailscale",
-      "updated": "2026-12-03",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/tailscale/tailscale",
       "website": "https://tailscale.com/"
     },
@@ -12287,7 +12451,7 @@
         "GitHub"
       ],
       "id": "thunderhub-xbt",
-      "lastPush": "2026-12-01",
+      "lastPush": "2026-12-14",
       "license": "MIT",
       "otherRepos": [],
       "packageId": "thunderhub-xbt",
@@ -12298,7 +12462,7 @@
       "replaces": "—",
       "short": "ThunderHub XBT (ThunderHub for the Bitcoin BLAKE2b chain) packaged for StartOS 0.4, managing a Lightning Fork node",
       "title": "ThunderHub XBT",
-      "updated": "2026-12-01",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/Kilombino/thunderhub"
     },
     "todo": {
@@ -12528,10 +12692,10 @@
       "updated": "2026-10-17",
       "upstreamRepo": "https://github.com/twentyhq/twenty"
     },
-    "umami~start9labs": {
-      "added": "2026-12-07",
+    "umami": {
+      "added": "2026-11-20",
       "aliases": [
-        "umami"
+        "umami~start9labs"
       ],
       "categories": [
         "Files and Productivity"
@@ -12540,25 +12704,23 @@
         "icon": "blake3/4h4fvgaaglw3tpthixvsrj5o5hi7djssp3qqs5k5zubjnwwr7lkq.png",
         "registry": "start9"
       },
-      "id": "umami~start9labs",
+      "id": "umami",
       "license": "MIT",
       "long": "Umami counts visits, pages, referrers, countries and devices on your websites without cookies or collecting personal data. Add one script tag to a site and its traffic appears in a dashboard you host yourself.",
-      "otherRepos": [
-        "https://github.com/stupleb/umami-startos"
-      ],
+      "otherRepos": [],
       "packageId": "umami",
       "packageRepos": [
         "https://github.com/Start9Labs/umami-startos"
       ],
       "registries": {
-        "start9": "3.5.1:2",
-        "start9-beta": "3.5.1:2",
+        "start9": "3.5.1:3",
+        "start9-beta": "3.5.1:3",
         "stupleb": "3.5.1:2"
       },
       "replaces": "Google Analytics",
       "short": "Simple, privacy-focused web analytics",
       "title": "Umami",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "upstreamRepo": "https://github.com/umami-software/umami",
       "website": "https://umami.is/"
     },
@@ -13204,7 +13366,7 @@
         "GitHub"
       ],
       "id": "zcash-dashboard",
-      "lastPush": "2026-12-05",
+      "lastPush": "2026-12-14",
       "license": "MIT",
       "noBuild": true,
       "otherRepos": [],
@@ -13215,7 +13377,7 @@
       "registries": {},
       "short": null,
       "title": "Zcash Mining Dashboard",
-      "updated": "2026-12-05",
+      "updated": "2026-12-14",
       "upstreamRepo": "https://github.com/AwfulWaffleMining/zcash-dashboard-startos"
     },
     "zebrad": {

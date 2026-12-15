@@ -8,11 +8,11 @@
     "long": "Castopod hosts your podcasts: upload episodes and it publishes the RSS feed that Apple Podcasts, Spotify and every other podcast app subscribes to, along with a website, embeddable players, listener analytics and video clips. Each podcast is also a fediverse account, so listeners on Mastodon and similar apps can follow, comment and share.",
     "marketingUrl": "https://castopod.org/",
     "packageRepo": "https://github.com/Start9-Community/castopod-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-13",
     "short": "Self-hosted podcast hosting, built for the fediverse",
     "title": "Castopod",
     "upstreamRepo": "https://code.castopod.org/adaures/castopod",
-    "version": "1.15.7:3"
+    "version": "1.15.7:5"
   },
   "keila": {
     "categories": [],
@@ -36,11 +36,11 @@
     "long": "Nomad Network is a communicator for the Reticulum mesh: end-to-end encrypted messages, a browser for pages hosted on other nodes, and live group chat, with no accounts and no central servers. On StartOS it runs around the clock as your own node. It hosts your pages and files, holds messages for your devices while they are offline, and routes traffic for your phone or laptop. Use it from a terminal in your browser.",
     "marketingUrl": "https://reticulum.network/",
     "packageRepo": "https://github.com/Start9-Community/nomadnet-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-14",
     "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
     "title": "Nomad Network",
     "upstreamRepo": "https://github.com/markqvist/NomadNet",
-    "version": "1.5.2:3"
+    "version": "1.5.2:5"
   },
   "openhamclock": {
     "categories": [],
@@ -56,19 +56,33 @@
     "upstreamRepo": "https://github.com/accius/openhamclock",
     "version": "26.11.2:2"
   },
+  "reticulum": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/tbsqc3tkpdycbvtpgmt4mydfcqty2gfqilumpatrc2kmx3muwhoq.png",
+    "license": "Reticulum License",
+    "long": "Reticulum is the cryptography-based networking stack for building local and wide-area networks with readily available hardware, working even over very high latency and extremely low bandwidth links. It is self-configuring, encrypted and resilient. Reticulum Network runs it as your server’s hub: it connects to the peers you choose or discovers them, carries the traffic of Reticulum apps such as RRC Hub and Nomad Network, and gives any service on your server a Reticulum address so your other servers can reach it over Reticulum alone.",
+    "marketingUrl": "https://reticulum.network/",
+    "packageRepo": "https://github.com/The-Cryptosquid/reticulum-startos",
+    "published": "2026-12-14",
+    "short": "Encrypted mesh networking hub: link your servers and their services over Reticulum",
+    "title": "Reticulum Network",
+    "upstreamRepo": "https://github.com/markqvist/Reticulum",
+    "version": "1.6.2:4"
+  },
   "rrc-hub": {
     "categories": [],
     "donationUrl": null,
     "icon": "blake3/f42krkidwyf73xrowjt5exntuqqnm7nj7whxyl6qmgrnjj6tevnq.png",
     "license": "MIT",
-    "long": "Host always-on community channels on the Reticulum mesh network. People join your rooms from Ratspeak, Nomad Network and other Reticulum Relay Chat (RRC) clients, over the internet or off-grid links. Create rooms with topics and passwords, and choose who can moderate, talk or is banned, all from StartOS actions.",
+    "long": "Host always-on community channels on the Reticulum mesh network. People join your rooms from Ratspeak, Nomad Network and other Reticulum Relay Chat (RRC) clients. Create rooms with topics and passwords, and choose who can moderate, talk or is banned, all from StartOS actions.",
     "marketingUrl": "https://rrc.kc1awv.net/",
-    "packageRepo": "https://github.com/The-Cryptosquid/rrc-hub-startos",
-    "published": "2026-12-10",
+    "packageRepo": "https://github.com/Start9-Community/rrc-hub-startos",
+    "published": "2026-12-14",
     "short": "Group chat rooms for the Reticulum network",
     "title": "RRC Hub: Reticulum Community Channels",
     "upstreamRepo": "https://github.com/kc1awv/rrcd",
-    "version": "0.3.2:2"
+    "version": "0.3.2:4"
   },
   "takserver": {
     "categories": [],

@@ -34,6 +34,22 @@
     "upstreamRepo": "https://github.com/elabftw/elabftw",
     "version": "6.1.2:0"
   },
+  "endurain": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/jld26truds47oowsc6rqswh4mtm2ih2xliuvsnwbeb3hw42gollq.svg",
+    "license": "AGPL-3.0",
+    "long": "Import workouts, keep your photos and follow your progress. External maps and place names are optional.",
+    "marketingUrl": "https://endurain.com/",
+    "packageRepo": "https://github.com/bobodread876/endurain-startos",
+    "published": "2026-12-14",
+    "short": "Personal fitness and activity archive",
+    "title": "Endurain",
+    "upstreamRepo": "https://github.com/endurain-project/endurain",
+    "version": "0.21.2:0"
+  },
   "farmos": {
     "categories": [
       "Files and Productivity"
@@ -49,6 +65,22 @@
     "title": "farmOS",
     "upstreamRepo": "https://github.com/farmOS/farmOS",
     "version": "4.0.13:0"
+  },
+  "frigate-nvr": {
+    "categories": [
+      "Media"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/gjtpiutpqg2uu2zbichstlfwovencr5syihqelwbg3tim7ef4gxq.svg",
+    "license": "MIT",
+    "long": "Watch live streams and review recordings on your server. Choose service storage or a shared volume for video.",
+    "marketingUrl": "https://frigate.video/",
+    "packageRepo": "https://github.com/bobodread876/frigate-nvr-startos",
+    "published": "2026-12-14",
+    "short": "Local video recorder for IP cameras",
+    "title": "Frigate NVR",
+    "upstreamRepo": "https://github.com/blakeblackshear/frigate",
+    "version": "0.18.4:1"
   },
   "grampsweb": {
     "categories": [
@@ -122,11 +154,11 @@
     "long": "Nutcracker is the Nutshell Cashu mint with changes upstream has not shipped yet. It issues and redeems Chaumian eCash backed by bitcoin, settles Lightning through your own phoenixd node, and can take deposits and pay withdrawals onchain (NUT-30), with your Fulcrum server as the chain source.",
     "marketingUrl": "https://cashu.space/",
     "packageRepo": "https://github.com/bobodread876/nutcracker-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-12",
     "short": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",
     "title": "Nutcracker",
     "upstreamRepo": "https://github.com/cashubtc/nutshell",
-    "version": "0.22.1:10"
+    "version": "0.22.1:11"
   },
   "paseo": {
     "categories": [],
@@ -136,11 +168,11 @@
     "long": "Paseo is the agentic development environment: run many coding agents at once on your StartOS server and drive them from the web, desktop, or your phone. This package runs the official Paseo daemon with its bundled web UI, plus the Claude Code, Codex, and OpenCode CLIs preinstalled.",
     "marketingUrl": "https://paseo.sh/",
     "packageRepo": "https://github.com/bobodread876/paseo-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-14",
     "short": "Run coding agents on your server, from anywhere",
     "title": "Paseo",
     "upstreamRepo": "https://github.com/getpaseo/paseo",
-    "version": "0.21.1:0"
+    "version": "0.21.3:0"
   },
   "pretix": {
     "categories": [

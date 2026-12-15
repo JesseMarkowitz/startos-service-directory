@@ -330,11 +330,11 @@
     "long": "Castopod hosts your podcasts: upload episodes and it publishes the RSS feed that Apple Podcasts, Spotify and every other podcast app subscribes to, along with a website, embeddable players, listener analytics and video clips. Each podcast is also a fediverse account, so listeners on Mastodon and similar apps can follow, comment and share.",
     "marketingUrl": "https://castopod.org/",
     "packageRepo": "https://github.com/Start9-Community/castopod-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-14",
     "short": "Self-hosted podcast hosting, built for the fediverse",
     "title": "Castopod",
     "upstreamRepo": "https://code.castopod.org/adaures/castopod",
-    "version": "1.15.7:2"
+    "version": "1.15.7:5"
   },
   "chama": {
     "categories": [],
@@ -624,11 +624,11 @@
     "long": "Bitcoin Control Center is privacy-first accounting for your stack. Connect hardware wallets, watch-only accounts, exchanges, and ETFs to track Bitcoin balances over time. Be your own bank with cryptographically verified proof-of-ownership statements. Self-custody balances come from your own Electrum server, and your data stays local.",
     "marketingUrl": "https://www.bitcoincontrolcenter.com/",
     "packageRepo": "https://github.com/Start9-Community/hoseki-sentinel-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-12",
     "short": "Privacy-first Bitcoin accounting for your stack",
     "title": "Bitcoin Control Center",
     "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
-    "version": "1.5.0:0"
+    "version": "1.5.1:0"
   },
   "inbucket": {
     "categories": [],
@@ -708,11 +708,11 @@
     "long": "Kimai is a free and open source time-tracking application for freelancers, agencies, and companies. Track working hours against customers, projects, and activities; manage teams, roles, and hourly rates; and turn recorded time into invoices, exports, and reports in a range of formats. It includes a REST API, two-factor authentication, and support for more than 30 languages.",
     "marketingUrl": "https://www.kimai.org/",
     "packageRepo": "https://github.com/Start9-Community/kimai-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-12",
     "short": "Self-hosted time tracking",
     "title": "Kimai",
     "upstreamRepo": "https://github.com/kimai/kimai",
-    "version": "2.70.1:2"
+    "version": "2.74.0:0"
   },
   "kindle-bitcoin-display": {
     "categories": [],
@@ -722,11 +722,11 @@
     "long": "A web server that generates a grayscale screenshot for a jailbroken Kindle to display. Shows block height, exchange rates, mempool fees, Lightning network stats, and Bitcoin quotes. Pulls data from a local Mempool instance.",
     "marketingUrl": "https://d11n.net/kindle-status-display.html",
     "packageRepo": "https://github.com/Start9-Community/kindle-bitcoin-display-startos",
-    "published": "2026-11-26",
+    "published": "2026-12-14",
     "short": "Bitcoin status display for jailbroken Kindle e-readers",
     "title": "Kindle Bitcoin Display",
     "upstreamRepo": "https://github.com/dennisreimann/kindle-display",
-    "version": "1.3.0:1"
+    "version": "1.5.0:0"
   },
   "lawallet-nwc": {
     "categories": [],
@@ -736,11 +736,11 @@
     "long": "LaWallet NWC is an open-source Lightning Address platform with Nostr Wallet Connect (NIP-47). Communities give members lightning addresses, integrated wallets, and a Nostr identity on a custom domain, on a progressive self-custody model. This package runs the web app and the NWC payment listener together with their own PostgreSQL database — no external services required.",
     "marketingUrl": "https://lawallet.io/",
     "packageRepo": "https://github.com/Start9-Community/lawallet-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-13",
     "short": "Lightning Address platform with Nostr Wallet Connect",
     "title": "LaWallet NWC",
     "upstreamRepo": "https://github.com/lawalletio/lawallet-nwc",
-    "version": "2.11.0:0"
+    "version": "2.12.0:0"
   },
   "lightning-control-center": {
     "categories": [],
@@ -764,11 +764,11 @@
     "long": "Lightning Identity gives an LND node any number of Lightning Addresses (name@yourdomain), serves NIP-05 verification, and connects your Nostr apps via Nostr Wallet Connect, on one or more public domains, with a relay built in. Each identity is a wallet of its own, with its own balance and history.\n\nRequires LND.",
     "marketingUrl": "https://github.com/Start9-Community/lightning-identity-startos",
     "packageRepo": "https://github.com/Start9-Community/lightning-identity-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-14",
     "short": "Lightning Addresses, NIP-05 names, and Nostr Wallet Connect for your LND node.",
     "title": "Lightning Identity",
     "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos",
-    "version": "0.1.5:0"
+    "version": "0.2.0:0"
   },
   "lightning-jet": {
     "categories": [],
@@ -862,11 +862,11 @@
     "long": "MeTube is a self-hosted web application that lets you download videos and audio from YouTube, Vimeo, SoundCloud, and hundreds of other sites powered by yt-dlp. Paste a URL, choose a format, and your media is saved directly on your server.",
     "marketingUrl": "https://github.com/alexta69/metube",
     "packageRepo": "https://github.com/Start9-Community/metube-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-15",
     "short": "Web-based YouTube and more video downloader",
     "title": "MeTube",
     "upstreamRepo": "https://github.com/alexta69/metube",
-    "version": "2026.12.8:1"
+    "version": "2026.12.14:0"
   },
   "moneroblock": {
     "categories": [],
@@ -1002,11 +1002,11 @@
     "long": "Nomad Network is a communicator for the Reticulum mesh: end-to-end encrypted messages, a browser for pages hosted on other nodes, and live group chat, with no accounts and no central servers. On StartOS it runs around the clock as your own node. It hosts your pages and files, holds messages for your devices while they are offline, and routes traffic for your phone or laptop. Use it from a terminal in your browser.",
     "marketingUrl": "https://reticulum.network/",
     "packageRepo": "https://github.com/Start9-Community/nomadnet-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-12",
     "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
     "title": "Nomad Network",
     "upstreamRepo": "https://github.com/markqvist/NomadNet",
-    "version": "1.5.2:2"
+    "version": "1.5.2:3"
   },
   "nostr-vpn": {
     "categories": [],
@@ -1030,11 +1030,11 @@
     "long": "Nutcracker is the Nutshell Cashu mint with changes upstream has not shipped yet. It issues and redeems Chaumian eCash backed by bitcoin, settles Lightning through your own phoenixd node, and can take deposits and pay withdrawals onchain (NUT-30), with your Fulcrum server as the chain source.",
     "marketingUrl": "https://cashu.space/",
     "packageRepo": "https://github.com/Start9-Community/nutcracker-startos",
-    "published": "2026-12-02",
+    "published": "2026-12-12",
     "short": "Nutshell, cracked open: a Cashu eCash mint with phoenixd and onchain",
     "title": "Nutcracker",
     "upstreamRepo": "https://github.com/cashubtc/nutshell",
-    "version": "0.22.1:7"
+    "version": "0.22.1:8"
   },
   "onlyoffice-docs": {
     "categories": [],
@@ -1058,11 +1058,11 @@
     "long": "OpenClaw is a personal AI assistant framework that feels local, fast, and always-on. It provides a unified control plane (Gateway) with a web-based chat interface, connects to multiple messaging channels (Telegram and WhatsApp on StartOS; Slack, Discord, Signal and more via configuration), and works with a wide range of AI providers — Anthropic Claude, OpenAI GPT, Google Gemini, xAI Grok, and others. On StartOS it can also manage your server through the bundled start-cli.",
     "marketingUrl": "https://github.com/openclaw/openclaw",
     "packageRepo": "https://github.com/Start9-Community/openclaw-startos",
-    "published": "2026-12-08",
+    "published": "2026-12-13",
     "short": "Personal AI assistant that runs on your own server",
     "title": "OpenClaw",
     "upstreamRepo": "https://github.com/openclaw/openclaw",
-    "version": "2026.12.4:0"
+    "version": "2026.12.10:0"
   },
   "opencode": {
     "categories": [],
@@ -1162,20 +1162,6 @@
     "upstreamRepo": "https://github.com/bitsagarob/payment-name-startos",
     "version": "0.2.0:6"
   },
-  "phoenixd": {
-    "categories": [],
-    "donationUrl": null,
-    "icon": "blake3/tubcpx4o4egou5a5xok32pfm3tydcqksqlwjnut3v62imi64ygoa.svg",
-    "license": "MIT",
-    "long": "phoenixd is a minimal, specialized Lightning node designed for sending and receiving Lightning payments. phoenixd makes it very easy to develop any application that needs to interact with Lightning, by abstracting away all the complexity, without compromising on self-custody",
-    "marketingUrl": "https://phoenix.acinq.co/server/",
-    "packageRepo": "https://github.com/Start9-Community/phoenixd-startos",
-    "published": "2026-12-10",
-    "short": "Lightning backend for Phoenix Wallet",
-    "title": "phoenixd",
-    "upstreamRepo": "https://github.com/ACINQ/phoenixd",
-    "version": "0.9.2:5"
-  },
   "pogolo": {
     "categories": [],
     "donationUrl": null,
@@ -1184,11 +1170,11 @@
     "long": "pogolo is a minimal solo Bitcoin mining pool meant for LAN swarms. It speaks Stratum V1 and Stratum V2 on the same port and gets its block templates from your own Bitcoin node.",
     "marketingUrl": "https://github.com/0xf0xx0/pogolo",
     "packageRepo": "https://github.com/Start9-Community/pogolo-startos",
-    "published": "2026-11-23",
+    "published": "2026-12-12",
     "short": "Solo, db-less Bitcoin mining pool for your LAN",
     "title": "pogolo",
     "upstreamRepo": "https://github.com/0xf0xx0/pogolo",
-    "version": "1.1.7:0"
+    "version": "1.8.0:0"
   },
   "ppq-private-mode": {
     "categories": [],
@@ -1212,11 +1198,11 @@
     "long": "Project NOMAD is a self-contained, offline-first knowledge and education server: offline Wikipedia and maps, Khan Academy courses, notes, data tools, and a local AI assistant. Downloaded content (ZIM libraries and map regions) grows to many gigabytes — make sure the server has plenty of disk. Settings, notes, knowledge base and the databases are backed up; downloaded content is not.",
     "marketingUrl": "https://www.projectnomad.us/",
     "packageRepo": "https://github.com/Start9-Community/project-nomad-startos",
-    "published": "2026-12-10",
+    "published": "2026-12-12",
     "short": "Offline knowledge, education and AI server",
     "title": "Project NOMAD",
     "upstreamRepo": "https://github.com/Crosstalk-Solutions/project-nomad",
-    "version": "1.35.2:0"
+    "version": "1.35.2:1"
   },
   "public-pool-web": {
     "categories": [],
@@ -1310,11 +1296,25 @@
     "long": "route96 is a Blossom (BUD-01/02/04/05/06/08/09) and NIP-96 blob server for Nostr. Host your own images and videos for Nostr clients such as Amethyst and Primal. Uploads are restricted to a pubkey whitelist that you control.",
     "marketingUrl": "https://github.com/v0l/route96",
     "packageRepo": "https://github.com/Start9-Community/route96-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-12",
     "short": "Blossom media server for Nostr",
     "title": "route96 (Blossom)",
     "upstreamRepo": "https://github.com/v0l/route96",
-    "version": "0.8.1:0"
+    "version": "0.8.1:1"
+  },
+  "rrc-hub": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/f42krkidwyf73xrowjt5exntuqqnm7nj7whxyl6qmgrnjj6tevnq.png",
+    "license": "MIT",
+    "long": "Host always-on community channels on the Reticulum mesh network. People join your rooms from Ratspeak, Nomad Network and other Reticulum Relay Chat (RRC) clients. Create rooms with topics and passwords, and choose who can moderate, talk or is banned, all from StartOS actions.",
+    "marketingUrl": "https://rrc.kc1awv.net/",
+    "packageRepo": "https://github.com/Start9-Community/rrc-hub-startos",
+    "published": "2026-12-14",
+    "short": "Group chat rooms for the Reticulum network",
+    "title": "RRC Hub: Reticulum Community Channels",
+    "upstreamRepo": "https://github.com/kc1awv/rrcd",
+    "version": "0.3.2:3"
   },
   "s-watcher": {
     "categories": [],
@@ -1380,11 +1380,11 @@
     "long": "SimpleX Websocket Bridge runs a headless SimpleX Chat client and exposes the SimpleX network over a token-authenticated Websocket API, so your apps, scripts, bots, and AI agents — or other StartOS services — can send and receive SimpleX messages and files programmatically. It is your software's on-ramp to SimpleX, not a human chat app: there is no inbox here to read or compose in (use the SimpleX mobile or desktop apps for that). SimpleX is the first messenger with no user identifiers — not even random numbers — and is fully open source, end-to-end encrypted, and metadata-resistant by design.",
     "marketingUrl": "https://simplex.chat/",
     "packageRepo": "https://github.com/Start9-Community/simplex-websocket-bridge-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-13",
     "short": "A Websocket bridge to the SimpleX messaging network",
     "title": "SimpleX Websocket Bridge",
     "upstreamRepo": "https://github.com/simplex-chat/simplex-chat",
-    "version": "7.1.5:0"
+    "version": "7.1.7:0"
   },
   "specter": {
     "categories": [],
@@ -1394,21 +1394,21 @@
     "long": "Specter Desktop is a Bitcoin wallet interface focused on sovereignty, multisignature setups, and hardware wallet support. This package runs Specter as a StartOS service with a web UI, persistent data, and a one-step setup that wires it to a Bitcoin node over direct RPC by default, with an experimental Spectrum Node backend (electrs or Fulcrum) available for users who want indexer-backed wallet imports.",
     "marketingUrl": "https://specter.solutions/",
     "packageRepo": "https://github.com/Start9-Community/specter-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-13",
     "short": "A Bitcoin wallet UI focused on multisig and hardware wallet workflows.",
     "title": "Specter",
     "upstreamRepo": "https://github.com/cryptoadvance/specter-desktop",
-    "version": "2.4.0:0"
+    "version": "2.5.0:0"
   },
   "splash-monitor-agent": {
     "categories": [],
     "donationUrl": null,
     "icon": "blake3/elb4kbw42i2fbm7qqrj7sye7wbndate3s6xrncxt3nolc26t5xhq.svg",
     "license": "MIT",
-    "long": "The local agent for Splash Monitor. It finds the miners on the networks you choose, reads them once a minute and sends the readings to your Monitor account, whichever pool they mine on. It is read-only: it never logs in to a miner, never asks for miner passwords and never changes a setting. It opens no ports; it only connects out to monitor.splashpool.us.",
+    "long": "The local agent for Splash Monitor, a hosted dashboard run by Splash Pool; it needs a Splash Monitor account. It scans the networks you choose for miners, reads them about once a minute and sends the readings to your account at monitor.splashpool.us, whichever pool they mine on: each miner's local IP address, hostname, model, hashrate, temperatures and pool settings, including the pool username, which on solo pools is usually your payout address. It reports the scanned network ranges and can send the local IP address and web page title of a device it cannot identify as a miner. Fallback pool checks can contact hosts on the internet. The agent is read-only toward miners: it never logs in, asks for miner passwords or changes settings. It opens no ports.",
     "marketingUrl": "https://monitor.splashpool.us/",
-    "packageRepo": "https://github.com/SplashPool-US/splash-monitor-agent-startos",
-    "published": "2026-12-11",
+    "packageRepo": "https://github.com/Start9-Community/splash-monitor-agent-startos",
+    "published": "2026-12-14",
     "short": "Reads the miners on your home network and reports them to Splash Monitor",
     "title": "Splash Monitor Agent",
     "upstreamRepo": "https://github.com/splashpool-us/splash-monitor-agent",
@@ -1433,14 +1433,14 @@
     "donationUrl": null,
     "icon": "blake3/pudcikhoakxyefvys4abuvd3lmbnf2ybcofwcajot5chsqifgmjq.svg",
     "license": "AGPL-3.0",
-    "long": "Stash is a private \"save anything\" inbox with a brain. Paste links, screenshots, code, quotes, or reminders and each is automatically classified, titled, summarized, tagged, and indexed for semantic search. Switch to Ask mode and get answers drawn from your own saved items, each source cited. All inference runs on-device via QVAC — no accounts, no API keys, no cloud. The first run downloads ~1.3 GB of model weights; saving and browsing work immediately and AI features switch on once the models are ready.",
+    "long": "Stash is a private \"save anything\" inbox with a brain. Paste links, screenshots, code, quotes, or reminders and each is automatically classified, titled, summarized, tagged, and indexed for semantic search. Switch to Ask mode and get answers drawn from your own saved items, each source cited. All inference runs on-device via QVAC — no accounts, no API keys, no cloud. The first run downloads ~1.7 GB of model weights; saving and browsing work immediately and AI features switch on once the models are ready.",
     "marketingUrl": "https://github.com/savewithstash/stash",
     "packageRepo": "https://github.com/Start9-Community/stash-startos",
-    "published": "2026-10-24",
+    "published": "2026-12-12",
     "short": "Your private on-device AI inbox — hoard everything, find anything",
     "title": "Stash",
     "upstreamRepo": "https://github.com/savewithstash/stash",
-    "version": "1.0.1:6"
+    "version": "1.1.0:0"
   },
   "strata": {
     "categories": [],
@@ -1450,11 +1450,11 @@
     "long": "Strata is an inference engine that runs the 125-billion-parameter Qwen3.8-Flash-Next model on a single consumer graphics card by sharing the work across the GPU, RAM and disk. It serves OpenAI- and Anthropic-compatible APIs for chat apps, Open WebUI and coding agents, plus its own chat and monitor page. Requires an NVIDIA GPU, at least 32 GB of RAM and about 80 GB of free disk.",
     "marketingUrl": "https://github.com/Niko1221/Strata",
     "packageRepo": "https://github.com/Start9-Community/strata-startos",
-    "published": "2026-12-10",
+    "published": "2026-12-14",
     "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
     "title": "Strata",
     "upstreamRepo": "https://github.com/Niko1221/Strata",
-    "version": "0.2.28:0"
+    "version": "0.2.29:0"
   },
   "tailscale": {
     "categories": [],
@@ -1464,11 +1464,11 @@
     "long": "Tailscale on StartOS runs the official Tailscale client as a persistent node and uses Tailscale Serve to expose selected StartOS service interfaces through it — privately on your tailnet, or publicly with Funnel. Sign the node in with an action — a sign-in link or an auth key, to Tailscale or a self-hosted control server such as Headscale — then add or remove a serve from any other service’s URL list. This does not put your whole StartOS host on the tailnet — only the interfaces you choose.",
     "marketingUrl": "https://tailscale.com/",
     "packageRepo": "https://github.com/Start9-Community/tailscale-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-14",
     "short": "Tailscale Serve and Funnel for your StartOS service interfaces",
     "title": "Tailscale",
     "upstreamRepo": "https://github.com/tailscale/tailscale",
-    "version": "1.106.3:0"
+    "version": "1.106.5:0"
   },
   "tunnelsats": {
     "categories": [],
