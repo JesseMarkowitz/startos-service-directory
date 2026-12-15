@@ -392,6 +392,9 @@ replaces = "—"
 short = "Original real-time strategy game in the style of late-1990s classics"
 replaces = "—"
 
+[endurain]
+replaces = "Strava, Garmin Connect"
+
 [erpnext]
 replaces = "QuickBooks, NetSuite"
 
@@ -445,6 +448,9 @@ replaces = "—"
 
 [frigate-blake2b-companion]
 replaces = "—"
+
+[frigate-nvr]
+replaces = "Ring Protect, Nest Aware"
 
 [frigate-sha256-companion]
 replaces = "—"
@@ -613,6 +619,9 @@ replaces = "—"
 
 [keycloak]
 replaces = "Okta, Auth0"
+
+[kiln]
+replaces = "Docker Build Cloud"
 
 [kilojoin]
 replaces = "—"
@@ -994,6 +1003,9 @@ replaces = "—"
 
 [readstr]
 replaces = "Feedly, Inoreader"
+
+[reticulum]
+replaces = "—"
 
 [reticulum-meshchat]
 replaces = "—"
