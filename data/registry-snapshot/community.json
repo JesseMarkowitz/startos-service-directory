@@ -52,11 +52,11 @@
     "long": "AzerothCore is an open-source MMORPG server emulator for World of Warcraft patch 3.3.5a (Wrath of the Lich King). This flavor adds mod-playerbots, populating the world with AI players that quest, run dungeons, and join battlegrounds, so the realm feels alive even when you play solo. Bots are on by default and can be turned off (vanilla behavior) or tuned from the Playerbots Settings action. This package runs the authserver, worldserver, and a MySQL database, automatically downloads client map data, and configures the realm address for LAN/clearnet play. Connect with a clean 3.3.5a client by pointing realmlist.wtf at this server.",
     "marketingUrl": "https://www.azerothcore.org/",
     "packageRepo": "https://github.com/Start9-Community/azerothcore-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-18",
     "short": "WoW 3.3.5a (WotLK) server emulator with AI players (Playerbots)",
     "title": "AzerothCore Playerbots",
     "upstreamRepo": "https://github.com/mod-playerbots/azerothcore-wotlk",
-    "version": "#playerbots:16.0.0:10"
+    "version": "#playerbots:16.0.0:11"
   },
   "balanceofsatoshis": {
     "categories": [
@@ -197,11 +197,11 @@
     "long": "BTC RPC Explorer is a lightweight, self-hosted Bitcoin blockchain explorer. It connects to your own Bitcoin full node via RPC, providing a private and trustless way to explore the Bitcoin blockchain. View blocks, transactions, addresses, and network statistics without relying on third-party services.",
     "marketingUrl": "https://bitcoinexplorer.org/",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-explorer-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-18",
     "short": "Self-hosted Bitcoin explorer for everyone",
     "title": "Bitcoin Explorer",
     "upstreamRepo": "https://github.com/janoside/btc-rpc-explorer",
-    "version": "3.5.1:20"
+    "version": "3.5.1:21"
   },
   "bitcoin-family-dashboard": {
     "categories": [
@@ -213,11 +213,11 @@
     "long": "Bitcoin Family Dashboard is a single-page dashboard that shows each family member's bitcoin holdings, their value at the live price, profit and loss against their average cost basis, and 30-day, 1-year and 10-year price charts. Holdings can be entered by hand or read from a watch-only wallet descriptor, using Bitcoin on this server when it is installed.",
     "marketingUrl": "https://github.com/wahidsaleemi/bitcoin-family-dashboard",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-family-dashboard-startos",
-    "published": "2026-11-22",
+    "published": "2026-12-19",
     "short": "Track your family's bitcoin holdings and the live price",
     "title": "Bitcoin Family Dashboard",
     "upstreamRepo": "https://github.com/wahidsaleemi/bitcoin-family-dashboard",
-    "version": "0.2.2:7"
+    "version": "0.2.2:8"
   },
   "bitcoincashd": {
     "categories": [
@@ -290,14 +290,14 @@
     "donationUrl": "https://geyser.fund/project/bolt12pay",
     "icon": "blake3/m2wlnmfpp4ise24b2jfwqjfoidxxbrdirqrnxiom36z4zcnzr3ga.png",
     "license": "mit",
-    "long": "Self-hosted Lightning addresses with BOLT12 & LNURL, powerful browser wallet with Lightning & on-chain payments, contacts and transaction history, NIP-05, Zaps, NWC, LND & Phoenixd backends and Cloudflare automation.\n\nSelf-host everything.\nYour Lightning addresses.\nYour Nostr identity.\nYour wallets.\nYour server.\nYour level of privacy.\nYour choice.\n\nBOLT12 Pay is a self-hosted Bitcoin and Lightning payment and identity platform supporting independent LND and Phoenixd backends. Choose LND + LNDK, Phoenixd only, or both. Send and receive payments using BOLT11, BOLT12, BIP353, LNURL and BIP21. Manage your existing node's on-chain wallet with transaction fees, UTXO selection and fee acceleration, depending on backend capabilities. Includes transaction history, fiat valuations, CSV exports, Nostr identities, Zaps, Nostr Wallet Connect and an Android Companion with encrypted payment notifications. StartOS grants LND access only when requested.",
+    "long": "Self-hosted Lightning addresses with BOLT12 & LNURL, powerful browser wallet with Lightning & on-chain payments, contacts and transaction history, NIP-05, Zaps, NWC, LND & Phoenixd backends and Cloudflare automation.\n\nSelf-host everything.\nYour Lightning addresses.\nYour Nostr identity.\nYour wallets.\nYour server.\nYour relay.\nYour level of privacy.\nYour choice.\n\nBOLT12 Pay is a self-hosted Bitcoin and Lightning payment and identity platform supporting independent LND and Phoenixd backends. Connect to LND through an integrated modified LNDK fork, use Phoenixd, or both. Includes an optional integrated Khatru Nostr relay. Send and receive payments using BOLT11, BOLT12, BIP353, LNURL and BIP21. Manage your existing node's on-chain wallet with transaction fees, UTXO selection and fee acceleration, depending on backend capabilities. Includes transaction history, fiat valuations, CSV exports, Nostr identities, Zaps, Nostr Wallet Connect and an Android Companion with encrypted payment notifications. StartOS grants LND access only when requested.",
     "marketingUrl": "https://github.com/Alex71btc/lndk-pay",
     "packageRepo": "https://github.com/Start9-Community/bolt12-pay-startos",
-    "published": "2026-12-11",
-    "short": "Self-hosted Lightning addresses (BOLT12/LNURL), powerful browser wallet, NIP-05, Zaps, NWC",
+    "published": "2026-12-18",
+    "short": "Lightning addresses (BOLT12/BIP353/LNURL), wallet, NIP-05, Zaps, NWC, Phoenixd, BOLT12 for LND, Relay",
     "title": "BOLT12 Pay",
     "upstreamRepo": "https://github.com/Alex71btc/lndk-pay",
-    "version": "0.4.4:2"
+    "version": "0.4.5.1:0"
   },
   "btctx": {
     "categories": [
@@ -309,11 +309,11 @@
     "long": "BitcoinTX is a Bitcoin tax tracker for your self-custody wallets, exchange accounts and banks, each wallet and exchange with its own cost basis. From 2025, cost basis is figured wallet by wallet and account by account; unless you identify the coins you sell, first in, first out within each, by the date first acquired (Treas. Reg. §1.1012-1(j)). It keeps double-entry books with per-wallet FIFO cost basis (in a self-custody wallet you can choose which coins leave, if you chose them when they left) and fills IRS Form 8949 and Schedule D, including the Form 1099-DA boxes for each exchange. It imports any exchange's CSV export, ready-made for River, Coinbase, Kraken, Strike, Swan and Cash App or by matching another's columns, and leaves out rows already in your ledger. A change to the figures of an earlier tax year, one you may already have filed, shows what changes and asks first; BitcoinTX copies your ledger before saving it. Optional AI entry, off until you turn it on: connect an AI assistant over MCP to enter transactions from pasted exchange emails, wallet history or plain English, with a preview before anything is saved. BitcoinTX sends your ledger nowhere, and a local model keeps AI entry on your own hardware too (a cloud AI sends what it reads to its provider). Prices can come from your own mempool server, and nothing is contacted until you choose. The app is in English and produces US (IRS) tax forms. BitcoinTX is software, not tax, legal or financial advice. It works from the records you enter: check its figures with a tax professional before you file.",
     "marketingUrl": "https://digimonk73.github.io/btctx-site/",
     "packageRepo": "https://github.com/Start9-Community/BTCTX-StartOS",
-    "published": "2026-12-07",
+    "published": "2026-12-18",
     "short": "Bitcoin tax tracker for multiple wallets and exchanges, with optional AI entry",
     "title": "BitcoinTX",
     "upstreamRepo": "https://github.com/DigiMonk73/BTCTX-MCP",
-    "version": "2.0.4:0"
+    "version": "2.0.4:1"
   },
   "bunker46": {
     "categories": [
@@ -341,11 +341,11 @@
     "long": "Canary Wallet is a self-hosted Bitcoin wallet monitoring service that provides:\n- Watch-only wallet management using BDK (Bitcoin Development Kit)\n- Real-time transaction notifications via ntfy.sh push notifications\n- Support for multipath descriptors (P2WPKH, P2SH, P2TR, P2PKH)\n- Deep scanning to detect funds at high address indexes\n- Transaction analysis including RBF/CPFP detection\n- Multi-language support (English and Norwegian)\n- Balance alerts with configurable thresholds\n\nPerfect for monitoring your cold storage wallets or watching family members' wallets.",
     "marketingUrl": "https://canarybitcoin.com/",
     "packageRepo": "https://github.com/Start9-Community/canary-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-18",
     "short": "Bitcoin wallet monitoring service with transaction notifications",
     "title": "Canary Wallet",
     "upstreamRepo": "https://github.com/schjonhaug/canary",
-    "version": "1.7.4:0"
+    "version": "1.7.4:1"
   },
   "castopod": {
     "categories": [
@@ -357,11 +357,11 @@
     "long": "Castopod hosts your podcasts: upload episodes and it publishes the RSS feed that Apple Podcasts, Spotify and every other podcast app subscribes to, along with a website, embeddable players, listener analytics and video clips. Each podcast is also a fediverse account, so listeners on Mastodon and similar apps can follow, comment and share.",
     "marketingUrl": "https://castopod.org/",
     "packageRepo": "https://github.com/Start9-Community/castopod-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-19",
     "short": "Self-hosted podcast hosting, built for the fediverse",
     "title": "Castopod",
     "upstreamRepo": "https://code.castopod.org/adaures/castopod",
-    "version": "1.15.7:5"
+    "version": "1.15.8:0"
   },
   "chama": {
     "categories": [
@@ -402,14 +402,14 @@
     "donationUrl": null,
     "icon": "blake3/vwzih43d73gsixofqs5mq4r6rsxcgijwwpke6gvfodf6nj3zhrsq.webp",
     "license": "AGPL-3.0-only",
-    "long": "Cloud Print Bridge watches a Nextcloud print queue and securely sends supported files to a local IPP printer. Jobs move through Inbox, Processing, Printed, and Failed folders for reliable unattended printing.",
+    "long": "Cloud Print Bridge watches a Nextcloud print queue and converts PDFs, documents, text and images locally for an IPP network printer. Jobs move through Inbox, Processing, Printed and Failed.",
     "marketingUrl": "https://github.com/purely-reclining/cloud-print-bridge-startos",
     "packageRepo": "https://github.com/Start9-Community/cloud-print-bridge-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-19",
     "short": "Print files from Nextcloud to a local network printer.",
     "title": "Cloud Print Bridge",
     "upstreamRepo": "https://github.com/purely-reclining/cloud-print-bridge-startos",
-    "version": "0.6.1:0"
+    "version": "0.7.2:0"
   },
   "cloudflared": {
     "categories": [
@@ -421,11 +421,11 @@
     "long": "With the Cloudflare Tunnel client you can proxy traffic from the Cloudflare network to your StartOS server.",
     "marketingUrl": "https://cloudflare.com/",
     "packageRepo": "https://github.com/Start9-Community/cloudflared-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-19",
     "short": "Cloudflare Tunnel client",
     "title": "Cloudflare Tunnel",
     "upstreamRepo": "https://github.com/cloudflare/cloudflared",
-    "version": "2026.11.2:1"
+    "version": "2026.12.2:0"
   },
   "couchdb": {
     "categories": [
@@ -470,11 +470,11 @@
     "long": "DeepSeek Harness runs DeepSeek’s own agent harness (dsh) on your StartOS server and exposes its browser interface, so you can chat with the agent and let it read, write and run code in a workspace that lives on your own hardware. Model requests go straight from your server to the official DeepSeek API — no intermediary — using an API key you supply and that never leaves the server. A funded DeepSeek API account is required; there is no free tier. The agent can execute shell commands in its workspace, so treat access to its interface as access to that workspace.",
     "marketingUrl": "https://paufont.cat/",
     "packageRepo": "https://github.com/Start9-Community/DeepseekHarnessStart9",
-    "published": "2026-12-07",
+    "published": "2026-12-18",
     "short": "Self-hosted DeepSeek Harness coding agent with a browser interface",
     "title": "DeepSeek Harness",
     "upstreamRepo": "https://github.com/deepseek-ai/deepseek-harness",
-    "version": "0.2.2-rc.5:1"
+    "version": "0.3.0-rc.3:1"
   },
   "dojo": {
     "categories": [
@@ -491,6 +491,22 @@
     "title": "Dojo",
     "upstreamRepo": "https://github.com/Dojo-Open-Source-Project/samourai-dojo",
     "version": "1.29.3:0"
+  },
+  "dvb-warppool": {
+    "categories": [
+      "Bitcoin"
+    ],
+    "donationUrl": "https://warppool.org/donate/",
+    "icon": "blake3/hwstq2cpz25qqzld5bwbvsnp4a7nvhc7tjheuyzlkvgj2rulfeya.webp",
+    "license": "AGPL-3.0",
+    "long": "dvb-WarpPool is an open-source solo Bitcoin mining pool that runs on your own node. A found block pays straight to your address through the coinbase: no accounts, no custody, no fees. It speaks Stratum V1 (plain and TLS) and Stratum V2, and shows your miners, shares and hashrate in a web dashboard.",
+    "marketingUrl": "https://warppool.org/",
+    "packageRepo": "https://github.com/Start9-Community/dvb-warppool-startos",
+    "published": "2026-12-17",
+    "short": "Solo Bitcoin mining pool on your own node",
+    "title": "dvb-WarpPool",
+    "upstreamRepo": "https://git.warppool.org/dvb-projekt/dvb-WarpPool",
+    "version": "1.57.0:0"
   },
   "fedimint-gatewayd": {
     "categories": [
@@ -550,11 +566,11 @@
     "long": "Frigate is an experimental Electrum server from the Sparrow Wallet team. It scans the blockchain for Silent Payments (BIP352) on behalf of wallets, using ephemeral client keys so the server never learns which payments belong to whom, and can offload the scan to a GPU. Pair it with Fulcrum or Electrs to serve ordinary address lookups alongside Silent Payments.",
     "marketingUrl": "https://github.com/sparrowwallet/frigate",
     "packageRepo": "https://github.com/Start9-Community/frigate-startos",
-    "published": "2026-12-03",
+    "published": "2026-12-19",
     "short": "Electrum server with Silent Payments scanning",
     "title": "Frigate Electrum Server",
     "upstreamRepo": "https://github.com/sparrowwallet/frigate",
-    "version": "1.6.2:0"
+    "version": "1.6.2:1"
   },
   "fulcrum-bch": {
     "categories": [
@@ -646,11 +662,11 @@
     "long": "Hermes Agent is an open-source autonomous AI agent from Nous Research. It chats, runs tools, browses the web, edits files, and connects to messaging platforms (Telegram, Discord, Signal, Slack, Matrix, and more). It improves the longer it runs — building reusable skills, storing preferences, and carrying memory across sessions. On StartOS it runs the official upstream image with a web dashboard (chat + management), an optional local LLM backend (Ollama, vLLM, or llama.cpp), and StartOS-aware skills for server administration and support.",
     "marketingUrl": "https://hermes-agent.nousresearch.com/",
     "packageRepo": "https://github.com/Start9-Community/hermes-agent-startos",
-    "published": "2026-11-03",
+    "published": "2026-12-18",
     "short": "Self-improving autonomous AI agent that runs on your own server",
     "title": "Hermes Agent",
     "upstreamRepo": "https://github.com/NousResearch/hermes-agent",
-    "version": "2026.10.23:1"
+    "version": "2026.12.16:0"
   },
   "holesail": {
     "categories": [
@@ -678,11 +694,11 @@
     "long": "Bitcoin Control Center is privacy-first accounting for your stack. Connect hardware wallets, watch-only accounts, exchanges, and ETFs to track Bitcoin balances over time. Be your own bank with cryptographically verified proof-of-ownership statements. Self-custody balances come from your own Electrum server, and your data stays local.",
     "marketingUrl": "https://www.bitcoincontrolcenter.com/",
     "packageRepo": "https://github.com/Start9-Community/hoseki-sentinel-startos",
-    "published": "2026-12-12",
+    "published": "2026-12-18",
     "short": "Privacy-first Bitcoin accounting for your stack",
     "title": "Bitcoin Control Center",
     "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
-    "version": "1.5.1:0"
+    "version": "1.5.2:0"
   },
   "inbucket": {
     "categories": [
@@ -710,11 +726,11 @@
     "long": "Isso is a self-hosted commenting server similar to Disqus. It lets visitors comment on your blog or website without handing their data to a third party. Comments are stored in a local SQLite database on your StartOS server, embedded into your pages with a small JavaScript snippet. Isso supports Markdown, threaded replies, comment editing and deletion, a moderation queue with an admin panel, email/SMTP notifications, and basic spam protection. After install, set the website(s) that will embed comments and copy the embed snippet from the Embed Code action.",
     "marketingUrl": "https://isso-comments.de/",
     "packageRepo": "https://github.com/Start9-Community/isso-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-18",
     "short": "A lightweight, privacy-friendly commenting server",
     "title": "Isso",
     "upstreamRepo": "https://github.com/isso-comments/isso",
-    "version": "0.14.0:9"
+    "version": "0.14.0:10"
   },
   "kamado-pool": {
     "categories": [
@@ -775,11 +791,11 @@
     "long": "Kimai is a free and open source time-tracking application for freelancers, agencies, and companies. Track working hours against customers, projects, and activities; manage teams, roles, and hourly rates; and turn recorded time into invoices, exports, and reports in a range of formats. It includes a REST API, two-factor authentication, and support for more than 30 languages.",
     "marketingUrl": "https://www.kimai.org/",
     "packageRepo": "https://github.com/Start9-Community/kimai-startos",
-    "published": "2026-12-12",
+    "published": "2026-12-19",
     "short": "Self-hosted time tracking",
     "title": "Kimai",
     "upstreamRepo": "https://github.com/kimai/kimai",
-    "version": "2.74.0:0"
+    "version": "2.75.0:0"
   },
   "kindle-bitcoin-display": {
     "categories": [
@@ -855,11 +871,11 @@
     "long": "Linkding is a minimal, fast bookmark manager with tagging, search, and import/export features.",
     "marketingUrl": "https://linkding.link/",
     "packageRepo": "https://github.com/Start9-Community/linkding-startos",
-    "published": "2026-11-16",
+    "published": "2026-12-15",
     "short": "Self-hosted bookmark manager",
     "title": "Linkding",
     "upstreamRepo": "https://github.com/sissbruecker/linkding",
-    "version": "1.47.0:0"
+    "version": "1.47.0:1"
   },
   "lndg": {
     "categories": [
@@ -887,11 +903,11 @@
     "long": "Maloja tracks what you listen to and turns it into personal charts and statistics, without syncing your library to any public or official music database.",
     "marketingUrl": "https://maloja.krateng.ch/",
     "packageRepo": "https://github.com/Start9-Community/maloja-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Self-hosted music scrobble database and listening statistics.",
     "title": "Maloja",
     "upstreamRepo": "https://github.com/krateng/maloja",
-    "version": "3.2.10:3"
+    "version": "3.2.12:0"
   },
   "manifold-fedimint-guardian": {
     "categories": [
@@ -919,11 +935,11 @@
     "long": "Maple Proxy is a lightweight OpenAI-compatible proxy server for Maple/OpenSecret's Trusted Execution Environment (TEE) infrastructure. It works as a drop-in replacement for the OpenAI API, routing requests through secure enclaves for privacy-preserving AI inference. Supports streaming, flexible authentication, and works with any OpenAI client library.",
     "marketingUrl": "https://trymaple.ai/",
     "packageRepo": "https://github.com/Start9-Community/maple-proxy-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-18",
     "short": "OpenAI-compatible proxy for Maple TEE infrastructure",
     "title": "Maple Proxy",
     "upstreamRepo": "https://github.com/MaplePrivacyLabs/Maple",
-    "version": "0.5.1:0"
+    "version": "0.6.2:0"
   },
   "metube": {
     "categories": [
@@ -935,11 +951,11 @@
     "long": "MeTube is a self-hosted web application that lets you download videos and audio from YouTube, Vimeo, SoundCloud, and hundreds of other sites powered by yt-dlp. Paste a URL, choose a format, and your media is saved directly on your server.",
     "marketingUrl": "https://github.com/alexta69/metube",
     "packageRepo": "https://github.com/Start9-Community/metube-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Web-based YouTube and more video downloader",
     "title": "MeTube",
     "upstreamRepo": "https://github.com/alexta69/metube",
-    "version": "2026.12.8:1"
+    "version": "2026.12.17:0"
   },
   "monerod": {
     "categories": [
@@ -967,11 +983,11 @@
     "long": "Mostro is a peer-to-peer Bitcoin exchange platform built on the Lightning Network and Nostr protocol. It enables users to buy and sell Bitcoin without KYC requirements while operating as a decentralized escrow service with hold invoices, reputation systems, and censorship-resistant relay-based communication.",
     "marketingUrl": "https://mostro.network/",
     "packageRepo": "https://github.com/Start9-Community/mostro-startos",
-    "published": "2026-11-26",
+    "published": "2026-12-18",
     "short": "NO-KYC peer-to-peer Lightning Network Bitcoin exchange platform",
     "title": "Mostro",
     "upstreamRepo": "https://github.com/MostroP2P/mostro",
-    "version": "0.20.3:0"
+    "version": "0.20.3:1"
   },
   "multi-scrobbler": {
     "categories": [
@@ -983,11 +999,11 @@
     "long": "Multi-Scrobbler tracks what you play from sources like Spotify, Jellyfin, Plex, and Subsonic, and scrobbles it to one or more destinations such as Last.fm, ListenBrainz, or Maloja.",
     "marketingUrl": "https://docs.multi-scrobbler.app/",
     "packageRepo": "https://github.com/Start9-Community/multi-scrobbler-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Scrobble your music plays to Last.fm, ListenBrainz, Maloja, and more.",
     "title": "Multi-Scrobbler",
     "upstreamRepo": "https://github.com/FoxxMD/multi-scrobbler",
-    "version": "0.21.6:1"
+    "version": "0.21.7:0"
   },
   "namecoin-electrumx": {
     "categories": [
@@ -1034,6 +1050,22 @@
     "title": "Nitter",
     "upstreamRepo": "https://github.com/zedeus/nitter",
     "version": "2026.8.24:4"
+  },
+  "nod": {
+    "categories": [
+      "AI"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/orprvpll4ueggsww23rovpllq4a3me75bdvs4qeuut4xsa4rt6ba.svg",
+    "license": "Apache-2.0",
+    "long": "Nod is an open-source personal agent from n8n that you chat with in your browser, using the AI model you choose. It can run commands, work with files and browse the web for you, in a workspace kept apart from your home network.",
+    "marketingUrl": "https://nod.n8n.io/",
+    "packageRepo": "https://github.com/Start9-Community/nod-startos",
+    "published": "2026-12-19",
+    "short": "Open-source personal AI agent from n8n",
+    "title": "Nod",
+    "upstreamRepo": "https://github.com/n8n-io/nod",
+    "version": "0.11.1:0"
   },
   "nomadnet": {
     "categories": [
@@ -1110,11 +1142,11 @@
     "long": "OpenClaw is a personal AI assistant framework that feels local, fast, and always-on. It provides a unified control plane (Gateway) with a web-based chat interface, connects to multiple messaging channels (Telegram and WhatsApp on StartOS; Slack, Discord, Signal and more via configuration), and works with a wide range of AI providers — Anthropic Claude, OpenAI GPT, Google Gemini, xAI Grok, and others. On StartOS it can also manage your server through the bundled start-cli.",
     "marketingUrl": "https://github.com/openclaw/openclaw",
     "packageRepo": "https://github.com/Start9-Community/openclaw-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-19",
     "short": "Personal AI assistant that runs on your own server",
     "title": "OpenClaw",
     "upstreamRepo": "https://github.com/openclaw/openclaw",
-    "version": "2026.12.10:0"
+    "version": "2026.12.13:0"
   },
   "openhamclock": {
     "categories": [
@@ -1137,16 +1169,16 @@
       "Files and Productivity"
     ],
     "donationUrl": null,
-    "icon": "blake3/2m7u6rpudcpyouzhbh4amxjeutzzfkqx3gaupqfdxd5k46gfa5aq.svg",
+    "icon": "blake3/4vvywt4zxceiadshvxplyjmjndqnph67ktrifrhwflrqzz3h7qna.svg",
     "license": "MIT",
     "long": "OpenSERP provides structured search results from Google, Yandex, Baidu, Bing, DuckDuckGo, and Ecosia. It supports multi-engine search, image search, web-page extraction, and an MCP endpoint for AI agents.",
     "marketingUrl": "https://openserp.org/",
     "packageRepo": "https://github.com/Start9-Community/openserp-startos",
-    "published": "2026-10-24",
+    "published": "2026-12-15",
     "short": "Self-hosted search and extraction API with MCP support",
     "title": "OpenSERP",
     "upstreamRepo": "https://github.com/karust/openserp",
-    "version": "0.8.14:0"
+    "version": "0.8.22:0"
   },
   "ovumcy": {
     "categories": [
@@ -1222,11 +1254,11 @@
     "long": "pogolo is a minimal solo Bitcoin mining pool meant for LAN swarms. It speaks Stratum V1 and Stratum V2 on the same port and gets its block templates from your own Bitcoin node.",
     "marketingUrl": "https://github.com/0xf0xx0/pogolo",
     "packageRepo": "https://github.com/Start9-Community/pogolo-startos",
-    "published": "2026-12-12",
+    "published": "2026-12-18",
     "short": "Solo, db-less Bitcoin mining pool for your LAN",
     "title": "pogolo",
     "upstreamRepo": "https://github.com/0xf0xx0/pogolo",
-    "version": "1.8.0:0"
+    "version": "1.8.0:1"
   },
   "ppq-private-mode": {
     "categories": [
@@ -1336,11 +1368,11 @@
     "long": "RomM scans, enriches, browses, and manages a personal game library through a responsive web interface. This package runs RomM with a private MariaDB database and persistent library storage.",
     "marketingUrl": "https://romm.app/",
     "packageRepo": "https://github.com/Start9-Community/romm-startos",
-    "published": "2026-11-09",
+    "published": "2026-12-18",
     "short": "A self-hosted ROM manager for browsing and organizing game libraries",
     "title": "RomM",
     "upstreamRepo": "https://github.com/rommapp/romm",
-    "version": "5.4.1:2"
+    "version": "5.4.1:3"
   },
   "route96": {
     "categories": [
@@ -1369,11 +1401,11 @@
     "long": "s/watcher privately monitors Bitcoin addresses for any incoming and outgoing transactions using your own StartOS node, with optional notifications via NIP-17 encrypted Nostr messages or Telegram.",
     "marketingUrl": "https://github.com/StellarStoic/swatcher",
     "packageRepo": "https://github.com/Start9-Community/swatcher",
-    "published": "2026-10-30",
+    "published": "2026-12-18",
     "short": "Watch Bitcoin addresses using your own Electrs",
     "title": "s/watcher",
     "upstreamRepo": "https://github.com/StellarStoic/swatcher",
-    "version": "0.1.7:0"
+    "version": "0.1.7:1"
   },
   "scriptwerk": {
     "categories": [
@@ -1455,6 +1487,20 @@
     "upstreamRepo": "https://github.com/cryptoadvance/specter-desktop",
     "version": "2.5.0:0"
   },
+  "splash-monitor-agent": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/elb4kbw42i2fbm7qqrj7sye7wbndate3s6xrncxt3nolc26t5xhq.svg",
+    "license": "MIT",
+    "long": "The local agent for Splash Monitor, a hosted dashboard run by Splash Pool; it needs a Splash Monitor account. It scans the networks you choose for miners, reads them about once a minute and sends the readings to your account at monitor.splashpool.us, whichever pool they mine on: each miner's local IP address, hostname, model, hashrate, temperatures and pool settings, including the pool username, which on solo pools is usually your payout address. It reports the scanned network ranges and can send the local IP address and web page title of a device it cannot identify as a miner. Fallback pool checks can contact hosts on the internet. The agent is read-only toward miners: it never logs in, asks for miner passwords or changes settings. It opens no ports.",
+    "marketingUrl": "https://monitor.splashpool.us/",
+    "packageRepo": "https://github.com/Start9-Community/splash-monitor-agent-startos",
+    "published": "2026-12-16",
+    "short": "Reads the miners on your home network and reports them to Splash Monitor",
+    "title": "Splash Monitor Agent",
+    "upstreamRepo": "https://github.com/splashpool-us/splash-monitor-agent",
+    "version": "1.12.0:3"
+  },
   "standardnotes-server": {
     "categories": [
       "Files and Productivity"
@@ -1498,11 +1544,11 @@
     "long": "Strata is an inference engine that runs the 125-billion-parameter Qwen3.8-Flash-Next model on a single consumer graphics card by sharing the work across the GPU, RAM and disk. It serves OpenAI- and Anthropic-compatible APIs for chat apps, Open WebUI and coding agents, plus its own chat and monitor page. Requires an NVIDIA GPU, at least 32 GB of RAM and about 80 GB of free disk.",
     "marketingUrl": "https://github.com/Niko1221/Strata",
     "packageRepo": "https://github.com/Start9-Community/strata-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-18",
     "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
     "title": "Strata",
     "upstreamRepo": "https://github.com/Niko1221/Strata",
-    "version": "0.2.29:0"
+    "version": "0.2.32:0"
   },
   "tailscale": {
     "categories": [
@@ -1514,11 +1560,11 @@
     "long": "Tailscale on StartOS runs the official Tailscale client as a persistent node and uses Tailscale Serve to expose selected StartOS service interfaces through it — privately on your tailnet, or publicly with Funnel. Sign the node in with an action — a sign-in link or an auth key, to Tailscale or a self-hosted control server such as Headscale — then add or remove a serve from any other service’s URL list. This does not put your whole StartOS host on the tailnet — only the interfaces you choose.",
     "marketingUrl": "https://tailscale.com/",
     "packageRepo": "https://github.com/Start9-Community/tailscale-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-18",
     "short": "Tailscale Serve and Funnel for your StartOS service interfaces",
     "title": "Tailscale",
     "upstreamRepo": "https://github.com/tailscale/tailscale",
-    "version": "1.106.5:0"
+    "version": "1.106.6:0"
   },
   "tunnelsats": {
     "categories": [
@@ -1584,6 +1630,20 @@
     "title": "UTXOracle",
     "upstreamRepo": "https://utxo.live/oracle",
     "version": "0.9.6:12"
+  },
+  "vintage-story": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/qwv7kj7vvzmisss36jrp2vkvlj2j4kspdbnhtwl5f2halvrcbnta.png",
+    "license": "LicenseRef-Proprietary",
+    "long": "Host your own Vintage Story multiplayer world. Choose the server name, password, player limit and world seed, and manage the whitelist and admins from StartOS. Players need their own Vintage Story account.",
+    "marketingUrl": "https://www.vintagestory.at/",
+    "packageRepo": "https://github.com/Start9-Community/vintage-story-startos",
+    "published": "2026-12-17",
+    "short": "Dedicated server for the survival sandbox game Vintage Story",
+    "title": "Vintage Story",
+    "upstreamRepo": "https://www.vintagestory.at",
+    "version": "1.22.7:4"
   },
   "wasabi-webtop": {
     "categories": [
