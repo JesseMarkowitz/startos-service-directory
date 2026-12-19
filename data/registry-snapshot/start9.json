@@ -116,11 +116,11 @@
     "long": "Bitcoin is an innovative payment network and a new kind of money. Bitcoin uses peer-to-peer technology to operate with no central authority or banks; managing transactions and the issuing of bitcoins is carried out collectively by the network. Bitcoin is open-source; its design is public, nobody owns or controls Bitcoin and everyone can take part. Through many of its unique properties, Bitcoin allows exciting uses that could not be covered by any previous payment system.",
     "marketingUrl": "https://bitcoincore.org/",
     "packageRepo": "https://github.com/Start9Labs/bitcoin-core-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "A Bitcoin Full Node by Bitcoin Core",
     "title": "Bitcoin Core",
     "upstreamRepo": "https://github.com/bitcoin/bitcoin",
-    "version": "32.1:11"
+    "version": "32.1:12"
   },
   "blockstream-blind-oracle": {
     "categories": [
@@ -149,11 +149,11 @@
     "long": "BTCPay Server is a free and open-source cryptocurrency payment processor which allows you to receive payments in Bitcoin (on-chain and via the Lightning Network) and altcoins directly, with no fees, transaction cost or a middleman. \n\nBTCPay is a non-custodial invoicing system which eliminates the involvement of a third-party. Payments with BTCPay go directly to your wallet, which increases the privacy and security. Your private keys are never required to receive payments to your BTCPay Server. There is no address re-use since each invoice uses a new address for receiving payments to your wallet.",
     "marketingUrl": "https://btcpayserver.org/",
     "packageRepo": "https://github.com/Start9Labs/btcpayserver-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-17",
     "short": "Bitcoin and cryptocurrency payment processor and POS system.",
     "title": "BTCPay Server",
     "upstreamRepo": "https://github.com/btcpayserver/btcpayserver",
-    "version": "2.5.0:1"
+    "version": "2.5.1:0"
   },
   "buzz-relay": {
     "categories": [
@@ -166,11 +166,11 @@
     "long": "Buzz is a team workspace built on a Nostr relay you own -- channels, direct messages, git repos, and AI agents all live as signed events in one auditable log. This package runs a closed, single-owner relay with PostgreSQL, Redis, and MinIO bundled.",
     "marketingUrl": "https://buzz.xyz/",
     "packageRepo": "https://github.com/Start9Labs/buzz-relay-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-17",
     "short": "A self-hostable Nostr relay where people and AI agents work together in one workspace.",
     "title": "Buzz Relay",
     "upstreamRepo": "https://github.com/block/buzz",
-    "version": "0.3.0:3"
+    "version": "0.3.0:4"
   },
   "byparr": {
     "categories": [
@@ -198,11 +198,11 @@
     "long": "Core Lightning (CLN) (formerly c-lightning) is a lightweight, highly customizable, and standards compliant implementation of the Lightning Network protocol. It is optimized for performance and extensibility.",
     "marketingUrl": "https://blockstream.com/lightning",
     "packageRepo": "https://github.com/Start9Labs/cln-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-19",
     "short": "An implementation of the Lightning Network protocol by Blockstream.",
     "title": "Core Lightning",
     "upstreamRepo": "https://github.com/ElementsProject/lightning",
-    "version": "26.6.10:22"
+    "version": "26.12.1:1"
   },
   "changedetection": {
     "categories": [
@@ -214,11 +214,11 @@
     "long": "changedetection.io monitors web pages, JSON APIs, and documents for changes and can send notifications when watched content changes.",
     "marketingUrl": "https://changedetection.io/",
     "packageRepo": "https://github.com/Start9Labs/changedetection-startos",
-    "published": "2026-12-12",
+    "published": "2026-12-17",
     "short": "Website change monitoring and notifications",
     "title": "ChangeDetection.io",
     "upstreamRepo": "https://github.com/dgtlmoon/changedetection.io",
-    "version": "0.71.3:0"
+    "version": "0.71.4:0"
   },
   "collabora-online": {
     "categories": [
@@ -230,11 +230,11 @@
     "long": "Collabora Online is a LibreOffice-based editor for documents, spreadsheets and presentations, used by Nextcloud Office. Install it alongside Nextcloud to edit files in your browser, with several people at once. It has no interface of its own — Nextcloud serves the editor.",
     "marketingUrl": "https://www.collaboraonline.com/",
     "packageRepo": "https://github.com/Start9Labs/collabora-online-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "The office suite behind Nextcloud Office",
     "title": "Collabora Online",
     "upstreamRepo": "https://github.com/CollaboraOnline/online",
-    "version": "26.4.6.2.1:1"
+    "version": "26.4.7.1.1:0"
   },
   "copyparty": {
     "categories": [
@@ -326,11 +326,11 @@
     "long": "Documenso is an open-source alternative to DocuSign. Upload a PDF, place signature and form fields, and send it to recipients, who sign in the browser without an account. Completed documents are sealed with a digital signature and an audit certificate, and stay on your server.",
     "marketingUrl": "https://documenso.com/",
     "packageRepo": "https://github.com/Start9Labs/documenso-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-15",
     "short": "Open-source document signing",
     "title": "Documenso",
     "upstreamRepo": "https://github.com/documenso/documenso",
-    "version": "2.22.0:1"
+    "version": "2.23.1:0"
   },
   "docuseal": {
     "categories": [
@@ -374,11 +374,11 @@
     "long": "Eclair is ACINQ’s implementation of the Lightning Network, the payment layer that settles Bitcoin transactions instantly and for a fraction of a cent. It is built for routing nodes: splicing, taproot channels and Bolt12 offers all landed here first, and ACINQ runs Eclair to serve the Phoenix wallet. Eclair has no web interface of its own — you drive it through its JSON API, from a dashboard such as Ride The Lightning or from the command line. It funds its channels from a wallet in your own Bitcoin node.",
     "marketingUrl": "https://acinq.co/",
     "packageRepo": "https://github.com/Start9Labs/eclair-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-17",
     "short": "A Scala implementation of the Lightning Network",
     "title": "Eclair",
     "upstreamRepo": "https://github.com/ACINQ/eclair",
-    "version": "0.14.9:1"
+    "version": "0.14.10:0"
   },
   "electrs": {
     "categories": [
@@ -422,11 +422,11 @@
     "long": "ERPNext is a full double-entry accounting and business management suite: general ledger, accounts payable and receivable, bank reconciliation, invoicing, inventory, purchasing, and financial statements. It is a self-hosted alternative to QuickBooks and Xero, and includes a United States module with multi-state sales tax and 1099 vendor reporting. Every document type is reachable over a REST API, so payroll journals and itemized purchases can be imported from outside systems.",
     "marketingUrl": "https://frappe.io/erpnext",
     "packageRepo": "https://github.com/Start9Labs/erpnext-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-17",
     "short": "Accounting and business management for small companies",
     "title": "ERPNext",
     "upstreamRepo": "https://github.com/frappe/erpnext",
-    "version": "16.63.0:1"
+    "version": "16.64.0:0"
   },
   "filebrowser": {
     "categories": [
@@ -454,11 +454,11 @@
     "long": "Firefly III tracks where your money goes, using proper double-entry accounting. Record income and spending across as many accounts as you keep, set budgets and watch them through the month, turn recurring payments into bills that remind you before they are due, and save toward goals with piggy banks. Rules categorise transactions as they arrive, and reports show you the shape of your finances over any period. The bundled Data Importer brings in transactions from CSV files or directly from your bank. Your financial history stays on your own server.",
     "marketingUrl": "https://firefly-iii.org/",
     "packageRepo": "https://github.com/Start9Labs/firefly-iii-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-17",
     "short": "Double-entry personal finance manager",
     "title": "Firefly III",
     "upstreamRepo": "https://github.com/firefly-iii/firefly-iii",
-    "version": "6.7.18:0"
+    "version": "6.7.21:0"
   },
   "fmd-server": {
     "categories": [
@@ -487,11 +487,11 @@
     "long": "Forgejo is a community managed lightweight code hosting solution written in Go. It is published under the GPLv3 license",
     "marketingUrl": "https://forgejo.org/",
     "packageRepo": "https://github.com/Start9Labs/forgejo-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "A painless self-hosted Git service",
     "title": "Forgejo",
     "upstreamRepo": "https://codeberg.org/forgejo/forgejo",
-    "version": "17.0.3:1"
+    "version": "17.0.4:0"
   },
   "forgejo-runner": {
     "categories": [
@@ -519,11 +519,11 @@
     "long": "Frappe Helpdesk turns customer email into a shared ticket queue your team works from. Tickets arrive by email or through a customer portal, get routed by assignment rules, and are tracked against service level agreements with response and resolution timers. Agents reply from the ticket thread, leave internal comments, and reuse saved replies; customers follow their own tickets and search a knowledge base of help articles. Self-hosting it keeps every support conversation — and the personal details customers put in them — on your own server.",
     "marketingUrl": "https://frappe.io/helpdesk",
     "packageRepo": "https://github.com/Start9Labs/frappe-helpdesk-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-19",
     "short": "Customer support ticketing with an email inbox and knowledge base",
     "title": "Frappe Helpdesk",
     "upstreamRepo": "https://github.com/frappe/helpdesk",
-    "version": "16.3.0:2"
+    "version": "16.3.0:3"
   },
   "fulcrum": {
     "categories": [
@@ -568,11 +568,11 @@
     "long": "Ghost is a free and open source blogging platform written in JavaScript and distributed under the MIT License, designed to simplify the process of online publishing for individual bloggers as well as online publications.",
     "marketingUrl": "https://ghost.org/",
     "packageRepo": "https://github.com/Start9Labs/ghost-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "A self-hosted blogging platform",
     "title": "Ghost",
     "upstreamRepo": "https://github.com/TryGhost/ghost",
-    "version": "6.83.0:0"
+    "version": "6.84.2:0"
   },
   "gitea": {
     "categories": [
@@ -585,11 +585,11 @@
     "long": "Gitea is a community managed lightweight code hosting solution written in Go. It is published under the MIT license",
     "marketingUrl": "https://gitea.com/",
     "packageRepo": "https://github.com/Start9Labs/gitea-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "A painless self-hosted Git service",
     "title": "Gitea",
     "upstreamRepo": "https://github.com/go-gitea/gitea",
-    "version": "28.4.0:2"
+    "version": "28.5.0:0"
   },
   "gitea-runner": {
     "categories": [
@@ -601,11 +601,11 @@
     "long": "Gitea Runner executes Actions workflows for Gitea on this device or on another server. With accessible KVM, assignments use disposable VMs sharing a bounded guest-memory pool; no guests run while idle. Optional container mode shares the StartOS kernel and should run trusted workflows only. Supports configurable concurrency and emulated jobs for the other CPU architecture. Gitea Runner is published under the MIT license.",
     "marketingUrl": "https://gitea.com/",
     "packageRepo": "https://github.com/Start9Labs/gitea-runner-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-16",
     "short": "A CI/CD runner for Gitea Actions",
     "title": "Gitea Runner",
     "upstreamRepo": "https://gitea.com/gitea/runner",
-    "version": "6.2.0:1"
+    "version": "6.2.1:0"
   },
   "home-assistant": {
     "categories": [
@@ -633,11 +633,11 @@
     "long": "Run I2P services (.b32.i2p addresses) to make your installed apps accessible over the I2P network. Provides SOCKS and HTTP proxies for accessing I2P addresses, and can optionally operate as a floodfill node to support the network.",
     "marketingUrl": "https://i2pd.website/",
     "packageRepo": "https://github.com/Start9Labs/i2pd-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-18",
     "short": "Peer-to-peer network for I2P services and decentralized applications",
     "title": "I2Pd",
     "upstreamRepo": "https://github.com/PurpleI2P/i2pd",
-    "version": "3.0.0:3"
+    "version": "3.0.0:4"
   },
   "immich": {
     "categories": [
@@ -649,11 +649,11 @@
     "long": "Immich is a self-hosted photo and video management solution. Easily back up, organize, and manage your photos on your own server. Features include smart search powered by machine learning, facial recognition, automatic organization, and a fast, modern web interface. Browse, search, and share your memories without sacrificing your privacy.",
     "marketingUrl": "https://immich.app/",
     "packageRepo": "https://github.com/Start9Labs/immich-startos",
-    "published": "2026-12-12",
+    "published": "2026-12-19",
     "short": "High-performance self-hosted photo and video management",
     "title": "Immich",
     "upstreamRepo": "https://github.com/immich-app/immich",
-    "version": "3.4.1:4"
+    "version": "4.0.0:0"
   },
   "ipfs": {
     "categories": [
@@ -665,11 +665,11 @@
     "long": "A peer-to-peer hypermedia protocol designed to preserve and grow humanity's knowledge by making the web upgradeable, resilient, and more open.",
     "marketingUrl": "https://ipfs.tech/",
     "packageRepo": "https://github.com/Start9Labs/ipfs-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-16",
     "short": "InterPlanetary File System",
     "title": "IPFS",
     "upstreamRepo": "https://github.com/ipfs/kubo",
-    "version": "0.43.2:1"
+    "version": "0.43.2:2"
   },
   "jellyfin": {
     "categories": [
@@ -793,11 +793,11 @@
     "long": "llama.cpp is a high-performance C/C++ runtime for running large language models in GGUF format. This package wraps the official `llama-server` binary, exposing an OpenAI-compatible HTTP API and built-in web chat UI. Pick a curated model preset sized for your hardware, or supply a custom HuggingFace GGUF — the server downloads weights on first start and serves them locally with no third-party calls.",
     "marketingUrl": "https://github.com/ggml-org/llama.cpp",
     "packageRepo": "https://github.com/Start9Labs/llama-cpp-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-16",
     "short": "OpenAI-compatible LLM inference server (llama.cpp)",
     "title": "llama.cpp",
     "upstreamRepo": "https://github.com/ggml-org/llama.cpp",
-    "version": "12977:1"
+    "version": "13368:0"
   },
   "lnbits": {
     "categories": [
@@ -842,11 +842,11 @@
     "long": "Mattermost is a self-hosted, open source messaging and collaboration platform — a Slack-style chat workspace for teams. Organize conversations in channels, share files, run polls, integrate with developer tools, and keep every message and uploaded file on your own server.",
     "marketingUrl": "https://mattermost.com/",
     "packageRepo": "https://github.com/Start9Labs/mattermost-startos",
-    "published": "2026-12-12",
+    "published": "2026-12-17",
     "short": "Open source team collaboration and messaging platform",
     "title": "Mattermost",
     "upstreamRepo": "https://github.com/mattermost/mattermost",
-    "version": "12.1.1:3"
+    "version": "12.2.1:0"
   },
   "memos": {
     "categories": [
@@ -874,11 +874,11 @@
     "long": "Mempool is a fully featured visualizer, explorer, and API service that runs locally on your server, an open source project developed and operated for the benefit of the Bitcoin community, with a focus on the emerging transaction fee market to help our transition into a multi-layer ecosystem.",
     "marketingUrl": "https://mempool.space/",
     "packageRepo": "https://github.com/Start9Labs/mempool-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-17",
     "short": "Be your own explorer® with The Mempool Open Source Project®",
     "title": "Mempool",
     "upstreamRepo": "https://github.com/mempool/mempool",
-    "version": "3.3.2:13"
+    "version": "3.3.2:14"
   },
   "minecraft": {
     "categories": [
@@ -890,11 +890,11 @@
     "long": "Minecraft Server is a vanilla Java Edition server with RCON-based web administration, configurable memory, world, gameplay, and idle pause behavior, whitelist management, and persistent world data.",
     "marketingUrl": "https://www.minecraft.net/",
     "packageRepo": "https://github.com/Start9Labs/minecraft-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-19",
     "short": "Java Edition Minecraft server with web-based management",
     "title": "Minecraft Server",
     "upstreamRepo": "https://github.com/itzg/docker-minecraft-server",
-    "version": "26.4:3"
+    "version": "26.4:4"
   },
   "miniflux": {
     "categories": [
@@ -923,11 +923,11 @@
     "long": "n8n is a fair-code workflow automation platform. Connect hundreds of apps and services, automate repetitive tasks, and build AI-powered workflows with a visual, node-based editor — all self-hosted on your own server, with your data and credentials under your control.",
     "marketingUrl": "https://n8n.io/",
     "packageRepo": "https://github.com/Start9Labs/n8n-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-19",
     "short": "Self-hosted workflow automation with AI",
     "title": "n8n",
     "upstreamRepo": "https://github.com/n8n-io/n8n",
-    "version": "3.5.8:0"
+    "version": "3.6.8:0"
   },
   "navidrome": {
     "categories": [
@@ -955,11 +955,11 @@
     "long": "Access & share your files, calendars, contacts, mail & more from any device, on your terms.",
     "marketingUrl": "https://nextcloud.com/",
     "packageRepo": "https://github.com/Start9Labs/nextcloud-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-17",
     "short": "A safe home for all your data",
     "title": "Nextcloud",
     "upstreamRepo": "https://github.com/nextcloud/docker",
-    "version": "35.0.4:3"
+    "version": "35.0.4:4"
   },
   "nextcloud-talk-hpb": {
     "categories": [
@@ -971,11 +971,11 @@
     "long": "The signaling server, Janus media server and TURN relay that let Nextcloud Talk hold calls with more than a handful of participants. Each participant sends their video once and the server forwards it to everyone else, instead of every browser sending to every other. Nextcloud configures Talk to use it automatically.",
     "marketingUrl": "https://nextcloud-talk.readthedocs.io/en/latest/quick-install/",
     "packageRepo": "https://github.com/Start9Labs/nextcloud-talk-hpb-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Group video calls for Nextcloud Talk",
     "title": "Nextcloud Talk HPB",
     "upstreamRepo": "https://github.com/strukturag/nextcloud-spreed-signaling",
-    "version": "2.2.0:4"
+    "version": "2.2.1:0"
   },
   "nextexplorer": {
     "categories": [
@@ -1004,11 +1004,11 @@
     "long": "Node-RED is a flow-based programming tool for event-driven applications. You build automations by dragging nodes onto a canvas in your browser and wiring them together — MQTT and other IoT devices, HTTP APIs and webhooks, scheduled jobs, email, files and databases — then click Deploy to run them. Thousands of community-contributed nodes can be installed from the built-in palette manager without leaving the editor.",
     "marketingUrl": "https://nodered.org/",
     "packageRepo": "https://github.com/Start9Labs/node-red-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Wire together devices, APIs, and online services in a visual browser editor.",
     "title": "Node-RED",
     "upstreamRepo": "https://github.com/node-red/node-red",
-    "version": "5.0.10:1"
+    "version": "5.0.12:0"
   },
   "nostr-rs-relay": {
     "categories": [
@@ -1021,11 +1021,11 @@
     "long": "This is a Nostr relay, written in Rust. It currently supports the entire relay protocol.",
     "marketingUrl": "https://nostr.com/",
     "packageRepo": "https://github.com/Start9Labs/nostr-rs-relay-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "A Nostr relay, written in Rust",
     "title": "Nostr RS Relay",
     "upstreamRepo": "https://sr.ht/~gheartsfield/nostr-rs-relay",
-    "version": "0.10.0:10"
+    "version": "0.10.0:11"
   },
   "ntfy": {
     "categories": [
@@ -1038,11 +1038,11 @@
     "long": "NTFY is a simple, privacy-first pub/sub push notification service. Send notifications to your phone or browser from any script, cron job, or service — no account required. Self-hosted on your StartOS server with multi-user support, topic-based access control, file attachments, and web push.",
     "marketingUrl": "https://ntfy.sh/",
     "packageRepo": "https://github.com/Start9Labs/ntfy-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-17",
     "short": "Self-hosted push notification service",
     "title": "NTFY",
     "upstreamRepo": "https://github.com/binwiederhier/ntfy",
-    "version": "2.38.4:1"
+    "version": "2.38.4:3"
   },
   "nzbget": {
     "categories": [
@@ -1070,11 +1070,11 @@
     "long": "Get up and running with self-hosted, open source large language models (LLMs)",
     "marketingUrl": "https://ollama.com/",
     "packageRepo": "https://github.com/Start9Labs/ollama-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Chat & build with open models",
     "title": "Ollama",
     "upstreamRepo": "https://github.com/ollama/ollama",
-    "version": "0.40.21:1"
+    "version": "0.40.24:0"
   },
   "open-webui": {
     "categories": [
@@ -1086,11 +1086,11 @@
     "long": "Open WebUI is an extensible, feature-rich, and user-friendly self-hosted AI platform designed to operate entirely offline. It supports various LLM runners like Ollama and OpenAI-compatible APIs, with built-in inference engine for RAG, making it a powerful AI deployment solution.",
     "marketingUrl": "https://docs.openwebui.com/",
     "packageRepo": "https://github.com/Start9Labs/open-webui-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Self-hosted AI platform designed to operate entirely offline",
     "title": "Open WebUI",
     "upstreamRepo": "https://github.com/open-webui/open-webui",
-    "version": "0.14.0:2"
+    "version": "0.14.2:0"
   },
   "owncast": {
     "categories": [
@@ -1135,11 +1135,11 @@
     "long": "Paperless-ngx scans, indexes, and archives your physical documents so you can find anything in seconds. It runs OCR, organizes by tags and correspondents, and exposes a fast searchable web interface.",
     "marketingUrl": "https://docs.paperless-ngx.com/",
     "packageRepo": "https://github.com/Start9Labs/paperless-ngx-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-17",
     "short": "Self-hosted document management system",
     "title": "Paperless-ngx",
     "upstreamRepo": "https://github.com/paperless-ngx/paperless-ngx",
-    "version": "3.6.0:0"
+    "version": "3.6.2:0"
   },
   "papra": {
     "categories": [
@@ -1151,11 +1151,11 @@
     "long": "Papra is a lightweight, open-source document management platform. Store, organize, and retrieve your documents with full-text search, tags, and automatic text extraction (OCR) from scanned files. Organize documents into organizations, ingest them by email or watched folder, and keep everything self-hosted on your own server.",
     "marketingUrl": "https://papra.app/",
     "packageRepo": "https://github.com/Start9Labs/papra-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Minimalist document management and archiving",
     "title": "Papra",
     "upstreamRepo": "https://github.com/papra-hq/papra",
-    "version": "26.7.1:2"
+    "version": "26.8.0:0"
   },
   "peertube": {
     "categories": [
@@ -1168,11 +1168,11 @@
     "long": "PeerTube is a self-hosted alternative to YouTube. Publish videos and live streams on channels you own, transcoded for every screen, and federate with other PeerTube instances and the wider Fediverse so people can follow and comment from their own servers. Viewers share the video they are watching with each other over WebRTC, taking load off your server.",
     "marketingUrl": "https://joinpeertube.org/",
     "packageRepo": "https://github.com/Start9Labs/peertube-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-15",
     "short": "Federated video hosting and live streaming with peer-to-peer playback",
     "title": "PeerTube",
     "upstreamRepo": "https://github.com/Chocobozzz/PeerTube",
-    "version": "9.0.0:1"
+    "version": "9.0.1:0"
   },
   "phoenixd": {
     "categories": [
@@ -1200,11 +1200,11 @@
     "long": "Pocket ID is a lightweight, self-hosted OIDC identity provider built around passkeys. It is a simpler alternative to heavy SSO stacks like Keycloak: stand it up once and use it as the login source for any service that speaks OIDC.",
     "marketingUrl": "https://pocket-id.org/",
     "packageRepo": "https://github.com/Start9Labs/pocket-id-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-19",
     "short": "A simple OIDC provider that lets users sign in with passkeys",
     "title": "Pocket ID",
     "upstreamRepo": "https://github.com/pocket-id/pocket-id",
-    "version": "3.1.0:0"
+    "version": "3.2.0:4"
   },
   "primal-web": {
     "categories": [
@@ -1297,11 +1297,11 @@
     "long": "Radarr monitors the movies you want, grabs releases through your indexers and download client as they become available, then renames and files them into your media library, upgrading to better quality when it appears.",
     "marketingUrl": "https://radarr.video/",
     "packageRepo": "https://github.com/Start9Labs/radarr-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-15",
     "short": "Movie collection manager",
     "title": "Radarr",
     "upstreamRepo": "https://github.com/Radarr/Radarr",
-    "version": "7.0.3.10918:4"
+    "version": "7.0.3.10918:5"
   },
   "radicale": {
     "categories": [
@@ -1377,11 +1377,11 @@
     "long": "Shelfarr manages book requests, searches indexers and direct sources, and organizes completed downloads. This package adds managed admin credentials, shared storage in FileBrowser Quantum or NextExplorer, and optional connections to Prowlarr, qBittorrent, NZBGet and Audiobookshelf. Book discovery uses external metadata providers.",
     "marketingUrl": "https://shelfarr.org/",
     "packageRepo": "https://github.com/Start9Labs/shelfarr-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-15",
     "short": "Request, download, and organize ebooks and audiobooks",
     "title": "Shelfarr",
     "upstreamRepo": "https://github.com/Pedro-Revez-Silva/shelfarr",
-    "version": "2026.12.7.1:1"
+    "version": "2026.12.14.1:0"
   },
   "simplex": {
     "categories": [
@@ -1409,11 +1409,11 @@
     "long": "Snowflake is a Tor pluggable transport that gets people in censored networks onto Tor by relaying their traffic through volunteer-run proxies. This package runs one of those proxies: it needs no open ports, uses whatever bandwidth you have, and never sees what is being browsed — the traffic is encrypted end to end and exits through a Tor bridge, not your address. A dashboard shows the NAT type it detected and the bandwidth and connections it has relayed.",
     "marketingUrl": "https://snowflake.torproject.org/",
     "packageRepo": "https://github.com/Start9Labs/snowflake-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Help censored users reach Tor by running a Snowflake proxy",
     "title": "Snowflake",
     "upstreamRepo": "https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake",
-    "version": "2.15.4:2"
+    "version": "2.15.5:0"
   },
   "sonarr": {
     "categories": [
@@ -1457,11 +1457,11 @@
     "long": "Stalwart is a modern mail server that speaks SMTP, IMAP, JMAP, POP3, ManageSieve, CalDAV, CardDAV and WebDAV, with a built-in spam filter, DKIM/SPF/DMARC, automatic TLS certificates and a web-based administration console. Host email for your own domain on your own server.",
     "marketingUrl": "https://stalw.art/",
     "packageRepo": "https://github.com/Start9Labs/stalwart-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-17",
     "short": "All-in-one mail and collaboration server",
     "title": "Stalwart",
     "upstreamRepo": "https://github.com/stalwartlabs/stalwart",
-    "version": "1.3.0:0"
+    "version": "1.3.1:0"
   },
   "start9-pages": {
     "categories": [
@@ -1489,11 +1489,11 @@
     "long": "Run independent StartOS package registries with separate addresses, catalogs, signers, and permissions. Manage registries and signers through StartOS actions, then publish and curate packages with start-cli.",
     "marketingUrl": "https://github.com/Start9Labs/start-technologies/",
     "packageRepo": "https://github.com/Start9Labs/startos-registry-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-17",
     "short": "Host independent StartOS package registries",
     "title": "StartOS Registry",
     "upstreamRepo": "https://github.com/Start9Labs/start-technologies",
-    "version": "1.7.0:1"
+    "version": "1.7.0:2"
   },
   "stirling-pdf": {
     "categories": [
@@ -1505,11 +1505,11 @@
     "long": "Stirling PDF gathers more than a hundred PDF operations — merging, splitting, conversion, OCR, signing, redaction, and multi-step pipelines — behind one web interface, and never sends a document off your server. This package generates an administrator account at install and keeps settings, OCR language data, and saved pipelines on its own volume.",
     "marketingUrl": "https://stirlingpdf.com/",
     "packageRepo": "https://github.com/Start9Labs/stirling-pdf-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-19",
     "short": "Self-hosted tools to edit, convert, and OCR your PDFs",
     "title": "Stirling PDF",
     "upstreamRepo": "https://github.com/Stirling-Tools/Stirling-PDF",
-    "version": "3.6.1:0"
+    "version": "3.6.2:0"
   },
   "stratum-v2": {
     "categories": [
@@ -1521,11 +1521,11 @@
     "long": "Runs the Stratum V2 mining apps from the Stratum Reference Implementation. It accepts connections from legacy SV1 miners (Bitaxe, Antminer, etc.) and translates them to Stratum V2, so you can mine to a Stratum V2 pool, solo to your own Bitcoin node, or declare your own block templates to a pool.",
     "marketingUrl": "https://stratumprotocol.org/",
     "packageRepo": "https://github.com/Start9Labs/stratum-v2-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-15",
     "short": "Connect SV1 miners to Stratum V2 pools",
     "title": "Stratum V2",
     "upstreamRepo": "https://github.com/stratum-mining/sv2-apps",
-    "version": "0.9.2:5"
+    "version": "0.9.2:6"
   },
   "stratum-v2-pool": {
     "categories": [
@@ -1537,11 +1537,11 @@
     "long": "Runs the Stratum V2 Pool Server from the Stratum Reference Implementation, with its Job Declaration Server built in. It serves work to Stratum V2 miners and translators from block templates built by your own Bitcoin node, and can accept block templates that miners declare themselves. Each miner can direct the blocks it finds to its own payout address.",
     "marketingUrl": "https://stratumprotocol.org/",
     "packageRepo": "https://github.com/Start9Labs/stratum-v2-pool-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-15",
     "short": "Run your own Stratum V2 mining pool",
     "title": "Stratum V2 Pool",
     "upstreamRepo": "https://github.com/stratum-mining/sv2-apps",
-    "version": "0.9.2:4"
+    "version": "0.9.2:5"
   },
   "synapse": {
     "categories": [
@@ -1553,11 +1553,11 @@
     "long": "Synapse is the battle-tested, reference implementation of the Matrix protocol. Matrix is a next-generation, federated, full-featured, encrypted, independent messaging system. There are no trusted third parties involved. (see matrix.org for details).",
     "marketingUrl": "https://matrix.org/",
     "packageRepo": "https://github.com/Start9Labs/synapse-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-17",
     "short": "A battle-tested implementation of Matrix, the killer of all messaging apps.",
     "title": "Synapse",
     "upstreamRepo": "https://github.com/element-hq/synapse",
-    "version": "1.167.0:2"
+    "version": "1.167.1:1"
   },
   "thunderhub": {
     "categories": [
@@ -1585,11 +1585,11 @@
     "long": "Run onion services (.onion addresses) to make your installed apps accessible over the Tor network. Provides a SOCKS5 proxy your other services use to reach the Tor network.",
     "marketingUrl": "https://www.torproject.org/",
     "packageRepo": "https://github.com/Start9Labs/tor-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Anonymity network for onion services and private browsing",
     "title": "Tor",
     "upstreamRepo": "https://gitlab.torproject.org/tpo/core/tor",
-    "version": "0.4.9.18:2"
+    "version": "0.4.9.18:4"
   },
   "tor-relay": {
     "categories": [
@@ -1649,11 +1649,11 @@
     "long": "Uptime Kuma is an easy-to-use self-hosted monitoring tool. It allows you to monitor the uptime of your websites, servers, and applications, providing real-time notifications and detailed reports. With a sleek and user-friendly interface, Uptime Kuma ensures you stay informed about the status of your critical systems effortlessly.",
     "marketingUrl": "https://github.com/louislam/uptime-kuma",
     "packageRepo": "https://github.com/Start9Labs/uptime-kuma-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-18",
     "short": "Uptime Kuma - A fancy self-hosted monitoring tool",
     "title": "Uptime Kuma",
     "upstreamRepo": "https://github.com/louislam/uptime-kuma",
-    "version": "2.5.13:1"
+    "version": "2.5.13:2"
   },
   "vaultwarden": {
     "categories": [
@@ -1681,11 +1681,11 @@
     "long": "Vikunja is an open-source, self-hostable to-do and project manager. It is a drop-in replacement for Todoist, Asana, and Trello, with support for projects, tasks, kanban boards, gantt charts, table views, and team collaboration. Email notifications, attachments, labels, filters, and CalDAV are built in.",
     "marketingUrl": "https://vikunja.io/",
     "packageRepo": "https://github.com/Start9Labs/vikunja-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Self-hosted to-do list, project, and team task manager",
     "title": "Vikunja",
     "upstreamRepo": "https://github.com/go-vikunja/vikunja",
-    "version": "2.8.0:2"
+    "version": "2.9.1:0"
   },
   "vllm": {
     "categories": [

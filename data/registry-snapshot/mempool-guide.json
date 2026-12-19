@@ -7,16 +7,16 @@
       "Bitcoin"
     ],
     "donationUrl": null,
-    "icon": "blake3/3ybxnhd3qwcdscs6pfvs2v4kfnutkbarox3nrnmlufkuhmktn4xq.png",
+    "icon": "blake3/mfwynev2653qjo7fkixxh6qtrn3pm555ux3l25xkhsydfyggvysq.png",
     "license": "MIT",
     "long": "Bitcoin is an innovative payment network and a new kind of money. Bitcoin uses peer-to-peer technology to operate with no central authority or banks; managing transactions and the issuing of bitcoins is carried out collectively by the network. Bitcoin is open-source; its design is public, nobody owns or controls Bitcoin and everyone can take part. Through many of its unique properties, Bitcoin allows exciting uses that could not be covered by any previous payment system.",
-    "marketingUrl": "https://bitcoinknots.org/",
-    "packageRepo": "https://github.com/horizon-btc/knots-startos",
-    "published": "2026-12-12",
-    "short": "A Bitcoin Full Node by Bitcoin Knots",
-    "title": "Bitcoin Knots",
-    "upstreamRepo": "https://github.com/bitcoinknots/bitcoin",
-    "version": "#knots:29.5.1:4"
+    "marketingUrl": "https://github.com/chrisguida/bitcoin",
+    "packageRepo": "https://github.com/horizon-btc/garbage-man-startos",
+    "published": "2026-12-18",
+    "short": "A Bitcoin Full Node by Garbage Man",
+    "title": "Garbage Man",
+    "upstreamRepo": "https://github.com/chrisguida/bitcoin",
+    "version": "#garbage:29.5.1:5"
   },
   "c-lightning": {
     "categories": [],
@@ -56,11 +56,11 @@
     "long": "Datum Gateway allows miners to use their Bitcoin node to generate their own templates and issue work to their miners while still sharing rewards on a pool or solo mining.",
     "marketingUrl": "https://convoy.xyz/",
     "packageRepo": "https://github.com/horizon-btc/datum-gateway-startos",
-    "published": "2026-11-17",
+    "published": "2026-12-15",
     "short": "Make block templates and issue work to your miners",
     "title": "Datum Gateway",
     "upstreamRepo": "https://github.com/CONVOYMining/datum_gateway",
-    "version": "#pow:0.5.0:4"
+    "version": "#pow:0.5.0:5"
   },
   "frigate-blake2b": {
     "categories": [],
@@ -97,14 +97,14 @@
     "donationUrl": null,
     "icon": "blake3/jyaeukvvpbry5ivwc24sqyxrbpo5jcnu2dsb5nscrrcyfjttfpcq.png",
     "license": "AGPL",
-    "long": "Mempool is a fully featured visualizer, explorer, and API service that runs locally on your server, an open source project developed and operated for the benefit of the Bitcoin community, with a focus on the emerging transaction fee market to help our transition into a multi-layer ecosystem.",
+    "long": "Mempool is a fully featured visualizer, explorer, and API service that runs locally on your server, an open source project developed and operated for the benefit of the Bitcoin community, with a focus on the emerging transaction fee market to help our transition into a multi-layer ecosystem.\n\nWhen first running Mempool, previous block fee estimates will show as zero values until the service is able to catch up. Lookups may be slow or time out altogether while the service is still warming up, or if there are too many other things running on your system.",
     "marketingUrl": "https://mempool.guide/",
     "packageRepo": "https://github.com/retropex/mempool-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-18",
     "short": "Explore Bitcoin",
     "title": "Mempool Guide",
     "upstreamRepo": "https://github.com/mempool/mempool",
-    "version": "#mpg:3.4:13"
+    "version": "#mpg:3.4:14"
   },
   "sift": {
     "categories": [],

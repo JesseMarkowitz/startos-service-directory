@@ -3,6 +3,10 @@
     "root": "github.com/13homer13/gods-eye-view-startos",
     "self": "github.com/13homer13/gods-eye-view-startos"
   },
+  "github.com/13homer13/nod-startos": {
+    "root": "github.com/13homer13/nod-startos",
+    "self": "github.com/13homer13/nod-startos"
+  },
   "github.com/13homer13/project-nomad-startos": {
     "root": "github.com/13homer13/project-nomad-startos",
     "self": "github.com/13homer13/project-nomad-startos"
@@ -171,6 +175,10 @@
     "root": "github.com/dr-bonez/spliit-startos",
     "self": "github.com/dr-bonez/spliit-startos"
   },
+  "github.com/dvb-projekt/warppool-startos": {
+    "root": "github.com/dvb-projekt/warppool-startos",
+    "self": "github.com/dvb-projekt/warppool-startos"
+  },
   "github.com/ekkolearnai/ekko-studio-startos": {
     "root": "github.com/ekkolearnai/ekko-studio-startos",
     "self": "github.com/ekkolearnai/ekko-studio-startos"
@@ -206,6 +214,10 @@
   "github.com/horizon-btc/datum-gateway-startos": {
     "root": "github.com/ocean-xyz/datum-gateway-startos",
     "self": "github.com/horizon-btc/datum-gateway-startos"
+  },
+  "github.com/horizon-btc/garbage-man-startos": {
+    "root": "github.com/horizon-btc/garbage-man-startos",
+    "self": "github.com/horizon-btc/garbage-man-startos"
   },
   "github.com/horizon-btc/knots-startos": {
     "root": "github.com/start9labs/bitcoin-core-startos",
@@ -643,6 +655,10 @@
     "root": "github.com/ericpp/dojo-startos",
     "self": "github.com/start9-community/dojo-startos"
   },
+  "github.com/start9-community/dvb-warppool-startos": {
+    "root": "github.com/dvb-projekt/warppool-startos",
+    "self": "github.com/start9-community/dvb-warppool-startos"
+  },
   "github.com/start9-community/ekko-studio-startos": {
     "root": "github.com/ekkolearnai/ekko-studio-startos",
     "self": "github.com/start9-community/ekko-studio-startos"
@@ -763,6 +779,10 @@
     "root": "github.com/stupleb/nitter-startos",
     "self": "github.com/start9-community/nitter-startos"
   },
+  "github.com/start9-community/nod-startos": {
+    "root": "github.com/13homer13/nod-startos",
+    "self": "github.com/start9-community/nod-startos"
+  },
   "github.com/start9-community/nomadnet-startos": {
     "root": "github.com/the-cryptosquid/nomadnet-startos",
     "self": "github.com/start9-community/nomadnet-startos"
@@ -867,6 +887,10 @@
     "root": "github.com/remcoros/wasabi-webtop-startos",
     "self": "github.com/start9-community/wasabi-webtop-startos"
   },
+  "github.com/start9-community/wavelog-startos": {
+    "root": "github.com/the-cryptosquid/wavelog-startos",
+    "self": "github.com/start9-community/wavelog-startos"
+  },
   "github.com/start9-community/wireguard-startos": {
     "root": "github.com/remcoros/wireguard-startos",
     "self": "github.com/start9-community/wireguard-startos"
@@ -874,6 +898,10 @@
   "github.com/start9-community/wisp-startos": {
     "root": "github.com/privkeyio/wisp-startos",
     "self": "github.com/start9-community/wisp-startos"
+  },
+  "github.com/start9-community/yggdrasil-startos": {
+    "root": "github.com/the-cryptosquid/yggdrasil-startos",
+    "self": "github.com/start9-community/yggdrasil-startos"
   },
   "github.com/start9labs/actual-budget-startos": {
     "root": "github.com/dr-bonez/actual-budget-startos",
@@ -1070,6 +1098,14 @@
   "github.com/the-cryptosquid/rrc-hub-startos": {
     "root": "github.com/the-cryptosquid/rrc-hub-startos",
     "self": "github.com/the-cryptosquid/rrc-hub-startos"
+  },
+  "github.com/the-cryptosquid/wavelog-startos": {
+    "root": "github.com/the-cryptosquid/wavelog-startos",
+    "self": "github.com/the-cryptosquid/wavelog-startos"
+  },
+  "github.com/the-cryptosquid/yggdrasil-startos": {
+    "root": "github.com/the-cryptosquid/yggdrasil-startos",
+    "self": "github.com/the-cryptosquid/yggdrasil-startos"
   },
   "github.com/tronsington/twenty-startos": {
     "root": "github.com/tronsington/twenty-startos",
