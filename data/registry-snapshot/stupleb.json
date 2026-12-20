@@ -8,25 +8,25 @@
     "long": "AirTrail keeps your flight history: every flight on an interactive world map, with statistics, visited countries and imports from other flight trackers. Each person gets their own account, and flights can be shared between them.",
     "marketingUrl": "https://airtrail.johan.ohly.dk/",
     "packageRepo": "https://github.com/stupleb/airtrail-startos",
-    "published": "2026-12-14",
+    "published": "2026-12-19",
     "short": "Personal flight tracker with a world map and statistics",
     "title": "AirTrail",
     "upstreamRepo": "https://github.com/johanohly/AirTrail",
-    "version": "3.15.0:0"
+    "version": "3.15.1:1"
   },
   "anytype-sync": {
     "categories": [],
     "donationUrl": null,
     "icon": "blake3/poi33xo5ieh5yhavf4nm6lla4n3hvxm73ikuimeyrdviz23zrxwa.png",
     "license": "MIT",
-    "long": "Runs your own any-sync network so the Anytype desktop and mobile apps sync through your server instead of through Anytype’s. Channels (formerly Spaces) are end-to-end encrypted either way, so this is not about hiding your notes from anyone — it removes the account, the storage quota, and the dependency on infrastructure you do not control. Your channels keep syncing whatever happens to the company.\n\nThere is no web interface to log in to. This service generates a network configuration file, which you download from it and load into the Anytype app when choosing your network at sign-in. Desktop, iOS and Android all support this.\n\nClients reach the server over your local network, a VPN, or a forwarded port. Tor is not an option: the Anytype apps have no proxy support and cannot dial an onion address. A self-hosted network is a separate identity from an anytype.io account, so existing channels must be exported and re-imported.",
+    "long": "Runs your own any-sync network so the Anytype desktop and mobile apps sync through your server instead of through Anytype’s. Channels (formerly Spaces) are end-to-end encrypted either way, so this is not about hiding your notes from anyone — it removes the account, the storage quota, and the dependency on infrastructure you do not control. Your channels keep syncing whatever happens to the company.\n\nThere is no web interface to log in to. This service generates a network configuration file, which you download from it and load into the Anytype app when choosing your network at sign-in. Desktop, iOS and Android all support this.\n\nClients reach the server over your local network or a VPN. It has no login of its own: anyone who can reach it can create an account on it. Tor is not an option: the Anytype apps have no proxy support and cannot dial an onion address. A self-hosted network is a separate identity from an anytype.io account, so existing channels must be exported and re-imported.",
     "marketingUrl": "https://anytype.io/",
     "packageRepo": "https://github.com/stupleb/anytype-sync-startos",
-    "published": "2026-12-10",
+    "published": "2026-12-18",
     "short": "Sync backend for the Anytype apps, keeping channels current across your devices.",
     "title": "Anytype Sync Server",
     "upstreamRepo": "https://github.com/anyproto/any-sync",
-    "version": "0.13.6:0"
+    "version": "0.13.6:1"
   },
   "bentopdf": {
     "categories": [],
@@ -92,11 +92,11 @@
     "long": "Dawarich is a self-hosted alternative to Google Timeline. Phone apps such as Dawarich for iOS and Android, OwnTracks, Overland and GPSLogger send it your position, and it imports existing history from Google Takeout, GPX, GeoJSON, OwnTracks and more. Explore where you have been as a map, a timeline, visits, trips and statistics, share your location with family members, and see where your Immich photos were taken. It can also import and follow the users of OwnTracks Recorder on this server.",
     "marketingUrl": "https://dawarich.app/",
     "packageRepo": "https://github.com/stupleb/dawarich-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Your location history on your own server",
     "title": "Dawarich",
     "upstreamRepo": "https://github.com/Freika/dawarich",
-    "version": "1.25.0:0"
+    "version": "1.25.0:2"
   },
   "drawio": {
     "categories": [],
@@ -106,11 +106,11 @@
     "long": "draw.io is a diagramming and whiteboarding editor for flowcharts, network diagrams, UML, org charts and more. Your server delivers the editor; diagrams are saved to your own device, or to Nextcloud through its draw.io app, never to the server.",
     "marketingUrl": "https://www.drawio.com/",
     "packageRepo": "https://github.com/stupleb/drawio-startos",
-    "published": "2026-12-10",
+    "published": "2026-12-16",
     "short": "Diagram and whiteboard editor that runs in your browser",
     "title": "draw.io",
     "upstreamRepo": "https://github.com/jgraph/drawio",
-    "version": "32.8.3:0"
+    "version": "32.8.8:0"
   },
   "heyform": {
     "categories": [],
@@ -148,11 +148,11 @@
     "long": "ImmichFrame shows a slideshow of photos from Immich on any screen: a browser, a tablet, a TV, or an inexpensive photo frame. Choose albums, people, tags or memories, and add a clock, weather and calendar events.",
     "marketingUrl": "https://immichframe.dev/",
     "packageRepo": "https://github.com/stupleb/immichframe-startos",
-    "published": "2026-11-17",
+    "published": "2026-12-19",
     "short": "A digital photo frame for your Immich library",
     "title": "ImmichFrame",
     "upstreamRepo": "https://github.com/immichFrame/ImmichFrame",
-    "version": "1.0.40.0:0"
+    "version": "1.0.40.0:3"
   },
   "invidious": {
     "categories": [],
@@ -288,11 +288,11 @@
     "long": "Seerr is a request catalogue for your Jellyfin server. Family and friends browse every movie and TV show on TMDB, ask for the ones they want, and you are notified to approve them. Approved requests can go to Radarr and Sonarr on this server to be downloaded. A request is marked available once the title appears in your Jellyfin library.",
     "marketingUrl": "https://seerr.dev/",
     "packageRepo": "https://github.com/stupleb/seerr-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-18",
     "short": "Browse every movie and show, and request what to add to Jellyfin",
     "title": "Seerr",
     "upstreamRepo": "https://github.com/seerr-team/seerr",
-    "version": "3.5.2:1"
+    "version": "3.5.2:2"
   },
   "solidtime": {
     "categories": [],
@@ -344,11 +344,11 @@
     "long": "TREK is a collaborative trip planner: day-by-day plans with places on a map, flights, hotels and other bookings, budgets and shared costs, packing lists, to-dos and travel journals, edited together in real time. It exports to PDF, GPX and calendars, works offline as a phone web app, and lets AI apps read and edit trips over MCP.",
     "marketingUrl": "https://liketrek.com/",
     "packageRepo": "https://github.com/stupleb/trek-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Plan trips together, from bookings to packing lists",
     "title": "TREK",
     "upstreamRepo": "https://github.com/liketrek/TREK",
-    "version": "5.3.0:0"
+    "version": "5.3.0:1"
   },
   "umami": {
     "categories": [],
@@ -358,11 +358,11 @@
     "long": "Umami counts visits, pages, referrers, countries and devices on your websites without cookies or collecting personal data. Add one script tag to a site and its traffic appears in a dashboard you host yourself.",
     "marketingUrl": "https://umami.is/",
     "packageRepo": "https://github.com/Start9Labs/umami-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-16",
     "short": "Simple, privacy-focused web analytics",
     "title": "Umami",
     "upstreamRepo": "https://github.com/umami-software/umami",
-    "version": "3.5.1:2"
+    "version": "3.5.1:3"
   },
   "ytptube": {
     "categories": [],
