@@ -28,11 +28,11 @@
     "long": "Record experiments, attach files and share research resources with your team. eLabFTW keeps your notebook and its database on your own server.",
     "marketingUrl": "https://www.elabftw.net/",
     "packageRepo": "https://github.com/bobodread876/elabftw-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Electronic lab notebook and research inventory",
     "title": "eLabFTW",
     "upstreamRepo": "https://github.com/elabftw/elabftw",
-    "version": "6.1.2:0"
+    "version": "6.1.3:0"
   },
   "endurain": {
     "categories": [
@@ -60,11 +60,11 @@
     "long": "Map fields, track assets and record activities with your farm team.",
     "marketingUrl": "https://farmos.org/",
     "packageRepo": "https://github.com/bobodread876/farmos-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-19",
     "short": "Farm maps and records",
     "title": "farmOS",
     "upstreamRepo": "https://github.com/farmOS/farmOS",
-    "version": "4.0.13:0"
+    "version": "4.1.1:0"
   },
   "frigate-nvr": {
     "categories": [
@@ -146,6 +146,38 @@
     "upstreamRepo": "https://github.com/dplusplus1024/lightning-server",
     "version": "0.2.2:2"
   },
+  "lubelogger": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/jgmkpqxlpdjma2ku47fyku2elmlgtjpwqjaydinxtqjz4a4dwhlq.png",
+    "license": "MIT",
+    "long": "Keep a service history for each vehicle. Attach receipts, log fill-ups and set reminders for the next oil change by date or mileage.",
+    "marketingUrl": "https://lubelogger.com/",
+    "packageRepo": "https://github.com/bobodread876/lubelogger-startos",
+    "published": "2026-12-15",
+    "short": "Track vehicle maintenance, fuel and expenses",
+    "title": "LubeLogger",
+    "upstreamRepo": "https://github.com/hargata/lubelog",
+    "version": "1.7.5:0"
+  },
+  "manyfold": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": "https://opencollective.com/manyfold",
+    "icon": "blake3/444352nj7yzenqd5cdvwxjyvawfjds3jzdghsuldpwfprq6rhkna.svg",
+    "license": "AGPL-3.0-only",
+    "long": "Preview 3D models in your browser, group parts into collections and choose who can access them. Keep your files on your server.",
+    "marketingUrl": "https://manyfold.app/",
+    "packageRepo": "https://github.com/bobodread876/manyfold-startos",
+    "published": "2026-12-18",
+    "short": "A private library for 3D printing",
+    "title": "Manyfold",
+    "upstreamRepo": "https://github.com/manyfold3d/manyfold",
+    "version": "0.155.0:0"
+  },
   "nutcracker": {
     "categories": [],
     "donationUrl": null,
@@ -168,11 +200,11 @@
     "long": "Paseo is the agentic development environment: run many coding agents at once on your StartOS server and drive them from the web, desktop, or your phone. This package runs the official Paseo daemon with its bundled web UI, plus the Claude Code, Codex, and OpenCode CLIs preinstalled.",
     "marketingUrl": "https://paseo.sh/",
     "packageRepo": "https://github.com/bobodread876/paseo-startos",
-    "published": "2026-12-14",
+    "published": "2026-12-15",
     "short": "Run coding agents on your server, from anywhere",
     "title": "Paseo",
     "upstreamRepo": "https://github.com/getpaseo/paseo",
-    "version": "0.21.3:0"
+    "version": "0.21.4:0"
   },
   "pretix": {
     "categories": [
@@ -184,11 +216,11 @@
     "long": "Create an event shop, issue tickets, and manage admission with pretix Community Edition.",
     "marketingUrl": "https://pretix.eu/",
     "packageRepo": "https://github.com/bobodread876/pretix-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-19",
     "short": "Event tickets and door check-in",
     "title": "pretix",
     "upstreamRepo": "https://github.com/pretix/pretix",
-    "version": "2026.10.1:0"
+    "version": "2026.10.2:0"
   },
   "snipe-it": {
     "categories": [

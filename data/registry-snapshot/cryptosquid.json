@@ -8,11 +8,11 @@
     "long": "Castopod hosts your podcasts: upload episodes and it publishes the RSS feed that Apple Podcasts, Spotify and every other podcast app subscribes to, along with a website, embeddable players, listener analytics and video clips. Each podcast is also a fediverse account, so listeners on Mastodon and similar apps can follow, comment and share.",
     "marketingUrl": "https://castopod.org/",
     "packageRepo": "https://github.com/Start9-Community/castopod-startos",
-    "published": "2026-12-13",
+    "published": "2026-12-19",
     "short": "Self-hosted podcast hosting, built for the fediverse",
     "title": "Castopod",
     "upstreamRepo": "https://code.castopod.org/adaures/castopod",
-    "version": "1.15.7:5"
+    "version": "1.15.8:0"
   },
   "keila": {
     "categories": [],
@@ -36,11 +36,11 @@
     "long": "Nomad Network is a communicator for the Reticulum mesh: end-to-end encrypted messages, a browser for pages hosted on other nodes, and live group chat, with no accounts and no central servers. On StartOS it runs around the clock as your own node. It hosts your pages and files, holds messages for your devices while they are offline, and routes traffic for your phone or laptop. Use it from a terminal in your browser.",
     "marketingUrl": "https://reticulum.network/",
     "packageRepo": "https://github.com/Start9-Community/nomadnet-startos",
-    "published": "2026-12-14",
+    "published": "2026-12-15",
     "short": "Encrypted, off-grid mesh messaging and pages over Reticulum",
     "title": "Nomad Network",
     "upstreamRepo": "https://github.com/markqvist/NomadNet",
-    "version": "1.5.2:5"
+    "version": "1.5.2:6"
   },
   "openhamclock": {
     "categories": [],
@@ -119,11 +119,11 @@
     "license": "LGPL-3.0-only",
     "long": "Yggdrasil is an end-to-end encrypted IPv6 mesh network that routes around the internet’s gaps, NATs and firewalls. This package runs a Yggdrasil node on your server and lets you give any service its own Yggdrasil address with one click, reachable only by your trusted devices unless you choose otherwise.",
     "marketingUrl": "https://yggdrasil-network.github.io/",
-    "packageRepo": "https://github.com/The-Cryptosquid/yggdrasil-startos",
-    "published": "2026-12-10",
+    "packageRepo": "https://github.com/Start9-Community/yggdrasil-startos",
+    "published": "2026-12-18",
     "short": "Put your server and chosen services on the Yggdrasil mesh network",
     "title": "Yggdrasil",
     "upstreamRepo": "https://github.com/yggdrasil-network/yggdrasil-go",
-    "version": "0.5.15:2"
+    "version": "0.5.15:3"
   }
 }
