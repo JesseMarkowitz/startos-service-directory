@@ -349,6 +349,9 @@ replaces = "—"
 [drawio]
 replaces = "Lucidchart, Visio"
 
+[dvb-warppool]
+replaces = "—"
+
 [easyappointments]
 replaces = "Calendly, Acuity Scheduling"
 
@@ -710,6 +713,9 @@ replaces = "—"
 [lndg]
 replaces = "—"
 
+[lubelogger]
+replaces = "Fuelly, Drivvo"
+
 [magicwormholerelay]
 replaces = "WeTransfer"
 
@@ -720,6 +726,9 @@ replaces = "—"
 replaces = "Last.fm"
 
 [manifold-fedimint-guardian]
+replaces = "—"
+
+[manyfold]
 replaces = "—"
 
 [maple-proxy]
@@ -821,6 +830,9 @@ replaces = "—"
 [nocturne]
 exclude = "template with no description"
 replaces = "—"
+
+[nod]
+replaces = "ChatGPT agent, Lindy"
 
 [node-red]
 replaces = "Zapier, IFTTT"
@@ -1134,6 +1146,9 @@ replaces = "—"
 [specter]
 replaces = "—"
 
+[splash-monitor-agent]
+replaces = "—"
+
 [splayed]
 short = "Splits BTC, XBT and eCash fork coins with replay-protected PSBTs your cold wallet signs"
 replaces = "—"
@@ -1321,6 +1336,8 @@ replaces = "—"
 
 [wavelog]
 replaces = "Ham Radio Deluxe, QRZ Logbook"
+# Start9-Community forked this package (2026-12-15) and publishes it on its beta registry
+same_package = ["https://github.com/Start9-Community/wavelog-startos"]
 
 [outcrop]
 replaces = "ChatGPT"
