@@ -7,7 +7,9 @@
 2. Search GitHub for public `*-startos` repositories, keep those pushed in the last 12 months
    and not archived, and classify each: a StartOS 0.4 package has a `startos/` directory at
    its root; a 0.3.x wrapper has a root `manifest.yaml` instead and is left out. Results are
-   cached in data/github-cache.json keyed by pushedAt, so unchanged repos cost no API calls.
+   cached in data/repo-cache.json keyed by pushedAt, so unchanged repos cost no API calls.
+   A cached repo the search leaves out is asked for directly, so a gap in the search results
+   doesn't drop its listing; only a repo that is gone, private, archived or stale goes.
 3. Merge both with the hand-written curated.toml into data/services.json and render README.md.
 
 Standard library only. Needs a GitHub token in GITHUB_TOKEN or GH_TOKEN (falls back to
@@ -293,17 +295,23 @@ class GitHub(Forge):
             # is:public matters: an authenticated search also returns the token owner's private repos
             r = self.get("https://api.github.com/search/repositories",
                          q="startos in:name is:public", per_page=100, page=page)
-            for it in r.get("items", []):
-                if it.get("private"):
-                    continue
-                out.append({"fullName": it["full_name"], "name": it["name"], "pushedAt": it["pushed_at"],
-                            "archived": it["archived"], "fork": it["fork"],
-                            "description": it.get("description"), "url": it["html_url"]})
+            out += [x for x in map(self.repo, r.get("items", [])) if x]
             if len(r.get("items", [])) < 100 or page >= 10:
                 if r.get("total_count", 0) > 1000:
                     print(f"WARNING: {r['total_count']} GitHub results; search caps at 1000", file=sys.stderr)
                 return out
             page += 1
+
+    @staticmethod
+    def repo(it: dict) -> dict | None:
+        if it.get("private"):
+            return None
+        return {"fullName": it["full_name"], "name": it["name"], "pushedAt": it["pushed_at"],
+                "archived": it["archived"], "fork": it["fork"],
+                "description": it.get("description"), "url": it["html_url"]}
+
+    def lookup(self, full_name: str) -> dict | None:
+        return self.repo(self.get(f"https://api.github.com/repos/{full_name}"))
 
     def root(self, repo: dict) -> set[str]:
         r = self.get(f"https://api.github.com/repos/{repo['fullName']}/contents")
@@ -330,20 +338,26 @@ class GitLab(Forge):
         out, page = [], 1
         while True:
             r = self.get(f"{self.api}/projects", search="startos", per_page=100, page=page)
-            for it in r:
-                if it.get("visibility", "public") != "public":
-                    continue
-                # GitLab renames a project it will delete to <path>-deletion_scheduled-<id>
-                if it.get("marked_for_deletion_on") or "-deletion_scheduled-" in it["path"]:
-                    continue
-                out.append({"fullName": it["path_with_namespace"], "name": it["path"],
-                            "pushedAt": it["last_activity_at"], "archived": bool(it.get("archived")),
-                            "fork": bool(it.get("forked_from_project")), "id": it["id"],
-                            "branch": it.get("default_branch"),
-                            "description": it.get("description"), "url": it["web_url"]})
+            out += [x for x in map(self.repo, r) if x]
             if len(r) < 100 or page >= 10:
                 return out
             page += 1
+
+    @staticmethod
+    def repo(it: dict) -> dict | None:
+        if it.get("visibility", "public") != "public":
+            return None
+        # GitLab renames a project it will delete to <path>-deletion_scheduled-<id>
+        if it.get("marked_for_deletion_on") or "-deletion_scheduled-" in it["path"]:
+            return None
+        return {"fullName": it["path_with_namespace"], "name": it["path"],
+                "pushedAt": it["last_activity_at"], "archived": bool(it.get("archived")),
+                "fork": bool(it.get("forked_from_project")), "id": it["id"],
+                "branch": it.get("default_branch"),
+                "description": it.get("description"), "url": it["web_url"]}
+
+    def lookup(self, full_name: str) -> dict | None:
+        return self.repo(self.get(f"{self.api}/projects/{urllib.parse.quote(full_name, safe='')}"))
 
     def root(self, repo: dict) -> set[str]:
         r = self.get(f"{self.api}/projects/{repo['id']}/repository/tree", per_page=100)
@@ -424,6 +438,36 @@ def load_repo_cache() -> dict:
     return cache
 
 
+def recover_missed(forge: Forge, label: str, cache: dict, found: list[dict]) -> tuple[list[dict], int]:
+    """A forge's search sometimes leaves out a repo it returned the day before, which would drop
+    the listing for a day. Ask for each cached repo the search missed: one that still exists comes
+    back through the usual archived/fork/age filters; one that is gone (404) or now private stays
+    out; one we could not ask about this run is kept as it was."""
+    seen = {forge.key(r["fullName"]) for r in found}
+    missed = [v["fullName"] for k, v in cache.items() if v.get("forge") == label and k not in seen]
+
+    def ask(full_name):
+        try:
+            return forge.lookup(full_name)
+        except urllib.error.HTTPError as e:
+            return None if e.code == 404 else cache[forge.key(full_name)]
+        except Exception:  # noqa: BLE001
+            return cache[forge.key(full_name)]
+    out, recovered = list(found), 0
+    with cf.ThreadPoolExecutor(6) as ex:
+        for fn, r in zip(missed, ex.map(ask, missed)):
+            if r is None:
+                continue
+            if r is cache[forge.key(fn)]:  # unknown this run: keep the cached repo as it was
+                r = {"fullName": fn, "name": fn.rsplit("/", 1)[-1], "pushedAt": r.get("pushedAt"),
+                     "archived": False, "fork": False, "description": r.get("description"), "url": r.get("url")}
+            elif "-startos" not in r["name"].lower() or forge.key(r["fullName"]) in seen:
+                continue  # renamed away from *-startos, or renamed to a repo the search did return
+            out.append(r)
+            recovered += 1
+    return out, recovered
+
+
 def refresh_forges() -> tuple[dict, dict]:
     cache = load_repo_cache()
     cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=ACTIVE_DAYS)).isoformat()
@@ -438,6 +482,7 @@ def refresh_forges() -> tuple[dict, dict]:
             status[label] = {"ok": False, "error": err[:160], "kept": kept}
             print(f"{label}: search failed ({err[:160]}); keeping {kept} cached repos", file=sys.stderr)
             continue
+        found, recovered = recover_missed(forge, label, cache, found)
         active = [r for r in found if not r["archived"] and not r["fork"]
                   and (r["pushedAt"] or "") >= cutoff]
         todo = [r for r in active if cache.get(forge.key(r["fullName"]), {}).get("pushedAt") != r["pushedAt"]
@@ -463,7 +508,8 @@ def refresh_forges() -> tuple[dict, dict]:
         live = {forge.key(r["fullName"]) for r in active}
         cache = {k: v for k, v in cache.items() if v.get("forge") != label or k in live}
         status[label] = {"ok": True, "repos": len(found), "active": len(active)}
-        print(f"{label}: {len(found)} *-startos repos, {len(active)} active, {len(todo)} (re)classified",
+        print(f"{label}: {len(found)} *-startos repos, {len(active)} active, {len(todo)} (re)classified"
+              + (f", {recovered} missed by the search and asked for directly" if recovered else ""),
               file=sys.stderr)
     write_json(DATA / "repo-cache.json", cache)
     return cache, status
