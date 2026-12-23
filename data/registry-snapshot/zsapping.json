@@ -8,11 +8,11 @@
     "long": "Connects two Mirall peers that cannot reach each other directly — office Wi-Fi, mobile hotspots, symmetric NAT. It bridges two already-encrypted streams, so it holds no session key and cannot read identities, spaces, file names or contents. Requires a public IP or a forwarded UDP port.",
     "marketingUrl": "https://mirall.app/",
     "packageRepo": "https://github.com/ok/mirall-relay-startos",
-    "published": "2026-10-17",
+    "published": "2026-12-22",
     "short": "A blind relay for Mirall peer-to-peer connections",
     "title": "Mirall Relay",
     "upstreamRepo": "https://github.com/ok/mirall-relay",
-    "version": "0.4.2:1"
+    "version": "0.4.6:0"
   },
   "obsidian-livesync": {
     "categories": [],

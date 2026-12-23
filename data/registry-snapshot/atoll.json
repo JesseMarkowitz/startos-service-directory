@@ -50,6 +50,38 @@
     "upstreamRepo": "https://github.com/endurain-project/endurain",
     "version": "0.21.2:0"
   },
+  "expenseowl": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/fp2j3cbe4zpg4ufwq33vmk37wdxkgvfsvehdal4dhjn6vdocaovq.svg",
+    "license": "MIT",
+    "long": "Record household expenses and review your ledgers in a web browser. ExpenseOwl stores your entries and settings in files on your server.",
+    "marketingUrl": "https://github.com/Tanq16/ExpenseOwl",
+    "packageRepo": "https://github.com/bobodread876/expenseowl-startos",
+    "published": "2026-12-22",
+    "short": "Track household expenses in your browser",
+    "title": "ExpenseOwl",
+    "upstreamRepo": "https://github.com/Tanq16/ExpenseOwl",
+    "version": "5.2.1:0"
+  },
+  "ezbookkeeping": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/gv6epcvcmu7tteusznfiolrws74v2lakxnqvjlln726l24ljpweq.png",
+    "license": "MIT",
+    "long": "Record income and expenses, attach receipt photos and compare spending by category. One private login gives you access to the same accounts on your phone and computer. Enter exchange rates manually when you use multiple currencies.",
+    "marketingUrl": "https://github.com/mayswind/ezbookkeeping",
+    "packageRepo": "https://github.com/bobodread876/ezbookkeeping-startos",
+    "published": "2026-12-22",
+    "short": "Track spending, balances and receipts on your server",
+    "title": "ezBookkeeping",
+    "upstreamRepo": "https://github.com/mayswind/ezbookkeeping",
+    "version": "2.2.0:0"
+  },
   "farmos": {
     "categories": [
       "Files and Productivity"
@@ -81,6 +113,22 @@
     "title": "Frigate NVR",
     "upstreamRepo": "https://github.com/blakeblackshear/frigate",
     "version": "0.18.4:1"
+  },
+  "gokapi": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/ub7mc6fmk7xenptf2k65dhsez5nivv5grk3weo7zncayncfltluq.png",
+    "license": "AGPL-3.0-only",
+    "long": "Upload a file to your server and send a link to someone without an account. Set a password, a time limit or a download limit. You can also request files from others without giving them access to your library.",
+    "marketingUrl": "https://gokapi.readthedocs.io/en/stable/",
+    "packageRepo": "https://github.com/bobodread876/gokapi-startos",
+    "published": "2026-12-22",
+    "short": "Share files with links that expire after a time or download limit",
+    "title": "Gokapi",
+    "upstreamRepo": "https://github.com/Forceu/Gokapi",
+    "version": "2.2.4:0"
   },
   "grampsweb": {
     "categories": [
@@ -267,5 +315,21 @@
     "title": "uMap",
     "upstreamRepo": "https://github.com/umap-project/umap",
     "version": "3.8.1:0"
+  },
+  "wakapi": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/xli3ksuorsr6wvca4yw5w3fjkonec7gslwqhwsn344sin24gna6q.svg",
+    "license": "MIT",
+    "long": "Connect a WakaTime-compatible editor to your own server. See which projects, languages and editors you use each day without a cloud account.",
+    "marketingUrl": "https://wakapi.dev/",
+    "packageRepo": "https://github.com/bobodread876/wakapi-startos",
+    "published": "2026-12-21",
+    "short": "Private coding activity by project and language",
+    "title": "Wakapi",
+    "upstreamRepo": "https://github.com/muety/wakapi",
+    "version": "2.20.0:0"
   }
 }

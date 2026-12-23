@@ -48,11 +48,11 @@
     "long": "Bitcoin Core running on testnet4 — the latest Bitcoin test network. Testnet4 is a public blockchain for developers and enthusiasts to test software without risking real funds. This package runs a full Bitcoin Core node on testnet4, providing RPC access and peer connectivity for development and testing purposes.",
     "marketingUrl": "https://bitcoincore.org/",
     "packageRepo": "https://github.com/remcoros/bitcoind-testnet4-startos",
-    "published": "2026-12-18",
+    "published": "2026-12-22",
     "short": "A Bitcoin testnet4 Full Node by Bitcoin Core",
     "title": "Bitcoin Core (testnet4)",
     "upstreamRepo": "https://github.com/bitcoin/bitcoin",
-    "version": "32.1:4"
+    "version": "32.1:5"
   },
   "chaingraph": {
     "categories": [
@@ -93,14 +93,14 @@
     "donationUrl": "https://sparrowwallet.com/donate/",
     "icon": "blake3/wv45zxvyfhlx5eqrkeqcxvifgbnzm5ei3wxafd6gq4ao7bjx5zka.png",
     "license": "Apache-2.0",
-    "long": "Frigate is an experimental Electrum server from the Sparrow Wallet team. It scans the blockchain for Silent Payments (BIP352) on behalf of wallets, using ephemeral client keys so the server never learns which payments belong to whom, and can offload the scan to a GPU. Pair it with Fulcrum or Electrs to serve ordinary address lookups alongside Silent Payments.",
+    "long": "Frigate is an experimental Electrum server from the Sparrow Wallet team. It scans the blockchain for Silent Payments (BIP352) on behalf of wallets and can offload the scan to a GPU. Your wallet shares its private scan key and public spend key with Frigate, which holds them in memory for the session. These keys let Frigate identify your matching incoming Silent Payments without giving it spending authority. Pair it with Fulcrum or Electrs to serve ordinary address lookups alongside Silent Payments.",
     "marketingUrl": "https://github.com/sparrowwallet/frigate",
     "packageRepo": "https://github.com/Start9-Community/frigate-startos",
-    "published": "2026-12-18",
+    "published": "2026-12-20",
     "short": "Electrum server with Silent Payments scanning",
     "title": "Frigate Electrum Server",
     "upstreamRepo": "https://github.com/sparrowwallet/frigate",
-    "version": "1.6.2:1"
+    "version": "1.6.2:2"
   },
   "fulcrum-testnet": {
     "categories": [
@@ -255,11 +255,11 @@
     "long": "Wasabi on Webtop is a stripped down version of 'Webtop' (a Linux Desktop Environment) running the Wasabi wallet. This allows users to access a simple Linux desktop with Wasabi pre-installed directly from their web browser.",
     "marketingUrl": "https://wasabiwallet.io/",
     "packageRepo": "https://github.com/Start9-Community/wasabi-webtop-startos",
-    "published": "2026-11-21",
+    "published": "2026-12-20",
     "short": "Wasabi Wallet - The Privacy focused Bitcoin wallet",
     "title": "Wasabi Wallet",
     "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi",
-    "version": "2.8.5:2"
+    "version": "2.8.5:3"
   },
   "wireguard": {
     "categories": [

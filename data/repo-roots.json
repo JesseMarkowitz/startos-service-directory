@@ -183,6 +183,10 @@
     "root": "github.com/dvb-projekt/warppool-startos",
     "self": "github.com/dvb-projekt/warppool-startos"
   },
+  "github.com/dvb-projekt/warptune-startos": {
+    "root": "github.com/dvb-projekt/warptune-startos",
+    "self": "github.com/dvb-projekt/warptune-startos"
+  },
   "github.com/ekkolearnai/ekko-studio-startos": {
     "root": "github.com/ekkolearnai/ekko-studio-startos",
     "self": "github.com/ekkolearnai/ekko-studio-startos"
@@ -667,6 +671,10 @@
     "root": "github.com/dvb-projekt/warppool-startos",
     "self": "github.com/start9-community/dvb-warppool-startos"
   },
+  "github.com/start9-community/dvb-warptune-startos": {
+    "root": "github.com/dvb-projekt/warptune-startos",
+    "self": "github.com/start9-community/dvb-warptune-startos"
+  },
   "github.com/start9-community/ekko-studio-startos": {
     "root": "github.com/ekkolearnai/ekko-studio-startos",
     "self": "github.com/start9-community/ekko-studio-startos"
@@ -698,6 +706,10 @@
   "github.com/start9-community/hermes-agent-startos": {
     "root": "github.com/start9-community/hermes-agent-startos",
     "self": "github.com/start9-community/hermes-agent-startos"
+  },
+  "github.com/start9-community/hodler-startos": {
+    "root": "github.com/upliftedrockband/hodler-startos",
+    "self": "github.com/start9-community/hodler-startos"
   },
   "github.com/start9-community/hoseki-sentinel-startos": {
     "root": "github.com/hoseki-inc/hoseki-sentinel-startos",
@@ -818,6 +830,10 @@
   "github.com/start9-community/pact-startos": {
     "root": "github.com/islandbitcoin/pact-startos",
     "self": "github.com/start9-community/pact-startos"
+  },
+  "github.com/start9-community/pat-startos": {
+    "root": "github.com/the-cryptosquid/pat-startos",
+    "self": "github.com/start9-community/pat-startos"
   },
   "github.com/start9-community/payment-name-startos": {
     "root": "github.com/bitsagarob/payment-name-startos",
@@ -1103,6 +1119,10 @@
     "root": "github.com/the-cryptosquid/openhamclock-startos",
     "self": "github.com/the-cryptosquid/openhamclock-startos"
   },
+  "github.com/the-cryptosquid/pat-startos": {
+    "root": "github.com/the-cryptosquid/pat-startos",
+    "self": "github.com/the-cryptosquid/pat-startos"
+  },
   "github.com/the-cryptosquid/rrc-hub-startos": {
     "root": "github.com/the-cryptosquid/rrc-hub-startos",
     "self": "github.com/the-cryptosquid/rrc-hub-startos"
@@ -1126,6 +1146,10 @@
   "github.com/twentyonelife/shulcrum-startos": {
     "root": "github.com/twentyonelife/shulcrum-startos",
     "self": "github.com/twentyonelife/shulcrum-startos"
+  },
+  "github.com/upliftedrockband/hodler-startos": {
+    "root": "github.com/upliftedrockband/hodler-startos",
+    "self": "github.com/upliftedrockband/hodler-startos"
   },
   "github.com/wahidsaleemi/bitcoin-family-dashboard-startos": {
     "root": "github.com/wahidsaleemi/bitcoin-family-dashboard-startos",
