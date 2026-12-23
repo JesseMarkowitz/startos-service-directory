@@ -56,6 +56,20 @@
     "upstreamRepo": "https://github.com/accius/openhamclock",
     "version": "26.11.2:2"
   },
+  "pat": {
+    "categories": [],
+    "donationUrl": "https://liberapay.com/la5nta",
+    "icon": "blake3/5r6erpusxn5qnnjb7zg6bm64lv7pqob3wwoe4en53xzojknjq62a.png",
+    "license": "MIT",
+    "long": "Pat sends and receives email over amateur (ham) radio through the Winlink network, so messages still get through when the internet is down. Write and read mail in a browser; Pat delivers it by radio to a Winlink gateway, directly to another station, or over the internet when it is available. On StartOS it reaches your radio through a packet modem such as Direwolf (AGWPE), an ARDOP or VARA modem on a computer connected to the radio, or Winlink's telnet servers. A licensed callsign and a Winlink account are required.",
+    "marketingUrl": "https://getpat.io/",
+    "packageRepo": "https://github.com/The-Cryptosquid/pat-startos",
+    "published": "2026-12-20",
+    "short": "Email over ham radio: a Winlink client for licensed amateur radio operators",
+    "title": "Pat",
+    "upstreamRepo": "https://github.com/la5nta/pat",
+    "version": "1.1.0:0"
+  },
   "reticulum": {
     "categories": [],
     "donationUrl": null,
@@ -120,10 +134,10 @@
     "long": "Yggdrasil is an end-to-end encrypted IPv6 mesh network that routes around the internet’s gaps, NATs and firewalls. This package runs a Yggdrasil node on your server and lets you give any service its own Yggdrasil address with one click, reachable only by your trusted devices unless you choose otherwise.",
     "marketingUrl": "https://yggdrasil-network.github.io/",
     "packageRepo": "https://github.com/Start9-Community/yggdrasil-startos",
-    "published": "2026-12-18",
+    "published": "2026-12-22",
     "short": "Put your server and chosen services on the Yggdrasil mesh network",
     "title": "Yggdrasil",
     "upstreamRepo": "https://github.com/yggdrasil-network/yggdrasil-go",
-    "version": "0.5.15:3"
+    "version": "0.5.16:1"
   }
 }

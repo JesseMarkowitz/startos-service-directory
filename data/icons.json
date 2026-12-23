@@ -37,7 +37,7 @@
   },
   "allod": {
     "file": "allod.svg",
-    "source": "https://github.com/frnandu/allod-startos@2026-12-18T07:16:49Z"
+    "source": "https://github.com/frnandu/allod-startos@2026-12-21T22:10:48Z"
   },
   "am-i-exposed": {
     "file": "am-i-exposed.svg",
@@ -61,7 +61,7 @@
   },
   "ashigaru-desktop": {
     "file": "ashigaru-desktop.png",
-    "source": "community-beta:blake3/tfqomiivqazwbdgj32vp7iltcednibixkxb5r4hsbh3w364vps3a.png"
+    "source": "community:blake3/tfqomiivqazwbdgj32vp7iltcednibixkxb5r4hsbh3w364vps3a.png"
   },
   "ashigaru-webtop": {
     "file": "ashigaru-webtop.png",
@@ -97,7 +97,11 @@
   },
   "basicswap": {
     "file": "basicswap.svg",
-    "source": "https://github.com/connorslab/basicswap-startos@2026-12-18T16:48:38Z"
+    "source": "https://github.com/connorslab/basicswap-startos@2026-12-22T19:12:13Z"
+  },
+  "bazarr": {
+    "file": "bazarr.png",
+    "source": "community-beta:blake3/22qiqfsiw3atyfg57sdtvhwh2z57ezdfbtxloc7a2akgok2nclaq.png"
   },
   "bch-asicseer": {
     "file": "bch-asicseer.svg",
@@ -177,7 +181,7 @@
   },
   "bitcoind~horizon-btc": {
     "file": "bitcoind~horizon-btc.png",
-    "source": "spectreworks:blake3/3ybxnhd3qwcdscs6pfvs2v4kfnutkbarox3nrnmlufkuhmktn4xq.png"
+    "source": "mempool-guide:blake3/3ybxnhd3qwcdscs6pfvs2v4kfnutkbarox3nrnmlufkuhmktn4xq.png"
   },
   "bitcoind~horizon-btc~bitcoin-vibe": {
     "file": "bitcoind~horizon-btc~bitcoin-vibe.png",
@@ -185,7 +189,7 @@
   },
   "bitcoind~horizon-btc~garbage-man": {
     "file": "bitcoind~horizon-btc~garbage-man.png",
-    "source": "mempool-guide:blake3/mfwynev2653qjo7fkixxh6qtrn3pm555ux3l25xkhsydfyggvysq.png"
+    "source": "https://github.com/Horizon-btc/garbage-man-startos@2026-12-18T14:25:19Z"
   },
   "bitcoind~morgansolivane": {
     "file": "bitcoind~morgansolivane.svg",
@@ -253,7 +257,7 @@
   },
   "browserbox": {
     "file": "browserbox.svg",
-    "source": "https://github.com/BrowserBox/browserbox-startos@2026-12-20T12:27:35Z"
+    "source": "https://github.com/BrowserBox/browserbox-startos@2026-12-23T04:25:38Z"
   },
   "browserless": {
     "file": "browserless.svg",
@@ -317,7 +321,7 @@
   },
   "camofox-browser": {
     "file": "camofox-browser.png",
-    "source": "https://github.com/sudo-bakar/camofox-browser-startos@2026-10-07T03:36:54Z"
+    "source": "https://github.com/sudo-bakar/camofox-browser-startos@2026-12-21T02:02:22Z"
   },
   "canary": {
     "file": "canary.svg",
@@ -371,6 +375,10 @@
     "file": "changedetection.svg",
     "source": "start9:blake3/5n7d463jtujjwc6vwe5k4hagwqvfqojsp6zmocfshfegqoaxlfnq.svg"
   },
+  "chaptarr": {
+    "file": "chaptarr.png",
+    "source": "https://github.com/sovsender/chaptarr-startos@2026-12-21T16:08:35Z"
+  },
   "charge-lnd": {
     "file": "charge-lnd.png",
     "source": "community:blake3/mkjkeuqlma32hsohxm7exnbuckcmfjc7qf5gzylnyoag5wz3dlga.png"
@@ -381,7 +389,7 @@
   },
   "cleanuparr": {
     "file": "cleanuparr.svg",
-    "source": "https://github.com/BeeJoe/cleanuparr-startos@2026-12-17T04:16:57Z"
+    "source": "community-beta:blake3/qbecwgqeuizgan3ozuncuicgqhxauar3f5uwp5swey2tjigznjta.svg"
   },
   "click-miner": {
     "file": "click-miner.svg",
@@ -486,7 +494,7 @@
   },
   "deadhop-lnaddr": {
     "file": "deadhop-lnaddr.svg",
-    "source": "https://github.com/deadhop/deadhop-lnaddr-startos@2026-12-18T23:22:52Z"
+    "source": "https://github.com/deadhop/deadhop-lnaddr-startos@2026-12-22T13:59:24Z"
   },
   "deadhop-payments": {
     "file": "deadhop-payments.svg",
@@ -494,7 +502,7 @@
   },
   "deadhop-relay": {
     "file": "deadhop-relay.svg",
-    "source": "https://github.com/deadhop/deadhop-relay-startos@2026-12-18T22:54:59Z"
+    "source": "https://github.com/deadhop/deadhop-relay-startos@2026-12-21T13:18:15Z"
   },
   "deckshare": {
     "file": "deckshare.png",
@@ -542,7 +550,7 @@
   },
   "downtify": {
     "file": "downtify.svg",
-    "source": "https://github.com/jakemparker/downtify-startos@2026-12-18T02:19:01Z"
+    "source": "https://github.com/jakemparker/downtify-startos@2026-12-21T20:24:48Z"
   },
   "drawio": {
     "file": "drawio.svg",
@@ -554,7 +562,7 @@
   },
   "dvb-warptune": {
     "file": "dvb-warptune.png",
-    "source": "https://github.com/dvb-projekt/warptune-startos@2026-12-19T09:36:19Z"
+    "source": "community:blake3/hlbseioyiynlk7a3mzdd3psjzhbvq6p2avddsidyiyuiij5glifa.webp"
   },
   "dvinyl": {
     "file": "dvinyl.png",
@@ -640,6 +648,14 @@
     "file": "erpnext.svg",
     "source": "start9:blake3/brubtw7joaiaqk7o73x74i6exysszk4f4erxbl7pwhocpsslq4ba.svg"
   },
+  "expenseowl": {
+    "file": "expenseowl.svg",
+    "source": "atoll:blake3/fp2j3cbe4zpg4ufwq33vmk37wdxkgvfsvehdal4dhjn6vdocaovq.svg"
+  },
+  "ezbookkeeping": {
+    "file": "ezbookkeeping.png",
+    "source": "atoll:blake3/gv6epcvcmu7tteusznfiolrws74v2lakxnqvjlln726l24ljpweq.png"
+  },
   "farmos": {
     "file": "farmos.png",
     "source": "atoll:blake3/rd5c6h3qruq4hjfuvhsv2xjctvh2q73iivdjhb7hav5od2coi6pa.png"
@@ -662,7 +678,7 @@
   },
   "filebrowser~start9labs": {
     "file": "filebrowser~start9labs.svg",
-    "source": "https://github.com/Start9Labs/filebrowser-quantum-startos@2026-12-11T06:30:08Z"
+    "source": "https://github.com/Start9Labs/filebrowser-quantum-startos@2026-12-22T16:14:51Z"
   },
   "findme": {
     "file": "findme.svg",
@@ -674,7 +690,7 @@
   },
   "fleet-manager": {
     "file": "fleet-manager.svg",
-    "source": "https://github.com/elsiribot/manifold-startos@2026-12-19T18:27:58Z"
+    "source": "https://github.com/elsiribot/manifold-startos@2026-12-22T12:24:18Z"
   },
   "flowee": {
     "file": "flowee.png",
@@ -788,6 +804,10 @@
     "file": "gods-eye-view.svg",
     "source": "community:blake3/3o7wpu4jpr3sdcfrslp3frxtkfumbgij24ooc5cxzx27an6ipvda.svg"
   },
+  "gokapi": {
+    "file": "gokapi.png",
+    "source": "atoll:blake3/ub7mc6fmk7xenptf2k65dhsez5nivv5grk3weo7zncayncfltluq.png"
+  },
   "grampsweb": {
     "file": "grampsweb.png",
     "source": "atoll:blake3/co7yjkatbougrrnjwk4zmsmnx4twhjdgjf4l7dzzxvtw4unkc7wa.png"
@@ -856,6 +876,10 @@
     "file": "hiddify-manager.svg",
     "source": "https://github.com/gStart9/hiddify-manager-startos@2026-11-25T07:22:12Z"
   },
+  "hodler": {
+    "file": "hodler.svg",
+    "source": "community-beta:blake3/utgnxg4xitu5ysmfql2j37fx4v7jfpw3ouwcqhg5uar6w4vpdjya.svg"
+  },
   "holesail": {
     "file": "holesail.png",
     "source": "community:blake3/rd636t562cchobm6g6iw7b3b4vedm6umarfled6m6wtxilrwu3ea.png"
@@ -898,7 +922,7 @@
   },
   "inventree": {
     "file": "inventree.svg",
-    "source": "https://github.com/sovsender/inventree-startos@2026-12-08T18:03:36Z"
+    "source": "https://github.com/sovsender/inventree-startos@2026-12-21T22:14:54Z"
   },
   "invidious": {
     "file": "invidious.svg",
@@ -918,7 +942,7 @@
   },
   "jam-xbt": {
     "file": "jam-xbt.png",
-    "source": "https://github.com/Kilombino/jam-xbt-startos@2026-12-19T22:50:17Z"
+    "source": "https://github.com/Kilombino/jam-xbt-startos@2026-12-23T13:17:05Z"
   },
   "jellyfin": {
     "file": "jellyfin.svg",
@@ -966,11 +990,11 @@
   },
   "kavita": {
     "file": "kavita.svg",
-    "source": "https://github.com/sovsender/kavita-startos@2026-12-08T12:39:00Z"
+    "source": "https://github.com/sovsender/kavita-startos@2026-12-21T22:17:56Z"
   },
   "kdbox-dashboard": {
     "file": "kdbox-dashboard.png",
-    "source": "https://github.com/crossbill-wallet/kdbox-dashboard-startos@2026-12-18T01:40:52Z"
+    "source": "https://github.com/crossbill-wallet/kdbox-dashboard-startos@2026-12-22T20:33:48Z"
   },
   "keep": {
     "file": "keep.png",
@@ -994,11 +1018,11 @@
   },
   "kilojoin": {
     "file": "kilojoin.png",
-    "source": "https://github.com/Kilombino/kilojoin-startos@2026-11-14T13:06:54Z"
+    "source": "https://github.com/Kilombino/kilojoin-startos@2026-12-22T23:25:10Z"
   },
   "kilowallet": {
     "file": "kilowallet.png",
-    "source": "https://github.com/Kilombino/kilowallet-startos@2026-12-07T20:43:09Z"
+    "source": "https://github.com/Kilombino/kilowallet-startos@2026-12-22T13:10:21Z"
   },
   "kimai": {
     "file": "kimai.png",
@@ -1018,7 +1042,7 @@
   },
   "knuth-bch": {
     "file": "knuth-bch.svg",
-    "source": "https://github.com/BitcoinCash1/knuth-bch-startos@2026-12-20T11:50:27Z"
+    "source": "https://github.com/BitcoinCash1/knuth-bch-startos@2026-12-22T23:14:34Z"
   },
   "kolibri": {
     "file": "kolibri.svg",
@@ -1154,7 +1178,7 @@
   },
   "mealie": {
     "file": "mealie.svg",
-    "source": "https://github.com/homebrew-gh/mealie-startos@2026-12-13T17:17:21Z"
+    "source": "https://github.com/homebrew-gh/mealie-startos@2026-12-23T01:45:51Z"
   },
   "memos": {
     "file": "memos.png",
@@ -1170,7 +1194,7 @@
   },
   "mempool-kilombino": {
     "file": "mempool-kilombino.png",
-    "source": "https://github.com/Kilombino/mempool-kilombino-startos@2026-12-13T16:23:33Z"
+    "source": "https://github.com/Kilombino/mempool-kilombino-startos@2026-12-23T02:06:04Z"
   },
   "mempool-pruned": {
     "file": "mempool-pruned.png",
@@ -1239,7 +1263,7 @@
   },
   "mrr-command-center": {
     "file": "mrr-command-center.png",
-    "source": "https://github.com/Kilombino/mrr-command-center-startos@2026-12-19T19:11:43Z"
+    "source": "https://github.com/Kilombino/mrr-command-center-startos@2026-12-23T13:30:56Z"
   },
   "multi-scrobbler": {
     "file": "multi-scrobbler.svg",
@@ -1320,6 +1344,10 @@
   "nostr-vpn": {
     "file": "nostr-vpn.svg",
     "source": "community:blake3/bo6kxk7pu4hzppejje7pcakzectd6kn5f3ggh5kyjtq7r54gvi5a.svg"
+  },
+  "nostrface-relay": {
+    "file": "nostrface-relay.svg",
+    "source": "https://github.com/bitcoinismoral/nostrface-relay-startos@2026-12-21T03:54:32Z"
   },
   "ntfy": {
     "file": "ntfy.svg",
@@ -1432,7 +1460,7 @@
   },
   "paperclip-wallet": {
     "file": "paperclip-wallet.svg",
-    "source": "https://github.com/connorslab/paperclip-wallet-startos@2026-12-18T16:48:57Z"
+    "source": "https://github.com/connorslab/paperclip-wallet-startos@2026-12-22T19:12:37Z"
   },
   "paperless-ngx": {
     "file": "paperless-ngx.svg",
@@ -1445,6 +1473,14 @@
   "paseo": {
     "file": "paseo.svg",
     "source": "atoll:blake3/35tzwspmkrf7z4drptqup2vvp4aybdr54eaetepnoflwxy5gqp3a.svg"
+  },
+  "pat": {
+    "file": "pat.png",
+    "source": "community-beta:blake3/5r6erpusxn5qnnjb7zg6bm64lv7pqob3wwoe4en53xzojknjq62a.png"
+  },
+  "pat~the-cryptosquid": {
+    "file": "pat~the-cryptosquid.png",
+    "source": "cryptosquid:blake3/5r6erpusxn5qnnjb7zg6bm64lv7pqob3wwoe4en53xzojknjq62a.png"
   },
   "payment-name": {
     "file": "payment-name.svg",
@@ -1508,11 +1544,11 @@
   },
   "profilarr": {
     "file": "profilarr.svg",
-    "source": "https://github.com/BeeJoe/profilarr-startos@2026-12-17T04:16:51Z"
+    "source": "community-beta:blake3/fripjr35xmqqtxl52bdu2hcog5xxm6yhmesdzodptm5mdhgvqx3a.svg"
   },
   "project-nomad": {
     "file": "project-nomad.svg",
-    "source": "community-beta:blake3/ncx5636wbpbkjomkinxxwvuvbpma6mdfvjkpblr4n737hrxrztna.svg"
+    "source": "community:blake3/ncx5636wbpbkjomkinxxwvuvbpma6mdfvjkpblr4n737hrxrztna.svg"
   },
   "proof-of-basis": {
     "file": "proof-of-basis.svg",
@@ -1581,7 +1617,7 @@
   },
   "rbitcoin-space-testnet-faucet": {
     "file": "rbitcoin-space-testnet-faucet.svg",
-    "source": "https://github.com/remcoros/rbitcoin-space-testnet-faucet-startos@2026-12-18T16:32:45Z"
+    "source": "https://github.com/remcoros/rbitcoin-space-testnet-faucet-startos@2026-12-22T14:54:33Z"
   },
   "rbitcoin-space-testnet5": {
     "file": "rbitcoin-space-testnet5.svg",
@@ -1637,7 +1673,7 @@
   },
   "rrc-hub": {
     "file": "rrc-hub.png",
-    "source": "community-beta:blake3/f42krkidwyf73xrowjt5exntuqqnm7nj7whxyl6qmgrnjj6tevnq.png"
+    "source": "community:blake3/f42krkidwyf73xrowjt5exntuqqnm7nj7whxyl6qmgrnjj6tevnq.png"
   },
   "rustdesk-server": {
     "file": "rustdesk-server.svg",
@@ -1677,7 +1713,7 @@
   },
   "scruple": {
     "file": "scruple.svg",
-    "source": "https://github.com/TurkeyNostr/scruple-startos@2026-12-15T00:07:24Z"
+    "source": "https://github.com/TurkeyNostr/scruple-startos@2026-12-22T13:39:12Z"
   },
   "searxng": {
     "file": "searxng.svg",
@@ -1737,7 +1773,7 @@
   },
   "slskd": {
     "file": "slskd.svg",
-    "source": "https://github.com/sovsender/slskd-startos@2026-12-18T12:08:18Z"
+    "source": "https://github.com/sovsender/slskd-startos@2026-12-22T14:18:44Z"
   },
   "slskdn": {
     "file": "slskdn.svg",
@@ -1995,6 +2031,10 @@
     "file": "vllm.svg",
     "source": "start9:blake3/55gmtdlsaykusmlpqv7kqthh5jkavxl53h2fy6huhvebflvv3hla.svg"
   },
+  "wakapi": {
+    "file": "wakapi.svg",
+    "source": "atoll:blake3/xli3ksuorsr6wvca4yw5w3fjkonec7gslwqhwsn344sin24gna6q.svg"
+  },
   "wasabi-coordinator": {
     "file": "wasabi-coordinator.png",
     "source": "testnet4:blake3/btye6mtqzlicfyapbu5snmzcmlwspfupqqotbzlchjpxp7fpwt3q.png"
@@ -2005,7 +2045,7 @@
   },
   "wavelog": {
     "file": "wavelog.png",
-    "source": "community-beta:blake3/t6cdw446qi7ueapdcco3hu2r4puldk76shrjvjibbqkc4jbxb4za.png"
+    "source": "community:blake3/t6cdw446qi7ueapdcco3hu2r4puldk76shrjvjibbqkc4jbxb4za.png"
   },
   "wireguard": {
     "file": "wireguard.svg",
@@ -2017,7 +2057,7 @@
   },
   "yggdrasil": {
     "file": "yggdrasil.svg",
-    "source": "community-beta:blake3/i2ehghxfunrn4oce2xa7jhpd6s4ngjoceftkgcijgm7m4hirv4wa.svg"
+    "source": "community:blake3/i2ehghxfunrn4oce2xa7jhpd6s4ngjoceftkgcijgm7m4hirv4wa.svg"
   },
   "ytptube": {
     "file": "ytptube.png",

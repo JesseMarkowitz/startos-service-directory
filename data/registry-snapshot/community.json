@@ -20,11 +20,27 @@
     "long": "AdGuard Home is a DNS server that blocks ads, trackers, and malicious domains for every device that uses it. Point your browsers, phones, or router at it to filter DNS queries, and manage blocklists, custom rules, and the query log from its web dashboard.",
     "marketingUrl": "https://adguard.com/adguard-home/overview.html",
     "packageRepo": "https://github.com/Start9-Community/adguard-home-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-21",
     "short": "Network-wide ad and tracker blocking DNS server",
     "title": "AdGuard Home",
     "upstreamRepo": "https://github.com/AdguardTeam/AdGuardHome",
-    "version": "1.0.2:0"
+    "version": "1.0.3:0"
+  },
+  "ashigaru-desktop": {
+    "categories": [
+      "Bitcoin"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/tfqomiivqazwbdgj32vp7iltcednibixkxb5r4hsbh3w364vps3a.png",
+    "license": "GPL-3.0",
+    "long": "Ashigaru Desktop is a Bitcoin wallet and the graphical companion to Ashigaru Terminal and Ashigaru Mobile, providing a full Whirlpool coinjoin experience with built-in Tor. This package runs the desktop application on your server and streams it to your browser, so your wallet can keep mixing while your own computer is off.",
+    "marketingUrl": "https://github.com/linkinparkrulz/ashigaru-desktop",
+    "packageRepo": "https://github.com/Start9-Community/ashigaru-desktop-startos",
+    "published": "2026-12-21",
+    "short": "Bitcoin wallet with Whirlpool coinjoin, in your browser",
+    "title": "Ashigaru Desktop",
+    "upstreamRepo": "https://github.com/linkinparkrulz/ashigaru-desktop",
+    "version": "2.0.1:0"
   },
   "axeos-monitor-aio": {
     "categories": [
@@ -52,11 +68,11 @@
     "long": "AzerothCore is an open-source MMORPG server emulator for World of Warcraft patch 3.3.5a (Wrath of the Lich King). This flavor adds mod-playerbots, populating the world with AI players that quest, run dungeons, and join battlegrounds, so the realm feels alive even when you play solo. Bots are on by default and can be turned off (vanilla behavior) or tuned from the Playerbots Settings action. This package runs the authserver, worldserver, and a MySQL database, automatically downloads client map data, and configures the realm address for LAN/clearnet play. Connect with a clean 3.3.5a client by pointing realmlist.wtf at this server.",
     "marketingUrl": "https://www.azerothcore.org/",
     "packageRepo": "https://github.com/Start9-Community/azerothcore-startos",
-    "published": "2026-12-18",
+    "published": "2026-12-21",
     "short": "WoW 3.3.5a (WotLK) server emulator with AI players (Playerbots)",
     "title": "AzerothCore Playerbots",
     "upstreamRepo": "https://github.com/mod-playerbots/azerothcore-wotlk",
-    "version": "#playerbots:16.0.0:11"
+    "version": "#playerbots:16.0.0:12"
   },
   "balanceofsatoshis": {
     "categories": [
@@ -116,11 +132,11 @@
     "long": "BCH Explorer is a self-hosted Bitcoin Cash block explorer built on bitcoin-cash-explorer. Browse blocks, transactions and addresses, watch the mempool live, and follow fee and mining-pool statistics — all served from your own node, so nobody else sees what you look up.",
     "marketingUrl": "https://bchexplorer.cash/",
     "packageRepo": "https://github.com/Start9-Community/bch-explorer-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-21",
     "short": "Bitcoin Cash block explorer",
     "title": "BCH Explorer",
     "upstreamRepo": "https://gitlab.melroy.org/bitcoincash/bitcoin-cash-explorer",
-    "version": "3.14.6:2"
+    "version": "3.14.6:3"
   },
   "bchd": {
     "categories": [
@@ -451,14 +467,14 @@
     "donationUrl": "https://github.com/sponsors/unclecode",
     "icon": "blake3/hlcbhvxqe6isjpa532gpkimphlt3xzi33pcdr6m56cqf6booquzq.svg",
     "license": "Apache-2.0",
-    "long": "Crawl4AI is an open-source web crawler and scraper designed for LLMs. The Docker server exposes a REST API for crawling, screenshots, PDFs, JavaScript execution, and Markdown extraction — plus a playground UI, a real-time monitor, and Model Context Protocol endpoints for direct integration with tools like Claude Code.",
+    "long": "Crawl4AI is an open-source web crawler and scraper designed for LLMs. The Docker server exposes a REST API for crawling, screenshots, PDFs, and Markdown extraction — plus a playground UI, a real-time monitor, and Model Context Protocol endpoints for direct integration with tools like Claude Code.",
     "marketingUrl": "https://docs.crawl4ai.com/",
     "packageRepo": "https://github.com/Start9-Community/crawl4ai-startos",
-    "published": "2026-11-18",
+    "published": "2026-12-21",
     "short": "LLM-friendly web crawler with a built-in HTTP API, playground, and MCP endpoints.",
     "title": "Crawl4AI",
     "upstreamRepo": "https://github.com/unclecode/crawl4ai",
-    "version": "0.9.4:3"
+    "version": "0.9.6:0"
   },
   "deepseek-harness": {
     "categories": [
@@ -502,11 +518,27 @@
     "long": "dvb-WarpPool is an open-source solo Bitcoin mining pool that runs on your own node. A found block pays straight to your address through the coinbase: no accounts, no custody, no fees. It speaks Stratum V1 (plain and TLS) and Stratum V2, and shows your miners, shares and hashrate in a web dashboard.",
     "marketingUrl": "https://warppool.org/",
     "packageRepo": "https://github.com/Start9-Community/dvb-warppool-startos",
-    "published": "2026-12-17",
+    "published": "2026-12-21",
     "short": "Solo Bitcoin mining pool on your own node",
     "title": "dvb-WarpPool",
     "upstreamRepo": "https://git.warppool.org/dvb-projekt/dvb-WarpPool",
-    "version": "1.57.0:0"
+    "version": "1.58.0:0"
+  },
+  "dvb-warptune": {
+    "categories": [
+      "Bitcoin"
+    ],
+    "donationUrl": "https://warppool.org/donate/",
+    "icon": "blake3/hlbseioyiynlk7a3mzdd3psjzhbvq6p2avddsidyiyuiij5glifa.webp",
+    "license": "AGPL-3.0",
+    "long": "dvb-WarpTune is the open-source auto-clock of the dvb-WarpPool project. It regulates the miners on your home network over their own API: Bitaxe-family miners (AxeOS, NerdOS, WarpAxe) hold a temperature target by clock and core voltage in the modes Eco, Balanced and Max; an Avalon Q switches its work mode, with an optional schedule and standby. After the install WarpTune is in dry run: it watches and keeps a journal, and writes to no miner until you switch that miner live on its card. With dvb-WarpPool on the same server it can also follow the electricity price and solar surplus.",
+    "marketingUrl": "https://warppool.org/",
+    "packageRepo": "https://github.com/Start9-Community/dvb-warptune-startos",
+    "published": "2026-12-22",
+    "short": "Auto-clock for Bitaxe-family miners and the Avalon Q",
+    "title": "dvb-WarpTune",
+    "upstreamRepo": "https://git.warppool.org/dvb-projekt/dvb-WarpPool",
+    "version": "1.58.0:0"
   },
   "fedimint-gatewayd": {
     "categories": [
@@ -563,14 +595,14 @@
     "donationUrl": "https://sparrowwallet.com/donate/",
     "icon": "blake3/wv45zxvyfhlx5eqrkeqcxvifgbnzm5ei3wxafd6gq4ao7bjx5zka.png",
     "license": "Apache-2.0",
-    "long": "Frigate is an experimental Electrum server from the Sparrow Wallet team. It scans the blockchain for Silent Payments (BIP352) on behalf of wallets, using ephemeral client keys so the server never learns which payments belong to whom, and can offload the scan to a GPU. Pair it with Fulcrum or Electrs to serve ordinary address lookups alongside Silent Payments.",
+    "long": "Frigate is an experimental Electrum server from the Sparrow Wallet team. It scans the blockchain for Silent Payments (BIP352) on behalf of wallets and can offload the scan to a GPU. Your wallet shares its private scan key and public spend key with Frigate, which holds them in memory for the session. These keys let Frigate identify your matching incoming Silent Payments without giving it spending authority. Pair it with Fulcrum or Electrs to serve ordinary address lookups alongside Silent Payments.",
     "marketingUrl": "https://github.com/sparrowwallet/frigate",
     "packageRepo": "https://github.com/Start9-Community/frigate-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-21",
     "short": "Electrum server with Silent Payments scanning",
     "title": "Frigate Electrum Server",
     "upstreamRepo": "https://github.com/sparrowwallet/frigate",
-    "version": "1.6.2:1"
+    "version": "1.6.2:2"
   },
   "fulcrum-bch": {
     "categories": [
@@ -662,11 +694,11 @@
     "long": "Hermes Agent is an open-source autonomous AI agent from Nous Research. It chats, runs tools, browses the web, edits files, and connects to messaging platforms (Telegram, Discord, Signal, Slack, Matrix, and more). It improves the longer it runs — building reusable skills, storing preferences, and carrying memory across sessions. On StartOS it runs the official upstream image with a web dashboard (chat + management), an optional local LLM backend (Ollama, vLLM, or llama.cpp), and StartOS-aware skills for server administration and support.",
     "marketingUrl": "https://hermes-agent.nousresearch.com/",
     "packageRepo": "https://github.com/Start9-Community/hermes-agent-startos",
-    "published": "2026-12-18",
+    "published": "2026-12-21",
     "short": "Self-improving autonomous AI agent that runs on your own server",
     "title": "Hermes Agent",
     "upstreamRepo": "https://github.com/NousResearch/hermes-agent",
-    "version": "2026.12.16:0"
+    "version": "2026.12.18:0"
   },
   "holesail": {
     "categories": [
@@ -919,11 +951,11 @@
     "long": "Manifold Fedimint Guardian lets you run guardian seats across multiple Fedimint federations from a single machine. Advertise your available capacity, get selected for federations, and provision guardian seats you operate. Each seat runs as a distinct guardian with its own fedimintd instance and key, so you can serve multiple communities and earn fees.\n\nAs part of a federation, you participate in setup and consensus with other guardians. No guardian controls a federation’s funds alone or sees users’ holdings.\n\nManifold Fedimint Guardian is part of Manifold, the protocol for accelerating the deployment and decentralisation of Fedimint federations.",
     "marketingUrl": "https://manifold.fedi.xyz/",
     "packageRepo": "https://github.com/Start9-Community/manifold-fedimint-guardian-startos",
-    "published": "2026-12-12",
+    "published": "2026-12-21",
     "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
     "title": "Manifold Fedimint Guardian",
     "upstreamRepo": "https://github.com/fedibtc/manifold",
-    "version": "0.1.25:0"
+    "version": "0.1.26:0"
   },
   "maple-proxy": {
     "categories": [
@@ -1142,11 +1174,11 @@
     "long": "OpenClaw is a personal AI assistant framework that feels local, fast, and always-on. It provides a unified control plane (Gateway) with a web-based chat interface, connects to multiple messaging channels (Telegram and WhatsApp on StartOS; Slack, Discord, Signal and more via configuration), and works with a wide range of AI providers — Anthropic Claude, OpenAI GPT, Google Gemini, xAI Grok, and others. On StartOS it can also manage your server through the bundled start-cli.",
     "marketingUrl": "https://github.com/openclaw/openclaw",
     "packageRepo": "https://github.com/Start9-Community/openclaw-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-21",
     "short": "Personal AI assistant that runs on your own server",
     "title": "OpenClaw",
     "upstreamRepo": "https://github.com/openclaw/openclaw",
-    "version": "2026.12.13:0"
+    "version": "2026.12.13:1"
   },
   "openhamclock": {
     "categories": [
@@ -1276,6 +1308,20 @@
     "upstreamRepo": "https://github.com/PayPerQ/ppq-private-mode-proxy",
     "version": "0.8.0:0"
   },
+  "project-nomad": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/ncx5636wbpbkjomkinxxwvuvbpma6mdfvjkpblr4n737hrxrztna.svg",
+    "license": "Apache-2.0",
+    "long": "Project NOMAD is a self-contained, offline-first knowledge and education server: offline Wikipedia and maps, Khan Academy courses, notes, data tools, and a local AI assistant. Downloaded content (ZIM libraries and map regions) grows to many gigabytes — make sure the server has plenty of disk. Settings, notes, knowledge-base files and the databases are backed up; downloaded content and the search index of the knowledge base are not.",
+    "marketingUrl": "https://www.projectnomad.us/",
+    "packageRepo": "https://github.com/Start9-Community/project-nomad-startos",
+    "published": "2026-12-21",
+    "short": "Offline knowledge, education and AI server",
+    "title": "Project NOMAD",
+    "upstreamRepo": "https://github.com/Crosstalk-Solutions/project-nomad",
+    "version": "1.35.3:0"
+  },
   "public-pool-web": {
     "categories": [
       "Bitcoin"
@@ -1318,11 +1364,11 @@
     "long": "Readstr is a self-hosted feed aggregator that brings RSS/Atom feeds together with Nostr long-form content (NIP-23) and video feeds from YouTube and Rumble in a clean, three-panel reading interface. You sign in with your own Nostr key over NIP-07 or a NIP-46 remote signer, organize subscriptions with tags or categories, and sync them across devices over Nostr. Running it on your StartOS server gives you a private, always-on reader with its own bundled database, so your feeds and reading state stay on hardware you control.",
     "marketingUrl": "https://github.com/privkeyio/readstr",
     "packageRepo": "https://github.com/Start9-Community/readstr-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-21",
     "short": "Google Reader-style feed aggregator for RSS and Nostr",
     "title": "Readstr",
     "upstreamRepo": "https://github.com/privkeyio/readstr",
-    "version": "0.1.0:15"
+    "version": "0.1.0:16"
   },
   "reticulum-meshchat": {
     "categories": [
@@ -1390,6 +1436,22 @@
     "title": "route96 (Blossom)",
     "upstreamRepo": "https://github.com/v0l/route96",
     "version": "0.8.1:1"
+  },
+  "rrc-hub": {
+    "categories": [
+      "Social"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/f42krkidwyf73xrowjt5exntuqqnm7nj7whxyl6qmgrnjj6tevnq.png",
+    "license": "MIT",
+    "long": "Host always-on community channels on the Reticulum mesh network. People join your rooms from Ratspeak, Nomad Network and other Reticulum Relay Chat (RRC) clients. Create rooms with topics and passwords, and choose who can moderate, talk or is banned, all from StartOS actions.",
+    "marketingUrl": "https://rrc.kc1awv.net/",
+    "packageRepo": "https://github.com/Start9-Community/rrc-hub-startos",
+    "published": "2026-12-21",
+    "short": "Group chat rooms for the Reticulum network",
+    "title": "RRC Hub: Reticulum Community Channels",
+    "upstreamRepo": "https://github.com/kc1awv/rrcd",
+    "version": "0.3.2:3"
   },
   "s-watcher": {
     "categories": [
@@ -1577,11 +1639,11 @@
     "long": "TunnelSats provides premium VPN infrastructure specifically for Lightning Nodes (LND/CLN/Eclair), enabling clearnet inbound connections and masking outbound peer-to-peer traffic. Please note: TunnelSats is a dedicated Lightning Network VPN, NOT a general VPN for all StartOS system or server traffic.",
     "marketingUrl": "https://tunnelsats.com/",
     "packageRepo": "https://github.com/Start9-Community/tunnelsats-startos",
-    "published": "2026-10-23",
+    "published": "2026-12-21",
     "short": "A privacy-focused VPN storefront and manager for Lightning Nodes (LND/CLN/Eclair).",
     "title": "TunnelSats",
     "upstreamRepo": "https://github.com/Tunnelsats/tunnelsats",
-    "version": "1.0.0:2"
+    "version": "1.0.0:3"
   },
   "umbrel-bitcoin-ui": {
     "categories": [
@@ -1655,11 +1717,27 @@
     "long": "Wasabi on Webtop is a stripped down version of 'Webtop' (a Linux Desktop Environment) running the Wasabi wallet. This allows users to access a simple Linux desktop with Wasabi pre-installed directly from their web browser.",
     "marketingUrl": "https://wasabiwallet.io/",
     "packageRepo": "https://github.com/Start9-Community/wasabi-webtop-startos",
-    "published": "2026-11-20",
+    "published": "2026-12-21",
     "short": "Wasabi Wallet - The Privacy focused Bitcoin wallet",
     "title": "Wasabi Wallet",
     "upstreamRepo": "https://github.com/WalletWasabi/WalletWasabi",
-    "version": "2.8.5:2"
+    "version": "2.8.5:3"
+  },
+  "wavelog": {
+    "categories": [
+      "Social"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/t6cdw446qi7ueapdcco3hu2r4puldk76shrjvjibbqkc4jbxb4za.png",
+    "license": "MIT",
+    "long": "Wavelog is a web-based logbook for radio amateurs. Log contacts from any browser or straight from WSJT-X and rig control software, upload them to LoTW, QRZ.com, eQSL, Club Log and HRDLog, and track DXCC, WAS, POTA, SOTA and other awards. Your log stays on your server.",
+    "marketingUrl": "https://www.wavelog.org/",
+    "packageRepo": "https://github.com/Start9-Community/wavelog-startos",
+    "published": "2026-12-21",
+    "short": "Self-hosted logbook for amateur radio contacts",
+    "title": "Wavelog",
+    "upstreamRepo": "https://github.com/wavelog/wavelog",
+    "version": "3.2.6:2"
   },
   "wireguard": {
     "categories": [
@@ -1692,5 +1770,21 @@
     "title": "Wisp",
     "upstreamRepo": "https://github.com/privkeyio/wisp",
     "version": "0.9.3:0"
+  },
+  "yggdrasil": {
+    "categories": [
+      "Networking"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/i2ehghxfunrn4oce2xa7jhpd6s4ngjoceftkgcijgm7m4hirv4wa.svg",
+    "license": "LGPL-3.0-only",
+    "long": "Yggdrasil is an end-to-end encrypted IPv6 mesh network that routes around the internet’s gaps, NATs and firewalls. This package runs a Yggdrasil node on your server and lets you give any service its own Yggdrasil address with one click, reachable only by your trusted devices unless you choose otherwise.",
+    "marketingUrl": "https://yggdrasil-network.github.io/",
+    "packageRepo": "https://github.com/Start9-Community/yggdrasil-startos",
+    "published": "2026-12-23",
+    "short": "Put your server and chosen services on the Yggdrasil mesh network",
+    "title": "Yggdrasil",
+    "upstreamRepo": "https://github.com/yggdrasil-network/yggdrasil-go",
+    "version": "0.5.16:0"
   }
 }

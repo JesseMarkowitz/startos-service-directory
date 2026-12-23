@@ -7,16 +7,16 @@
       "Bitcoin"
     ],
     "donationUrl": null,
-    "icon": "blake3/mfwynev2653qjo7fkixxh6qtrn3pm555ux3l25xkhsydfyggvysq.png",
+    "icon": "blake3/3ybxnhd3qwcdscs6pfvs2v4kfnutkbarox3nrnmlufkuhmktn4xq.png",
     "license": "MIT",
     "long": "Bitcoin is an innovative payment network and a new kind of money. Bitcoin uses peer-to-peer technology to operate with no central authority or banks; managing transactions and the issuing of bitcoins is carried out collectively by the network. Bitcoin is open-source; its design is public, nobody owns or controls Bitcoin and everyone can take part. Through many of its unique properties, Bitcoin allows exciting uses that could not be covered by any previous payment system.",
-    "marketingUrl": "https://github.com/chrisguida/bitcoin",
-    "packageRepo": "https://github.com/horizon-btc/garbage-man-startos",
-    "published": "2026-12-18",
-    "short": "A Bitcoin Full Node by Garbage Man",
-    "title": "Garbage Man",
-    "upstreamRepo": "https://github.com/chrisguida/bitcoin",
-    "version": "#garbage:29.5.1:5"
+    "marketingUrl": "https://bitcoinknots.org/",
+    "packageRepo": "https://github.com/horizon-btc/knots-startos",
+    "published": "2026-12-22",
+    "short": "A Bitcoin Full Node by Bitcoin Knots",
+    "title": "Bitcoin Knots",
+    "upstreamRepo": "https://github.com/bitcoinknots/bitcoin",
+    "version": "#knots:29.5.1:14"
   },
   "c-lightning": {
     "categories": [],
@@ -114,11 +114,11 @@
     "long": "Reads the mempool of Bitcoin Knots on this server and marks the transactions the rules name. Knots then builds the block without them. The Sift page holds the rules. This package does not write bitcoin.conf and does not restart Knots. StartOS 0.4 only.",
     "marketingUrl": "https://github.com/Maveth/filter_sidecar",
     "packageRepo": "https://github.com/Maveth/filter_sidecar",
-    "published": "2026-12-04",
+    "published": "2026-12-22",
     "short": "Mark mempool transactions so Knots leaves them out of the block",
     "title": "Sift",
     "upstreamRepo": "https://github.com/Maveth/filter_sidecar",
-    "version": "#sift:0.1.1:2"
+    "version": "#sift:0.1.1:5"
   },
   "umbrel-bitcoin-ui": {
     "categories": [],
