@@ -401,6 +401,12 @@ replaces = "Strava, Garmin Connect"
 [erpnext]
 replaces = "QuickBooks, NetSuite"
 
+[expenseowl]
+replaces = "Spendee, YNAB"
+
+[ezbookkeeping]
+replaces = "YNAB, Quicken"
+
 [fedimint-gatewayd]
 replaces = "—"
 
@@ -497,6 +503,9 @@ replaces = "—"
 [gods-eye-view]
 replaces = "—"
 
+[gokapi]
+replaces = "WeTransfer"
+
 [gridpool]
 replaces = "—"
 
@@ -539,6 +548,9 @@ replaces = "—"
 
 [heyform]
 replaces = "Typeform, Google Forms"
+
+[hodler]
+replaces = "CoinTracker, Delta"
 
 [holesail]
 replaces = "ngrok"
@@ -927,6 +939,12 @@ replaces = "Evernote"
 [paseo]
 replaces = "—"
 
+[pat]
+replaces = "—"
+# Start9-Community forked this package (2026-12-21) and publishes it on its beta registry; the
+# fork holds the plain id, so the Cryptosquid original joins it
+same_package = ["https://github.com/The-Cryptosquid/pat-startos"]
+
 [payment-name]
 replaces = "—"
 
@@ -1291,6 +1309,9 @@ replaces = "Todoist, Asana"
 
 [vllm]
 replaces = "—"
+
+[wakapi]
+replaces = "WakaTime"
 
 [wasabi-coordinator]
 replaces = "—"
