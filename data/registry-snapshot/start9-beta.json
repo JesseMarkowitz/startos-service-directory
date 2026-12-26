@@ -22,11 +22,11 @@
     "long": "Alby Hub is the open-source, self-custodial Lightning wallet that puts you in control. With an integrated node, it's more than just a wallet—it's your gateway to Bitcoin. Manage channels, run apps, and take charge of your funds, all through one sleek, user-friendly interface. Empower your Bitcoin journey with simplicity and sovereignty",
     "marketingUrl": "https://albyhub.com/",
     "packageRepo": "https://github.com/Start9Labs/albyhub-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-23",
     "short": "Self-custodial Lightning wallet with integrated node",
     "title": "Alby Hub",
     "upstreamRepo": "https://github.com/getAlby/hub",
-    "version": "1.24.10:1"
+    "version": "1.24.11:0"
   },
   "am-i-exposed": {
     "categories": [],
@@ -64,11 +64,11 @@
     "long": "Audiobookshelf is a self-hosted media server for managing and streaming your audiobooks and podcasts. It syncs your progress across devices, supports multiple users, auto-downloads podcasts, and has open-source apps for Android and iOS.",
     "marketingUrl": "https://www.audiobookshelf.org/",
     "packageRepo": "https://github.com/Start9Labs/audiobookshelf-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-23",
     "short": "Self-hosted audiobook and podcast server",
     "title": "Audiobookshelf",
     "upstreamRepo": "https://github.com/advplyr/audiobookshelf",
-    "version": "3.0.0:0"
+    "version": "3.0.1:0"
   },
   "bark-web": {
     "categories": [],
@@ -78,11 +78,11 @@
     "long": "Bark is a self-custodial Bitcoin wallet built on the Ark protocol. Send and receive Bitcoin off-chain through Ark rounds for fast, low-fee payments while keeping unilateral exit to the base chain. The package connects to a hosted Ark server (ark.second.tech) and chain source (mempool.second.tech) on Bitcoin mainnet. All keys stay in the wallet volume on your server.",
     "marketingUrl": "https://second.tech/",
     "packageRepo": "https://github.com/Start9Labs/bark-web-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-23",
     "short": "Self-custodial Ark wallet for fast Bitcoin payments",
     "title": "Bark Wallet",
     "upstreamRepo": "https://gitlab.com/ark-bitcoin/bark-web",
-    "version": "0.14.0:0"
+    "version": "0.14.1:0"
   },
   "bitcoind": {
     "categories": [],
@@ -92,11 +92,11 @@
     "long": "Bitcoin is an innovative payment network and a new kind of money. Bitcoin uses peer-to-peer technology to operate with no central authority or banks; managing transactions and the issuing of bitcoins is carried out collectively by the network. Bitcoin is open-source; its design is public, nobody owns or controls Bitcoin and everyone can take part. Through many of its unique properties, Bitcoin allows exciting uses that could not be covered by any previous payment system.",
     "marketingUrl": "https://bitcoincore.org/",
     "packageRepo": "https://github.com/Start9Labs/bitcoin-core-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-23",
     "short": "A Bitcoin Full Node by Bitcoin Core",
     "title": "Bitcoin Core",
     "upstreamRepo": "https://github.com/bitcoin/bitcoin",
-    "version": "32.1:14"
+    "version": "32.1:15"
   },
   "blockstream-blind-oracle": {
     "categories": [],
@@ -176,11 +176,11 @@
     "long": "changedetection.io monitors web pages, JSON APIs, and documents for changes and can send notifications when watched content changes.",
     "marketingUrl": "https://changedetection.io/",
     "packageRepo": "https://github.com/Start9Labs/changedetection-startos",
-    "published": "2026-12-17",
+    "published": "2026-12-23",
     "short": "Website change monitoring and notifications",
     "title": "ChangeDetection.io",
     "upstreamRepo": "https://github.com/dgtlmoon/changedetection.io",
-    "version": "0.71.4:0"
+    "version": "0.71.5:0"
   },
   "collabora-online": {
     "categories": [],
@@ -260,11 +260,11 @@
     "long": "Discourse is a forum built for long-form conversation: threaded topics, full-text search, trust levels that hand moderation to the community as it matures, and a reading experience that updates live. Run a public community, a private members-only space, or a support forum — with every post, account, and upload in a database on your own server.",
     "marketingUrl": "https://www.discourse.org/",
     "packageRepo": "https://github.com/Start9Labs/discourse-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-23",
     "short": "Forum and community discussion platform",
     "title": "Discourse",
     "upstreamRepo": "https://github.com/discourse/discourse",
-    "version": "2026.12.0-latest:2"
+    "version": "2027.1.0-latest:0"
   },
   "documenso": {
     "categories": [],
@@ -358,11 +358,11 @@
     "long": "ERPNext is a full double-entry accounting and business management suite: general ledger, accounts payable and receivable, bank reconciliation, invoicing, inventory, purchasing, and financial statements. It is a self-hosted alternative to QuickBooks and Xero, and includes a United States module with multi-state sales tax and 1099 vendor reporting. Every document type is reachable over a REST API, so payroll journals and itemized purchases can be imported from outside systems.",
     "marketingUrl": "https://frappe.io/erpnext",
     "packageRepo": "https://github.com/Start9Labs/erpnext-startos",
-    "published": "2026-12-17",
+    "published": "2026-12-24",
     "short": "Accounting and business management for small companies",
     "title": "ERPNext",
     "upstreamRepo": "https://github.com/frappe/erpnext",
-    "version": "16.64.0:0"
+    "version": "16.64.1:0"
   },
   "filebrowser": {
     "categories": [],
@@ -372,7 +372,7 @@
     "long": "File Browser is no longer maintained. Its developers have ended the project: there will be no further releases and no security fixes, and installing it today means adopting software nobody is repairing. Install FileBrowser Quantum instead — a maintained fork of this very project, actively developed and offered under this same listing as a separate flavor, so existing users can switch to it and keep their files, accounts, and passwords. What File Browser does, for as long as you run it: a simple file managing interface to upload, download, organize, edit, and share your files, with multiple users who can each have their own directory.",
     "marketingUrl": "https://filebrowser.org/",
     "packageRepo": "https://github.com/Start9Labs/filebrowser-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-23",
     "short": "No longer maintained. Cloud data storage and sharing",
     "title": "File Browser (unsupported)",
     "upstreamRepo": "https://github.com/filebrowser/filebrowser",
@@ -414,11 +414,11 @@
     "long": "Forgejo is a community managed lightweight code hosting solution written in Go. It is published under the GPLv3 license",
     "marketingUrl": "https://forgejo.org/",
     "packageRepo": "https://github.com/Start9Labs/forgejo-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-24",
     "short": "A painless self-hosted Git service",
     "title": "Forgejo",
     "upstreamRepo": "https://codeberg.org/forgejo/forgejo",
-    "version": "17.0.4:0"
+    "version": "17.0.5:0"
   },
   "forgejo-runner": {
     "categories": [],
@@ -442,11 +442,11 @@
     "long": "Frappe Helpdesk turns customer email into a shared ticket queue your team works from. Tickets arrive by email or through a customer portal, get routed by assignment rules, and are tracked against service level agreements with response and resolution timers. Agents reply from the ticket thread, leave internal comments, and reuse saved replies; customers follow their own tickets and search a knowledge base of help articles. Self-hosting it keeps every support conversation — and the personal details customers put in them — on your own server.",
     "marketingUrl": "https://frappe.io/helpdesk",
     "packageRepo": "https://github.com/Start9Labs/frappe-helpdesk-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-23",
     "short": "Customer support ticketing with an email inbox and knowledge base",
     "title": "Frappe Helpdesk",
     "upstreamRepo": "https://github.com/frappe/helpdesk",
-    "version": "16.3.0:3"
+    "version": "16.4.0:0"
   },
   "fulcrum": {
     "categories": [],
@@ -540,11 +540,11 @@
     "long": "Run I2P services (.b32.i2p addresses) to make your installed apps accessible over the I2P network. Provides SOCKS and HTTP proxies for accessing I2P addresses, and can optionally operate as a floodfill node to support the network.",
     "marketingUrl": "https://i2pd.website/",
     "packageRepo": "https://github.com/Start9Labs/i2pd-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-23",
     "short": "Peer-to-peer network for I2P services and decentralized applications",
     "title": "I2Pd",
     "upstreamRepo": "https://github.com/PurpleI2P/i2pd",
-    "version": "3.0.0:5"
+    "version": "3.0.0:6"
   },
   "immich": {
     "categories": [],
@@ -554,11 +554,11 @@
     "long": "Immich is a self-hosted photo and video management solution. Easily back up, organize, and manage your photos on your own server. Features include smart search powered by machine learning, facial recognition, automatic organization, and a fast, modern web interface. Browse, search, and share your memories without sacrificing your privacy.",
     "marketingUrl": "https://immich.app/",
     "packageRepo": "https://github.com/Start9Labs/immich-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-23",
     "short": "High-performance self-hosted photo and video management",
     "title": "Immich",
     "upstreamRepo": "https://github.com/immich-app/immich",
-    "version": "4.0.0:0"
+    "version": "4.0.1:0"
   },
   "ipfs": {
     "categories": [],
@@ -638,11 +638,11 @@
     "long": "Karakeep lets you save links, notes, and images, then automatically tags and full-text indexes them so you can find anything again. Includes a headless-browser crawler for page archival and AI-based auto-tagging.",
     "marketingUrl": "https://karakeep.com/",
     "packageRepo": "https://github.com/Start9Labs/karakeep-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-23",
     "short": "A self-hostable bookmark-everything app",
     "title": "Karakeep",
     "upstreamRepo": "https://github.com/karakeep-app/karakeep",
-    "version": "0.36.0:1"
+    "version": "0.36.0:2"
   },
   "lidarr": {
     "categories": [],
@@ -666,11 +666,11 @@
     "long": "A browser-based interface for managing channel liquidity on your self-hosted LND node. Visualize your channels and balances, perform submarine swaps via the Lightning Loop service, classify channels according to your node's operating mode, use Pool to earn sats by opening channels to those needing inbound liquidity.",
     "marketingUrl": "https://lightning.engineering/",
     "packageRepo": "https://github.com/Start9Labs/lightning-terminal-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-24",
     "short": "Your home for Lightning liquidity",
     "title": "Lightning Terminal",
     "upstreamRepo": "https://github.com/lightninglabs/lightning-terminal",
-    "version": "0.18.0:0"
+    "version": "0.18.1:0"
   },
   "linkwarden": {
     "categories": [],
@@ -680,11 +680,11 @@
     "long": "Linkwarden is a self-hosted, open-source bookmark manager for teams and individuals. It captures links into collections, archives each page as a screenshot, PDF, and readability extract via a bundled headless browser, and indexes everything for full-text search through MeiliSearch. Supports SSO/OAuth providers, AI auto-tagging, and team collaboration. This StartOS package bundles PostgreSQL and MeiliSearch as localhost sidecars and runs database migrations automatically on every startup.",
     "marketingUrl": "https://linkwarden.app/",
     "packageRepo": "https://github.com/Start9Labs/linkwarden-startos",
-    "published": "2026-12-12",
+    "published": "2026-12-23",
     "short": "Self-hosted, collaborative bookmark manager with link archiving (screenshots, PDFs, readability) and full-text search.",
     "title": "Linkwarden",
     "upstreamRepo": "https://github.com/linkwarden/linkwarden",
-    "version": "2.17.0:2"
+    "version": "2.18.0:0"
   },
   "llama-cpp": {
     "categories": [],
@@ -778,7 +778,7 @@
     "long": "Minecraft Server is a vanilla Java Edition server with RCON-based web administration, configurable memory, world, gameplay, and idle pause behavior, whitelist management, and persistent world data.",
     "marketingUrl": "https://www.minecraft.net/",
     "packageRepo": "https://github.com/Start9Labs/minecraft-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-24",
     "short": "Java Edition Minecraft server with web-based management",
     "title": "Minecraft Server",
     "upstreamRepo": "https://github.com/itzg/docker-minecraft-server",
@@ -792,11 +792,11 @@
     "long": "Miniflux is a minimalist and opinionated feed reader. Subscribe to RSS, Atom, and JSON feeds, read distraction-free with a clean interface, and keep your reading history private on your own server. Supports keyboard shortcuts, bookmarking, full-text search, feed categories, and a REST API for third-party clients.",
     "marketingUrl": "https://miniflux.app/",
     "packageRepo": "https://github.com/Start9Labs/miniflux-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-24",
     "short": "Minimalist and opinionated self-hosted RSS/Atom feed reader",
     "title": "Miniflux",
     "upstreamRepo": "https://github.com/miniflux/v2",
-    "version": "2.3.6:1"
+    "version": "2.3.7:0"
   },
   "n8n": {
     "categories": [],
@@ -806,11 +806,11 @@
     "long": "n8n is a fair-code workflow automation platform. Connect hundreds of apps and services, automate repetitive tasks, and build AI-powered workflows with a visual, node-based editor — all self-hosted on your own server, with your data and credentials under your control.",
     "marketingUrl": "https://n8n.io/",
     "packageRepo": "https://github.com/Start9Labs/n8n-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-24",
     "short": "Self-hosted workflow automation with AI",
     "title": "n8n",
     "upstreamRepo": "https://github.com/n8n-io/n8n",
-    "version": "3.6.8:1"
+    "version": "3.7.6:0"
   },
   "navidrome": {
     "categories": [],
@@ -820,11 +820,11 @@
     "long": "Navidrome streams your own music library from your StartOS server, with a web player and a Subsonic-compatible API for mobile and desktop apps.",
     "marketingUrl": "https://www.navidrome.org/",
     "packageRepo": "https://github.com/Start9Labs/navidrome-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-23",
     "short": "Self-hosted music streaming server with a Subsonic-compatible API.",
     "title": "Navidrome",
     "upstreamRepo": "https://github.com/navidrome/navidrome",
-    "version": "0.65.0:3"
+    "version": "0.66.0:0"
   },
   "nextcloud": {
     "categories": [],
@@ -904,11 +904,11 @@
     "long": "NTFY is a simple, privacy-first pub/sub push notification service. Send notifications to your phone or browser from any script, cron job, or service — no account required. Self-hosted on your StartOS server with multi-user support, topic-based access control, file attachments, and web push.",
     "marketingUrl": "https://ntfy.sh/",
     "packageRepo": "https://github.com/Start9Labs/ntfy-startos",
-    "published": "2026-12-17",
+    "published": "2026-12-23",
     "short": "Self-hosted push notification service",
     "title": "NTFY",
     "upstreamRepo": "https://github.com/binwiederhier/ntfy",
-    "version": "2.38.4:3"
+    "version": "2.39.0:0"
   },
   "nzbget": {
     "categories": [],
@@ -988,11 +988,11 @@
     "long": "Paperless-ngx scans, indexes, and archives your physical documents so you can find anything in seconds. It runs OCR, organizes by tags and correspondents, and exposes a fast searchable web interface.",
     "marketingUrl": "https://docs.paperless-ngx.com/",
     "packageRepo": "https://github.com/Start9Labs/paperless-ngx-startos",
-    "published": "2026-12-17",
+    "published": "2026-12-23",
     "short": "Self-hosted document management system",
     "title": "Paperless-ngx",
     "upstreamRepo": "https://github.com/paperless-ngx/paperless-ngx",
-    "version": "3.6.2:0"
+    "version": "3.6.3:0"
   },
   "papra": {
     "categories": [],
@@ -1044,11 +1044,11 @@
     "long": "Pocket ID is a lightweight, self-hosted OIDC identity provider built around passkeys. It is a simpler alternative to heavy SSO stacks like Keycloak: stand it up once and use it as the login source for any service that speaks OIDC.",
     "marketingUrl": "https://pocket-id.org/",
     "packageRepo": "https://github.com/Start9Labs/pocket-id-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-24",
     "short": "A simple OIDC provider that lets users sign in with passkeys",
     "title": "Pocket ID",
     "upstreamRepo": "https://github.com/pocket-id/pocket-id",
-    "version": "3.3.0:0"
+    "version": "3.4.0:0"
   },
   "primal-web": {
     "categories": [],
@@ -1086,11 +1086,11 @@
     "long": "Prowlarr manages your torrent trackers and Usenet indexers in one place and syncs them to Sonarr, Radarr and other media apps, so each indexer is configured once instead of in every app.",
     "marketingUrl": "https://prowlarr.com/",
     "packageRepo": "https://github.com/Start9Labs/prowlarr-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-23",
     "short": "Indexer manager for Sonarr, Radarr and other media apps",
     "title": "Prowlarr",
     "upstreamRepo": "https://github.com/Prowlarr/Prowlarr",
-    "version": "3.1.0.5799:4"
+    "version": "3.2.1.5871:0"
   },
   "public-pool": {
     "categories": [],
@@ -1128,11 +1128,11 @@
     "long": "Radarr monitors the movies you want, grabs releases through your indexers and download client as they become available, then renames and files them into your media library, upgrading to better quality when it appears.",
     "marketingUrl": "https://radarr.video/",
     "packageRepo": "https://github.com/Start9Labs/radarr-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-24",
     "short": "Movie collection manager",
     "title": "Radarr",
     "upstreamRepo": "https://github.com/Radarr/Radarr",
-    "version": "7.0.3.10918:6"
+    "version": "7.1.2.11103:0"
   },
   "radicale": {
     "categories": [],
@@ -1142,11 +1142,11 @@
     "long": "Sync calendars and address books across your devices, manage collections in a built-in web interface, and share them between Radicale users.",
     "marketingUrl": "https://radicale.org/",
     "packageRepo": "https://github.com/Start9Labs/radicale-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-23",
     "short": "CalDAV and CardDAV server with browser-based sharing",
     "title": "Radicale",
     "upstreamRepo": "https://github.com/Kozea/Radicale",
-    "version": "3.9.3:1"
+    "version": "3.9.4:0"
   },
   "ride-the-lightning": {
     "categories": [],
@@ -1156,11 +1156,11 @@
     "long": "A full function, device agnostic, web user interface for managing lightning nodes. RTL connects directly to your StartOS LND, Core Lightning and Eclair nodes and is accessible from any browser.",
     "marketingUrl": "https://ridethelightning.info/",
     "packageRepo": "https://github.com/Start9Labs/ride-the-lightning-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-23",
     "short": "A web user interface for managing lightning nodes",
     "title": "Ride The Lightning",
     "upstreamRepo": "https://github.com/Ride-The-Lightning/RTL",
-    "version": "0.15.18:1"
+    "version": "0.15.19:0"
   },
   "rustdesk-server": {
     "categories": [],
@@ -1226,11 +1226,11 @@
     "long": "An open-source, decentralized messenger designed for maximum privacy and control.",
     "marketingUrl": "https://simplex.chat/",
     "packageRepo": "https://github.com/Start9Labs/simplex-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-24",
     "short": "Freedom & security of your communications",
     "title": "SimpleX Server",
     "upstreamRepo": "https://github.com/simplex-chat/simplexmq",
-    "version": "7.1.0:2"
+    "version": "7.2.0:1"
   },
   "snowflake": {
     "categories": [],
