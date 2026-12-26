@@ -92,7 +92,7 @@
     "long": "ASICSeer runs a Bitcoin Cash mining pool on hardware you control, so your miners submit work to your own node instead of a third-party pool that sees every share you find and decides when to pay you. Every block it finds is split in the coinbase between the miners that worked on it, paid straight to their own addresses — you take a fee you set, or none at all. A built-in dashboard shows hashrate, shares and connected workers. Bitcoin Cash Node, Bitcoin Cash Daemon and Flowee the Hub are all supported as the node it mines against.",
     "marketingUrl": "https://github.com/cculianu/asicseer-pool",
     "packageRepo": "https://github.com/Start9-Community/bch-asicseer-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-23",
     "short": "A Bitcoin Cash mining pool you run yourself.",
     "title": "ASICSeer",
     "upstreamRepo": "https://github.com/cculianu/asicseer-pool",
@@ -106,7 +106,7 @@
     "long": "EloPool runs a Bitcoin Cash mining pool on hardware you control, so your miners submit work to your own node instead of a third-party pool that sees every share you find and decides when to pay you. It serves two Stratum endpoints at once: a shared one, where a block it finds pays your address and you settle with your miners however you like, and a solo one, where a block pays the miner that found it, less a fee you set. A built-in dashboard shows hashrate, shares and connected workers. Bitcoin Cash Node, Bitcoin Cash Daemon and Flowee the Hub are all supported as the node it mines against.",
     "marketingUrl": "https://elopool.bch.sx/",
     "packageRepo": "https://github.com/Start9-Community/bch-elopool-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-23",
     "short": "A Bitcoin Cash mining pool you run yourself.",
     "title": "EloPool",
     "upstreamRepo": "https://github.com/cashstratum/cashstratum",
@@ -120,11 +120,11 @@
     "long": "BCH Explorer is a self-hosted Bitcoin Cash block explorer built on bitcoin-cash-explorer. Browse blocks, transactions and addresses, watch the mempool live, and follow fee and mining-pool statistics — all served from your own node, so nobody else sees what you look up.",
     "marketingUrl": "https://bchexplorer.cash/",
     "packageRepo": "https://github.com/Start9-Community/bch-explorer-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-26",
     "short": "Bitcoin Cash block explorer",
     "title": "BCH Explorer",
     "upstreamRepo": "https://gitlab.melroy.org/bitcoincash/bitcoin-cash-explorer",
-    "version": "3.22.0:0"
+    "version": "3.22.1:0"
   },
   "bchd": {
     "categories": [],
@@ -232,11 +232,11 @@
     "long": "Bitcoin Cash Node (BCHN) v29.0.0 — the reference C++ implementation of the Bitcoin Cash protocol. Provides JSON-RPC, ZMQ notifications, and Tor support. Supports mainnet, testnet3, testnet4, scalenet, chipnet, and regtest.",
     "marketingUrl": "https://bitcoincashnode.org/",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-cash-node-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-26",
     "short": "Bitcoin Cash full node — BCHN reference implementation",
     "title": "Bitcoin Cash Node (BCHN)",
     "upstreamRepo": "https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node",
-    "version": "29.0.0:18"
+    "version": "29.0.0:19"
   },
   "bitcoind": {
     "categories": [],
@@ -299,14 +299,14 @@
     "donationUrl": "https://strike.me/@digimonk73",
     "icon": "blake3/garvcp3ssztsewqcz3qauc32p24ww5bibkwr4zcenpp7iuhjc4iq.webp",
     "license": "MIT",
-    "long": "BitcoinTX is a Bitcoin tax tracker for your self-custody wallets, exchange accounts and banks, each wallet and exchange with its own cost basis. From 2025, cost basis is figured wallet by wallet and account by account; unless you identify the coins you sell, first in, first out within each, by the date first acquired (Treas. Reg. §1.1012-1(j)). It keeps double-entry books with per-wallet FIFO cost basis (in a self-custody wallet you can choose which coins leave, if you chose them when they left) and fills IRS Form 8949 and Schedule D, including the Form 1099-DA boxes for each exchange. It imports any exchange's CSV export, ready-made for River, Coinbase, Kraken, Strike, Swan and Cash App or by matching another's columns, and leaves out rows already in your ledger. A change to the figures of an earlier tax year, one you may already have filed, shows what changes and asks first; BitcoinTX copies your ledger before saving it. Optional AI entry, off until you turn it on: connect an AI assistant over MCP to enter transactions from pasted exchange emails, wallet history or plain English, with a preview before anything is saved. BitcoinTX sends your ledger nowhere, and a local model keeps AI entry on your own hardware too (a cloud AI sends what it reads to its provider). Prices can come from your own mempool server, and nothing is contacted until you choose. The app is in English and produces US (IRS) tax forms. BitcoinTX is software, not tax, legal or financial advice. It works from the records you enter: check its figures with a tax professional before you file.",
+    "long": "BitcoinTX is a Bitcoin tax tracker for your self-custody wallets, exchange accounts and banks, each wallet and exchange with its own cost basis. From 2025, cost basis is figured wallet by wallet and account by account; unless you identify the coins you sell, first in, first out within each, by the date first acquired (Treas. Reg. §1.1012-1(j)). It keeps double-entry books with per-wallet FIFO cost basis (in a self-custody wallet you can choose which coins leave, if you chose them when they left) and fills IRS Form 8949 and Schedule D, including the Form 1099-DA boxes for each exchange. It imports an exchange's CSV export, ready-made for River or by matching another's columns, and leaves out rows already in your ledger. A change to the figures of an earlier tax year, one you may already have filed, shows what changes and asks first; BitcoinTX copies your ledger before saving it. Optional AI entry, off until you turn it on: connect an AI assistant over MCP to enter transactions from pasted exchange emails, wallet history or plain English, with a preview before anything is saved. BitcoinTX sends your ledger nowhere, and a local model keeps AI entry on your own hardware too (a cloud AI sends what it reads to its provider). Prices can come from your own mempool server, and nothing is contacted until you choose. The app is in English and produces US (IRS) tax forms. BitcoinTX is software, not tax, legal or financial advice. It works from the records you enter: check its figures with a tax professional before you file.",
     "marketingUrl": "https://digimonk73.github.io/btctx-site/",
     "packageRepo": "https://github.com/Start9-Community/BTCTX-StartOS",
-    "published": "2026-12-17",
+    "published": "2026-12-24",
     "short": "Bitcoin tax tracker for multiple wallets and exchanges, with optional AI entry",
     "title": "BitcoinTX",
     "upstreamRepo": "https://github.com/DigiMonk73/BTCTX-MCP",
-    "version": "2.0.4:1"
+    "version": "2.0.5:0"
   },
   "bunker46": {
     "categories": [],
@@ -484,11 +484,11 @@
     "long": "dvb-WarpPool is an open-source solo Bitcoin mining pool that runs on your own node. A found block pays straight to your address through the coinbase: no accounts, no custody, no fees. It speaks Stratum V1 (plain and TLS) and Stratum V2, and shows your miners, shares and hashrate in a web dashboard.",
     "marketingUrl": "https://warppool.org/",
     "packageRepo": "https://github.com/Start9-Community/dvb-warppool-startos",
-    "published": "2026-12-20",
+    "published": "2026-12-23",
     "short": "Solo Bitcoin mining pool on your own node",
     "title": "dvb-WarpPool",
     "upstreamRepo": "https://git.warppool.org/dvb-projekt/dvb-WarpPool",
-    "version": "1.58.0:0"
+    "version": "1.59.0:0"
   },
   "dvb-warptune": {
     "categories": [],
@@ -498,11 +498,11 @@
     "long": "dvb-WarpTune is the open-source auto-clock of the dvb-WarpPool project. It regulates the miners on your home network over their own API: Bitaxe-family miners (AxeOS, NerdOS, WarpAxe) hold a temperature target by clock and core voltage in the modes Eco, Balanced and Max; an Avalon Q switches its work mode, with an optional schedule and standby. After the install WarpTune is in dry run: it watches and keeps a journal, and writes to no miner until you switch that miner live on its card. With dvb-WarpPool on the same server it can also follow the electricity price and solar surplus.",
     "marketingUrl": "https://warppool.org/",
     "packageRepo": "https://github.com/Start9-Community/dvb-warptune-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-23",
     "short": "Auto-clock for Bitaxe-family miners and the Avalon Q",
     "title": "dvb-WarpTune",
     "upstreamRepo": "https://git.warppool.org/dvb-projekt/dvb-WarpPool",
-    "version": "1.58.0:0"
+    "version": "1.59.0:0"
   },
   "ekko-studio": {
     "categories": [],
@@ -554,11 +554,11 @@
     "long": "Flowee the Hub is a headless Bitcoin Cash full node derived from the original Satoshi codebase, tuned for speed and for far larger blocks than its peers. It relays blocks using thin-block compression, serves a JSON-RPC API for wallets, explorers and mining pools, and speaks Flowee's own compact binary protocol. A bundled indexer builds a transaction lookup database on top of the chain, so clients can query history without scanning blocks themselves.",
     "marketingUrl": "https://flowee.org/",
     "packageRepo": "https://github.com/Start9-Community/flowee-the-hub-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-26",
     "short": "Fast, fully validating Bitcoin Cash node with a built-in indexer",
     "title": "Flowee the Hub",
     "upstreamRepo": "https://codeberg.org/Flowee/thehub",
-    "version": "2026.5.2:20"
+    "version": "2026.5.2:21"
   },
   "frigate": {
     "categories": [],
@@ -582,11 +582,11 @@
     "long": "Fulcrum is a high-performance Electrum server that indexes the Bitcoin Cash blockchain from your own full node. It lets you point Electron Cash and other Electrum-protocol wallets at hardware you control, so your addresses are never disclosed to a third-party server, and it is the address and transaction backend BCH Explorer reads from. Bitcoin Cash Node, Bitcoin Cash Daemon and Flowee the Hub are all supported as the node it indexes from.",
     "marketingUrl": "https://github.com/cculianu/Fulcrum",
     "packageRepo": "https://github.com/Start9-Community/fulcrum-bch-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-26",
     "short": "A fast and efficient Electrum server that connects to your Bitcoin Cash node.",
     "title": "Fulcrum BCH",
     "upstreamRepo": "https://github.com/cculianu/Fulcrum",
-    "version": "2.1.1:24"
+    "version": "2.1.4:0"
   },
   "go-quai": {
     "categories": [],
@@ -666,11 +666,11 @@
     "long": "Hodler builds one ledger from watch-only Bitcoin wallets (xpub, zpub, descriptors or addresses), exchange history and manual trades, and calculates value, profit and loss, net invested, average cost, yearly performance and the amount you could sell tax-free after your holding period. It never asks for a seed phrase or a private key. The first account you create becomes the owner; sign-up closes afterwards. By default, wallet addresses are looked up at mempool.space; you can use your own Esplora server instead. The StartOS Mempool service is not compatible with Hodler.",
     "marketingUrl": "https://github.com/upliftedrockband/Hodler",
     "packageRepo": "https://github.com/Start9-Community/hodler-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-24",
     "short": "Self-hosted, watch-only Bitcoin portfolio tracker",
     "title": "Hodler",
     "upstreamRepo": "https://github.com/upliftedrockband/Hodler",
-    "version": "1.2.1:0"
+    "version": "1.2.2:0"
   },
   "holesail": {
     "categories": [],
@@ -834,11 +834,11 @@
     "long": "Lightning Identity gives an LND node any number of Lightning Addresses (name@yourdomain), serves NIP-05 verification, and connects your Nostr apps via Nostr Wallet Connect, on one or more public domains, with a relay built in. Each identity is a wallet of its own, with its own balance and history.\n\nRequires LND.",
     "marketingUrl": "https://github.com/Start9-Community/lightning-identity-startos",
     "packageRepo": "https://github.com/Start9-Community/lightning-identity-startos",
-    "published": "2026-12-23",
+    "published": "2026-12-24",
     "short": "Lightning Addresses, NIP-05 names, and Nostr Wallet Connect for your LND node.",
     "title": "Lightning Identity",
     "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos",
-    "version": "0.2.1:0"
+    "version": "0.2.1:1"
   },
   "lightning-jet": {
     "categories": [],
@@ -890,11 +890,11 @@
     "long": "Maloja tracks what you listen to and turns it into personal charts and statistics, without syncing your library to any public or official music database.",
     "marketingUrl": "https://maloja.krateng.ch/",
     "packageRepo": "https://github.com/Start9-Community/maloja-startos",
-    "published": "2026-12-18",
+    "published": "2026-12-26",
     "short": "Self-hosted music scrobble database and listening statistics.",
     "title": "Maloja",
     "upstreamRepo": "https://github.com/krateng/maloja",
-    "version": "3.2.12:0"
+    "version": "3.2.13:0"
   },
   "manifold-fedimint-guardian": {
     "categories": [],
@@ -904,11 +904,11 @@
     "long": "Manifold Fedimint Guardian lets you run guardian seats across multiple Fedimint federations from a single machine. Advertise your available capacity, get selected for federations, and provision guardian seats you operate. Each seat runs as a distinct guardian with its own fedimintd instance and key, so you can serve multiple communities and earn fees.\n\nAs part of a federation, you participate in setup and consensus with other guardians. No guardian controls a federation’s funds alone or sees users’ holdings.\n\nManifold Fedimint Guardian is part of Manifold, the protocol for accelerating the deployment and decentralisation of Fedimint federations.",
     "marketingUrl": "https://manifold.fedi.xyz/",
     "packageRepo": "https://github.com/Start9-Community/manifold-fedimint-guardian-startos",
-    "published": "2026-12-23",
+    "published": "2026-12-24",
     "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
     "title": "Manifold Fedimint Guardian",
     "upstreamRepo": "https://github.com/fedibtc/manifold",
-    "version": "0.1.27:0"
+    "version": "0.1.28:0"
   },
   "maple-proxy": {
     "categories": [],
@@ -932,11 +932,11 @@
     "long": "MeTube is a self-hosted web application that lets you download videos and audio from YouTube, Vimeo, SoundCloud, and hundreds of other sites powered by yt-dlp. Paste a URL, choose a format, and your media is saved directly on your server.",
     "marketingUrl": "https://github.com/alexta69/metube",
     "packageRepo": "https://github.com/Start9-Community/metube-startos",
-    "published": "2026-12-18",
+    "published": "2026-12-26",
     "short": "Web-based YouTube and more video downloader",
     "title": "MeTube",
     "upstreamRepo": "https://github.com/alexta69/metube",
-    "version": "2026.12.17:0"
+    "version": "2026.12.25:0"
   },
   "moneroblock": {
     "categories": [],
@@ -1142,11 +1142,11 @@
     "long": "OpenClaw is a personal AI assistant framework that feels local, fast, and always-on. It provides a unified control plane (Gateway) with a web-based chat interface, connects to multiple messaging channels (Telegram and WhatsApp on StartOS; Slack, Discord, Signal and more via configuration), and works with a wide range of AI providers — Anthropic Claude, OpenAI GPT, Google Gemini, xAI Grok, and others. On StartOS it can also manage your server through the bundled start-cli.",
     "marketingUrl": "https://github.com/openclaw/openclaw",
     "packageRepo": "https://github.com/Start9-Community/openclaw-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-24",
     "short": "Personal AI assistant that runs on your own server",
     "title": "OpenClaw",
     "upstreamRepo": "https://github.com/openclaw/openclaw",
-    "version": "2026.12.13:1"
+    "version": "2026.12.17:0"
   },
   "opencode": {
     "categories": [],
@@ -1450,11 +1450,11 @@
     "long": "Scriptwerk is a studio for Bitcoin miniscript wallets. Build a spending policy in stages, inspect the descriptor and its checksum, assign keys, print a recovery sheet, and register the policy on a Ledger or BitBox. With Bitcoin on this server it checks descriptors against your own node, and with Fulcrum or Electrs it can list the coins a watch-only version of the policy holds. From those coins you can build a transaction, sign it on the device, and send it. No seed is stored.",
     "marketingUrl": "https://github.com/kwadde-cmyk/scriptwerk-startos",
     "packageRepo": "https://github.com/Start9-Community/scriptwerk-startos",
-    "published": "2026-12-07",
+    "published": "2026-12-26",
     "short": "Design Bitcoin miniscript policies, then build and send",
     "title": "Scriptwerk",
     "upstreamRepo": "https://github.com/kwadde-cmyk/scriptwerk-startos",
-    "version": "0.1.75:0"
+    "version": "0.2.0:0"
   },
   "seerr": {
     "categories": [],
@@ -1517,14 +1517,14 @@
     "donationUrl": null,
     "icon": "blake3/elb4kbw42i2fbm7qqrj7sye7wbndate3s6xrncxt3nolc26t5xhq.svg",
     "license": "MIT",
-    "long": "The local agent for Splash Monitor, a hosted dashboard run by Splash Pool; it needs a Splash Monitor account. It scans the networks you choose for miners, reads them about once a minute and sends the readings to your account at monitor.splashpool.us, whichever pool they mine on: each miner's local IP address, hostname, model, hashrate, temperatures and pool settings, including the pool username, which on solo pools is usually your payout address. It reports the scanned network ranges and can send the local IP address and web page title of a device it cannot identify as a miner. Fallback pool checks can contact hosts on the internet. The agent is read-only toward miners: it never logs in, asks for miner passwords or changes settings. It opens no ports.",
+    "long": "The local agent for Splash Monitor, a hosted dashboard run by Splash Pool; it needs a Splash Monitor account. It scans the networks you choose for miners, reads them about once a minute and sends the readings to your account at monitor.splashpool.us, whichever pool they mine on: each miner's local IP address, hostname, model, hashrate, temperatures and pool settings, including the pool username, which on solo pools is usually your payout address. It reports the scanned network ranges and can send the local IP address and web page title of a device it cannot identify as a miner. If you use Splash Proxy, it also sends the proxy's status and, for up to 32 miners connected to it, the worker name, local IP address, hashrate and share counts. Fallback pool checks can contact hosts on the internet. The agent is read-only toward miners: it never logs in, asks for miner passwords or changes settings. It opens no ports.",
     "marketingUrl": "https://monitor.splashpool.us/",
     "packageRepo": "https://github.com/Start9-Community/splash-monitor-agent-startos",
-    "published": "2026-12-14",
+    "published": "2026-12-25",
     "short": "Reads the miners on your home network and reports them to Splash Monitor",
     "title": "Splash Monitor Agent",
     "upstreamRepo": "https://github.com/splashpool-us/splash-monitor-agent",
-    "version": "1.12.0:3"
+    "version": "1.13.0:0"
   },
   "standardnotes-server": {
     "categories": [],
