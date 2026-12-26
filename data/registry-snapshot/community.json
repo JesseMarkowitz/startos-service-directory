@@ -100,11 +100,11 @@
     "long": "ASICSeer runs a Bitcoin Cash mining pool on hardware you control, so your miners submit work to your own node instead of a third-party pool that sees every share you find and decides when to pay you. Every block it finds is split in the coinbase between the miners that worked on it, paid straight to their own addresses — you take a fee you set, or none at all. A built-in dashboard shows hashrate, shares and connected workers. Bitcoin Cash Node, Bitcoin Cash Daemon and Flowee the Hub are all supported as the node it mines against.",
     "marketingUrl": "https://github.com/cculianu/asicseer-pool",
     "packageRepo": "https://github.com/Start9-Community/bch-asicseer-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-23",
     "short": "A Bitcoin Cash mining pool you run yourself.",
     "title": "ASICSeer",
     "upstreamRepo": "https://github.com/cculianu/asicseer-pool",
-    "version": "1.5.4:31"
+    "version": "1.5.4:32"
   },
   "bch-elopool": {
     "categories": [
@@ -116,11 +116,11 @@
     "long": "EloPool runs a Bitcoin Cash mining pool on hardware you control, so your miners submit work to your own node instead of a third-party pool that sees every share you find and decides when to pay you. It serves two Stratum endpoints at once: a shared one, where a block it finds pays your address and you settle with your miners however you like, and a solo one, where a block pays the miner that found it, less a fee you set. A built-in dashboard shows hashrate, shares and connected workers. Bitcoin Cash Node, Bitcoin Cash Daemon and Flowee the Hub are all supported as the node it mines against.",
     "marketingUrl": "https://elopool.bch.sx/",
     "packageRepo": "https://github.com/Start9-Community/bch-elopool-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-23",
     "short": "A Bitcoin Cash mining pool you run yourself.",
     "title": "EloPool",
-    "upstreamRepo": "https://github.com/skaisser/ckpool",
-    "version": "1.3.0:4"
+    "upstreamRepo": "https://github.com/cashstratum/cashstratum",
+    "version": "1.11.0:0"
   },
   "bch-explorer": {
     "categories": [
@@ -132,11 +132,11 @@
     "long": "BCH Explorer is a self-hosted Bitcoin Cash block explorer built on bitcoin-cash-explorer. Browse blocks, transactions and addresses, watch the mempool live, and follow fee and mining-pool statistics — all served from your own node, so nobody else sees what you look up.",
     "marketingUrl": "https://bchexplorer.cash/",
     "packageRepo": "https://github.com/Start9-Community/bch-explorer-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-23",
     "short": "Bitcoin Cash block explorer",
     "title": "BCH Explorer",
     "upstreamRepo": "https://gitlab.melroy.org/bitcoincash/bitcoin-cash-explorer",
-    "version": "3.14.6:3"
+    "version": "3.22.0:0"
   },
   "bchd": {
     "categories": [
@@ -148,11 +148,11 @@
     "long": "BCHD is a full node implementation of the Bitcoin Cash protocol written in Go. Features include JSON-RPC API, gRPC API with pub/sub notifications, BIP 157/158 compact block filters (Neutrino), BIP 37 bloom filters, full transaction and address indexes, and Tor support for private peer connections.",
     "marketingUrl": "https://bchd.cash/",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-cash-daemon-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-23",
     "short": "BCHD — Go-based Bitcoin Cash full node with gRPC and Neutrino",
     "title": "Bitcoin Cash Daemon",
     "upstreamRepo": "https://github.com/gcash/bchd",
-    "version": "0.22.2:8"
+    "version": "0.22.2:9"
   },
   "beszel": {
     "categories": [
@@ -245,11 +245,11 @@
     "long": "Bitcoin Cash Node (BCHN) v29.0.0 — the reference C++ implementation of the Bitcoin Cash protocol. Provides JSON-RPC, ZMQ notifications, and Tor support. Supports mainnet, testnet3, testnet4, scalenet, chipnet, and regtest.",
     "marketingUrl": "https://bitcoincashnode.org/",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-cash-node-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-23",
     "short": "Bitcoin Cash full node — BCHN reference implementation",
     "title": "Bitcoin Cash Node (BCHN)",
     "upstreamRepo": "https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node",
-    "version": "29.0.0:17"
+    "version": "29.0.0:18"
   },
   "bitcoind": {
     "categories": [
@@ -389,11 +389,11 @@
     "long": "Chama is a self-hosted, peer-to-peer marketplace without platform accounts or custodial middlemen. Publish offers over Nostr, negotiate directly, protect trades with buyer-seller-community-arbiter escrow, and settle with Fedimint ecash, Lightning, or on-chain Bitcoin.",
     "marketingUrl": "https://getchama.app/",
     "packageRepo": "https://github.com/Start9-Community/chama-startos",
-    "published": "2026-11-25",
+    "published": "2026-12-23",
     "short": "Non-custodial Bitcoin commerce for communities, coordinated over Nostr",
     "title": "Chama",
     "upstreamRepo": "https://github.com/jesuspirate/chama",
-    "version": "6.4.34:2"
+    "version": "6.5.0:0"
   },
   "charge-lnd": {
     "categories": [
@@ -486,7 +486,7 @@
     "long": "DeepSeek Harness runs DeepSeek’s own agent harness (dsh) on your StartOS server and exposes its browser interface, so you can chat with the agent and let it read, write and run code in a workspace that lives on your own hardware. Model requests go straight from your server to the official DeepSeek API — no intermediary — using an API key you supply and that never leaves the server. A funded DeepSeek API account is required; there is no free tier. The agent can execute shell commands in its workspace, so treat access to its interface as access to that workspace.",
     "marketingUrl": "https://paufont.cat/",
     "packageRepo": "https://github.com/Start9-Community/DeepseekHarnessStart9",
-    "published": "2026-12-18",
+    "published": "2026-12-23",
     "short": "Self-hosted DeepSeek Harness coding agent with a browser interface",
     "title": "DeepSeek Harness",
     "upstreamRepo": "https://github.com/deepseek-ai/deepseek-harness",
@@ -518,11 +518,11 @@
     "long": "dvb-WarpPool is an open-source solo Bitcoin mining pool that runs on your own node. A found block pays straight to your address through the coinbase: no accounts, no custody, no fees. It speaks Stratum V1 (plain and TLS) and Stratum V2, and shows your miners, shares and hashrate in a web dashboard.",
     "marketingUrl": "https://warppool.org/",
     "packageRepo": "https://github.com/Start9-Community/dvb-warppool-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-23",
     "short": "Solo Bitcoin mining pool on your own node",
     "title": "dvb-WarpPool",
     "upstreamRepo": "https://git.warppool.org/dvb-projekt/dvb-WarpPool",
-    "version": "1.58.0:0"
+    "version": "1.59.0:0"
   },
   "dvb-warptune": {
     "categories": [
@@ -534,11 +534,11 @@
     "long": "dvb-WarpTune is the open-source auto-clock of the dvb-WarpPool project. It regulates the miners on your home network over their own API: Bitaxe-family miners (AxeOS, NerdOS, WarpAxe) hold a temperature target by clock and core voltage in the modes Eco, Balanced and Max; an Avalon Q switches its work mode, with an optional schedule and standby. After the install WarpTune is in dry run: it watches and keeps a journal, and writes to no miner until you switch that miner live on its card. With dvb-WarpPool on the same server it can also follow the electricity price and solar surplus.",
     "marketingUrl": "https://warppool.org/",
     "packageRepo": "https://github.com/Start9-Community/dvb-warptune-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-23",
     "short": "Auto-clock for Bitaxe-family miners and the Avalon Q",
     "title": "dvb-WarpTune",
     "upstreamRepo": "https://git.warppool.org/dvb-projekt/dvb-WarpPool",
-    "version": "1.58.0:0"
+    "version": "1.59.0:0"
   },
   "fedimint-gatewayd": {
     "categories": [
@@ -582,11 +582,11 @@
     "long": "Flowee the Hub is a headless Bitcoin Cash full node derived from the original Satoshi codebase, tuned for speed and for far larger blocks than its peers. It relays blocks using thin-block compression, serves a JSON-RPC API for wallets, explorers and mining pools, and speaks Flowee's own compact binary protocol. A bundled indexer builds a transaction lookup database on top of the chain, so clients can query history without scanning blocks themselves.",
     "marketingUrl": "https://flowee.org/",
     "packageRepo": "https://github.com/Start9-Community/flowee-the-hub-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-23",
     "short": "Fast, fully validating Bitcoin Cash node with a built-in indexer",
     "title": "Flowee the Hub",
     "upstreamRepo": "https://codeberg.org/Flowee/thehub",
-    "version": "2026.5.2:19"
+    "version": "2026.5.2:20"
   },
   "frigate": {
     "categories": [
@@ -614,11 +614,11 @@
     "long": "Fulcrum is a high-performance Electrum server that indexes the Bitcoin Cash blockchain from your own full node. It lets you point Electron Cash and other Electrum-protocol wallets at hardware you control, so your addresses are never disclosed to a third-party server, and it is the address and transaction backend BCH Explorer reads from. Bitcoin Cash Node, Bitcoin Cash Daemon and Flowee the Hub are all supported as the node it indexes from.",
     "marketingUrl": "https://github.com/cculianu/Fulcrum",
     "packageRepo": "https://github.com/Start9-Community/fulcrum-bch-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-23",
     "short": "A fast and efficient Electrum server that connects to your Bitcoin Cash node.",
     "title": "Fulcrum BCH",
     "upstreamRepo": "https://github.com/cculianu/Fulcrum",
-    "version": "2.1.1:23"
+    "version": "2.1.1:24"
   },
   "go-quai": {
     "categories": [
@@ -871,11 +871,11 @@
     "long": "Lightning Identity gives an LND node any number of Lightning Addresses (name@yourdomain), serves NIP-05 verification, and connects your Nostr apps via Nostr Wallet Connect, on one or more public domains, with a relay built in. Each identity is a wallet of its own, with its own balance and history.\n\nRequires LND.",
     "marketingUrl": "https://github.com/Start9-Community/lightning-identity-startos",
     "packageRepo": "https://github.com/Start9-Community/lightning-identity-startos",
-    "published": "2026-12-14",
+    "published": "2026-12-23",
     "short": "Lightning Addresses, NIP-05 names, and Nostr Wallet Connect for your LND node.",
     "title": "Lightning Identity",
     "upstreamRepo": "https://github.com/Start9-Community/lightning-identity-startos",
-    "version": "0.2.0:0"
+    "version": "0.2.1:0"
   },
   "lightning-jet": {
     "categories": [
@@ -951,11 +951,11 @@
     "long": "Manifold Fedimint Guardian lets you run guardian seats across multiple Fedimint federations from a single machine. Advertise your available capacity, get selected for federations, and provision guardian seats you operate. Each seat runs as a distinct guardian with its own fedimintd instance and key, so you can serve multiple communities and earn fees.\n\nAs part of a federation, you participate in setup and consensus with other guardians. No guardian controls a federation’s funds alone or sees users’ holdings.\n\nManifold Fedimint Guardian is part of Manifold, the protocol for accelerating the deployment and decentralisation of Fedimint federations.",
     "marketingUrl": "https://manifold.fedi.xyz/",
     "packageRepo": "https://github.com/Start9-Community/manifold-fedimint-guardian-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-24",
     "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
     "title": "Manifold Fedimint Guardian",
     "upstreamRepo": "https://github.com/fedibtc/manifold",
-    "version": "0.1.26:0"
+    "version": "0.1.28:0"
   },
   "maple-proxy": {
     "categories": [
@@ -1093,11 +1093,11 @@
     "long": "Nod is an open-source personal agent from n8n that you chat with in your browser, using the AI model you choose. It can run commands, work with files and browse the web for you, in a workspace kept apart from your home network.",
     "marketingUrl": "https://nod.n8n.io/",
     "packageRepo": "https://github.com/Start9-Community/nod-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-23",
     "short": "Open-source personal AI agent from n8n",
     "title": "Nod",
     "upstreamRepo": "https://github.com/n8n-io/nod",
-    "version": "0.11.1:0"
+    "version": "0.11.3:0"
   },
   "nomadnet": {
     "categories": [
@@ -1174,11 +1174,11 @@
     "long": "OpenClaw is a personal AI assistant framework that feels local, fast, and always-on. It provides a unified control plane (Gateway) with a web-based chat interface, connects to multiple messaging channels (Telegram and WhatsApp on StartOS; Slack, Discord, Signal and more via configuration), and works with a wide range of AI providers — Anthropic Claude, OpenAI GPT, Google Gemini, xAI Grok, and others. On StartOS it can also manage your server through the bundled start-cli.",
     "marketingUrl": "https://github.com/openclaw/openclaw",
     "packageRepo": "https://github.com/Start9-Community/openclaw-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-24",
     "short": "Personal AI assistant that runs on your own server",
     "title": "OpenClaw",
     "upstreamRepo": "https://github.com/openclaw/openclaw",
-    "version": "2026.12.13:1"
+    "version": "2026.12.17:0"
   },
   "openhamclock": {
     "categories": [
@@ -1606,11 +1606,11 @@
     "long": "Strata is an inference engine that runs the 125-billion-parameter Qwen3.8-Flash-Next model on a single consumer graphics card by sharing the work across the GPU, RAM and disk. It serves OpenAI- and Anthropic-compatible APIs for chat apps, Open WebUI and coding agents, plus its own chat and monitor page. Requires an NVIDIA GPU, at least 32 GB of RAM and about 80 GB of free disk.",
     "marketingUrl": "https://github.com/Niko1221/Strata",
     "packageRepo": "https://github.com/Start9-Community/strata-startos",
-    "published": "2026-12-18",
+    "published": "2026-12-23",
     "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
     "title": "Strata",
     "upstreamRepo": "https://github.com/Niko1221/Strata",
-    "version": "0.2.32:0"
+    "version": "0.2.38:0"
   },
   "tailscale": {
     "categories": [

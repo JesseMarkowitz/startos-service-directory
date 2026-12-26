@@ -76,11 +76,11 @@
     "long": "Record income and expenses, attach receipt photos and compare spending by category. One private login gives you access to the same accounts on your phone and computer. Enter exchange rates manually when you use multiple currencies.",
     "marketingUrl": "https://github.com/mayswind/ezbookkeeping",
     "packageRepo": "https://github.com/bobodread876/ezbookkeeping-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-24",
     "short": "Track spending, balances and receipts on your server",
     "title": "ezBookkeeping",
     "upstreamRepo": "https://github.com/mayswind/ezbookkeeping",
-    "version": "2.2.0:0"
+    "version": "2.2.0:1"
   },
   "farmos": {
     "categories": [
@@ -220,11 +220,11 @@
     "long": "Preview 3D models in your browser, group parts into collections and choose who can access them. Keep your files on your server.",
     "marketingUrl": "https://manyfold.app/",
     "packageRepo": "https://github.com/bobodread876/manyfold-startos",
-    "published": "2026-12-18",
+    "published": "2026-12-26",
     "short": "A private library for 3D printing",
     "title": "Manyfold",
     "upstreamRepo": "https://github.com/manyfold3d/manyfold",
-    "version": "0.155.0:0"
+    "version": "0.155.0:2"
   },
   "nutcracker": {
     "categories": [],
@@ -301,6 +301,22 @@
     "title": "Syncthing",
     "upstreamRepo": "https://github.com/syncthing/syncthing",
     "version": "2.2.0:0"
+  },
+  "torlink": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/qhrmh4vkngwbph3f2tw5cu6fheyr63juksw5jmiwnbu6cuo4vf4q.svg",
+    "license": "MIT",
+    "long": "Transfer authorized files with Torlink. Choose a local drive, protect free space, and decide when to share. Peers can see your IP address.",
+    "marketingUrl": "https://github.com/baairon/torlink",
+    "packageRepo": "https://github.com/bobodread876/torlink-startos",
+    "published": "2026-12-24",
+    "short": "Manage public torrents and storage from your browser",
+    "title": "Torlink",
+    "upstreamRepo": "https://git.bairon.dev/baairon/torlink",
+    "version": "1.13.0:1"
   },
   "umap": {
     "categories": [],
