@@ -1259,6 +1259,9 @@ replaces = "—"
 [tor-relay]
 replaces = "—"
 
+[torlink]
+replaces = "uTorrent, put.io"
+
 [trilium]
 replaces = "Evernote, Notion"
 
