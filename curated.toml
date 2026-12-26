@@ -700,6 +700,9 @@ replaces = "—"
 [lightning-terminal]
 replaces = "—"
 
+[lightning-xbt]
+replaces = "—"
+
 [lijox-adapter]
 short = "Turns an LND node into a LIJOX Lightning service provider (pre-release)"
 replaces = "—"
