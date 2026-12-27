@@ -163,11 +163,11 @@
     "long": "Experimental Bitcoin full node with optional JSON-RPC, Electrum, Esplora, compact block filters, a Silent Payment index, and Stratum v2 mining templates. No wallet or web frontend. RPC support covers a subset of Bitcoin Core methods. Mainnet only. Needs substantial disk space and an initial sync.",
     "marketingUrl": "https://github.com/rbitcoin-org/rbitcoin",
     "packageRepo": "https://github.com/remcoros/rbitcoin-startos",
-    "published": "2026-12-16",
+    "published": "2026-12-24",
     "short": "Experimental Bitcoin full node",
     "title": "rbitcoin",
     "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
-    "version": "0.10.3:0"
+    "version": "0.10.4:0"
   },
   "rbitcoin-space": {
     "categories": [
@@ -175,29 +175,29 @@
     ],
     "donationUrl": null,
     "icon": "blake3/w3u3gegbnvljm7efxydfyhfdujo4cxhsmbvniflrzjtgeegl6u2q.svg",
-    "license": "MIT",
+    "license": "MIT AND CC-BY-4.0",
     "long": "A mainnet block explorer with live mempool, projected blocks, mining statistics, and an optional Lightning graph. Uses the local rbitcoin service and its RPC cookie automatically.",
     "marketingUrl": "https://rbitcoin.space/",
     "packageRepo": "https://github.com/remcoros/rbitcoin-space-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-24",
     "short": "Explore mainnet through your rbitcoin node",
     "title": "rbitcoin.space",
     "upstreamRepo": "https://github.com/smolcars/rbitcoin-space",
-    "version": "0.6.0:0"
+    "version": "0.7.0:0"
   },
   "rbitcoin-space-testnet5": {
     "categories": [],
     "donationUrl": null,
     "icon": "blake3/w3u3gegbnvljm7efxydfyhfdujo4cxhsmbvniflrzjtgeegl6u2q.svg",
-    "license": "MIT",
+    "license": "MIT AND CC-BY-4.0",
     "long": "Browse Bitcoin Testnet5 blocks, transactions, addresses, and the live mempool using your rbitcoin Testnet5 node. Testnet5 coins have no monetary value.",
     "marketingUrl": "https://rbitcoin.space/",
     "packageRepo": "https://github.com/remcoros/rbitcoin-space-startos",
-    "published": "2026-12-01",
+    "published": "2026-12-24",
     "short": "Explore Bitcoin Testnet5",
     "title": "rbitcoin.space Testnet5",
     "upstreamRepo": "https://github.com/smolcars/rbitcoin-space",
-    "version": "0.6.0:0"
+    "version": "0.7.0:0"
   },
   "rbitcoin-testnet5": {
     "categories": [],
@@ -207,11 +207,11 @@
     "long": "Run a full node on Bitcoin Testnet5. Sync the chain, connect compatible wallets and explorers over Electrum, Esplora, or JSON-RPC, and serve Stratum v2 mining templates.",
     "marketingUrl": "https://github.com/rbitcoin-org/rbitcoin",
     "packageRepo": "https://github.com/remcoros/rbitcoin-startos",
-    "published": "2026-12-16",
+    "published": "2026-12-24",
     "short": "Experimental Bitcoin Testnet5 full node",
     "title": "rbitcoin Testnet5",
     "upstreamRepo": "https://github.com/rbitcoin-org/rbitcoin",
-    "version": "0.10.3:0"
+    "version": "0.10.4:0"
   },
   "sparrow-webtop": {
     "categories": [

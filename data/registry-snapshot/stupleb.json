@@ -106,11 +106,11 @@
     "long": "draw.io is a diagramming and whiteboarding editor for flowcharts, network diagrams, UML, org charts and more. Your server delivers the editor; diagrams are saved to your own device, or to Nextcloud through its draw.io app, never to the server.",
     "marketingUrl": "https://www.drawio.com/",
     "packageRepo": "https://github.com/stupleb/drawio-startos",
-    "published": "2026-12-16",
+    "published": "2026-12-26",
     "short": "Diagram and whiteboard editor that runs in your browser",
     "title": "draw.io",
     "upstreamRepo": "https://github.com/jgraph/drawio",
-    "version": "32.8.8:0"
+    "version": "33.0.9:0"
   },
   "heyform": {
     "categories": [],
