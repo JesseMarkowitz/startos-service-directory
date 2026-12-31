@@ -22,11 +22,11 @@
     "long": "Ashigaru Desktop is a Bitcoin wallet and the graphical companion to Ashigaru Terminal and Ashigaru Mobile, providing a full Whirlpool coinjoin experience with built-in Tor. This package runs the desktop application on your server and streams it to your browser, so your wallet can keep mixing while your own computer is off.",
     "marketingUrl": "https://github.com/linkinparkrulz/ashigaru-desktop",
     "packageRepo": "https://github.com/Start9-Community/ashigaru-desktop-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-27",
     "short": "Bitcoin wallet with Whirlpool coinjoin, in your browser",
     "title": "Ashigaru Desktop",
     "upstreamRepo": "https://github.com/linkinparkrulz/ashigaru-desktop",
-    "version": "2.1.0:0"
+    "version": "2.1.1:0"
   },
   "axeos-monitor-aio": {
     "categories": [],
@@ -134,11 +134,11 @@
     "long": "BCHD is a full node implementation of the Bitcoin Cash protocol written in Go. Features include JSON-RPC API, gRPC API with pub/sub notifications, BIP 157/158 compact block filters (Neutrino), BIP 37 bloom filters, full transaction and address indexes, and Tor support for private peer connections.",
     "marketingUrl": "https://bchd.cash/",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-cash-daemon-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-29",
     "short": "BCHD — Go-based Bitcoin Cash full node with gRPC and Neutrino",
     "title": "Bitcoin Cash Daemon",
     "upstreamRepo": "https://github.com/gcash/bchd",
-    "version": "0.22.2:9"
+    "version": "0.22.4:1"
   },
   "beszel": {
     "categories": [],
@@ -288,11 +288,11 @@
     "long": "Self-hosted Lightning addresses with BOLT12 & LNURL, powerful browser wallet with Lightning & on-chain payments, contacts and transaction history, NIP-05, Zaps, NWC, LND & Phoenixd backends and Cloudflare automation.\n\nSelf-host everything.\nYour Lightning addresses.\nYour Nostr identity.\nYour wallets.\nYour server.\nYour relay.\nYour level of privacy.\nYour choice.\n\nBOLT12 Pay is a self-hosted Bitcoin and Lightning payment and identity platform supporting independent LND and Phoenixd backends. Connect to LND through an integrated modified LNDK fork, use Phoenixd, or both. Includes an optional integrated Khatru Nostr relay. Send and receive payments using BOLT11, BOLT12, BIP353, LNURL and BIP21. Manage your existing node's on-chain wallet with transaction fees, UTXO selection and fee acceleration, depending on backend capabilities. Includes transaction history, fiat valuations, CSV exports, Nostr identities, Zaps, Nostr Wallet Connect and an Android Companion with encrypted payment notifications. StartOS grants LND access only when requested.",
     "marketingUrl": "https://github.com/Alex71btc/lndk-pay",
     "packageRepo": "https://github.com/Start9-Community/bolt12-pay-startos",
-    "published": "2026-12-16",
-    "short": "Lightning addresses (BOLT12/BIP353/LNURL), wallet, NIP-05, Zaps, NWC, Phoenixd, BOLT12 for LND, Relay",
+    "published": "2026-12-29",
+    "short": "Lightning addresses, wallet, Nostr, NWC, AMP, relay",
     "title": "BOLT12 Pay",
     "upstreamRepo": "https://github.com/Alex71btc/lndk-pay",
-    "version": "0.4.5.1:0"
+    "version": "0.4.6:0"
   },
   "btctx": {
     "categories": [],
@@ -386,11 +386,11 @@
     "long": "Monitor download queues, block suspicious files, and ask apps like Radarr and Sonarr to search for replacements. Preview cleanup rules in dry run mode.",
     "marketingUrl": "https://cleanuparr.github.io/",
     "packageRepo": "https://github.com/Start9-Community/cleanuparr-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-28",
     "short": "Clean up stalled and unwanted downloads",
     "title": "Cleanuparr",
     "upstreamRepo": "https://github.com/Cleanuparr/Cleanuparr",
-    "version": "2.11.3:0"
+    "version": "2.11.5:0"
   },
   "cloud-print-bridge": {
     "categories": [],
@@ -442,11 +442,11 @@
     "long": "Crawl4AI is an open-source web crawler and scraper designed for LLMs. The Docker server exposes a REST API for crawling, screenshots, PDFs, and Markdown extraction — plus a playground UI, a real-time monitor, and Model Context Protocol endpoints for direct integration with tools like Claude Code.",
     "marketingUrl": "https://docs.crawl4ai.com/",
     "packageRepo": "https://github.com/Start9-Community/crawl4ai-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-27",
     "short": "LLM-friendly web crawler with a built-in HTTP API, playground, and MCP endpoints.",
     "title": "Crawl4AI",
     "upstreamRepo": "https://github.com/unclecode/crawl4ai",
-    "version": "0.9.6:0"
+    "version": "0.9.7:0"
   },
   "deepseek-harness": {
     "categories": [],
@@ -455,12 +455,12 @@
     "license": "MIT",
     "long": "DeepSeek Harness runs DeepSeek’s own agent harness (dsh) on your StartOS server and exposes its browser interface, so you can chat with the agent and let it read, write and run code in a workspace that lives on your own hardware. Model requests go straight from your server to the official DeepSeek API — no intermediary — using an API key you supply and that never leaves the server. A funded DeepSeek API account is required; there is no free tier. The agent can execute shell commands in its workspace, so treat access to its interface as access to that workspace.",
     "marketingUrl": "https://paufont.cat/",
-    "packageRepo": "https://github.com/Start9-Community/DeepseekHarnessStart9",
-    "published": "2026-12-23",
+    "packageRepo": "https://github.com/Start9-Community/deepseek-harness-startos",
+    "published": "2026-12-30",
     "short": "Self-hosted DeepSeek Harness coding agent with a browser interface",
     "title": "DeepSeek Harness",
     "upstreamRepo": "https://github.com/deepseek-ai/deepseek-harness",
-    "version": "0.3.0-rc.3:1"
+    "version": "0.4.0-rc.2:0"
   },
   "dojo": {
     "categories": [],
@@ -476,6 +476,34 @@
     "upstreamRepo": "https://github.com/Dojo-Open-Source-Project/samourai-dojo",
     "version": "1.29.3:0"
   },
+  "dory": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/7xcku7h37zanjmwgwzvj5nxb2x5okihygkfitpkkidtoqrl73plq.png",
+    "license": "Apache-2.0",
+    "long": "Connect to PostgreSQL, MySQL, MariaDB, ClickHouse, SQL Server and other databases. Browse tables and their relationships, edit queries in tabs, save the ones you reuse, and chart or export the results.",
+    "marketingUrl": "https://www.getdory.dev/",
+    "packageRepo": "https://github.com/Start9-Community/dory-startos",
+    "published": "2026-12-29",
+    "short": "Explore databases and run SQL in your browser",
+    "title": "Dory",
+    "upstreamRepo": "https://github.com/dorylab/dory",
+    "version": "0.44.1:0"
+  },
+  "downtify": {
+    "categories": [],
+    "donationUrl": "https://github.com/sponsors/henriquesebastiao",
+    "icon": "blake3/omvg67wcz64delv34ujahp5temnz2blcyfsuxpap7pjnipigkwgq.svg",
+    "license": "AGPL-3.0",
+    "long": "Save music and podcasts to your own server and play them from there. Paste a Spotify, YouTube Music, Deezer or SoundCloud link, or search by name. Downtify looks up what the link points to, finds matching audio on YouTube Music or YouTube, and saves it with its title, cover art and lyrics. Nothing is downloaded from Spotify, and no Spotify account is needed. The built-in web player has synced lyrics, playlists and podcasts, and Downtify can follow playlists and artists to add new songs on a schedule. Everyone can have their own account and listen in the browser, in the Android and iOS apps, or in apps made for Subsonic servers. You are responsible for having the right to copy what you download.",
+    "marketingUrl": "https://downtify.henriquesebastiao.com/",
+    "packageRepo": "https://github.com/Start9-Community/downtify-startos",
+    "published": "2026-12-29",
+    "short": "Self-hosted music and podcast downloader with a built-in player",
+    "title": "Downtify",
+    "upstreamRepo": "https://github.com/henriquesebastiao/downtify",
+    "version": "3.16.1:3"
+  },
   "dvb-warppool": {
     "categories": [],
     "donationUrl": "https://warppool.org/donate/",
@@ -484,11 +512,11 @@
     "long": "dvb-WarpPool is an open-source solo Bitcoin mining pool that runs on your own node. A found block pays straight to your address through the coinbase: no accounts, no custody, no fees. It speaks Stratum V1 (plain and TLS) and Stratum V2, and shows your miners, shares and hashrate in a web dashboard.",
     "marketingUrl": "https://warppool.org/",
     "packageRepo": "https://github.com/Start9-Community/dvb-warppool-startos",
-    "published": "2026-12-23",
+    "published": "2026-12-28",
     "short": "Solo Bitcoin mining pool on your own node",
     "title": "dvb-WarpPool",
     "upstreamRepo": "https://git.warppool.org/dvb-projekt/dvb-WarpPool",
-    "version": "1.59.0:0"
+    "version": "1.60.0:0"
   },
   "dvb-warptune": {
     "categories": [],
@@ -498,11 +526,11 @@
     "long": "dvb-WarpTune is the open-source auto-clock of the dvb-WarpPool project. It regulates the miners on your home network over their own API: Bitaxe-family miners (AxeOS, NerdOS, WarpAxe) hold a temperature target by clock and core voltage in the modes Eco, Balanced and Max; an Avalon Q switches its work mode, with an optional schedule and standby. After the install WarpTune is in dry run: it watches and keeps a journal, and writes to no miner until you switch that miner live on its card. With dvb-WarpPool on the same server it can also follow the electricity price and solar surplus.",
     "marketingUrl": "https://warppool.org/",
     "packageRepo": "https://github.com/Start9-Community/dvb-warptune-startos",
-    "published": "2026-12-23",
+    "published": "2026-12-28",
     "short": "Auto-clock for Bitaxe-family miners and the Avalon Q",
     "title": "dvb-WarpTune",
     "upstreamRepo": "https://git.warppool.org/dvb-projekt/dvb-WarpPool",
-    "version": "1.59.0:0"
+    "version": "1.60.0:0"
   },
   "ekko-studio": {
     "categories": [],
@@ -582,11 +610,11 @@
     "long": "Fulcrum is a high-performance Electrum server that indexes the Bitcoin Cash blockchain from your own full node. It lets you point Electron Cash and other Electrum-protocol wallets at hardware you control, so your addresses are never disclosed to a third-party server, and it is the address and transaction backend BCH Explorer reads from. Bitcoin Cash Node, Bitcoin Cash Daemon and Flowee the Hub are all supported as the node it indexes from.",
     "marketingUrl": "https://github.com/cculianu/Fulcrum",
     "packageRepo": "https://github.com/Start9-Community/fulcrum-bch-startos",
-    "published": "2026-12-26",
+    "published": "2026-12-30",
     "short": "A fast and efficient Electrum server that connects to your Bitcoin Cash node.",
     "title": "Fulcrum BCH",
     "upstreamRepo": "https://github.com/cculianu/Fulcrum",
-    "version": "2.1.4:0"
+    "version": "2.1.4:1"
   },
   "go-quai": {
     "categories": [],
@@ -610,11 +638,11 @@
     "long": "God's Eye View renders live public data on a photorealistic 3D globe: aircraft transponders, ship beacons, satellite orbits, earthquakes, wildfires, traffic and public webcams. Most layers work with no API key at all; you can add your own keys for Google 3D tiles, voice control and the metered feeds. Note that this service is a client for third-party APIs — it makes outbound requests to Google and others from your server, so it is not a private service.",
     "marketingUrl": "https://www.spatialintelligence.ai/p/i-open-sourced-gods-eye-view",
     "packageRepo": "https://github.com/Start9-Community/gods-eye-view-startos",
-    "published": "2026-12-06",
+    "published": "2026-12-27",
     "short": "Live 3D globe of public sensor data",
     "title": "God's Eye View",
     "upstreamRepo": "https://github.com/bilawalsidhu/gods-eye-view",
-    "version": "0.4.0:0"
+    "version": "0.4.0:1"
   },
   "hashrate-autopilot": {
     "categories": [],
@@ -806,11 +834,11 @@
     "long": "LaWallet NWC is an open-source Lightning Address platform with Nostr Wallet Connect (NIP-47). Communities give members lightning addresses, integrated wallets, and a Nostr identity on a custom domain, on a progressive self-custody model. This package runs the web app and the NWC payment listener together with their own PostgreSQL database — no external services required.",
     "marketingUrl": "https://lawallet.io/",
     "packageRepo": "https://github.com/Start9-Community/lawallet-startos",
-    "published": "2026-12-13",
+    "published": "2026-12-27",
     "short": "Lightning Address platform with Nostr Wallet Connect",
     "title": "LaWallet NWC",
     "upstreamRepo": "https://github.com/lawalletio/lawallet-nwc",
-    "version": "2.12.0:0"
+    "version": "2.13.1:0"
   },
   "lightning-control-center": {
     "categories": [],
@@ -904,11 +932,11 @@
     "long": "Manifold Fedimint Guardian lets you run guardian seats across multiple Fedimint federations from a single machine. Advertise your available capacity, get selected for federations, and provision guardian seats you operate. Each seat runs as a distinct guardian with its own fedimintd instance and key, so you can serve multiple communities and earn fees.\n\nAs part of a federation, you participate in setup and consensus with other guardians. No guardian controls a federation’s funds alone or sees users’ holdings.\n\nManifold Fedimint Guardian is part of Manifold, the protocol for accelerating the deployment and decentralisation of Fedimint federations.",
     "marketingUrl": "https://manifold.fedi.xyz/",
     "packageRepo": "https://github.com/Start9-Community/manifold-fedimint-guardian-startos",
-    "published": "2026-12-24",
+    "published": "2026-12-27",
     "short": "Operate Fedimint guardian seats for multiple Fedimint federations and earn fees from a single node.",
     "title": "Manifold Fedimint Guardian",
     "upstreamRepo": "https://github.com/fedibtc/manifold",
-    "version": "0.1.28:0"
+    "version": "0.1.29:0"
   },
   "maple-proxy": {
     "categories": [],
@@ -1044,11 +1072,11 @@
     "long": "High-resource Ethereum Mainnet consensus (beacon chain) client. Runs alongside Nethermind (required) and uses about 5 GiB of RAM on its own; 32 GB of RAM is the recommended minimum (64 GB when also running Bitcoin, Mempool, or other heavy services), with a fast 2 TB+ SSD for the full Ethereum stack (150 GiB+ for Nimbus alone). Includes Checkpoint Sync, shared-volume storage, and built-in Explorer actions.",
     "marketingUrl": "https://nimbus.team/",
     "packageRepo": "https://github.com/Start9-Community/nimbus-startos",
-    "published": "2026-12-17",
+    "published": "2026-12-29",
     "short": "Ethereum Mainnet consensus client (32 GB+ RAM, 2 TB+ SSD).",
     "title": "Nimbus",
     "upstreamRepo": "https://github.com/status-im/nimbus-eth2",
-    "version": "26.12.0:0"
+    "version": "26.12.1:0"
   },
   "nitter": {
     "categories": [],
@@ -1072,11 +1100,11 @@
     "long": "Nod is an open-source personal agent from n8n that you chat with in your browser, using the AI model you choose. It can run commands, work with files and browse the web for you, in a workspace kept apart from your home network.",
     "marketingUrl": "https://nod.n8n.io/",
     "packageRepo": "https://github.com/Start9-Community/nod-startos",
-    "published": "2026-12-23",
+    "published": "2026-12-27",
     "short": "Open-source personal AI agent from n8n",
     "title": "Nod",
     "upstreamRepo": "https://github.com/n8n-io/nod",
-    "version": "0.11.3:0"
+    "version": "0.11.4:0"
   },
   "nomadnet": {
     "categories": [],
@@ -1142,11 +1170,11 @@
     "long": "OpenClaw is a personal AI assistant framework that feels local, fast, and always-on. It provides a unified control plane (Gateway) with a web-based chat interface, connects to multiple messaging channels (Telegram and WhatsApp on StartOS; Slack, Discord, Signal and more via configuration), and works with a wide range of AI providers — Anthropic Claude, OpenAI GPT, Google Gemini, xAI Grok, and others. On StartOS it can also manage your server through the bundled start-cli.",
     "marketingUrl": "https://github.com/openclaw/openclaw",
     "packageRepo": "https://github.com/Start9-Community/openclaw-startos",
-    "published": "2026-12-24",
+    "published": "2026-12-30",
     "short": "Personal AI assistant that runs on your own server",
     "title": "OpenClaw",
     "upstreamRepo": "https://github.com/openclaw/openclaw",
-    "version": "2026.12.17:0"
+    "version": "2026.12.23:0"
   },
   "opencode": {
     "categories": [],
@@ -1212,11 +1240,11 @@
     "long": "P2Pool is a peer-to-peer mining pool for Monero that lets you run your own pool node. There are no fees, no centralized operator, and no registration required. Point your miners at your StartOS node and earn Monero rewards directly to your wallet, with full sovereignty over your mining operation.",
     "marketingUrl": "https://p2pool.io/",
     "packageRepo": "https://github.com/Start9-Community/p2pool-startos",
-    "published": "2026-11-28",
+    "published": "2026-12-27",
     "short": "A decentralized, permissionless, 0%-fee Monero mining pool",
     "title": "P2Pool",
     "upstreamRepo": "https://github.com/SChernykh/p2pool",
-    "version": "4.18.1:6"
+    "version": "4.19:0"
   },
   "pactd": {
     "categories": [],
@@ -1310,11 +1338,11 @@
     "long": "Project NOMAD is a self-contained, offline-first knowledge and education server: offline Wikipedia and maps, Khan Academy courses, notes, data tools, and a local AI assistant. Downloaded content (ZIM libraries and map regions) grows to many gigabytes — make sure the server has plenty of disk. Settings, notes, knowledge-base files and the databases are backed up; downloaded content and the search index of the knowledge base are not.",
     "marketingUrl": "https://www.projectnomad.us/",
     "packageRepo": "https://github.com/Start9-Community/project-nomad-startos",
-    "published": "2026-12-20",
+    "published": "2026-12-28",
     "short": "Offline knowledge, education and AI server",
     "title": "Project NOMAD",
     "upstreamRepo": "https://github.com/Crosstalk-Solutions/project-nomad",
-    "version": "1.35.3:0"
+    "version": "1.36.1:0"
   },
   "public-pool-web": {
     "categories": [],
@@ -1458,17 +1486,17 @@
   },
   "seerr": {
     "categories": [],
-    "donationUrl": "https://opencollective.com/seerr",
-    "icon": "blake3/5gx4cvuj3ji4evuplnseao44yk2x2nsy55helur5zrmougbtpsbq.svg",
+    "donationUrl": null,
+    "icon": "blake3/f3vqbafgxrwfcg35buc77hw7hqw776sn5k4pwhr6gacvt6wyvruq.png",
     "license": "MIT",
-    "long": "Discover movies and television, request additions to your Jellyfin library, and manage approvals. Optional Radarr and Sonarr connections automatically use their StartOS addresses and API keys. Discovery and metadata require internet access to TMDB.",
-    "marketingUrl": "https://seerr.dev/",
+    "long": "Allseerr extends Seerr with music requests, subtitles and Audiobookshelf account management. Sign in with Jellyfin and send requests to Radarr, Sonarr and Lidarr. Link Bazarr to see and request subtitles. Discovery uses online metadata services.",
+    "marketingUrl": "https://github.com/DanCue44/Allseerr",
     "packageRepo": "https://github.com/Start9-Community/seerr-startos",
-    "published": "2026-11-17",
-    "short": "Media discovery and requests for Jellyfin",
-    "title": "Seerr",
-    "upstreamRepo": "https://github.com/seerr-team/seerr",
-    "version": "3.5.2:0"
+    "published": "2026-12-29",
+    "short": "Request movies, TV and music for your Jellyfin library",
+    "title": "Allseerr",
+    "upstreamRepo": "https://github.com/DanCue44/Allseerr",
+    "version": "#allseerr:3.5.2.35:0"
   },
   "signal-messenger-bridge": {
     "categories": [],
@@ -1498,6 +1526,20 @@
     "upstreamRepo": "https://github.com/simplex-chat/simplex-chat",
     "version": "7.1.7:0"
   },
+  "slskd": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/voqlez3oime5gjzn5bjbgwp2sjvuh5iiayfbwaghl7427slquiwa.svg",
+    "license": "AGPL-3.0",
+    "long": "slskd is a client for Soulseek, a peer-to-peer file-sharing network. It runs on your server, and you use it from a web browser. Search the network, sort and filter the results, and follow your downloads. You can also browse other users’ shared files, join chat rooms and send private messages. You can share a folder of your own; nothing is shared until you choose one. Lidarr automation is optional: Lidarr can search and download through slskd with a plugin, or the included Soularr helper can fetch the albums Lidarr is missing. Other apps on your server can also connect to slskd to search and download.",
+    "marketingUrl": "https://slskd.org/",
+    "packageRepo": "https://github.com/Start9-Community/slskd-startos",
+    "published": "2026-12-29",
+    "short": "Web-based client for the Soulseek file-sharing network",
+    "title": "slskd",
+    "upstreamRepo": "https://github.com/slskd/slskd",
+    "version": "0.26.2:0"
+  },
   "specter": {
     "categories": [],
     "donationUrl": null,
@@ -1517,14 +1559,14 @@
     "donationUrl": null,
     "icon": "blake3/elb4kbw42i2fbm7qqrj7sye7wbndate3s6xrncxt3nolc26t5xhq.svg",
     "license": "MIT",
-    "long": "The local agent for Splash Monitor, a hosted dashboard run by Splash Pool; it needs a Splash Monitor account. It scans the networks you choose for miners, reads them about once a minute and sends the readings to your account at monitor.splashpool.us, whichever pool they mine on: each miner's local IP address, hostname, model, hashrate, temperatures and pool settings, including the pool username, which on solo pools is usually your payout address. It reports the scanned network ranges and can send the local IP address and web page title of a device it cannot identify as a miner. If you use Splash Proxy, it also sends the proxy's status and, for up to 32 miners connected to it, the worker name, local IP address, hashrate and share counts. Fallback pool checks can contact hosts on the internet. The agent is read-only toward miners: it never logs in, asks for miner passwords or changes settings. It opens no ports.",
+    "long": "The local agent for Splash Monitor, a hosted dashboard run by Splash Pool; it needs a Splash Monitor account. It scans the networks you choose for miners, reads them about once a minute and sends the readings to your account at monitor.splashpool.us, whichever pool they mine on: each miner's local IP address, hostname, model, hashrate, temperatures and pool settings, including the pool username, which on solo pools is usually your payout address. It reports the scanned network ranges and can send the local IP address and web page title of a device it cannot identify as a miner. If you use Splash Proxy, it also sends the proxy's status and, for up to 32 miners connected to it, the worker name, local IP address, hashrate and share counts. For pool apps on your own node it sends the node's status and what happened to blocks they found. If a miner uses a local pool app the agent doesn't know, it sends the app's local address, port and a signature of its status pages. Checks of your miners' main and fallback pools can contact hosts on the internet. The agent is read-only toward miners: it never logs in, asks for miner passwords or changes settings. It opens no ports.",
     "marketingUrl": "https://monitor.splashpool.us/",
     "packageRepo": "https://github.com/Start9-Community/splash-monitor-agent-startos",
-    "published": "2026-12-25",
+    "published": "2026-12-29",
     "short": "Reads the miners on your home network and reports them to Splash Monitor",
     "title": "Splash Monitor Agent",
     "upstreamRepo": "https://github.com/splashpool-us/splash-monitor-agent",
-    "version": "1.13.0:0"
+    "version": "1.17.1:0"
   },
   "standardnotes-server": {
     "categories": [],
@@ -1562,11 +1604,11 @@
     "long": "Strata is an inference engine that runs the 125-billion-parameter Qwen3.8-Flash-Next model on a single consumer graphics card by sharing the work across the GPU, RAM and disk. It serves OpenAI- and Anthropic-compatible APIs for chat apps, Open WebUI and coding agents, plus its own chat and monitor page. Requires an NVIDIA GPU, at least 32 GB of RAM and about 80 GB of free disk.",
     "marketingUrl": "https://github.com/Niko1221/Strata",
     "packageRepo": "https://github.com/Start9-Community/strata-startos",
-    "published": "2026-12-22",
+    "published": "2026-12-29",
     "short": "Run Qwen3.8-Flash-Next on your own NVIDIA GPU",
     "title": "Strata",
     "upstreamRepo": "https://github.com/Niko1221/Strata",
-    "version": "0.2.38:0"
+    "version": "0.2.45:0"
   },
   "tailscale": {
     "categories": [],
@@ -1652,6 +1694,20 @@
     "upstreamRepo": "https://www.vintagestory.at",
     "version": "1.22.7:4"
   },
+  "vulgarr": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/6dvitz2dgxm3g6wbysmn3v3fw42jfsrbhdmyer43i6tsxr57cwga.svg",
+    "license": "GPL-3.0",
+    "long": "Vulgarr is a self-hosted profanity and nudity filter that works alongside Radarr, Sonarr, Bazarr, and Plex or Jellyfin. Its audio filter matches subtitles against a word list you can edit and adds a second, selectable “Clean” audio track with the matches muted, leaving the original track untouched. Its video filter scans for nudity and explicit scenes with a classifier that runs on your server and creates a separate copy with them blurred, with the option to review every scene first. The two filters work independently, and you choose which movies, shows, or seasons to use them on.",
+    "marketingUrl": "https://github.com/dpresti/vulgarr",
+    "packageRepo": "https://github.com/Start9-Community/vulgarr-startos",
+    "published": "2026-12-29",
+    "short": "Self-hosted profanity and nudity filter for your Plex or Jellyfin library",
+    "title": "Vulgarr",
+    "upstreamRepo": "https://github.com/dpresti/vulgarr",
+    "version": "2.8.1:4"
+  },
   "wasabi-webtop": {
     "categories": [],
     "donationUrl": "https://docs.wasabiwallet.io/FAQ/FAQ-Contribution.html",
@@ -1674,11 +1730,25 @@
     "long": "Wavelog is a web-based logbook for radio amateurs. Log contacts from any browser or straight from WSJT-X and rig control software, upload them to LoTW, QRZ.com, eQSL, Club Log and HRDLog, and track DXCC, WAS, POTA, SOTA and other awards. Your log stays on your server.",
     "marketingUrl": "https://www.wavelog.org/",
     "packageRepo": "https://github.com/Start9-Community/wavelog-startos",
-    "published": "2026-12-16",
+    "published": "2026-12-28",
     "short": "Self-hosted logbook for amateur radio contacts",
     "title": "Wavelog",
     "upstreamRepo": "https://github.com/wavelog/wavelog",
-    "version": "3.2.6:2"
+    "version": "3.2.7:0"
+  },
+  "westara": {
+    "categories": [],
+    "donationUrl": null,
+    "icon": "blake3/ktybhv2n4uekazyequeh3ewgtkf3ofe47h2n2vqtfixvh7tamwkq.png",
+    "license": "AGPL-3.0-only",
+    "long": "Track accounts, budgets, savings goals, holdings and net worth for yourself or a household of up to six people. Import bank and broker statements from files, follow a watch list, and watch Bitcoin addresses without handing over keys. Your books stay in a database on your server, with no telemetry and no license check. To show current values, Westara asks public services for the prices and exchange rates of what you track.",
+    "marketingUrl": "https://westara.io/",
+    "packageRepo": "https://github.com/Start9-Community/westara-startos",
+    "published": "2026-12-29",
+    "short": "Household budget, investments and net worth in one place",
+    "title": "Westara",
+    "upstreamRepo": "https://github.com/westara/westara",
+    "version": "1.1.27:1"
   },
   "wireguard": {
     "categories": [],

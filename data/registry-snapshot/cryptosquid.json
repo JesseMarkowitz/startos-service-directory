@@ -119,12 +119,12 @@
     "license": "MIT",
     "long": "Wavelog is a web-based logbook for radio amateurs. Log contacts from any browser or straight from WSJT-X and rig control software, upload them to LoTW, QRZ.com, eQSL, Club Log and HRDLog, and track DXCC, WAS, POTA, SOTA and other awards. Your log stays on your server.",
     "marketingUrl": "https://www.wavelog.org/",
-    "packageRepo": "https://github.com/The-Cryptosquid/wavelog-startos",
-    "published": "2026-12-10",
+    "packageRepo": "https://github.com/Start9-Community/wavelog-startos",
+    "published": "2026-12-27",
     "short": "Self-hosted logbook for amateur radio contacts",
     "title": "Wavelog",
     "upstreamRepo": "https://github.com/wavelog/wavelog",
-    "version": "3.2.6:2"
+    "version": "3.2.7:0"
   },
   "yggdrasil": {
     "categories": [],

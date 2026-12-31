@@ -6,6 +6,22 @@
     "Media",
     "Networking"
   ],
+  "alexandrie": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/bgdl5kjoa4wpwflizjetprdgng63ker2memwdexdcetuicp7j2ea.png",
+    "license": "MIT",
+    "long": "Organize notes in a single private workspace. Files and the database stay on StartOS. Set workspace access before opening the app. This edition disables public sharing and external storage.",
+    "marketingUrl": "https://alexandrie-hub.fr/",
+    "packageRepo": "https://github.com/bobodread876/alexandrie-startos",
+    "published": "2026-12-27",
+    "short": "A private notebook for Markdown and attachments",
+    "title": "Alexandrie",
+    "upstreamRepo": "https://github.com/Smaug6739/Alexandrie",
+    "version": "8.14.4:0"
+  },
   "atoll-recovery": {
     "categories": [],
     "donationUrl": null,
@@ -76,11 +92,11 @@
     "long": "Record income and expenses, attach receipt photos and compare spending by category. One private login gives you access to the same accounts on your phone and computer. Enter exchange rates manually when you use multiple currencies.",
     "marketingUrl": "https://github.com/mayswind/ezbookkeeping",
     "packageRepo": "https://github.com/bobodread876/ezbookkeeping-startos",
-    "published": "2026-12-24",
+    "published": "2026-12-30",
     "short": "Track spending, balances and receipts on your server",
     "title": "ezBookkeeping",
     "upstreamRepo": "https://github.com/mayswind/ezbookkeeping",
-    "version": "2.2.0:1"
+    "version": "2.2.0:2"
   },
   "farmos": {
     "categories": [
@@ -113,6 +129,22 @@
     "title": "Frigate NVR",
     "upstreamRepo": "https://github.com/blakeblackshear/frigate",
     "version": "0.18.4:1"
+  },
+  "gatus": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/u6tzyz573ceey3ky2jnahx4y7v6tyjzvhhchcygmds5tcxrm7aka.png",
+    "license": "Apache-2.0",
+    "long": "Check up to 20 HTTPS addresses once per minute. View local status history in a password-protected dashboard. Configure targets in StartOS while stopped.",
+    "marketingUrl": "https://gatus.io/",
+    "packageRepo": "https://github.com/bobodread876/gatus-startos",
+    "published": "2026-12-26",
+    "short": "Track uptime and response times for HTTPS services",
+    "title": "Gatus",
+    "upstreamRepo": "https://github.com/TwiN/gatus",
+    "version": "5.38.0:0"
   },
   "gokapi": {
     "categories": [
@@ -220,11 +252,11 @@
     "long": "Preview 3D models in your browser, group parts into collections and choose who can access them. Keep your files on your server.",
     "marketingUrl": "https://manyfold.app/",
     "packageRepo": "https://github.com/bobodread876/manyfold-startos",
-    "published": "2026-12-26",
+    "published": "2026-12-28",
     "short": "A private library for 3D printing",
     "title": "Manyfold",
     "upstreamRepo": "https://github.com/manyfold3d/manyfold",
-    "version": "0.155.0:2"
+    "version": "0.156.0:0"
   },
   "nutcracker": {
     "categories": [],
@@ -269,6 +301,22 @@
     "title": "pretix",
     "upstreamRepo": "https://github.com/pretix/pretix",
     "version": "2026.10.2:0"
+  },
+  "screego": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/jqw2uwpxfznuho7xvphtb55nbfv325kbboyyelokt6qa4na3boyq.png",
+    "license": "GPL-3.0-only",
+    "long": "Share a window or screen with people on the same network using a browser. Screego coordinates the room while video travels directly between browsers. Everyone signs in with the shared password.",
+    "marketingUrl": "https://screego.net/",
+    "packageRepo": "https://github.com/bobodread876/screego-startos",
+    "published": "2026-12-26",
+    "short": "Share your screen directly on a trusted network",
+    "title": "Screego",
+    "upstreamRepo": "https://github.com/screego/server",
+    "version": "1.12.6:0"
   },
   "snipe-it": {
     "categories": [
@@ -342,10 +390,10 @@
     "long": "Connect a WakaTime-compatible editor to your own server. See which projects, languages and editors you use each day without a cloud account.",
     "marketingUrl": "https://wakapi.dev/",
     "packageRepo": "https://github.com/bobodread876/wakapi-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-28",
     "short": "Private coding activity by project and language",
     "title": "Wakapi",
     "upstreamRepo": "https://github.com/muety/wakapi",
-    "version": "2.20.0:0"
+    "version": "2.20.1:0"
   }
 }

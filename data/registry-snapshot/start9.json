@@ -116,11 +116,11 @@
     "long": "Bitcoin is an innovative payment network and a new kind of money. Bitcoin uses peer-to-peer technology to operate with no central authority or banks; managing transactions and the issuing of bitcoins is carried out collectively by the network. Bitcoin is open-source; its design is public, nobody owns or controls Bitcoin and everyone can take part. Through many of its unique properties, Bitcoin allows exciting uses that could not be covered by any previous payment system.",
     "marketingUrl": "https://bitcoincore.org/",
     "packageRepo": "https://github.com/Start9Labs/bitcoin-core-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-30",
     "short": "A Bitcoin Full Node by Bitcoin Core",
     "title": "Bitcoin Core",
     "upstreamRepo": "https://github.com/bitcoin/bitcoin",
-    "version": "32.1:14"
+    "version": "32.2:0"
   },
   "blockstream-blind-oracle": {
     "categories": [
@@ -166,11 +166,11 @@
     "long": "Buzz is a team workspace built on a Nostr relay you own -- channels, direct messages, git repos, and AI agents all live as signed events in one auditable log. This package runs a closed, single-owner relay with PostgreSQL, Redis, and MinIO bundled.",
     "marketingUrl": "https://buzz.xyz/",
     "packageRepo": "https://github.com/Start9Labs/buzz-relay-startos",
-    "published": "2026-12-17",
+    "published": "2026-12-29",
     "short": "A self-hostable Nostr relay where people and AI agents work together in one workspace.",
     "title": "Buzz Relay",
     "upstreamRepo": "https://github.com/block/buzz",
-    "version": "0.3.0:4"
+    "version": "0.3.0:5"
   },
   "byparr": {
     "categories": [
@@ -326,11 +326,11 @@
     "long": "Documenso is an open-source alternative to DocuSign. Upload a PDF, place signature and form fields, and send it to recipients, who sign in the browser without an account. Completed documents are sealed with a digital signature and an audit certificate, and stay on your server.",
     "marketingUrl": "https://documenso.com/",
     "packageRepo": "https://github.com/Start9Labs/documenso-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-29",
     "short": "Open-source document signing",
     "title": "Documenso",
     "upstreamRepo": "https://github.com/documenso/documenso",
-    "version": "2.23.1:0"
+    "version": "2.23.1:1"
   },
   "docuseal": {
     "categories": [
@@ -342,11 +342,11 @@
     "long": "DocuSeal is an open-source platform for filling and signing PDF documents online. Build PDF forms with a drag-and-drop editor, collect signatures from multiple parties, and store completed documents on your own server.",
     "marketingUrl": "https://www.docuseal.com/",
     "packageRepo": "https://github.com/Start9Labs/docuseal-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-30",
     "short": "Open-source document signing platform",
     "title": "DocuSeal",
     "upstreamRepo": "https://github.com/docusealco/docuseal",
-    "version": "3.4.4:0"
+    "version": "3.4.5:0"
   },
   "easyappointments": {
     "categories": [
@@ -454,11 +454,11 @@
     "long": "Firefly III tracks where your money goes, using proper double-entry accounting. Record income and spending across as many accounts as you keep, set budgets and watch them through the month, turn recurring payments into bills that remind you before they are due, and save toward goals with piggy banks. Rules categorise transactions as they arrive, and reports show you the shape of your finances over any period. The bundled Data Importer brings in transactions from CSV files or directly from your bank. Your financial history stays on your own server.",
     "marketingUrl": "https://firefly-iii.org/",
     "packageRepo": "https://github.com/Start9Labs/firefly-iii-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-30",
     "short": "Double-entry personal finance manager",
     "title": "Firefly III",
     "upstreamRepo": "https://github.com/firefly-iii/firefly-iii",
-    "version": "6.7.23:0"
+    "version": "6.7.25:0"
   },
   "fmd-server": {
     "categories": [
@@ -568,11 +568,11 @@
     "long": "Ghost is a free and open source blogging platform written in JavaScript and distributed under the MIT License, designed to simplify the process of online publishing for individual bloggers as well as online publications.",
     "marketingUrl": "https://ghost.org/",
     "packageRepo": "https://github.com/Start9Labs/ghost-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-30",
     "short": "A self-hosted blogging platform",
     "title": "Ghost",
     "upstreamRepo": "https://github.com/TryGhost/ghost",
-    "version": "6.85.0:0"
+    "version": "6.85.2:0"
   },
   "gitea": {
     "categories": [
@@ -585,11 +585,11 @@
     "long": "Gitea is a community managed lightweight code hosting solution written in Go. It is published under the MIT license",
     "marketingUrl": "https://gitea.com/",
     "packageRepo": "https://github.com/Start9Labs/gitea-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-30",
     "short": "A painless self-hosted Git service",
     "title": "Gitea",
     "upstreamRepo": "https://github.com/go-gitea/gitea",
-    "version": "28.5.0:0"
+    "version": "29.0.0:0"
   },
   "gitea-runner": {
     "categories": [
@@ -617,11 +617,11 @@
     "long": "Open source home automation that puts local control and privacy first. Powered by a worldwide community of tinkerers and DIY enthusiasts",
     "marketingUrl": "https://homeassistant.io/",
     "packageRepo": "https://github.com/Start9Labs/home-assistant-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-30",
     "short": "Open source home automation that puts local control and privacy first",
     "title": "Home Assistant",
     "upstreamRepo": "https://github.com/home-assistant/core",
-    "version": "2026.12.3:0"
+    "version": "2026.12.4:0"
   },
   "i2pd": {
     "categories": [
@@ -633,7 +633,7 @@
     "long": "Run I2P services (.b32.i2p addresses) to make your installed apps accessible over the I2P network. Provides SOCKS and HTTP proxies for accessing I2P addresses, and can optionally operate as a floodfill node to support the network.",
     "marketingUrl": "https://i2pd.website/",
     "packageRepo": "https://github.com/Start9Labs/i2pd-startos",
-    "published": "2026-12-23",
+    "published": "2026-12-29",
     "short": "Peer-to-peer network for I2P services and decentralized applications",
     "title": "I2Pd",
     "upstreamRepo": "https://github.com/PurpleI2P/i2pd",
@@ -890,7 +890,7 @@
     "long": "Minecraft Server is a vanilla Java Edition server with RCON-based web administration, configurable memory, world, gameplay, and idle pause behavior, whitelist management, and persistent world data.",
     "marketingUrl": "https://www.minecraft.net/",
     "packageRepo": "https://github.com/Start9Labs/minecraft-startos",
-    "published": "2026-12-24",
+    "published": "2026-12-29",
     "short": "Java Edition Minecraft server with web-based management",
     "title": "Minecraft Server",
     "upstreamRepo": "https://github.com/itzg/docker-minecraft-server",
@@ -1038,11 +1038,11 @@
     "long": "NTFY is a simple, privacy-first pub/sub push notification service. Send notifications to your phone or browser from any script, cron job, or service — no account required. Self-hosted on your StartOS server with multi-user support, topic-based access control, file attachments, and web push.",
     "marketingUrl": "https://ntfy.sh/",
     "packageRepo": "https://github.com/Start9Labs/ntfy-startos",
-    "published": "2026-12-23",
+    "published": "2026-12-30",
     "short": "Self-hosted push notification service",
     "title": "NTFY",
     "upstreamRepo": "https://github.com/binwiederhier/ntfy",
-    "version": "2.39.0:0"
+    "version": "2.40.0:0"
   },
   "nzbget": {
     "categories": [
@@ -1200,11 +1200,11 @@
     "long": "Pocket ID is a lightweight, self-hosted OIDC identity provider built around passkeys. It is a simpler alternative to heavy SSO stacks like Keycloak: stand it up once and use it as the login source for any service that speaks OIDC.",
     "marketingUrl": "https://pocket-id.org/",
     "packageRepo": "https://github.com/Start9Labs/pocket-id-startos",
-    "published": "2026-12-24",
+    "published": "2026-12-29",
     "short": "A simple OIDC provider that lets users sign in with passkeys",
     "title": "Pocket ID",
     "upstreamRepo": "https://github.com/pocket-id/pocket-id",
-    "version": "3.4.0:0"
+    "version": "3.5.0:0"
   },
   "primal-web": {
     "categories": [
@@ -1281,11 +1281,11 @@
     "long": "qBittorrent is a free and open-source BitTorrent client. The StartOS package provides a web UI for managing torrents, configuring settings, and accessing downloaded files. Uses the linuxserver/qbittorrent Docker image.",
     "marketingUrl": "https://www.qbittorrent.org/",
     "packageRepo": "https://github.com/Start9Labs/qbittorrent-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-29",
     "short": "BitTorrent client with a web interface",
     "title": "qBittorrent",
     "upstreamRepo": "https://github.com/qbittorrent/qBittorrent",
-    "version": "5.3.1:2"
+    "version": "5.3.2:0"
   },
   "radarr": {
     "categories": [
@@ -1393,11 +1393,11 @@
     "long": "An open-source, decentralized messenger designed for maximum privacy and control.",
     "marketingUrl": "https://simplex.chat/",
     "packageRepo": "https://github.com/Start9Labs/simplex-startos",
-    "published": "2026-12-24",
+    "published": "2026-12-29",
     "short": "Freedom & security of your communications",
     "title": "SimpleX Server",
     "upstreamRepo": "https://github.com/simplex-chat/simplexmq",
-    "version": "7.2.0:1"
+    "version": "7.2.2:0"
   },
   "snowflake": {
     "categories": [
@@ -1425,11 +1425,11 @@
     "long": "Sonarr monitors your favorite TV shows for new episodes, sends them to a download client such as qBittorrent, and files the finished episodes into your media library, renamed and sorted, ready for a media server such as Jellyfin.",
     "marketingUrl": "https://sonarr.tv/",
     "packageRepo": "https://github.com/Start9Labs/sonarr-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-29",
     "short": "Automatically find, download, and organize TV shows",
     "title": "Sonarr",
     "upstreamRepo": "https://github.com/Sonarr/Sonarr",
-    "version": "4.0.20.3014:17"
+    "version": "4.0.20.3014:18"
   },
   "spliit": {
     "categories": [
@@ -1457,11 +1457,27 @@
     "long": "Stalwart is a modern mail server that speaks SMTP, IMAP, JMAP, POP3, ManageSieve, CalDAV, CardDAV and WebDAV, with a built-in spam filter, DKIM/SPF/DMARC, automatic TLS certificates and a web-based administration console. Host email for your own domain on your own server.",
     "marketingUrl": "https://stalw.art/",
     "packageRepo": "https://github.com/Start9Labs/stalwart-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-29",
     "short": "All-in-one mail and collaboration server",
     "title": "Stalwart",
     "upstreamRepo": "https://github.com/stalwartlabs/stalwart",
-    "version": "1.3.2:0"
+    "version": "1.4.0:0"
+  },
+  "start9-bitcoin-ui": {
+    "categories": [
+      "Bitcoin"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/rmf3f7i6qh57eh2vcfpbog2re56eyg4yszazal7am6wj5pf5unoq.svg",
+    "license": "MIT",
+    "long": "Watch your own Bitcoin node at work. A dashboard follows its sync, peers, traffic, mempool and newest blocks as they change, and a live 3D scene shows the network your node knows and the chain it holds. Everything comes from your node, which it only reads and never changes.",
+    "marketingUrl": "https://start9.com/",
+    "packageRepo": "https://github.com/Start9Labs/start9-bitcoin-ui-startos",
+    "published": "2026-12-30",
+    "short": "A live dashboard and 3D view of your Bitcoin node",
+    "title": "Start9 Bitcoin UI",
+    "upstreamRepo": "https://github.com/Start9Labs/start9-bitcoin-ui",
+    "version": "1.2.0:0"
   },
   "start9-pages": {
     "categories": [
@@ -1505,11 +1521,11 @@
     "long": "Stirling PDF gathers more than a hundred PDF operations — merging, splitting, conversion, OCR, signing, redaction, and multi-step pipelines — behind one web interface, and never sends a document off your server. This package generates an administrator account at install and keeps settings, OCR language data, and saved pipelines on its own volume.",
     "marketingUrl": "https://stirlingpdf.com/",
     "packageRepo": "https://github.com/Start9Labs/stirling-pdf-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-29",
     "short": "Self-hosted tools to edit, convert, and OCR your PDFs",
     "title": "Stirling PDF",
     "upstreamRepo": "https://github.com/Stirling-Tools/Stirling-PDF",
-    "version": "3.6.2:0"
+    "version": "3.6.3:0"
   },
   "stratum-v2": {
     "categories": [
@@ -1697,10 +1713,10 @@
     "long": "vLLM is a fast and easy-to-use library for LLM inference and serving. It features state-of-the-art serving throughput via PagedAttention, an OpenAI-compatible API server, and support for a wide variety of HuggingFace models. Connect any OpenAI-compatible client to your self-hosted vLLM instance.",
     "marketingUrl": "https://docs.vllm.ai/",
     "packageRepo": "https://github.com/Start9Labs/vllm-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-29",
     "short": "High-throughput LLM inference engine with OpenAI-compatible API",
     "title": "vLLM",
     "upstreamRepo": "https://github.com/vllm-project/vllm",
-    "version": "0.35.0:1"
+    "version": "0.36.0:0"
   }
 }

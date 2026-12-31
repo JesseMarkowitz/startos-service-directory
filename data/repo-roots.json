@@ -167,6 +167,10 @@
     "root": "github.com/digimonk73/btctx-startos",
     "self": "github.com/digimonk73/btctx-startos"
   },
+  "github.com/dory-finn/dory-startos": {
+    "root": "github.com/dory-finn/dory-startos",
+    "self": "github.com/dory-finn/dory-startos"
+  },
   "github.com/dr-bonez/actual-budget-startos": {
     "root": "github.com/dr-bonez/actual-budget-startos",
     "self": "github.com/dr-bonez/actual-budget-startos"
@@ -266,6 +270,14 @@
   "github.com/islandbitcoin/pact-startos": {
     "root": "github.com/islandbitcoin/pact-startos",
     "self": "github.com/islandbitcoin/pact-startos"
+  },
+  "github.com/jakemparker/downtify-startos": {
+    "root": "github.com/jakemparker/downtify-startos",
+    "self": "github.com/jakemparker/downtify-startos"
+  },
+  "github.com/jakemparker/vulgarr-startos": {
+    "root": "github.com/jakemparker/vulgarr-startos",
+    "self": "github.com/jakemparker/vulgarr-startos"
   },
   "github.com/jessemarkowitz/cryptpad-startos": {
     "root": "github.com/jessemarkowitz/cryptpad-startos",
@@ -555,6 +567,10 @@
     "root": "github.com/sovsender/lidarr-startos",
     "self": "github.com/sovsender/lidarr-startos"
   },
+  "github.com/sovsender/slskd-startos": {
+    "root": "github.com/sovsender/slskd-startos",
+    "self": "github.com/sovsender/slskd-startos"
+  },
   "github.com/spacesops/buzz-relay-startos": {
     "root": "github.com/spacesops/buzz-relay-startos",
     "self": "github.com/spacesops/buzz-relay-startos"
@@ -663,9 +679,25 @@
     "root": "github.com/sudo-bakar/crawl4ai-startos",
     "self": "github.com/start9-community/crawl4ai-startos"
   },
+  "github.com/start9-community/deepseek-harness-startos": {
+    "root": "github.com/bytedevil/deepseekharnessstart9",
+    "self": "github.com/start9-community/deepseek-harness-startos"
+  },
+  "github.com/start9-community/deepseekharnessstart9": {
+    "root": "github.com/bytedevil/deepseekharnessstart9",
+    "self": "github.com/start9-community/deepseek-harness-startos"
+  },
   "github.com/start9-community/dojo-startos": {
     "root": "github.com/ericpp/dojo-startos",
     "self": "github.com/start9-community/dojo-startos"
+  },
+  "github.com/start9-community/dory-startos": {
+    "root": "github.com/dory-finn/dory-startos",
+    "self": "github.com/start9-community/dory-startos"
+  },
+  "github.com/start9-community/downtify-startos": {
+    "root": "github.com/jakemparker/downtify-startos",
+    "self": "github.com/start9-community/downtify-startos"
   },
   "github.com/start9-community/dvb-warppool-startos": {
     "root": "github.com/dvb-projekt/warppool-startos",
@@ -883,6 +915,10 @@
     "root": "github.com/start9-community/seerr-startos",
     "self": "github.com/start9-community/seerr-startos"
   },
+  "github.com/start9-community/slskd-startos": {
+    "root": "github.com/sovsender/slskd-startos",
+    "self": "github.com/start9-community/slskd-startos"
+  },
   "github.com/start9-community/splash-monitor-agent-startos": {
     "root": "github.com/splashpool-us/splash-monitor-agent-startos",
     "self": "github.com/start9-community/splash-monitor-agent-startos"
@@ -907,6 +943,10 @@
     "root": "github.com/jessemarkowitz/ups-watch-startos",
     "self": "github.com/start9-community/ups-watch-startos"
   },
+  "github.com/start9-community/vulgarr-startos": {
+    "root": "github.com/jakemparker/vulgarr-startos",
+    "self": "github.com/start9-community/vulgarr-startos"
+  },
   "github.com/start9-community/wasabi-webtop-startos": {
     "root": "github.com/remcoros/wasabi-webtop-startos",
     "self": "github.com/start9-community/wasabi-webtop-startos"
@@ -914,6 +954,10 @@
   "github.com/start9-community/wavelog-startos": {
     "root": "github.com/the-cryptosquid/wavelog-startos",
     "self": "github.com/start9-community/wavelog-startos"
+  },
+  "github.com/start9-community/westara-startos": {
+    "root": "github.com/westara/westara-startos",
+    "self": "github.com/start9-community/westara-startos"
   },
   "github.com/start9-community/wireguard-startos": {
     "root": "github.com/remcoros/wireguard-startos",
@@ -1158,6 +1202,10 @@
   "github.com/wantclue/pogolo-startos": {
     "root": "github.com/wantclue/pogolo-startos",
     "self": "github.com/wantclue/pogolo-startos"
+  },
+  "github.com/westara/westara-startos": {
+    "root": "github.com/westara/westara-startos",
+    "self": "github.com/westara/westara-startos"
   },
   "github.com/wtj-0527/ekko-studio-startos": {
     "root": "github.com/wtj-0527/ekko-studio-startos",
