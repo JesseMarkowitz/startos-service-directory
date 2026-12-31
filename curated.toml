@@ -34,6 +34,9 @@ replaces = "Flighty, TripIt"
 [albyhub]
 replaces = "—"
 
+[alexandrie]
+replaces = "Notion, Evernote"
+
 [am-i-exposed]
 replaces = "—"
 
@@ -346,6 +349,9 @@ replaces = "—"
 [dojo]
 replaces = "—"
 
+[dory]
+replaces = "DataGrip, TablePlus"
+
 [drawio]
 replaces = "Lucidchart, Visio"
 
@@ -478,6 +484,9 @@ replaces = "—"
 
 [garage]
 replaces = "Amazon S3"
+
+[gatus]
+replaces = "UptimeRobot, Pingdom"
 
 [ghost]
 replaces = "Substack, Medium"
@@ -1094,6 +1103,9 @@ replaces = "Koinly"
 [scoredrop]
 replaces = "—"
 
+[screego]
+replaces = "Zoom"
+
 [scriptwerk]
 replaces = "—"
 
@@ -1182,6 +1194,9 @@ replaces = "Google Workspace, Microsoft 365"
 
 [standardnotes-server]
 replaces = "Evernote"
+
+[start9-bitcoin-ui]
+replaces = "—"
 
 [start9-pages]
 replaces = "Netlify, Squarespace"
