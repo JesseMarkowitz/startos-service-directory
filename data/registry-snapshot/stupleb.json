@@ -8,11 +8,11 @@
     "long": "AirTrail keeps your flight history: every flight on an interactive world map, with statistics, visited countries and imports from other flight trackers. Each person gets their own account, and flights can be shared between them.",
     "marketingUrl": "https://airtrail.johan.ohly.dk/",
     "packageRepo": "https://github.com/stupleb/airtrail-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-30",
     "short": "Personal flight tracker with a world map and statistics",
     "title": "AirTrail",
     "upstreamRepo": "https://github.com/johanohly/AirTrail",
-    "version": "3.15.1:1"
+    "version": "3.16.0:0"
   },
   "anytype-sync": {
     "categories": [],
@@ -50,25 +50,25 @@
     "long": "Blossom Server is a Nostr-authenticated blob storage server. Clients upload files and retrieve them by SHA-256 hash, with retention governed by configurable MIME-type rules. Authentication is via Nostr-signed events (kind 24242); no traditional user accounts. Includes a built-in admin dashboard for managing blobs, users, and reports.",
     "marketingUrl": "https://github.com/hzrd149/blossom",
     "packageRepo": "https://github.com/stupleb/blossom-server-startos",
-    "published": "2026-11-24",
+    "published": "2026-12-26",
     "short": "Content-addressed blob storage server for the Nostr Blossom protocol",
     "title": "Blossom Server",
     "upstreamRepo": "https://github.com/hzrd149/blossom-server",
-    "version": "6.5.0:0"
+    "version": "6.5.2:0"
   },
   "coincounter": {
     "categories": [],
     "donationUrl": null,
     "icon": "blake3/gzgbhymh7fpu56cnwk32c5qubdxyvzwrbianu427zr7oj6lzeijq.svg",
     "license": "MIT",
-    "long": "CoinCounter records how much bitcoin sits in each of your wallets and adds it up: balances by date, moves between wallets with their fees, every wallet’s history, its value in the fiat currencies you track, charts, CSV export and import, watch-only wallets synced from your own Electrum server, such as Fulcrum or Electrs on this server, a wallet that follows the on-chain and Lightning balances of an LND node, such as LND on this server, and notifications by email, ntfy or Telegram.",
+    "long": "CoinCounter records how much bitcoin sits in each of your wallets and adds it up: balances by date, moves between wallets with their fees, every wallet’s history, its value in the fiat currencies you track, charts, CSV export and import, watch-only wallets synced from your own Electrum server, such as Fulcrum or Electrs on this server, a wallet that follows the on-chain and Lightning balances of an LND node, such as LND on this server, and notifications by email, ntfy, Telegram or Nostr.",
     "marketingUrl": "https://github.com/stupleb/coincounter",
     "packageRepo": "https://github.com/stupleb/coincounter-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-30",
     "short": "The bitcoin across your wallets, added up and valued in fiat",
     "title": "CoinCounter",
     "upstreamRepo": "https://github.com/stupleb/coincounter",
-    "version": "0.4.1:0"
+    "version": "0.4.3:0"
   },
   "cooktrace": {
     "categories": [],
@@ -92,11 +92,11 @@
     "long": "Dawarich is a self-hosted alternative to Google Timeline. Phone apps such as Dawarich for iOS and Android, OwnTracks, Overland and GPSLogger send it your position, and it imports existing history from Google Takeout, GPX, GeoJSON, OwnTracks and more. Explore where you have been as a map, a timeline, visits, trips and statistics, share your location with family members, and see where your Immich photos were taken. It can also import and follow the users of OwnTracks Recorder on this server.",
     "marketingUrl": "https://dawarich.app/",
     "packageRepo": "https://github.com/stupleb/dawarich-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-26",
     "short": "Your location history on your own server",
     "title": "Dawarich",
     "upstreamRepo": "https://github.com/Freika/dawarich",
-    "version": "1.25.0:2"
+    "version": "1.26.4:0"
   },
   "drawio": {
     "categories": [],
@@ -148,11 +148,11 @@
     "long": "ImmichFrame shows a slideshow of photos from Immich on any screen: a browser, a tablet, a TV, or an inexpensive photo frame. Choose albums, people, tags or memories, and add a clock, weather and calendar events.",
     "marketingUrl": "https://immichframe.dev/",
     "packageRepo": "https://github.com/stupleb/immichframe-startos",
-    "published": "2026-12-19",
+    "published": "2026-12-27",
     "short": "A digital photo frame for your Immich library",
     "title": "ImmichFrame",
     "upstreamRepo": "https://github.com/immichFrame/ImmichFrame",
-    "version": "1.0.40.0:3"
+    "version": "1.0.41.0:0"
   },
   "invidious": {
     "categories": [],
@@ -302,11 +302,11 @@
     "long": "solidtime is an open-source time tracker for freelancers and teams: projects, clients, tasks, billable rates, reports and exports, with desktop and browser apps that sync to your own server.",
     "marketingUrl": "https://www.solidtime.io/",
     "packageRepo": "https://github.com/stupleb/solidtime-startos",
-    "published": "2026-12-10",
+    "published": "2026-12-26",
     "short": "Track time across projects, clients and teams",
     "title": "solidtime",
     "upstreamRepo": "https://github.com/solidtime-io/solidtime",
-    "version": "0.24.0:0"
+    "version": "0.25.0:0"
   },
   "strfry": {
     "categories": [],
@@ -316,11 +316,11 @@
     "long": "strfry is a fast Nostr relay that keeps every event in an embedded database. Use it as your own relay, a relay for a group, or a public one. On StartOS you choose who can publish: only the public keys you list, those keys plus anyone tagging them, or anyone, and you can sell write access through a public sign-up page paid with LNbits or BTCPay Server. Anyone can read what it stores. Actions set the relay information clients show, import a public key's history from another relay, copy events from another strfry relay with negentropy sync, and delete events by author or ID.",
     "marketingUrl": "https://github.com/hoytech/strfry",
     "packageRepo": "https://github.com/stupleb/strfry-startos",
-    "published": "2026-11-27",
+    "published": "2026-12-26",
     "short": "Nostr relay where you choose who can publish",
     "title": "strfry",
     "upstreamRepo": "https://github.com/hoytech/strfry",
-    "version": "1.1.3:3"
+    "version": "1.1.4:0"
   },
   "teapot": {
     "categories": [],

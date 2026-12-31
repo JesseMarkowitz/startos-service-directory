@@ -32,11 +32,11 @@
     "long": "Canary Wallet is a self-hosted Bitcoin wallet monitoring service that provides:\n- Watch-only wallet management using BDK (Bitcoin Development Kit)\n- Real-time transaction notifications via ntfy.sh push notifications\n- Support for multipath descriptors (P2WPKH, P2SH, P2TR, P2PKH)\n- Deep scanning to detect funds at high address indexes\n- Transaction analysis including RBF/CPFP detection\n- Multi-language support (English and Norwegian)\n- Balance alerts with configurable thresholds\n\nPerfect for monitoring your cold storage wallets or watching family members' wallets.",
     "marketingUrl": "https://canarybitcoin.com/",
     "packageRepo": "https://github.com/privkeyio/canary-startos",
-    "published": "2026-11-05",
+    "published": "2026-12-29",
     "short": "Bitcoin wallet monitoring service with transaction notifications",
     "title": "Canary Wallet",
     "upstreamRepo": "https://github.com/privkeyio/canary",
-    "version": "#blake:1.7.1:0"
+    "version": "#blake:1.7.4:0"
   },
   "datum": {
     "categories": [
@@ -64,11 +64,11 @@
     "long": "Fulcrum is a high-performance Electrum server that indexes the Bitcoin blockchain from your own Bitcoin node. This allows you to connect hardware and software wallets to your own node, ensuring privacy and security. By acting as a bridge between your wallet and your node, Fulcrum provides a fast, reliable, and private way to manage your Bitcoin.",
     "marketingUrl": "https://github.com/cculianu/Fulcrum",
     "packageRepo": "https://github.com/privkeyio/fulcrum-startos",
-    "published": "2026-11-05",
+    "published": "2026-12-29",
     "short": "A fast and efficient Electrum server that connects to your Bitcoin node.",
     "title": "Fulcrum (BLAKE2b)",
     "upstreamRepo": "https://github.com/privkeyio/Fulcrum",
-    "version": "#blake:2.1.4:0"
+    "version": "#blake:2.1.4:1"
   },
   "mempool": {
     "categories": [

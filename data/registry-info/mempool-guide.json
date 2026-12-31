@@ -1,9 +1,10 @@
 {
-  "description": null,
+  "description": "Package related to Bitcoin",
   "icon": "mempool-guide.jpg",
   "name": "Bitcoin",
   "signers": [
-    "horizon",
+    "horizon-new",
+    "kilombino",
     "kyle"
   ]
 }
