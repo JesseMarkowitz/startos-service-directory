@@ -157,7 +157,7 @@
   },
   "bitcart": {
     "file": "bitcart.svg",
-    "source": "https://github.com/CyberAshven/bitcart-startos@2026-12-26T05:39:46Z"
+    "source": "https://github.com/CyberAshven/bitcart-startos@2026-12-31T10:13:16Z"
   },
   "bitcoin-cash-node": {
     "file": "bitcoin-cash-node.png",
@@ -257,7 +257,7 @@
   },
   "brokerbane": {
     "file": "brokerbane.svg",
-    "source": "https://github.com/fljlk/brokerbane-startos@2026-12-30T15:00:49Z"
+    "source": "https://github.com/fljlk/brokerbane-startos@2027-01-01T07:23:15Z"
   },
   "browser-arcade": {
     "file": "browser-arcade.svg",
@@ -325,7 +325,7 @@
   },
   "calibre-web": {
     "file": "calibre-web.svg",
-    "source": "https://github.com/Jolls/calibre-web-startos@2026-12-18T05:17:13Z"
+    "source": "https://github.com/Jolls/calibre-web-startos@2026-12-31T21:53:55Z"
   },
   "camofox-browser": {
     "file": "camofox-browser.png",
@@ -431,6 +431,10 @@
   "copyparty": {
     "file": "copyparty.svg",
     "source": "start9:blake3/y3kwzyj4jjlnzb5ed3zssnuo4544l3x4nhpkf6wbyvb3eoqihbwa.svg"
+  },
+  "cordn-coordinator": {
+    "file": "cordn-coordinator.svg",
+    "source": "https://github.com/alru78/cordn-coordinator-startos@2027-01-01T15:38:58Z"
   },
   "corvin": {
     "file": "corvin.svg",
@@ -696,6 +700,10 @@
     "file": "findme.svg",
     "source": "spacesops:blake3/mpwy4grpssfnwil2ap4lk3rp7c5dpkdbhssdrc3y5fohminwd3rq.svg"
   },
+  "fips-node": {
+    "file": "fips-node.png",
+    "source": "https://github.com/SJV-S/fips-startos@2026-12-31T16:40:40Z"
+  },
   "firefly-iii": {
     "file": "firefly-iii.svg",
     "source": "start9:blake3/o5pyxw7p24gquhyyhxzwdriqt6r5rgt4zwstuvel2oxjlsa5rimq.svg"
@@ -778,7 +786,7 @@
   },
   "fulcrum~twentyonelife": {
     "file": "fulcrum~twentyonelife.png",
-    "source": "https://github.com/TwentyOneLife/shulcrum-startos@2026-12-30T14:37:24Z"
+    "source": "https://github.com/TwentyOneLife/shulcrum-startos@2027-01-01T03:52:42Z"
   },
   "garage": {
     "file": "garage.svg",
@@ -910,7 +918,7 @@
   },
   "hyperframes": {
     "file": "hyperframes.svg",
-    "source": "https://github.com/bitcoinRph/hyperframes-startos@2026-12-28T23:51:31Z"
+    "source": "https://github.com/bitcoinRph/hyperframes-startos@2027-01-01T09:39:22Z"
   },
   "hypermind": {
     "file": "hypermind.svg",
@@ -974,7 +982,7 @@
   },
   "joinmarket-ng": {
     "file": "joinmarket-ng.svg",
-    "source": "https://github.com/sudocarlos/jam-startos@2026-12-30T08:52:14Z"
+    "source": "https://github.com/sudocarlos/jam-startos@2027-01-01T05:52:41Z"
   },
   "joplin-server": {
     "file": "joplin-server.svg",
@@ -1058,7 +1066,7 @@
   },
   "knuth-bch": {
     "file": "knuth-bch.svg",
-    "source": "https://github.com/BitcoinCash1/knuth-bch-startos@2026-12-26T05:39:44Z"
+    "source": "https://github.com/BitcoinCash1/knuth-bch-startos@2026-12-31T10:12:31Z"
   },
   "kolibri": {
     "file": "kolibri.svg",
@@ -1118,7 +1126,7 @@
   },
   "lijox-adapter": {
     "file": "lijox-adapter.svg",
-    "source": "https://github.com/dav1dpgit/lijox-adapter-startos@2026-12-29T21:53:51Z"
+    "source": "https://github.com/dav1dpgit/lijox-adapter-startos@2027-01-02T05:53:15Z"
   },
   "linkding": {
     "file": "linkding.svg",
@@ -1202,7 +1210,7 @@
   },
   "mealie": {
     "file": "mealie.svg",
-    "source": "https://github.com/homebrew-gh/mealie-startos@2026-12-28T20:54:04Z"
+    "source": "https://github.com/homebrew-gh/mealie-startos@2027-01-01T17:47:51Z"
   },
   "memos": {
     "file": "memos.png",
@@ -1444,11 +1452,15 @@
   },
   "openwhispr": {
     "file": "openwhispr.svg",
-    "source": "https://github.com/bitcoinRph/openwhispr-startos@2026-12-26T03:11:20Z"
+    "source": "https://github.com/bitcoinRph/openwhispr-startos@2027-01-01T09:39:12Z"
   },
   "orange-dots": {
     "file": "orange-dots.svg",
     "source": "https://github.com/JorgeBTCX21/orange-dots-startos@2026-12-10T12:25:26Z"
+  },
+  "orca": {
+    "file": "orca.png",
+    "source": "https://github.com/privkeyio/orca-startos@2027-01-01T15:24:47Z"
   },
   "outcrop": {
     "file": "outcrop.png",
@@ -1457,6 +1469,10 @@
   "outline": {
     "file": "outline.svg",
     "source": "https://github.com/tronsington/outline-startos@2026-11-06T07:36:21Z"
+  },
+  "overlook": {
+    "file": "overlook.svg",
+    "source": "atoll:blake3/7przlzmcthj4dqwsjtl7czud4pdk3jcsnkdeataospnjkan6pqpq.svg"
   },
   "ovumcy": {
     "file": "ovumcy.svg",
@@ -1813,7 +1829,7 @@
   },
   "smartflowsocial": {
     "file": "smartflowsocial.png",
-    "source": "https://github.com/smartflowsocial/smartflowsocial-startos@2026-12-30T08:55:39Z"
+    "source": "https://github.com/smartflowsocial/smartflowsocial-startos@2027-01-01T10:48:23Z"
   },
   "snikket": {
     "file": "snikket.svg",
@@ -1837,7 +1853,7 @@
   },
   "sovereign-swap-client": {
     "file": "sovereign-swap-client.png",
-    "source": "https://github.com/TwentyOneLife/sovereign-swap-client-startos@2026-12-25T14:53:35Z"
+    "source": "https://github.com/TwentyOneLife/sovereign-swap-client-startos@2027-01-01T15:15:25Z"
   },
   "sovereign-swap-relay": {
     "file": "sovereign-swap-relay.png",
@@ -1858,6 +1874,10 @@
   "spaces~zapriteapp": {
     "file": "spaces~zapriteapp.svg",
     "source": "https://github.com/ZapriteApp/spaces-startos@2026-10-23T12:21:52Z"
+  },
+  "spacevault": {
+    "file": "spacevault.svg",
+    "source": "https://github.com/GarageCodeLabs/spacevault-startos@2027-01-01T22:56:25Z"
   },
   "sparrow-webtop": {
     "file": "sparrow-webtop.png",
@@ -1933,7 +1953,7 @@
   },
   "sure": {
     "file": "sure.svg",
-    "source": "https://github.com/squarshednanners/sure-startos@2026-12-30T16:24:17Z"
+    "source": "https://github.com/squarshednanners/sure-startos@2026-12-31T19:05:10Z"
   },
   "synapse": {
     "file": "synapse.svg",
@@ -2110,6 +2130,10 @@
   "wisp": {
     "file": "wisp.png",
     "source": "community:blake3/yrk3573qgrc55brw2ifu5qvsi4yefriudkqjebrnxjdehlcbm3ia.png"
+  },
+  "yal": {
+    "file": "yal.png",
+    "source": "atoll:blake3/x33skye67rzceazlohhndyo4x7yrcfjl3axdinj7hzabkvgdvtya.png"
   },
   "yggdrasil": {
     "file": "yggdrasil.svg",

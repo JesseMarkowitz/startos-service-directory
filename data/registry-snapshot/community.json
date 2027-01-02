@@ -485,12 +485,12 @@
     "license": "MIT",
     "long": "DeepSeek Harness runs DeepSeek’s own agent harness (dsh) on your StartOS server and exposes its browser interface, so you can chat with the agent and let it read, write and run code in a workspace that lives on your own hardware. Model requests go straight from your server to the official DeepSeek API — no intermediary — using an API key you supply and that never leaves the server. A funded DeepSeek API account is required; there is no free tier. The agent can execute shell commands in its workspace, so treat access to its interface as access to that workspace.",
     "marketingUrl": "https://paufont.cat/",
-    "packageRepo": "https://github.com/Start9-Community/DeepseekHarnessStart9",
-    "published": "2026-12-23",
+    "packageRepo": "https://github.com/Start9-Community/deepseek-harness-startos",
+    "published": "2026-12-31",
     "short": "Self-hosted DeepSeek Harness coding agent with a browser interface",
     "title": "DeepSeek Harness",
     "upstreamRepo": "https://github.com/deepseek-ai/deepseek-harness",
-    "version": "0.3.0-rc.3:1"
+    "version": "0.4.0-rc.2:0"
   },
   "dojo": {
     "categories": [
@@ -630,11 +630,11 @@
     "long": "Fulcrum is a high-performance Electrum server that indexes the Bitcoin Cash blockchain from your own full node. It lets you point Electron Cash and other Electrum-protocol wallets at hardware you control, so your addresses are never disclosed to a third-party server, and it is the address and transaction backend BCH Explorer reads from. Bitcoin Cash Node, Bitcoin Cash Daemon and Flowee the Hub are all supported as the node it indexes from.",
     "marketingUrl": "https://github.com/cculianu/Fulcrum",
     "packageRepo": "https://github.com/Start9-Community/fulcrum-bch-startos",
-    "published": "2026-12-29",
+    "published": "2026-12-31",
     "short": "A fast and efficient Electrum server that connects to your Bitcoin Cash node.",
     "title": "Fulcrum BCH",
     "upstreamRepo": "https://github.com/cculianu/Fulcrum",
-    "version": "2.1.4:0"
+    "version": "2.1.4:1"
   },
   "go-quai": {
     "categories": [
@@ -758,11 +758,11 @@
     "long": "Bitcoin Control Center is privacy-first accounting for your stack. Connect hardware wallets, watch-only accounts, exchanges, and ETFs to track Bitcoin balances over time. Be your own bank with cryptographically verified proof-of-ownership statements. Self-custody balances come from your own Electrum server, and your data stays local.",
     "marketingUrl": "https://www.bitcoincontrolcenter.com/",
     "packageRepo": "https://github.com/Start9-Community/hoseki-sentinel-startos",
-    "published": "2026-12-18",
+    "published": "2027-01-01",
     "short": "Privacy-first Bitcoin accounting for your stack",
     "title": "Bitcoin Control Center",
-    "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
-    "version": "1.5.2:0"
+    "upstreamRepo": "https://github.com/bitcoin-control-center/bitcoin-control-center",
+    "version": "1.5.3:0"
   },
   "inbucket": {
     "categories": [

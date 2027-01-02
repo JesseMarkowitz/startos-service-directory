@@ -166,11 +166,11 @@
     "long": "Buzz is a team workspace built on a Nostr relay you own -- channels, direct messages, git repos, and AI agents all live as signed events in one auditable log. This package runs a closed, single-owner relay with PostgreSQL, Redis, and MinIO bundled.",
     "marketingUrl": "https://buzz.xyz/",
     "packageRepo": "https://github.com/Start9Labs/buzz-relay-startos",
-    "published": "2026-12-29",
+    "published": "2026-12-31",
     "short": "A self-hostable Nostr relay where people and AI agents work together in one workspace.",
     "title": "Buzz Relay",
     "upstreamRepo": "https://github.com/block/buzz",
-    "version": "0.3.0:5"
+    "version": "0.5.0:0"
   },
   "byparr": {
     "categories": [
@@ -198,11 +198,11 @@
     "long": "Core Lightning (CLN) (formerly c-lightning) is a lightweight, highly customizable, and standards compliant implementation of the Lightning Network protocol. It is optimized for performance and extensibility.",
     "marketingUrl": "https://blockstream.com/lightning",
     "packageRepo": "https://github.com/Start9Labs/cln-startos",
-    "published": "2026-12-21",
+    "published": "2026-12-31",
     "short": "An implementation of the Lightning Network protocol by Blockstream.",
     "title": "Core Lightning",
     "upstreamRepo": "https://github.com/ElementsProject/lightning",
-    "version": "26.12.1:2"
+    "version": "26.12.1:3"
   },
   "changedetection": {
     "categories": [
@@ -422,11 +422,11 @@
     "long": "ERPNext is a full double-entry accounting and business management suite: general ledger, accounts payable and receivable, bank reconciliation, invoicing, inventory, purchasing, and financial statements. It is a self-hosted alternative to QuickBooks and Xero, and includes a United States module with multi-state sales tax and 1099 vendor reporting. Every document type is reachable over a REST API, so payroll journals and itemized purchases can be imported from outside systems.",
     "marketingUrl": "https://frappe.io/erpnext",
     "packageRepo": "https://github.com/Start9Labs/erpnext-startos",
-    "published": "2026-12-24",
+    "published": "2026-12-31",
     "short": "Accounting and business management for small companies",
     "title": "ERPNext",
     "upstreamRepo": "https://github.com/frappe/erpnext",
-    "version": "16.64.1:0"
+    "version": "16.64.2:0"
   },
   "filebrowser": {
     "categories": [
@@ -568,11 +568,11 @@
     "long": "Ghost is a free and open source blogging platform written in JavaScript and distributed under the MIT License, designed to simplify the process of online publishing for individual bloggers as well as online publications.",
     "marketingUrl": "https://ghost.org/",
     "packageRepo": "https://github.com/Start9Labs/ghost-startos",
-    "published": "2026-12-30",
+    "published": "2026-12-31",
     "short": "A self-hosted blogging platform",
     "title": "Ghost",
     "upstreamRepo": "https://github.com/TryGhost/ghost",
-    "version": "6.85.2:0"
+    "version": "6.85.2:1"
   },
   "gitea": {
     "categories": [
@@ -923,11 +923,11 @@
     "long": "n8n is a fair-code workflow automation platform. Connect hundreds of apps and services, automate repetitive tasks, and build AI-powered workflows with a visual, node-based editor — all self-hosted on your own server, with your data and credentials under your control.",
     "marketingUrl": "https://n8n.io/",
     "packageRepo": "https://github.com/Start9Labs/n8n-startos",
-    "published": "2026-12-24",
+    "published": "2026-12-31",
     "short": "Self-hosted workflow automation with AI",
     "title": "n8n",
     "upstreamRepo": "https://github.com/n8n-io/n8n",
-    "version": "3.7.6:0"
+    "version": "3.7.9:0"
   },
   "navidrome": {
     "categories": [
@@ -1038,11 +1038,11 @@
     "long": "NTFY is a simple, privacy-first pub/sub push notification service. Send notifications to your phone or browser from any script, cron job, or service — no account required. Self-hosted on your StartOS server with multi-user support, topic-based access control, file attachments, and web push.",
     "marketingUrl": "https://ntfy.sh/",
     "packageRepo": "https://github.com/Start9Labs/ntfy-startos",
-    "published": "2026-12-30",
+    "published": "2026-12-31",
     "short": "Self-hosted push notification service",
     "title": "NTFY",
     "upstreamRepo": "https://github.com/binwiederhier/ntfy",
-    "version": "2.40.0:0"
+    "version": "2.41.0:0"
   },
   "nzbget": {
     "categories": [
@@ -1200,11 +1200,11 @@
     "long": "Pocket ID is a lightweight, self-hosted OIDC identity provider built around passkeys. It is a simpler alternative to heavy SSO stacks like Keycloak: stand it up once and use it as the login source for any service that speaks OIDC.",
     "marketingUrl": "https://pocket-id.org/",
     "packageRepo": "https://github.com/Start9Labs/pocket-id-startos",
-    "published": "2026-12-29",
+    "published": "2026-12-31",
     "short": "A simple OIDC provider that lets users sign in with passkeys",
     "title": "Pocket ID",
     "upstreamRepo": "https://github.com/pocket-id/pocket-id",
-    "version": "3.5.0:0"
+    "version": "3.6.0:0"
   },
   "primal-web": {
     "categories": [
@@ -1233,11 +1233,11 @@
     "long": "Proto Fleet pairs the bitcoin miners on your network — Proto Rigs, Antminers, WhatsMiners, Avalons, Bitaxes and more — and lets you watch their telemetry, edit their pools, change power modes, reboot them and update their firmware from one dashboard, with no fees and no cloud account.",
     "marketingUrl": "https://proto.xyz/",
     "packageRepo": "https://github.com/Start9Labs/proto-fleet-startos",
-    "published": "2026-12-11",
+    "published": "2026-12-31",
     "short": "Open-source fleet management for bitcoin miners",
     "title": "Proto Fleet",
     "upstreamRepo": "https://github.com/block/proto-fleet",
-    "version": "0.6.0:2"
+    "version": "0.8.0:0"
   },
   "prowlarr": {
     "categories": [
@@ -1537,11 +1537,11 @@
     "long": "Runs the Stratum V2 mining apps from the Stratum Reference Implementation. It accepts connections from legacy SV1 miners (Bitaxe, Antminer, etc.) and translates them to Stratum V2, so you can mine to a Stratum V2 pool, solo to your own Bitcoin node, or declare your own block templates to a pool.",
     "marketingUrl": "https://stratumprotocol.org/",
     "packageRepo": "https://github.com/Start9Labs/stratum-v2-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-31",
     "short": "Connect SV1 miners to Stratum V2 pools",
     "title": "Stratum V2",
     "upstreamRepo": "https://github.com/stratum-mining/sv2-apps",
-    "version": "0.9.2:6"
+    "version": "0.10.0:0"
   },
   "stratum-v2-pool": {
     "categories": [
@@ -1553,11 +1553,11 @@
     "long": "Runs the Stratum V2 Pool Server from the Stratum Reference Implementation, with its Job Declaration Server built in. It serves work to Stratum V2 miners and translators from block templates built by your own Bitcoin node, and can accept block templates that miners declare themselves. Each miner can direct the blocks it finds to its own payout address.",
     "marketingUrl": "https://stratumprotocol.org/",
     "packageRepo": "https://github.com/Start9Labs/stratum-v2-pool-startos",
-    "published": "2026-12-15",
+    "published": "2026-12-31",
     "short": "Run your own Stratum V2 mining pool",
     "title": "Stratum V2 Pool",
     "upstreamRepo": "https://github.com/stratum-mining/sv2-apps",
-    "version": "0.9.2:5"
+    "version": "0.10.0:0"
   },
   "synapse": {
     "categories": [
@@ -1665,11 +1665,11 @@
     "long": "Uptime Kuma is an easy-to-use self-hosted monitoring tool. It allows you to monitor the uptime of your websites, servers, and applications, providing real-time notifications and detailed reports. With a sleek and user-friendly interface, Uptime Kuma ensures you stay informed about the status of your critical systems effortlessly.",
     "marketingUrl": "https://github.com/louislam/uptime-kuma",
     "packageRepo": "https://github.com/Start9Labs/uptime-kuma-startos",
-    "published": "2026-12-18",
+    "published": "2026-12-31",
     "short": "Uptime Kuma - A fancy self-hosted monitoring tool",
     "title": "Uptime Kuma",
     "upstreamRepo": "https://github.com/louislam/uptime-kuma",
-    "version": "2.5.13:2"
+    "version": "2.5.14:0"
   },
   "vaultwarden": {
     "categories": [

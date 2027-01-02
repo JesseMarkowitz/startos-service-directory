@@ -29,11 +29,11 @@
     "long": "Core Lightning (CLN) (formerly c-lightning) is a lightweight, highly customizable, and standards compliant implementation of the Lightning Network protocol. It is optimized for performance and extensibility.",
     "marketingUrl": "https://github.com/privkeyio/lightning",
     "packageRepo": "https://github.com/privkeyio/cln-startos",
-    "published": "2026-12-29",
+    "published": "2026-12-31",
     "short": "An implementation of the Lightning Network protocol that follows Bitcoin's BLAKE2b proof of work.",
     "title": "Core Lightning",
     "upstreamRepo": "https://github.com/privkeyio/lightning",
-    "version": "#blake:26.6.10:6"
+    "version": "#blake:26.6.10:7"
   },
   "canary": {
     "categories": [
@@ -121,11 +121,11 @@
     "long": "Kilowallet on your StartOS server: the same wallet code as the Kilowallet Android app, with a web app made for the phone (install it to your home screen), reading the chain straight from your own BLAKE2b node, with no Electrum server in between. The node gets a watch-only wallet (the public key only) that tracks history, the mempool and balances; the words of a hot wallet stay encrypted with your password on this server and never enter the node. Send with coin control, speed up with RBF or CPFP, a second confirmation for a fee that looks like a slip, contacts and street mode. A watch-only wallet sends through a PSBT signed elsewhere. As in the app, it holds three wallets at once with a switch at the top: hot, watch-only and your Jam (JoinMarket) wallet read-only, with its jars, maker earnings and fidelity bond alerts. Every signature uses the unified sighash (0x21), so a spend cannot be replayed on the SHA-256 chain. Coinjoin (beta, opt-in) is Kilojoin, built in: there is no separate Kilojoin app to install. It mixes your coins in the same pools as the Kilowallet app, over several relays at once (relay.kilombino.com, the community’s Kilojoin Relays and any you add, such as your own Kilojoin Relay). Ark (beta, opt-in) goes through the Paperclip Ark server with Lightning. Both send StartOS notifications. Updates come from the Kilombino store.",
     "marketingUrl": "https://kilombino.com/kilowallet/",
     "packageRepo": "https://github.com/Kilombino/kilowallet-startos",
-    "published": "2026-12-31",
+    "published": "2027-01-02",
     "short": "Kilowallet, the Bitcoin BLAKE2b (BTC) wallet, on your own node",
     "title": "Kilowallet",
     "upstreamRepo": "https://github.com/Kilombino/kilowallet-server",
-    "version": "0.16.2:0"
+    "version": "0.16.8:0"
   },
   "lightning-xbt": {
     "categories": [
@@ -181,11 +181,11 @@
     "long": "A dashboard to buy BLAKE2b hashrate on MiningRigRentals by renting machines by hand (a button and a confirmation, no bot) and to check each rental's delivered hashrate against your own DATUM gateway. After signing in it asks for an MRR API key with Withdraw No/Read (a key that can withdraw is refused), Rent Yes (or Read to only look) and Rigs No. The key is checked with MRR, kept only on this server, and can be unlinked or replaced at any time. It also orders PyBLØCK hashrate packages by hand (you pay the invoice from your own wallet) and audits them the same way. Built on MarcanoFilms' mrr-blake2b-bot; the audit, manual renting and packaging are by Kilombino.",
     "marketingUrl": "https://github.com/Kilombino/mrr-command-center",
     "packageRepo": "https://github.com/Kilombino/mrr-command-center-startos",
-    "published": "2026-12-31",
+    "published": "2027-01-01",
     "short": "Buy BLAKE2b hashrate on MiningRigRentals, renting machines by hand, and audit it against your DATUM gateway",
     "title": "MRR Command Center",
     "upstreamRepo": "https://github.com/Kilombino/mrr-command-center",
-    "version": "1.8.1:0"
+    "version": "1.8.2:0"
   },
   "roblosats": {
     "categories": [],
@@ -195,11 +195,11 @@
     "long": "Roblosats is RoboSats for the Bitcoin BLAKE2b chain (BTC): a simple and private way to exchange bitcoin for national currencies, peer to peer over Lightning, with hold invoices so neither side can run away with the funds. This is the client, served from your own server: it reaches every coordinator of the Roblosats federation over Tor. No account and no KYC: your robot comes from a token only you keep.",
     "marketingUrl": "https://roblosats.kilombino.com/",
     "packageRepo": "https://github.com/Kilombino/roblosats-startos",
-    "published": "2026-12-31",
+    "published": "2027-01-01",
     "short": "Simple and private P2P exchange for Bitcoin (BLAKE2b)",
     "title": "Roblosats",
     "upstreamRepo": "https://github.com/Kilombino/roblosats",
-    "version": "0.9.19:0"
+    "version": "0.9.24:0"
   },
   "roblosats-coordinator": {
     "categories": [],
@@ -209,11 +209,11 @@
     "long": "A coordinator of Roblosats, the P2P exchange of the Bitcoin BLAKE2b chain (RoboSats for BTC): robots trade through your coordinator, with hold invoices on your Lightning Fork node, and you earn the trade fees. It brings the Roblosats server, its database, its Nostr relay (synced with the rest of the federation) and its own Tor onion, where robots reach it. Its page shows what is running, your onion, Nostr key and node id, your channels' liquidity, a Settings form, and Join the federation, where your node signs the request. Needs Lightning Fork with a wallet and channels, and a Bitcoin node on the BLAKE2b chain: any Bitcoin Knots 29.4.3 or later (Knots (BLAKE2b) Companion, or Bitcoin Knots under the standard Bitcoin id; the Bitcoin Node action chooses). Bitcoin Core does not follow the BLAKE2b chain.",
     "marketingUrl": "https://roblosats.kilombino.com/",
     "packageRepo": "https://github.com/Kilombino/roblosats-coordinator-startos",
-    "published": "2026-12-31",
+    "published": "2027-01-01",
     "short": "Run your own Roblosats coordinator on Bitcoin (BLAKE2b)",
     "title": "Roblosats Coordinator",
     "upstreamRepo": "https://github.com/Kilombino/roblosats",
-    "version": "0.9.19:1"
+    "version": "0.9.23:1"
   },
   "sift": {
     "categories": [],
@@ -223,11 +223,11 @@
     "long": "Reads the mempool of Bitcoin Knots on this server and marks the transactions the rules name. Knots then builds the block without them. The Sift page holds the rules. This package does not write bitcoin.conf and does not restart Knots. StartOS 0.4 only.",
     "marketingUrl": "https://github.com/Maveth/filter_sidecar",
     "packageRepo": "https://github.com/Maveth/filter_sidecar",
-    "published": "2026-12-29",
+    "published": "2026-12-31",
     "short": "Mark mempool transactions so Knots leaves them out of the block",
     "title": "Sift",
     "upstreamRepo": "https://github.com/Maveth/filter_sidecar",
-    "version": "#sift:0.1.13:0"
+    "version": "#sift:0.1.14:0"
   },
   "thunderhub-xbt": {
     "categories": [
@@ -239,7 +239,7 @@
     "long": "ThunderHub XBT is ThunderHub, the LND node manager, forked for the Bitcoin BLAKE2b chain. It manages a Lightning Fork node: prices in fiat come from the XBT market (ex BTCB2) on NonKYC instead of the SHA-256 chain's, transactions, fee rates and block height come from a BLAKE2b explorer (mempool.kilombino.com), node and channel links open the BLAKE2b Lightning explorer, Amboss and Magma are gone, and it adds channel notes, coin control for channel opens and CPFP. Interface in English and Spanish.",
     "marketingUrl": "https://github.com/Kilombino/thunderhub/tree/xbt",
     "packageRepo": "https://github.com/Kilombino/thunderhub-xbt-startos",
-    "published": "2026-12-29",
+    "published": "2027-01-01",
     "short": "ThunderHub for Lightning on the Bitcoin BLAKE2b chain (XBT)",
     "title": "ThunderHub XBT",
     "upstreamRepo": "https://github.com/Kilombino/thunderhub",
