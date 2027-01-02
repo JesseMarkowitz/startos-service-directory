@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960">
+  <!-- The tab's icon: the wordmark's O (WORDMARK in js/draw.js) on the
+       panel's colour, in the colours style.css mixes for the dark page,
+       written out, as an icon is drawn without the page's. -->
+  <title>Overlook</title>
+  <defs>
+    <linearGradient id="o-left" x2="0" y2="1">
+      <stop stop-color="#b6beff"/>
+      <stop offset=".5" stop-color="#7170ff"/>
+      <stop offset="1" stop-color="#595ac7"/>
+    </linearGradient>
+    <linearGradient id="o-right" href="#o-left" x1="0" y1="1" x2="0" y2="0"/>
+  </defs>
+  <rect width="960" height="960" rx="260" fill="#101112"/>
+  <g transform="translate(175 175)">
+    <path fill="#b6beff" fill-rule="evenodd" d="M305 0a305 305 0 1 1 0 610 305 305 0 1 1 0-610zM305 126.25a178.75 178.75 0 1 1 0 357.5 178.75 178.75 0 1 1 0-357.5z"/>
+    <path fill="url(#o-left)" d="M305 0a305 305 0 0 0 0 610 265 305 0 0 1 0-610z"/>
+    <path fill="url(#o-right)" d="M305 0a305 305 0 0 1 0 610 265 305 0 0 0 0-610z"/>
+  </g>
+</svg>

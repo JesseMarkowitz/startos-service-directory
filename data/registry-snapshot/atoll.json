@@ -272,6 +272,22 @@
     "upstreamRepo": "https://github.com/cashubtc/nutshell",
     "version": "0.22.1:11"
   },
+  "overlook": {
+    "categories": [
+      "Networking"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/7przlzmcthj4dqwsjtl7czud4pdk3jcsnkdeataospnjkan6pqpq.svg",
+    "license": "MIT",
+    "long": "See which checks are failing and when they recovered. Requires one or two external Gatus servers with anonymous HTTP status feeds on port 8080. Only use non-sensitive checks on a trusted private network. The password-protected Atoll Gatus package is incompatible.",
+    "marketingUrl": "https://github.com/bnlqn/overlook",
+    "packageRepo": "https://github.com/bobodread876/overlook-startos",
+    "published": "2027-01-01",
+    "short": "Combine checks from two private Gatus servers",
+    "title": "Overlook",
+    "upstreamRepo": "https://github.com/bnlqn/overlook",
+    "version": "0.9.0:0"
+  },
   "paseo": {
     "categories": [],
     "donationUrl": "https://github.com/sponsors/boudra",
@@ -395,5 +411,21 @@
     "title": "Wakapi",
     "upstreamRepo": "https://github.com/muety/wakapi",
     "version": "2.20.1:0"
+  },
+  "yal": {
+    "categories": [
+      "Files and Productivity"
+    ],
+    "donationUrl": null,
+    "icon": "blake3/x33skye67rzceazlohhndyo4x7yrcfjl3axdinj7hzabkvgdvtya.png",
+    "license": "GPL-3.0-only",
+    "long": "YAL gives you a password-protected home page for your HTTPS links. Group links into sections and filter them in your browser. Stop YAL and use Edit Links in StartOS to update the directory. Backups include the links and owner credentials.",
+    "marketingUrl": "https://github.com/timo-reymann/yal",
+    "packageRepo": "https://github.com/bobodread876/yal-startos",
+    "published": "2026-12-31",
+    "short": "Organize and search your favorite links",
+    "title": "YAL",
+    "upstreamRepo": "https://github.com/timo-reymann/yal",
+    "version": "3.0.0:0"
   }
 }

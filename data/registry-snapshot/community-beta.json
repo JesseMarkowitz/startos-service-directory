@@ -229,14 +229,14 @@
     "donationUrl": "bitcoincash:prnc2exht3zxlrqqcat690tc85cvfuypngh7szx6mk",
     "icon": "blake3/sckb5wssbw7gwfhbyiqgohfkzk4bzvmdwtbpwabe3l7pnme5jqxq.png",
     "license": "MIT",
-    "long": "Bitcoin Cash Node (BCHN) v29.0.0 — the reference C++ implementation of the Bitcoin Cash protocol. Provides JSON-RPC, ZMQ notifications, and Tor support. Supports mainnet, testnet3, testnet4, scalenet, chipnet, and regtest.",
+    "long": "Bitcoin Cash Node (BCHN) v29.2.0 — the reference C++ implementation of the Bitcoin Cash protocol. Provides JSON-RPC, ZMQ notifications, and Tor support. Supports mainnet, testnet3, testnet4, scalenet, chipnet, and regtest.",
     "marketingUrl": "https://bitcoincashnode.org/",
     "packageRepo": "https://github.com/Start9-Community/bitcoin-cash-node-startos",
-    "published": "2026-12-26",
+    "published": "2026-12-31",
     "short": "Bitcoin Cash full node — BCHN reference implementation",
     "title": "Bitcoin Cash Node (BCHN)",
     "upstreamRepo": "https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node",
-    "version": "29.0.0:19"
+    "version": "29.2.0:0"
   },
   "bitcoind": {
     "categories": [],
@@ -316,11 +316,11 @@
     "long": "Bunker46 keeps your Nostr private keys encrypted on your own server and signs remotely through NIP-46, with a web dashboard for users, keys, connections, permissions, and signing logs.",
     "marketingUrl": "https://bunker46.github.io/",
     "packageRepo": "https://github.com/Start9-Community/bunker46-startos",
-    "published": "2026-11-26",
+    "published": "2026-12-31",
     "short": "Secure self-hosted NIP-46 Nostr key management",
     "title": "Bunker46",
     "upstreamRepo": "https://github.com/dsbaars/bunker46",
-    "version": "0.1.0:10"
+    "version": "0.1.0:11"
   },
   "canary": {
     "categories": [],
@@ -722,11 +722,11 @@
     "long": "Bitcoin Control Center is privacy-first accounting for your stack. Connect hardware wallets, watch-only accounts, exchanges, and ETFs to track Bitcoin balances over time. Be your own bank with cryptographically verified proof-of-ownership statements. Self-custody balances come from your own Electrum server, and your data stays local.",
     "marketingUrl": "https://www.bitcoincontrolcenter.com/",
     "packageRepo": "https://github.com/Start9-Community/hoseki-sentinel-startos",
-    "published": "2026-12-17",
+    "published": "2026-12-31",
     "short": "Privacy-first Bitcoin accounting for your stack",
     "title": "Bitcoin Control Center",
-    "upstreamRepo": "https://github.com/hoseki-inc/bitcoin-control-center",
-    "version": "1.5.2:0"
+    "upstreamRepo": "https://github.com/bitcoin-control-center/bitcoin-control-center",
+    "version": "1.5.3:0"
   },
   "inbucket": {
     "categories": [],
@@ -1478,11 +1478,11 @@
     "long": "Scriptwerk is a studio for Bitcoin miniscript wallets. Build a spending policy in stages, inspect the descriptor and its checksum, assign keys, print a recovery sheet, and register the policy on a Ledger or BitBox. With Bitcoin on this server it checks descriptors against your own node, and with Fulcrum or Electrs it can list the coins a watch-only version of the policy holds. From those coins you can build a transaction, sign it on the device, and send it. No seed is stored.",
     "marketingUrl": "https://github.com/kwadde-cmyk/scriptwerk-startos",
     "packageRepo": "https://github.com/Start9-Community/scriptwerk-startos",
-    "published": "2026-12-26",
+    "published": "2026-12-31",
     "short": "Design Bitcoin miniscript policies, then build and send",
     "title": "Scriptwerk",
     "upstreamRepo": "https://github.com/kwadde-cmyk/scriptwerk-startos",
-    "version": "0.2.0:0"
+    "version": "0.3.0:0"
   },
   "seerr": {
     "categories": [],
