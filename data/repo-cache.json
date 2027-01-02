@@ -1605,7 +1605,7 @@
       "title": "Bunker46",
       "upstreamRepo": "https://github.com/dsbaars/bunker46"
     },
-    "pushedAt": "2026-12-31T20:36:19Z",
+    "pushedAt": "2027-01-02T13:20:48Z",
     "url": "https://github.com/Start9-Community/bunker46-startos"
   },
   "github.com/Start9-Community/chama-startos": {
@@ -1941,7 +1941,7 @@
       "title": "Bark Wallet",
       "upstreamRepo": "https://gitlab.com/ark-bitcoin/bark-web"
     },
-    "pushedAt": "2026-12-23T19:05:33Z",
+    "pushedAt": "2027-01-02T13:23:34Z",
     "url": "https://github.com/Start9Labs/bark-web-startos"
   },
   "github.com/Start9Labs/bitcoin-core-startos": {
@@ -2701,7 +2701,7 @@
       "title": "Ollama",
       "upstreamRepo": "https://github.com/ollama/ollama"
     },
-    "pushedAt": "2027-01-01T15:06:06Z",
+    "pushedAt": "2027-01-02T13:06:03Z",
     "url": "https://github.com/Start9Labs/ollama-startos"
   },
   "github.com/Start9Labs/open-terminal-startos": {
