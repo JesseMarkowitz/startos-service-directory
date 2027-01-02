@@ -918,6 +918,9 @@ replaces = "Wispr Flow, Dragon"
 [outline]
 replaces = "Notion, Confluence"
 
+[overlook]
+replaces = "Datadog, Better Stack"
+
 [ovumcy]
 replaces = "Flo, Clue"
 
@@ -1348,6 +1351,9 @@ replaces = "—"
 
 [wordpress]
 replaces = "Squarespace, Wix"
+
+[yal]
+replaces = "start.me"
 
 [yggdrasil]
 replaces = "Tailscale, ZeroTier"
