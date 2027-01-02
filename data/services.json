@@ -5969,7 +5969,7 @@
       ],
       "registries": {
         "community": "1.2.2:0",
-        "community-beta": "1.2.2:0"
+        "community-beta": "1.2.6:0"
       },
       "replaces": "CoinTracker, Delta",
       "short": "Self-hosted, watch-only Bitcoin portfolio tracker",
